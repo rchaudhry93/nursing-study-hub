@@ -1,1 +1,25 @@
-# nursing-study-hub
+# Nursing Study Hub
+
+An offline N1 nursing dashboard for six lecture units. Open `index.html` in a browser. No build or sign-in is required.
+
+## Study
+
+- Search lessons and file titles from the dashboard. Press `/` to focus search.
+- Browse 48 lessons with nine diagrams, or open a unit and choose **Practice this unit**.
+- Review 242 flashcards or launch the bundled N1 Arcade. Browser progress is local to the browser and location.
+- Use the light or dark theme. Assignment dates are examples from the Fall 2026 prototype.
+
+## Local course documents
+
+The original course downloads, transcripts, decks and guides stay outside version control. To open their links, copy the existing Nursing Study Hub `resources/` folder beside `index.html`, keeping all names and subfolders intact. Without that folder, those results still appear in search but the files will not open.
+
+## Project files
+
+- `Nursing_Study_Hub_Layout_Revised.html` contains the dashboard, routes, search and flashcards.
+- `assets/` contains shared styles, theme controls and the standalone Arcade. The repository uses this copy for both local and hosted previews.
+- `learning-center/` contains rendered lessons and indexes.
+- `N1 Learning Library/` contains Markdown sources and diagrams. Keep rendered lessons in sync when editing sources.
+
+## Verification
+
+On December 8, 2026 the full local workspace passed a check of 1,380 link and asset references across 52 HTML pages. Browser checks covered desktop and phone layouts, RAAS search, unit practice, answer reveal, assignment navigation, themes and Arcade launch. These checks cover navigation and rendering, not clinical accuracy.

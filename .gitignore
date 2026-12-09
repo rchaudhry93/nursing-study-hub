@@ -1,0 +1,5 @@
+.DS_Store
+resources/
+*.sqlite*
+.env*
+D2L-course-content-index.txt
