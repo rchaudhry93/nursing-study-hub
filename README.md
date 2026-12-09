@@ -23,3 +23,7 @@ The original course downloads, transcripts, decks and guides stay outside versio
 ## Verification
 
 On December 8, 2026 the full local workspace passed a check of 1,380 link and asset references across 52 HTML pages. Browser checks covered desktop and phone layouts, RAAS search, unit practice, answer reveal, assignment navigation, themes and Arcade launch. These checks cover navigation and rendering, not clinical accuracy.
+
+## December 9, 2026 — Interface checkpoint
+
+The local site update adds Lessons and Files search filters, lesson resume and section shortcuts, flashcard search and saved review, and an Essential Games view for existing rounds. Assignment resources now direct students to D2L for current dates. Desktop and phone checks covered the updated workflows. The interface update is available in the local workspace.
