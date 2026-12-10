@@ -4,59 +4,121 @@
 
 **Search terms:** BMI, growth chart, nutrient density, malnutrition, obesity, albumin, prealbumin, nitrogen balance, anorexia nervosa, bulimia, kwashiorkor, marasmus, thiamine, goiter, iodine, transferrin, rickets
 
-## How could a patient gain weight while losing muscle?
+## The scale went up. So why is Nora weaker?
 
-Yesterday’s weight is up, the ankles are swollen and your patient needs help standing from a chair that was easy to use last month. The tray comes back nearly untouched. Which change tells you the most about recovery?
+Nora is recovering from surgery. Her chart shows **78 kg** this morning, up from **74 kg** before the operation. Her ankles are swollen, and she needs help getting out of the chair. Her lunch tray comes back with the pudding cup empty and the chicken untouched.
 
-Fluid adds weight without adding strength. Start with the person’s usual weight and function, recent unplanned changes and how much of each meal is actually eaten. BMI can flag risk, but obesity can coexist with inadequate protein and energy. For a child, plot serial growth on an appropriate chart. A change in trajectory tells you something a single percentile cannot.
+“At least I’ve put some weight back on,” she says.
 
-## Follow a bite of food to a healing incision
+Pull up the clinic visit from about a month before surgery. Nora weighed **80 kg**, which she says was her usual weight. What can the three weights tell you when you put them beside the lunch tray and the swollen ankles?
 
-The body needs both material and energy to rebuild tissue. Protein provides amino acids. If energy intake is inadequate, some amino acids get used for fuel. During illness, protein breakdown can exceed replacement. More nitrogen leaves than enters, called **negative nitrogen balance**. Losing muscle and healing slowly can be two consequences of the same deficit.
+## Worked example — start before the swelling
 
-Consider a bowl of beans and rice with peppers and a little oil. Rice provides carbohydrate energy. Beans add protein, fiber, potassium and iron. Vitamin C in peppers helps absorb plant iron and supports collagen formation. Fat supplies concentrated energy and helps absorb vitamins A, D, E and K. B vitamins and C are water soluble. A calcium-rich fortified drink can help meet bone needs alongside vitamin D. Adapt choices to preferences, swallowing ability and any renal restrictions.
+Use the two weights from before the edema to estimate the earlier loss. Nora went from 80 kg to 74 kg. That’s a loss of 6 kg. As a percentage of her **usual weight**, it’s **6 ÷ 80 × 100 = 7.5%**.
 
-## How much weight has this person actually lost?
+Now compare her usual weight with today’s 78 kg. You’d see a difference of only 2 kg. The edema may account for some of the gain since surgery, so looking only at today’s number could hide the earlier decline. Verify when the weights were taken, whether Nora was trying to lose weight, and how her intake and activity changed over that month.
 
-A patient usually weighs 80 kg. Before the swelling began, they weighed 74 kg. Start with the 6 kg loss and compare it with the original 80 kg. Six divided by 80 is 0.075, or **7.5% of usual weight**. Ask whether that happened over weeks or years and whether it was intended. The time course changes how you interpret the same percentage.
+At 1.60 m tall, Nora’s current BMI is about **30.5 kg/m²** (78 ÷ 1.60²), in the usual adult obesity range. A person at that BMI can still have lost muscle and eaten too little. Interpret BMI alongside the weight history, fluid status, and exam. [CDC adult BMI categories](https://www.cdc.gov/bmi/adult-calculator/bmi-categories.html)
 
-Now suppose fluid retention brings today’s weight to 78 kg. Comparing only 80 with 78 hides much of the earlier decline. Ask for dated weights, look at the fit of clothing and check whether the patient can still shop, cook and feed themselves. Those answers help you decide whether the main barrier is food access, physical function or tolerance.
+## At the bedside — ask what happens when she tries to eat
 
-## Choose a food for the problem you are trying to solve
+Ask Nora what happens when she takes a bite of the chicken. She tells you her dentures have been loose. Pudding is comfortable, but chewing meat hurts.
 
-The nutrition lecture asks you to choose among foods. Suppose a patient who eats no meat has iron deficiency. The lunch choices are plain white rice, a bowl of lentils and a cup of fruit. Start with lentils for plant iron and protein. Now ask what you could add. An orange provides vitamin C, which helps absorb that iron. A second food can help the patient use the first one.
+| What to look at | What it can help you find |
+| --- | --- |
+| The tray and what the patient can describe eating | Which foods were eaten, in what amounts, and what made the rest difficult |
+| Mouth, dentures, and swallowing | Sore spots or chewing problems. Coughing, a wet voice, or food sticking calls for a swallowing safety assessment. |
+| Strength and daily activities | A change in function and possible barriers to shopping, cooking, or feeding oneself |
+| Weight, edema, intake and output | Whether the change on the scale fits with fluid shifts and the recent weight history |
 
-Change the goal to calcium intake for a patient who avoids dairy. Check a plant drink’s label for added calcium and vitamin D. Similar-looking drinks can supply very different amounts. Change the history again to kidney impairment with high potassium. Reconsider portions and the prescribed limits with the dietitian before recommending extra beans or potatoes. The same food can meet one need while complicating another.
+Arrange dental and nutrition support. Work with Nora on a texture she can chew safely and foods she’ll eat. Ask how she gets groceries and who can help while she recovers. If swallowing is a concern, follow the swallowing safety plan before changing the diet. [Therapeutic diets, dysphagia, and nutrition support](therapeutic-diets-and-feeding.md)
 
-## Worked example
+## What can the incision and blood tests add?
 
-Albumin and prealbumin are low after surgery. Should you conclude that the patient refused protein? Inflammation changes how the liver makes these proteins and fluid shifts change the measured concentration. Ask what happens when the patient takes a bite. Loose dentures may explain why broth disappears and meat stays.
+Protein supplies amino acids the body uses to repair tissue. If Nora isn’t getting enough energy, some of those amino acids may be used for fuel. Illness can also increase protein breakdown. When the body loses more nitrogen than it takes in, that’s **negative nitrogen balance**. Loss of muscle and slow wound healing are two findings to look for alongside the intake history. [Pressure injury, wound staging, and healing](../neuromuscular-skeletal-sensory/pressure-injury-and-wound-healing.md)
 
-Arrange dental and nutrition support and suitable textures. Track actual intake, strength, wound progress and weight as edema resolves. Review hemoglobin and red cell indices for anemia, kidney markers for context and electrolytes for losses. Improvement could mean more strength even as fluid weight falls.
+Nora’s albumin and prealbumin are low after surgery. Inflammation can change how the liver makes these proteins, and fluid shifts can affect their measured concentrations. Transferrin is affected by inflammation and iron status as well. To assess nutrition, use what she’s eaten, the exam, and the weight and strength trends. Use hemoglobin and red cell indices to investigate anemia, and review electrolytes and renal function in the context of losses and intake. [ASPEN on albumin and prealbumin](https://pubmed.ncbi.nlm.nih.gov/33125793/) · [Inflammation, infection, and lab trends](../protection-and-regulation/inflammation-and-infection.md)
 
-## When asking about intake needs privacy
+## Build a meal around the problem you’re trying to solve
 
-Ask without judgment about affordability, restriction, fear of weight gain and loss of control while eating. In anorexia nervosa, restriction leads to significantly low weight alongside fear or behaviors preventing gain and altered weight experience. In bulimia nervosa, recurrent binges are followed by compensatory behaviors such as vomiting. A typical-looking weight can conceal severe electrolyte losses. Fainting, palpitations or marked weakness need prompt evaluation.
+Suppose Nora likes rice, soft beans, and roasted peppers. What does each part of the meal contribute?
 
-## Read body measurements beside the exam
+- **Rice** provides carbohydrate for energy. **Beans** add protein, fiber, iron, and potassium.
+- **Peppers** add vitamin C. It helps the body absorb iron from the beans and supports collagen formation.
+- **Oil** adds energy in a small amount and helps with absorption of fat-soluble vitamins A, D, E, and K. Vitamin C and the B vitamins are water-soluble.
 
-For an adult weighing 95 kg at 1.75 m, divide 95 by 1.75 squared. The result is about **31 kg/m²**, in the usual adult obesity range. Fluid retention or loss of lean mass can change the meaning. In children, examine growth over time against age-appropriate measures.
+Think about **nutrient density** when a patient can manage only a small amount of food. Which foods give them more of the nutrients they need in the portion they can eat? [NIH dietary iron fact sheet](https://ods.od.nih.gov/factsheets/Iron-HealthProfessional/)
 
-A child with severe wasting has used fat and muscle for energy. The classic marasmus pattern features marked tissue loss. Bilateral nutritional edema in kwashiorkor can obscure the loss on the scale. Both patterns can overlap and need urgent skilled assessment. Infection, inflammation and other diseases can also alter proteins and fluid distribution. Albumin, prealbumin and transferrin are influenced by multiple processes. A faster-changing prealbumin level still needs an intake history and physical assessment.
+**Change one goal.** If the priority is plant iron, lentils with an orange make sense together. If the patient avoids dairy and needs more calcium, compare the calcium and vitamin D on the labels of two fortified drinks. If the patient has kidney impairment and high potassium, check the prescribed limits with the dietitian before recommending more beans or potatoes. The assessment tells you which food choice fits. [Iron-deficiency and macrocytic anemia](../oxygen-circulation/anemia-and-oxygen-carrying.md) · [Hypokalemia versus hyperkalemia](potassium-low-and-high.md)
 
-## Follow a missing nutrient to the symptom
+## If the patient were a child, what would you plot?
 
-A patient with prolonged poor intake and heavy alcohol use develops confusion, abnormal eye movements or an unsteady gait. Consider thiamine (B1) deficiency and urgent evaluation for Wernicke encephalopathy. The class nickname “banana bag” refers to a vitamin-containing infusion. Verify the actual contents and prescribed thiamine treatment. Emergency glucose for hypoglycemia must proceed promptly.
+Go back to the [growth chart lesson](growth-charts.md). Maya and Jo were both at the 10th percentile for weight, and earlier measurements showed two different paths. Use the appropriate chart and look at the child’s growth over time. Adult BMI cutoffs don’t account for how children grow.
 
-Very low B12 intake or absorption can affect nerve function. Ask a person eating exclusively plant foods about fortified foods or supplements. Vitamin D supports calcium absorption, so severe deficiency during growth can impair bone mineralization and cause rickets. Vitamin K supports clotting factor activation. Newborns have limited stores and receive prophylaxis to prevent bleeding. Vitamins A, D, E and K can accumulate with excessive supplementation.
+In severe malnutrition, the **marasmus** pattern is marked by loss of fat and muscle. In **kwashiorkor**, nutritional edema on both sides can obscure that loss. Wasting and edema can occur together. A child with severe wasting or suspected nutritional edema needs urgent skilled assessment. [WHO guidance on wasting and nutritional edema](https://www.who.int/publications/i/item/9789240082830)
 
-Iodine is needed to make thyroid hormone. In deficiency, stronger stimulation can enlarge the thyroid into a goiter. Prominent protruding eyes call for evaluation of other causes such as Graves eye disease. Ask about the patient’s food sources and supplements before assuming a deficiency.
+## When the intake history needs privacy
 
-**Self-check:** A patient finishes every dessert and leaves most of the main dish. A note says “eating well.” What question could reveal a treatable problem?
+Ask about food access, fear of gaining weight, restriction, and episodes of feeling out of control around food in a private setting. In **anorexia nervosa**, restriction leads to significantly low body weight, with intense fear of weight gain or behavior that interferes with weight gain. In **bulimia nervosa**, recurrent binges are followed by compensatory behaviors such as vomiting. A person can have serious electrolyte losses at a weight that looks typical. Fainting, palpitations, or marked weakness need prompt assessment. [NIMH on eating disorders](https://www.nimh.nih.gov/health/publications/eating-disorders)
+
+## Follow a missing nutrient to a finding
+
+| Nutrient | How it connects to the assessment |
+| --- | --- |
+| Thiamine (B1) | With prolonged poor intake and heavy alcohol use, new confusion, abnormal eye movements, or unsteady walking can signal Wernicke encephalopathy. Seek urgent evaluation and verify the prescribed thiamine. A vitamin infusion sometimes called a “banana bag” can vary in contents. Treat emergency hypoglycemia promptly. |
+| Vitamin B12 | Low intake or poor absorption can affect blood cell production and nerve function. Ask patients eating exclusively plant foods about fortified foods or supplements. |
+| Vitamin D | Supports calcium absorption. Severe deficiency during growth can impair bone mineralization and cause rickets. |
+| Vitamin K | Helps activate clotting factors. Newborns have limited stores and receive prophylaxis to prevent bleeding. |
+| Iodine | Needed to make thyroid hormone. Deficiency can contribute to thyroid enlargement (goiter). Prominent protruding eyes warrant evaluation for causes such as Graves eye disease. |
+
+Review supplements during the intake history. Excessive doses of fat-soluble vitamins can accumulate. [Review on hypoglycemia and thiamine](https://pubmed.ncbi.nlm.nih.gov/22104258/) · [NIH vitamin D fact sheet](https://ods.od.nih.gov/factsheets/VitaminD-HealthProfessional/) · [CDC on newborn vitamin K](https://www.cdc.gov/vitamin-k-deficiency/about/)
+
+## Back to Nora
+
+“At least I’ve put some weight back on.”
+
+“Some of today’s weight could be fluid from the swelling. You’d lost weight before that, and meals have been hard to chew. Let’s find foods you can eat comfortably, then watch how much you eat and how getting out of that chair feels over the next few days.”
+
+As the edema improves, Nora’s weight may fall even if her intake and strength improve. Track each change so the team can tell how she’s recovering.
+
+## Self-check
+
+Try each case before opening the explanation.
+
+### 1. How much did the patient lose before the edema?
+
+A patient usually weighed 72 kg. They weighed 66 kg before the edema began, and today’s weight is 70 kg. What percent of their usual weight had they lost, and what else would you ask?
 
 ### Show the reasoning
 
-“Which foods feel easiest to eat, and what happens when you try the others?” Soft pudding may be comfortable while meat hurts a sore mouth or is hard to chew. Ask about coughing or food sticking because swallowing concerns change safety. Record the types and amounts eaten, address the barrier and compare intake after the change.
+The earlier loss was 6 kg, about **8.3%** of 72 kg. Ask how long the change took, whether it was intentional, and what the patient has been able to eat and do. Compare the latest weight with the edema and fluid trend.
+
+### 2. What does an empty dessert cup tell you?
+
+After surgery, a patient finishes pudding, leaves the main dish, and coughs when sipping water. Their prealbumin is low. What do you follow up on first?
+
+### Show the reasoning
+
+Address swallowing safety promptly and follow the assessment protocol before offering more food or drink. Ask what happens with different textures and document what was actually eaten. Inflammation can affect prealbumin, so use the intake history and exam to assess nutrition.
+
+### 3. Which two foods help each other?
+
+A patient who eats no meat is choosing between white rice, lentils, and oranges. Which two could they eat together to increase the iron they absorb?
+
+### Show the reasoning
+
+Lentils supply plant iron. An orange supplies vitamin C, which helps the body absorb that iron. Ask what portion and preparation fit the patient’s preferences and prescribed diet.
+
+## Key terms at a glance
+
+| Term | Meaning |
+| --- | --- |
+| Usual body weight | The patient’s typical weight before an illness or recent change |
+| BMI | Weight in kilograms divided by height in meters squared |
+| Nutrient density | How much nutrition a food provides relative to its energy content |
+| Negative nitrogen balance | More nitrogen leaves the body than is taken in |
+| Wasting | Loss of body tissue, including muscle and fat |
+| Nutritional edema | Swelling associated with severe malnutrition that can mask weight loss |
 
 ## Course sources and references
 

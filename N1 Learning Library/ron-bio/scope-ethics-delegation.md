@@ -4,15 +4,15 @@
 
 **Search terms:** NPA, BON, TBON, DEC, HIPAA, safe harbor, DNR, five rights, UAP, TJC, OSHA, NLC, Nurse Licensure Compact, delegation, refusal, incident report
 
-## Can I ask an assistant to walk my patient if the patient was safe to walk an hour ago?
+## The walker is the same. The patient’s condition changed.
 
-At 8 a.m. a stable patient walks with one trained helper and a walker. At 9 a.m. the patient reports new dizziness and chest pressure. The helper and walker are unchanged. The circumstance has changed, and deciding whether this patient can tolerate activity now requires nursing judgment. Stop the walk, assess immediately and escalate the acute symptoms.
+At 8 a.m., Dana walks with one trained helper and a walker. At 9 a.m., Dana reports new dizziness and chest pressure before the next walk. Stop the attempt, assess immediately, and escalate the symptoms. A plan based on the earlier assessment needs review when the condition changes. [Mobility, neurovascular checks, and fall prevention](../neuromuscular-skeletal-sensory/mobility-neuro-and-falls.md)
 
-## Worked example
+## Worked example — rewind to the first walk
 
-Rewind to 8 a.m. Assume the setting permits delegation and the assessment supports it. “Please use the prescribed walker and assistance for the planned short walk. Stop, help them sit safely and call me immediately for dizziness, chest discomfort or breathlessness. Tell me how far they went and how they tolerated it when you return.”
+At 8 a.m., assume the setting permits delegation and today’s assessment supports it. “Please help Dana walk the agreed distance with the prescribed walker. Stop, help Dana sit safely, and call me for dizziness, chest discomfort, or breathlessness. When you return, tell me how far Dana went and how they tolerated it.”
 
-The task is defined, the condition was suitable and the person was competent. Directions include what to report and when. The RN checks the response and revises the plan. Those are the five rights of delegation in action. Having someone perform an activity does not transfer responsibility for deciding whether it is safe or evaluating the outcome.
+Check the **right task, right circumstance, right person, right direction and communication, and right supervision and evaluation**. The RN checks the response and revises the plan. Nursing assessment and evaluation remain nursing responsibilities. [NCSBN nursing delegation guidelines](https://www.ncsbn.org/public-files/NCSBN_Delegation_Guidelines.pdf) · [Texas Board of Nursing delegation FAQ](https://bon.texas.gov/faq_delegation.asp)
 
 ## What if the patient refuses?
 
@@ -22,7 +22,7 @@ Threatening unwanted contact can constitute assault. Proceeding without authoriz
 
 ## Who decides what is within scope?
 
-In Texas, start with the Nurse Practice Act and Board of Nursing rules. Check setting, competence, supervision and policy. Students also follow faculty and site requirements. A supervisor’s request cannot create competence. Raise unsafe assignments promptly. Texas safe harbor peer review has specific timing and documentation requirements. Consult the current Board process when an assignment is made, before engaging in the disputed conduct.
+In Texas, start with the Nurse Practice Act and Board of Nursing rules. Check the setting, your training and competence, supervision, and policy. Students also follow faculty and site requirements. Raise unsafe assignments promptly. Texas safe harbor nursing peer review has specific timing and documentation requirements. Consult the current Board process before engaging in the assignment or conduct at issue, including when an assignment changes during the shift. [Texas Board of Nursing peer review FAQ](https://www.bon.texas.gov/faq_peer_review.asp)
 
 The Texas DECs connect four roles here. A professional recognizes limits, a patient-centered provider hears the refusal, a safety advocate stops the risky walk and a team member communicates the change. The ANA provides ethical guidance, The Joint Commission accredits organizations and OSHA addresses worker safety.
 
@@ -40,11 +40,46 @@ Scope addresses legal authority. Standards describe competent performance. Local
 
 A patient with decision-making capacity declines a transfusion after discussing serious consequences. Explore concerns, obtain language support, confirm understanding, communicate the decision and discuss acceptable options. Document the actual discussion. If an ordered safety measure was missed and a patient fell, assess the patient first, notify the team and complete the facility reporting process. Use the clinical record for findings and care and the safety system to investigate contributing conditions.
 
-**Self-check:** A trained assistant reports a new low blood pressure during routine rounds. The assistant offers to repeat it in an hour. Which part of the task belongs to the nurse now?
+## Back to Dana
+
+Tell the helper the earlier walk plan has changed and what to report. Tell Dana what you’re assessing and who’s coming to help. After reassessment, communicate the revised activity plan before the next attempt.
+
+## Self-check
+
+Try each case before opening the explanation.
+
+### 1. Who interprets a new low blood pressure?
+
+A trained assistant reports a new low blood pressure during routine rounds and offers to repeat it in an hour. Which part belongs to the nurse now?
 
 ### Show the reasoning
 
 The nurse must assess the patient promptly, compare symptoms and baseline, verify the measurement appropriately and decide on escalation. Another reading can be useful, but waiting an hour without assessment could miss deterioration. The assistant carried out the measurement. Interpreting the new finding and evaluating safety require nursing judgment.
+
+### 2. What do you do when a patient with capacity refuses care?
+
+A patient declines a transfusion after hearing that the team recommends it. What should happen in the conversation?
+
+### Show the reasoning
+
+Explore the patient’s concerns, use qualified language support if needed, and confirm understanding of benefits, risks, and alternatives. Respect the decision, notify the team, and document the discussion and preferences.
+
+### 3. Which part of a DNR applies to new chest symptoms?
+
+A patient with a DNR develops chest pressure and dizziness during a walk. What do you do?
+
+### Show the reasoning
+
+Stop the walk and assess and escalate the symptoms promptly in keeping with the patient’s goals and current treatment orders. A DNR addresses resuscitation in arrest. Verify the care plan and communicate the change. [Grief, comfort care, and care after death](grief-palliative-hospice.md)
+
+## Key terms at a glance
+
+| Term | Meaning |
+| --- | --- |
+| Scope of practice | Activities authorized by law and regulation for a professional role |
+| Delegation | Authorizing someone to perform a selected task while retaining appropriate nursing accountability |
+| Autonomy | Respect for informed choices a patient makes about their care |
+| Safe harbor | Texas nursing peer review process with timing and documentation requirements |
 
 ## Course sources and references
 

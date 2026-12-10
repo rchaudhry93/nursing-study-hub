@@ -4,17 +4,17 @@
 
 **Search terms:** ADPIE, CJMM, Tanner, Maslow, ABCs, SMART goals, actual versus risk, cue clustering, SMART outcome
 
-## Three patients need me at once. How do I choose who to see first?
+## Three patients need help in the next ten seconds
 
 One patient reports incisional pain of 8 out of 10. Another needs help to the bathroom and is reaching for the bedrail. A third, who was talking normally ten minutes ago, now stops after every few words to breathe. You have a teammate nearby. What do you do in the next ten seconds?
 
 ## Notice the change before ranking the requests
 
-The pain score is the largest number, but it tells you intensity, not how quickly harm could occur. The patient trying to stand could fall within seconds. The person who cannot finish a sentence may be losing the ability to breathe effectively. Call for appropriate help, ask the teammate to stay with the person attempting to stand and attend immediately to the breathing change. Make sure someone follows up on the pain.
+The pain score describes intensity. The fall risk could turn into an injury within seconds, and the patient who can’t finish a sentence may be losing the ability to breathe effectively. Call for appropriate help. Ask the teammate by name to stay with the person trying to stand while you attend to the breathing change. Confirm who will follow up on the pain. [Therapeutic communication, SBAR, and charting](communication-and-documentation.md)
 
 The question is not simply who comes first. Which risks can you reduce at the same time? Maslow helps you recognize physiologic and safety needs. Airway, breathing and circulation focus attention on immediate threats. The actual change and time available to intervene decide how you use those frameworks.
 
-## Worked example
+## Worked example — measure what you want to see improve
 
 “I can’t get enough air” is subjective data because it comes from the patient. It matters even if the monitor looks normal. You see retractions, count 32 breaths a minute and see saturation falling from baseline. These are objective cues. Together they support a concern about worsening breathing and oxygenation. You have enough information to escalate and provide indicated support while assessing. You do not need to name a lung disease first.
 
@@ -28,7 +28,7 @@ Suppose the care plan says “breathing will improve.” How will the next nurse
 
 You return to the original cues. The saturation has risen, but the patient is harder to wake and breaths are shallow. The goal has not been met. Escalate immediately. Fewer visible struggles can mean exhaustion.
 
-That comparison closes the ADPIE loop. You assessed, identified a nursing problem, planned, implemented and evaluated. The clinical judgment model makes the thinking in the middle visible. Recognize and analyze cues, prioritize hypotheses, generate options, act and evaluate. Tanner’s noticing, interpreting, responding and reflecting adds a useful question after the event. Which early change would you recognize faster next time?
+That comparison closes the **ADPIE** loop. You assessed, identified a nursing diagnosis or problem, planned, implemented, and evaluated. The clinical judgment model breaks the thinking into steps. Recognize cues, analyze cues, prioritize hypotheses, generate solutions, take action, and evaluate outcomes. In Tanner’s model, reflecting follows noticing, interpreting, and responding. Which early change would you recognize faster next time? [NCSBN clinical judgment model](https://www.ncsbn.org/public-files/presentations/2022NCLEX_epetersen.pdf#page=5)
 
 ## When is gathering more information the safest first move?
 
@@ -54,11 +54,46 @@ Set a goal you can watch. “By the end of this teaching session, the patient wi
 
 Watch one attempt. If the patient exhales, model the direction and invite another try. If they inhale correctly but stop because of incision pain, more explanation alone will miss the problem. Assess pain and breathing, address barriers with the team and reassess when safe. Document what the patient could do and what still needs help. The same unmet goal led to two different nursing actions.
 
-**Self-check:** Jacob says, “I’ll try to do better with my sugar.” Which outcome would let you evaluate the teaching before he leaves?
+## Back to the three patients
+
+Check what happened to all three. Is the breathless patient getting enough support? Did the teammate keep the second patient safe and help them toilet? Who reassessed the pain and when? Closing each loop makes it easier to spot which needs are still open.
+
+## Self-check
+
+Try each case before opening the explanation.
+
+### 1. What can you manage in parallel?
+
+One patient becomes too breathless to finish a sentence while another is trying to stand without help. A teammate is next to you. What do you do?
+
+### Show the reasoning
+
+Activate help and attend to the breathing change immediately. Give the teammate a specific request to stay with the patient who is trying to stand. Confirm who will reassess each patient.
+
+### 2. Does a better saturation mean the breathing goal is met?
+
+After oxygen support the saturation is higher, but the patient is harder to wake and their breaths are shallow. What do you do?
+
+### Show the reasoning
+
+Escalate and assess ventilation immediately. The oxygen reading improved, while alertness and breathing depth worsened. Compare all the original cues with the intended outcome. [Why breathing changes blood pH](../oxygen-circulation/blood-gases.md)
+
+### 3. What can you observe before Jacob leaves?
+
+Jacob says, “I’ll try to do better with my sugar.” Which outcome lets you evaluate the teaching before discharge?
 
 ### Show the reasoning
 
 Agree on something you can observe now. For example, “Before discharge, Jacob will use his own meter to demonstrate a glucose check and explain what he will do for a low reading.” This tests a skill and a decision. An A1c drawn tomorrow could not tell you whether today’s teaching worked.
+
+## Key terms at a glance
+
+| Term | Meaning |
+| --- | --- |
+| ADPIE | Assessment, diagnosis, planning, implementation, and evaluation |
+| Subjective cue | What the patient or another person reports |
+| Objective cue | What you can observe or measure |
+| SMART outcome | Specific, measurable, achievable, relevant, and time-bound goal |
 
 ## Course sources and references
 

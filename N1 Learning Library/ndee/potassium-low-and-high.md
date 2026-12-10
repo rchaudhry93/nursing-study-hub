@@ -4,63 +4,114 @@
 
 **Search terms:** K+, hypokalemia, hyperkalemia, U wave, peaked T, hemolysis, arrhythmia, potassium replacement, insulin and dextrose, salt substitute, peaked T wave, insulin shift
 
-## Why can both low and high potassium make a patient too weak to stand?
+## Two patients say their legs feel heavy
 
-One patient has had watery diarrhea for three days. Another has missed dialysis. Both describe heavy legs. Both have an irregular pulse. Before you see the labs, predict which person has been losing potassium and which has lost a way to remove it.
+Lucia has had watery diarrhea for three days. Devin missed dialysis. Both need help standing, and you notice an irregular pulse during assessment. You arrange prompt rhythm assessment and check their current labs.
 
-## Why opposite changes can cause the same symptom
+Before the results come back, trace where potassium could have gone in each case. Who’s losing it? Who’s lost a way to remove it?
 
-Most potassium lives inside cells. A much smaller amount circulates outside. Because potassium can leak through channels in the cell membrane, that difference helps set the electrical starting point for the next nerve or muscle impulse.
+## Why either change can cause weakness
 
-When outside potassium falls, many muscle cells start farther from the point needed to fire. A signal that previously caused a contraction may now be insufficient. Imagine that happening in the legs and then in the muscular wall of the bowel. Weakness and slowed bowel activity begin to fit together.
+Most potassium is inside cells. The smaller amount outside helps set the cell’s resting voltage. Think of the way nerve and muscle cells have to reach a certain voltage before they can fire an impulse.
 
-When outside potassium rises, the starting voltage becomes less negative. You might expect stronger contractions. The catch is that with sustained depolarization, many sodium channels needed for a new impulse become unavailable. Electrical conduction can slow or fail. The patient can be weak again, for a different reason.
+When potassium outside a skeletal muscle cell falls, that cell may start farther from the point it needs to reach to fire. A signal that normally produces a contraction may be too weak. Low potassium can also slow contractions in the bowel.
+
+When potassium outside the cell rises, the resting voltage becomes less negative. If the membrane stays in that state, some of the sodium channels it needs for another impulse become unavailable. Conduction can slow. That helps explain how Devin and Lucia can both feel weak.
 
 ![Low and high potassium](potassium-comparison.png)
 
-**Text description:** Low potassium commonly follows losses or movement into cells. ECG clues include flattened T waves and prominent U waves. High potassium commonly follows impaired excretion or movement out of cells. ECG clues include peaked T waves and, with worsening conduction, a wider QRS. Both can cause weakness and dangerous rhythms.
+**Text description:** Low potassium commonly follows losses or movement into cells. ECG clues include flattened T waves and prominent U waves. High potassium commonly follows impaired excretion or movement out of cells. ECG clues include peaked T waves or a wider QRS. Both can cause weakness and dangerous rhythms.
 
-## Worked example
+## Worked example — the results come back
 
-**The first result is 2.8 mEq/L.** Against a common adult range of 3.5–5.0, this is hypokalemia. Potassium left in stool. A loop or thiazide diuretic could add urinary losses. Ask about both. Flattened T waves, ST depression or a prominent U wave after T can support the concern. Review rhythm, symptoms, magnesium, kidney function and urine output with the team. A magnesium deficit can make the kidneys keep wasting potassium despite replacement.
+A common adult reference range is **3.5–5.0 mmol/L**. Use the reporting lab’s range when interpreting a result.
 
-The remediation discussion pairs replacement with kidney function for a reason. If urine output has just fallen sharply, the patient may have lost an important route for clearing the next dose. Recheck the current result and collection time, review creatinine and output together and promptly clarify the order with the team. Yesterday’s low value cannot establish what is safe now.
+| Result | How does the history help explain it? |
+| --- | --- |
+| Lucia, **2.8 mmol/L** | Potassium has been lost in stool. Ask about vomiting, intake, and medicines that can add urinary losses, such as loop or thiazide diuretics. |
+| Devin, **6.6 mmol/L** | The kidneys have limited ability to remove potassium, and the missed dialysis session took away another route. Ask when dialysis last occurred and review supplements and medicines that reduce potassium excretion. |
 
-Ordered replacement supplies what is missing. Verify route, concentration, infusion pump settings and monitoring per policy. **Never give potassium chloride by IV push.** Check the response with repeat labs and rhythm assessment.
+### What does the ECG add?
 
-**The second result is 6.6 mEq/L.** This is severe hyperkalemia. With inadequate renal clearance, ordinary intake can accumulate. Review supplements and drugs that reduce potassium excretion. Cell injury or certain acid–base shifts can also move potassium into blood. A tall narrow T wave or widening QRS increases concern, but a quiet tracing cannot exclude danger. Escalate immediately and arrange monitoring and treatment per protocol.
+Lucia’s tracing shows a flattened T wave and a prominent **U wave**, the small deflection after the T wave. ST depression can also occur with hypokalemia. In hyperkalemia, you may see tall, peaked T waves or a widened QRS. Dangerous hyperkalemia can also have a near-normal tracing. Devin’s **6.6 mmol/L** warrants immediate escalation and cardiac monitoring even if those findings are absent. [Merck Manual on hypokalemia](https://www.merckmanuals.com/professional/nephrology/electrolyte-disorders/hypokalemia) · [UK Kidney Association hyperkalemia guideline](https://guidelines.ukkidney.org/hyperkalaemia/)
 
-## Is potassium missing from the body or just missing from the blood?
+## Is the potassium gone or has it moved?
 
-Imagine taking a blood sample before and after insulin. In a short interval, much of the change can come from potassium moving across cell membranes. Now imagine collecting several days of watery stool. Potassium in that stool has actually left the person. Both situations can produce a lower blood result, but only the second example establishes a loss by that route.
+Potassium in Lucia’s stool has left her body. Now think about what happened in the medication lesson when Elena’s insulin and potassium were being reviewed. Insulin can lower the potassium measured in blood by moving it **into cells**. The body still contains that potassium. [Medication decisions when meals, ECGs or kidney function change](medication-lab-trends.md)
 
-The two processes can happen together. In DKA, urine carries potassium away while inadequate insulin allows more potassium to remain outside cells. Treatment can reveal a deficit that was there all along. This is why the first result and the treatment timeline belong in the same handoff.
+The two processes can happen together. In DKA, urine carries potassium away while insulin deficiency and shifts across cell membranes can leave the first blood result normal or high. Once insulin is given, potassium moves back into cells and the blood level can fall quickly. Put the first potassium, repeat value, and treatment times in the same handoff. [Hypoglycemia, DKA, and HHS](hypoglycemia-dka-and-hhs.md)
 
-## Why might the team order three different treatments for high potassium?
+## Before replacing potassium, can the patient clear the next dose?
 
-Think of the immediate threat, the location of the potassium and the total amount in the body.
+Review Lucia’s rhythm, symptoms, magnesium, creatinine, and urine output. Low magnesium can make the kidneys continue to waste potassium, so replacement may be less effective until magnesium is addressed.
 
-IV calcium when indicated helps stabilize the heart’s electrical response. Predict the next potassium result if calcium alone was given. It may be just as high.
+**Change one detail.** An order to replace potassium was written this morning. Just before the dose, you see that the patient’s urine output has dropped sharply. Confirm the output trend, check when the potassium was drawn, and promptly clarify the order with the team. A change in kidney function could affect how well the patient clears the next dose.
 
-Insulin moves potassium into cells. Dextrose is often given to reduce the risk of hypoglycemia, and glucose needs continued checks. The blood level can fall quickly even though the body still contains the same amount.
+For ordered IV replacement, verify the product, concentration, access, infusion pump settings, and monitoring per policy. **Never give potassium chloride by IV push.** Reassess the rhythm and follow repeat lab results. [Merck Manual on hypokalemia](https://www.merckmanuals.com/professional/nephrology/electrolyte-disorders/hypokalemia) · [Potassium chloride injection prescribing information](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ab67b151-8368-4321-b562-bad5eff7b740)
 
-Removal through urine when feasible, gastrointestinal binders or dialysis actually reduces the total. Without removal, potassium can rise again as the shift wears off. This is why a single improved lab does not finish the assessment.
+## Why might Devin need three different treatments?
+
+Keep track of what each part of the treatment does. A safer rhythm and a lower lab result can improve on different timelines.
+
+| Treatment goal | What the intervention does |
+| --- | --- |
+| Protect the heart | IV calcium, when indicated, helps stabilize the heart’s electrical activity. The potassium result may stay the same. |
+| Lower potassium in the blood quickly | Insulin shifts potassium into cells. Dextrose helps prevent treatment-related hypoglycemia. Follow glucose and potassium after treatment. |
+| Remove potassium from the body | The team may use dialysis, a potassium binder, or urinary removal when appropriate. For severe hyperkalemia after missed dialysis, the team needs an urgent dialysis assessment. |
+
+What if Devin’s repeat potassium falls after insulin? The shift buys time. The level may rise again as that effect wears off, especially if the excess potassium still needs to be removed. [UK Kidney Association hyperkalemia guideline](https://guidelines.ukkidney.org/hyperkalaemia/)
 
 ## What if the sample was hemolyzed?
 
-Red cells broken in the tube release intracellular potassium. Alert the team and obtain prompt confirmation per protocol. With symptoms, dangerous values or ECG changes, pursue urgent evaluation at the same time. A collection problem and genuine hyperkalemia can coexist.
+The lab calls about a high potassium and says some red cells broke in the tube. Potassium released from those cells can raise the reported result. Notify the team and get prompt confirmation per protocol. If the patient has symptoms, ECG changes, or a dangerous result, arrange urgent evaluation while the repeat is being collected. [UK Kidney Association hyperkalemia guideline](https://guidelines.ukkidney.org/hyperkalaemia/)
 
-## When a heart-healthy change raises potassium
+## A different patient has changed what they put on dinner
 
-A patient with kidney impairment takes an ACE inhibitor and switches to a reduced-sodium salt substitute. Read the label together. Some products replace sodium chloride with potassium chloride. Intake may have risen just as excretion became less efficient. Ask about supplements, substitutes and prescribed drugs when explaining a high result.
+A patient with kidney impairment takes an ACE inhibitor and recently switched to a low-sodium salt substitute. Read the label together. Some products use **potassium chloride** in place of some or all of the sodium chloride. Intake can go up at the same time that the kidneys have less ability to excrete it. Ask about salt substitutes, supplements, and medicines when you review the potassium trend. [RAAS, blood pressure, and potassium](raas.md)
 
-For a low result with new oliguria, reassess current levels and clearance with the team before proceeding with replacement. A bag containing potassium requires verified preparation, concentration, route, pump rate and monitoring. Potassium given rapidly can disturb cardiac conduction within moments.
+## Back to Lucia and Devin
 
-**Self-check:** After emergency treatment for hyperkalemia, the ECG looks better and potassium has fallen. Why is the nurse still checking blood glucose and repeating potassium?
+Lucia’s potassium has been leaving through her bowel. Her plan needs to address the ongoing losses and replace what she’s lost safely. Devin has retained potassium after missing dialysis. His plan needs to address the immediate rhythm risk and remove the excess. At handoff, say what each patient received and when the **next potassium, rhythm, or glucose check** is due.
+
+## Self-check
+
+Try each case before opening the explanation.
+
+### 1. Can you use the last potassium to give the next dose?
+
+A patient’s early morning potassium was 2.9 mmol/L. Before you start the ordered replacement, you see that their urine output has fallen sharply and creatinine is rising. What do you check and report?
 
 ### Show the reasoning
 
-Calcium may have improved electrical stability. Insulin can continue lowering glucose after the initial dextrose coverage, and potassium shifted into cells can move back out. Check what treatment actually removed potassium, whether the kidneys can clear it and when the next labs are due. A better tracing shows progress on one danger, while the other risks follow different timelines.
+Report the new renal and urine output trends, verify when the potassium was drawn, and review the current rhythm and symptoms. The patient may clear the replacement differently now. Clarify the order and need for a repeat potassium promptly before proceeding.
+
+### 2. A high result comes from a hemolyzed sample. What now?
+
+A patient with kidney impairment has a reported potassium of 6.7 mmol/L and a new, widened QRS. The specimen was hemolyzed. What should happen while you get a repeat?
+
+### Show the reasoning
+
+Escalate immediately and monitor the rhythm while you obtain prompt confirmation. Hemolysis can raise the reported value, and a widened QRS with impaired kidney function gives you reason to act on the possibility of dangerous hyperkalemia now.
+
+### 3. Why are there two more lab checks after treatment?
+
+The ECG looks better and potassium has fallen after IV calcium and insulin with dextrose. Why are there orders to repeat both glucose and potassium?
+
+### Show the reasoning
+
+Insulin can keep lowering glucose after the initial dextrose effect. Potassium can move back out of cells as the insulin effect wears off. Check when each lab is due and what treatment is planned to remove potassium from the body.
+
+## Key terms at a glance
+
+| Term | Meaning |
+| --- | --- |
+| Hypokalemia | Potassium below the lab’s reference range |
+| Hyperkalemia | Potassium above the lab’s reference range |
+| U wave | A deflection after the T wave that can become prominent in hypokalemia |
+| QRS complex | The ECG tracing of electrical activation of the ventricles |
+| Intracellular shift | Movement of potassium into cells that lowers blood potassium |
+| Hemolysis | Breakdown of red cells, which can raise measured potassium if it happens in the sample |
+| Oliguria | Abnormally low urine output |
 
 ## Course sources and references
 

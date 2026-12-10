@@ -4,9 +4,9 @@
 
 **Search terms:** FiO2, nasal cannula, HFNC, simple mask, Venturi, nonrebreather, oxygen hood, BVM, incentive spirometry, flow rate, FiO2 ranges, oxygen fire safety
 
-## Why might a patient need a different mask even if oxygen is already flowing?
+## “You turned up the oxygen. Why are you still watching me breathe?”
 
-A patient says, “They turned the oxygen up. Why are you still watching me breathe?” Imagine holding oxygen near a closed door. Raising the concentration outside helps only if air moves through the opening. First decide whether the airway is open and breaths are effective. Poor chest rise, exhaustion or decreasing responsiveness calls for urgent help. A trained team may need to assist ventilation with a bag and mask and verify chest rise.
+Kira is on oxygen after surgery. As she becomes sleepier, her breaths get smaller. The pulse oximeter still reads near the prescribed target. Before focusing on the device, check whether her airway is open, the chest is rising, and she’s moving air. Poor chest rise, exhaustion, or decreasing responsiveness calls for urgent help. A trained team may need to assist ventilation with a bag and mask and check that each breath produces visible chest rise. [Why breathing changes blood pH](blood-gases.md) · [AHA adult basic life support](https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support)
 
 ## What actually enters each breath?
 
@@ -14,7 +14,7 @@ Suppose you take a long, fast breath through your nose while wearing a low-flow 
 
 This explains why **flow** in liters per minute and **FiO₂**, the fraction of inhaled gas that is oxygen, answer different questions. A cannula leaves the mouth free for eating and talking. A simple mask holds a small pool of oxygen around the face, but it must have enough flow to flush out exhaled gas. Follow the device minimum.
 
-## Worked example
+## Worked example — the Venturi mask is on, but its ports are covered
 
 A patient has a prescribed oxygen concentration. A Venturi mask is in place, but the blanket covers the adapter openings. Why check the blanket when the tubing is connected?
 
@@ -36,17 +36,60 @@ The instructor starts the spirometer review by asking which direction air should
 
 For a patient cleared to use it, support an upright position and have them breathe out normally away from the mouthpiece. Ask them to seal their lips around it and draw air in slowly, like sipping through a straw. Watch the flow guide together. Pause briefly at the top as directed, then relax and exhale normally. Let the patient rest between attempts. Check pain, dizziness and technique before asking for more effort. Follow the prescribed schedule.
 
-## Why do two flowmeters set at the same number give different results?
+## How can the same flow give different results?
 
-Common adult teaching examples include a standard low-flow cannula at 1–6 L/min, a simple mask commonly at 5–10 L/min and a reservoir nonrebreather often at 10–15 L/min. The cannula mixes with room air. The simple mask must clear exhaled gas. The reservoir must refill between breaths. Watch what the device is doing and use its specified minimum, ordered settings and oxygen target. A Venturi adapter specifies both the concentration and required driving flow for that adapter.
+| Device | What the flow needs to do |
+| --- | --- |
+| Standard low-flow cannula, commonly 1–6 L/min | Supplies oxygen that mixes with room air. The mixture can change with the patient’s breathing. |
+| Simple mask, commonly 5–10 L/min | Maintains enough fresh flow to clear exhaled gas from the mask. |
+| Nonrebreather with reservoir, commonly 10–15 L/min | Refills the reservoir between breaths so the bag doesn’t fully collapse on inspiration. |
+| Venturi mask | Uses a specific driving flow and unobstructed ports to mix oxygen with room air at the selected concentration. |
+
+These are adult teaching examples. Verify the setup, ordered oxygen target, and the actual device’s instructions. Reassess the effort, chest rise, mental status, probe signal, and saturation after a change. [AARC adult oxygen guideline](https://www.aarc.org/wp-content/uploads/2022/10/cpg-clinical-mangement-adult-o2-acute-settings.pdf)
 
 Oxygen supports combustion. Keep ignition sources away, secure cylinders and use approved water-based skin products. Ask the patient to show how tubing will run around furniture. A safe oxygen setup also needs a clear walking path.
 
-**Self-check:** A patient reaches a high marker with a fast gasp but can’t sustain the breath. What would you change in your coaching?
+## Back to Kira
+
+Report the change in alertness, rate, depth, and chest rise along with the oxygen setting and saturation. Lead with the change in ventilation so the team can assess what support Kira needs.
+
+## Self-check
+
+Try each case before opening the explanation.
+
+### 1. Which part of the Venturi setup needs attention?
+
+A patient has a prescribed oxygen concentration. The flowmeter matches the adapter instructions, but the blanket covers the air ports. What do you check?
 
 ### Show the reasoning
 
-Watch the flow guide and coach a slower, steady inspiration rather than chasing the highest number. Ask whether pain is making them cut the breath short and support the incision as appropriate. Have them demonstrate again. The learning goal is a repeatable, comfortable lung-expansion maneuver.
+Uncover the air ports, verify the adapter and flow, and reassess the patient. The ports admit the room air needed for the specified mixture. Escalate worsening distress while supporting breathing.
+
+### 2. What does a collapsing reservoir bag tell you?
+
+A patient is drawing hard on a nonrebreather and the bag flattens with each breath. What’s the first priority?
+
+### Show the reasoning
+
+Assess breathing and get urgent help for distress. Check the oxygen supply, tubing, and prescribed setup. The reservoir should refill and have oxygen available during inspiration. Reassess the patient and prepare for further support if ventilation is inadequate.
+
+### 3. Which part of the spirometer breath would you coach?
+
+A patient reaches a high marker with a fast gasp but can’t sustain the breath. What would you change?
+
+### Show the reasoning
+
+Watch the flow guide and coach a slower, steady inspiration. Ask whether pain is shortening the breath and support the incision as appropriate. Have the patient rest and demonstrate again.
+
+## Key terms at a glance
+
+| Term | Meaning |
+| --- | --- |
+| Flow rate | Volume of gas delivered per minute |
+| FiO₂ | Fraction of inhaled gas that is oxygen |
+| Ventilation | Movement of air into and out of the lungs |
+| Reservoir | A bag that stores oxygen between breaths |
+| Incentive spirometer | Device that gives feedback during a slow inspiration to promote lung expansion |
 
 ## Course sources and references
 

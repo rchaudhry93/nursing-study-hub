@@ -4,11 +4,9 @@
 
 **Search terms:** Chadwick, Goodell, Hegar, hCG, presumptive probable positive, quickening, placenta, fetal circulation, morula, blastocyst, germ layers, ectoderm, endoderm, mesoderm
 
-## My pregnancy test says “positive.” Why does the lecture call that a probable sign?
+## Two lines on the test. What did it actually detect?
 
-Imagine a patient shows you two lines on a home test. “Does this mean the baby is growing in the right place?” To answer honestly, finish this sentence first. **The test detected _____.** The missing word is a hormone. The strip has no way to show where a pregnancy is located or how it is developing.
-
-The course sorts evidence by what was actually observed. That distinction explains both the confusing test label and a blue cervix.
+Nia shows you a home pregnancy test and asks whether it tells her that the pregnancy is in the uterus. The test detected **hCG**, a hormone. To answer the location question, the team needs direct evidence from further assessment. Follow the difference between something the patient feels, an indirect finding, and evidence of the pregnancy itself.
 
 ## Start with what the patient felt
 
@@ -30,7 +28,7 @@ Now return to the urine test. After implantation, trophoblastic tissue makes hCG
 
 An ultrasound that shows an embryo provides direct evidence. So does an identified fetal heartbeat that is distinct from the maternal pulse. A test performed very early may be inconclusive. The team may use repeat imaging and serial hCG rather than draw a conclusion from one early scan. A heartbeat today answers a different question from how the pregnancy will progress.
 
-## Worked example
+## Worked example — whose heartbeat did the Doppler pick up?
 
 A patient reports a missed period and fluttering. The examiner sees a violet cervix. A Doppler picks up a rhythm that matches the patient’s radial pulse exactly. How many positive clinical signs have you established?
 
@@ -56,11 +54,47 @@ After fertilization, repeated divisions turn the single cell into a compact clus
 
 As the embryo develops, ectoderm contributes to the outer skin and nervous system, mesoderm to muscle, bone and the cardiovascular system, and endoderm to the lining of the digestive and respiratory tracts. An exposure that disrupts formation of a particular tissue can have different consequences depending on timing. Use actual dates when discussing a suspected teratogen.
 
-**Self-check:** A patient at eight weeks by a reliable last menstrual period asks whether that means eight weeks since fertilization. Where would you place the pregnancy on the developmental timeline?
+## Back to Nia
+
+Explain what hCG measures and what ultrasound can help clarify. Ask about current pain, bleeding, or faintness and seek prompt evaluation if those symptoms occur. For dating or exposure questions, record the actual dates and refer to the established clinical dating plan. [Estimated due dates and GTPAL](dating-and-gtpal.md)
+
+## Self-check
+
+Try each case before opening the explanation.
+
+### 1. Which category fits a violet cervix?
+
+The examiner notes a violet cervix and vaginal walls. What is the finding, and why is it considered probable in the course?
+
+### Show the reasoning
+
+It’s **Chadwick sign**, a color change related to increased pelvic blood flow. The examiner observed a maternal tissue response. Direct fetal evidence belongs in the positive category.
+
+### 2. What does hCG leave unanswered when pain develops?
+
+A patient has a positive home test and develops abdominal pain and bleeding. Which question still needs prompt assessment?
+
+### Show the reasoning
+
+The test detects hCG. It doesn’t determine pregnancy location. Seek prompt evaluation of the pain and bleeding, including consideration of ectopic pregnancy. Faintness or severe symptoms need emergency assessment.
+
+### 3. Is eight weeks by the last period eight weeks since fertilization?
+
+A patient with a reliable last menstrual period asks where eight gestational weeks fits on the developmental timeline.
 
 ### Show the reasoning
 
 With typical timing, eight gestational weeks corresponds to roughly six weeks after fertilization, within the embryonic period. Explain that the two-week difference is approximate. For an exposure question, use the established dates and a medication-specific review instead of subtracting two weeks and declaring the exposure safe or harmful.
+
+## Key terms at a glance
+
+| Term | Meaning |
+| --- | --- |
+| Quickening | The first fetal movement perceived by the pregnant patient |
+| Chadwick sign | Blue or violet color of cervical or vaginal tissue |
+| Goodell sign | Softening of the cervix |
+| Hegar sign | Softening of the lower uterine segment |
+| hCG | Hormone produced by developing trophoblastic tissue |
 
 ## Course sources and references
 

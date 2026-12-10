@@ -4,9 +4,9 @@
 
 **Search terms:** immunization, vaccine, live attenuated, inactivated, subunit, toxoid, mRNA, contraindication, VIS, vaccine examples, MMR, hepatitis B, varicella, pertussis, rabies
 
-## If I got vaccinated this morning, am I protected tonight?
+## “I got the vaccine this morning. Am I protected tonight?”
 
-A patient is leaving for a family visit and wants to know whether today’s injection has already worked. The dose is documented. The immune response is still developing. **Vaccination** describes giving the product. **Immunization** describes gaining protection. They can occur on different timelines.
+Lee is leaving for a family visit and asks what today’s dose has already done. **Vaccination** is giving the product. **Immunization** is the process of gaining protection. Ask which product and dose Lee received, then connect the timing to what the immune system still needs to do. [Innate, adaptive, active, and passive immunity](immune-defenses.md)
 
 ## Why does a second dose sometimes matter?
 
@@ -22,11 +22,11 @@ The professor’s comparison starts with what reaches the body. Is it a whole or
 
 **Instructions.** A viral vector carries genetic instructions in a modified virus. An mRNA product supplies a temporary message that cells can read. In either case, the immune system learns to recognize the resulting antigen. The classroom categories can overlap, so explain the feature each label describes.
 
-## Worked example
+## Worked example — the last vaccine was nonlive
 
-A patient taking potent immune-suppressing therapy arrives for a live attenuated vaccine. They tolerated a different vaccine last month. Does that settle today’s decision?
+A patient taking potent immunosuppressive therapy is scheduled for a live attenuated vaccine. They tolerated a nonlive vaccine last month. Which part of today’s plan needs review?
 
-A live attenuated product relies on the body being able to control a weakened organism. A prior nonlive product did not present that same issue. Verify the exact product, therapy and degree of immune suppression against current guidance with the clinician before proceeding. Pregnancy can also change eligibility for particular live vaccines. Avoid assuming that all vaccines are excluded.
+A live attenuated product relies on the body being able to control a weakened organism. Verify the exact product and the type and degree of immunosuppression with the clinician before proceeding. Pregnancy can also change eligibility for particular live vaccines. Review each product with current guidance. [CDC contraindications and precautions](https://www.cdc.gov/vaccines/hcp/imz-best-practices/contraindications-precautions.html)
 
 ## What else must be true before the dose counts?
 
@@ -42,11 +42,47 @@ Compare a live attenuated MMR or varicella vaccine with a recombinant hepatitis 
 
 After a significant exposure, a clinician may recommend both a vaccine and specific immune globulin for an eligible person. The antibody provides immediate protection while the vaccine response develops. Explain the different timelines and confirm the individual schedule and sites using current guidance.
 
-**Self-check:** A patient says, “They gave me something that works immediately and wears off, so I must have had a live vaccine.” What question would separate two different ideas?
+## Back to Lee
+
+Explain the expected timeline for the product Lee received and confirm when another dose is due if the schedule calls for it. Ask Lee to describe what to watch for after the dose and how they’ll check their record.
+
+## Self-check
+
+Try each case before opening the explanation.
+
+### 1. What do you verify before giving a live vaccine?
+
+A patient taking medication that suppresses the immune system previously tolerated a nonlive vaccine. What do you check about today’s live vaccine order?
+
+### Show the reasoning
+
+Confirm the exact vaccine and level of immune suppression and compare them with current product and clinical guidance. The ability to control a weakened organism matters for a live vaccine.
+
+### 2. Which part of an allergy history changes the plan?
+
+One patient had a sore arm after a past vaccine. Another reports swelling and difficulty breathing shortly after a previous dose. What do you clarify before proceeding?
+
+### Show the reasoning
+
+Verify the product, timing, symptoms, and any treatment, especially for the patient with breathing difficulty and swelling. Confirm contraindications or precautions with the clinician before that dose. A serious reaction occurring now needs emergency care.
+
+### 3. Which product can provide ready-made protection?
+
+A patient says the product they received works quickly and wears off. They think that’s what “live” means. What do you ask?
 
 ### Show the reasoning
 
 Ask whether the product contained ready-made antibodies or asked the recipient’s immune system to learn a target. Immediate temporary protection suggests passive antibody transfer. “Live” describes a vaccine’s contents. It does not mean the recipient has already made antibodies. Verify the product in the record before discussing the expected time course.
+
+## Key terms at a glance
+
+| Term | Meaning |
+| --- | --- |
+| Live attenuated | Vaccine containing a weakened form of an organism |
+| Toxoid | Inactivated toxin used as an antigen |
+| Contraindication | Condition that rules out a particular dose or product |
+| Precaution | Condition that requires weighing whether or when to give a dose |
+| VIS | Vaccine Information Statement |
 
 ## Course sources and references
 

@@ -4,23 +4,28 @@
 
 **Search terms:** Medicare A B C D, Medicaid, CHIP, CMS, ACA, DRG, PDPM, HACRP, HCAHPS, Press Ganey, NCQA, ANCC, QSEN
 
-## The patient is ready for rehabilitation. Why is the team still making calls?
+## The plan approved a bed. Can the facility meet the need?
 
-After a stroke, a patient needs help transferring and swallowing safely. Therapy has recommended a setting. The family asks, “Does that mean insurance will pay?” Start with the difference between what care the patient needs, which service can deliver it and what the individual plan covers.
+After a stroke, Grace needs two people to help transfer her and a prescribed swallowing plan. The family heard that insurance approved a rehabilitation stay. The receiving facility tells the nurse it usually has one person available for transfers. What must be clarified before Grace goes?
 
-## Worked example
+## Worked example — match the service to the benefit
 
-A patient has Original Medicare and asks about a hospital admission, a follow-up appointment and prescriptions at home. **Part A** generally concerns inpatient hospital services and certain qualifying skilled nursing, hospice and home health services. **Part B** includes medical and outpatient services. **Part D** covers outpatient prescriptions through a drug plan. Medicare Advantage, **Part C**, is a private-plan way to receive Part A and B benefits, often with drug coverage. Network and authorization rules matter.
+| Medicare part | What would you ask about? |
+| --- | --- |
+| Part A | Inpatient hospital care and qualifying skilled nursing facility, hospice, and some home health services |
+| Part B | Outpatient and medical services, such as clinician follow-up |
+| Part C | Medicare Advantage, a private-plan way to receive Part A and B benefits, often with drug coverage. Check the plan’s network and authorization rules. |
+| Part D | Outpatient prescription drug coverage through an eligible drug plan |
 
-Ask case management to verify admission status, skilled need, plan terms and available providers. If a family expects indefinite help with bathing, identify that need explicitly. Time-limited skilled rehabilitation and long-term assistance with daily living have different coverage rules.
+Ask case management to verify inpatient versus observation status, skilled need, plan terms, and available providers. If a family expects ongoing help with bathing, identify that need explicitly. Time-limited skilled rehabilitation and long-term assistance with daily activities have different coverage rules. [Medicare coverage by part](https://www.medicare.gov/basics/get-started-with-medicare/medicare-basics/parts-of-medicare)
 
 Medicare eligibility often relates to age or certain qualifying conditions. Medicaid eligibility depends on state rules and individual circumstances. CHIP covers eligible children in families that may earn too much for Medicaid. The Affordable Care Act changed insurance protections and coverage pathways. State variation makes a memorized national income threshold unreliable for an individual family.
 
 ## What does reimbursement have to do with a pressure injury?
 
-Imagine a hospital treating two clinically similar admissions. Under a diagnosis-related group (DRG) system, payment for an inpatient stay is based in part on the classified case. A preventable complication may add days of care. CMS also operates quality programs such as the Hospital-Acquired Condition Reduction Program. A complication calls for prompt clinical care and accurate reporting regardless of payment.
+Imagine two clinically similar admissions. Under a diagnosis-related group (DRG) system, payment for an inpatient stay is based in part on how the case is classified. A complication can add days of care. CMS also uses hospital quality measures in the Hospital-Acquired Condition Reduction Program. At the bedside, assess and treat the injury and document the findings, including when it was identified. [CMS Medicare payment systems](https://www.cms.gov/outreach-and-education/medicare-learning-network-mln/mlnproducts/html/medicare-payment-systems.html) · [Pressure injury, wound staging, and healing](../neuromuscular-skeletal-sensory/pressure-injury-and-wound-healing.md)
 
-Older notes mention RUGs. For Medicare skilled nursing facility payment, the Patient Driven Payment Model (PDPM) replaced that earlier classification. Identify the setting and payer before applying a payment term.
+Older notes mention RUGs. For Medicare skilled nursing facility payment, the Patient Driven Payment Model (PDPM) replaced that earlier classification. Identify the setting and payer before applying a payment term. [CMS skilled nursing facility payment](https://www.cms.gov/medicare/payment/prospective-payment-systems/skilled-nursing-facility-snf)
 
 ## How would you investigate a poor discharge experience?
 
@@ -28,23 +33,47 @@ HCAHPS asks patients about their hospital experience. Press Ganey is a company i
 
 Apply the six QSEN competencies to one change. Ask the patient which instructions confuse them, involve pharmacy, choose an evidence-based explanation, reduce medication errors, record it in the electronic chart and track improvement. Those actions connect patient-centered care, teamwork, evidence-based practice, safety, informatics and quality improvement.
 
-## Which would you choose?
+## Back to Grace
 
-A patient can transfer only with two helpers. Insurance has approved a facility that offers one. What should happen before transfer? Pick a response and open it to compare your reasoning.
+Before transfer, reconcile the current assistance needs and swallowing orders with the receiving team. Ask who will help with the first transfer and whether the equipment and qualified staff will be available. Case management can help arrange a plan or a setting that can meet those needs. [Nursing roles, theories, and care settings](nursing-roles-and-settings.md)
 
-### Choose A — Reconcile the assistance need with the facility
+## Self-check
 
-Yes. Confirm the current transfer assessment and receiving resources. Case management can explore another setting or a safe plan with appropriate equipment and staffing.
+Try each case before opening the explanation.
 
-### Choose B — Proceed because the authorization came through
+### 1. What still needs confirmation after coverage is approved?
 
-The authorization addresses payment. Ask who will help with the first transfer on arrival. An uncovered clinical need still makes the transfer unsafe.
+A patient needs two trained helpers to transfer. An approved facility can currently supply one. What would you verify before discharge?
 
-**Self-check:** A patient skips a medication because the copay is unaffordable. What could the nurse do before discharge and how could the unit measure improvement?
+### Show the reasoning
+
+Verify the current mobility assessment and whether the facility can meet it with the appropriate staff or equipment. Work with case management and the receiving team to establish a safe first transfer.
+
+### 2. What does a poor patient experience score suggest you should check?
+
+Your hospital has low scores on how well discharge instructions were explained. What would you observe before choosing an improvement?
+
+### Show the reasoning
+
+Observe how the team explains instructions and how patients describe what they’ll do. Ask which instructions cause confusion. Then try an improvement such as teach-back and measure comprehension or follow-through. [CMS on HCAHPS](https://www.cms.gov/data-research/research/consumer-assessment-healthcare-providers-systems/hospital-cahps-hcahps)
+
+### 3. What happens when the copay is unaffordable?
+
+A patient says they’re skipping a prescription they can’t afford. What could the nurse do before discharge, and how could the unit check whether it helped?
 
 ### Show the reasoning
 
 Ask privately about cost. Involve the pharmacist, prescriber and benefits team to identify an affordable plan. Confirm the patient can obtain the medication and explain its use. Track whether patients actually obtain their medicines after discharge. A completed teaching form measures an earlier step.
+
+## Key terms at a glance
+
+| Term | Meaning |
+| --- | --- |
+| DRG | Diagnosis-related group, used to classify inpatient cases for payment |
+| PDPM | Patient Driven Payment Model, used in the Medicare skilled nursing facility payment system |
+| HCAHPS | Standard hospital patient experience survey |
+| Authorization | A payer’s approval for a service under the plan’s rules |
+| QSEN | Quality and Safety Education for Nurses competencies |
 
 ## Course sources and references
 
@@ -54,6 +83,7 @@ Ask privately about cost. Involve the pharmacist, prescriber and benefits team t
 - [CMS skilled nursing facility payment](https://www.cms.gov/medicare/payment/prospective-payment-systems/skilled-nursing-facility-snf).
 
 ## Related lessons
+
 - [Nursing roles, theories, and care settings](nursing-roles-and-settings.md)
 - [Scope, ethics, and delegation](scope-ethics-delegation.md)
 - [Health promotion, prevention, and patient safety](health-promotion-and-safety.md)

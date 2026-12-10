@@ -4,23 +4,31 @@
 
 **Search terms:** Braden, Norton, stage 1 2 3 4, unstageable, DTPI, eschar, slough, granulation, wound dressing, moisture barrier, incontinence care, RN versus UAP
 
-## Why can a closed purple heel worry me more than a shallow open sore?
+## The heel is purple. The skin is still closed.
 
-A patient has spent the night unable to turn. One heel is deep maroon and feels different from the other. The surface is intact. Imagine the heel bone pressing soft tissue against the mattress. The greatest damage can be hidden near the bone while the outer layer still looks closed.
+June spent the night unable to turn without help. In the morning, one heel has a deep maroon area. The skin is intact, but the heel feels firmer and more tender than the other one. What could be happening near the bone?
+
+Imagine the bone and mattress compressing the soft tissue between them. Pressure can injure deeper tissue while the surface still looks closed.
 
 Relieve the pressure immediately. Compare warmth, firmness, color and tenderness with nearby tissue. Redness may be hard to see in darker skin. Ask whether the person slid down the bed. Skin may stay against the sheet while deeper tissue moves, stretching small vessels. That is shear.
 
-## Worked example
+## Worked example — two areas, two possible causes
 
-The heel remains maroon after offloading. Nearby, the buttocks have diffuse shallow irritation where loose stool contacted skin. Would you stage both as pressure injuries?
+June’s heel remains maroon after offloading. The buttocks have diffuse, shallow irritation where loose stool contacted skin. For each area, ask where pressure was applied, what touched the skin, and how the findings are distributed.
 
-Persistent deep red, maroon or purple color or a blood-filled blister over a pressure point can signal **deep tissue pressure injury**. Document and escalate for evaluation. The distribution of the second injury suggests moisture damage. Assess for overlapping pressure, but exposed skin alone cannot establish a pressure stage.
+Persistent deep red, maroon, or purple color or a blood-filled blister over a pressure point can signal **deep tissue pressure injury**. Document and escalate for evaluation. The distribution of the second area suggests moisture damage. Assess both for any overlap of pressure, shear, and moisture, and address those causes in the care plan. [NPIAP pressure injury staging definitions](https://npiap.com/resource/resmgr/online_store/npiap_pressure_injury_stages.pdf)
 
 ## Once pressure is established, what can you actually see?
 
-An intact area of localized nonblanchable erythema fits stage 1. If only part of the skin is lost and you see moist exposed dermis or a clear serum blister, consider stage 2. Seeing fat tells you the entire thickness of skin has been lost. That supports stage 3 unless deeper structures such as fascia, tendon, muscle or bone are exposed or directly palpable, which supports stage 4.
+| What the assessment shows | What it can support |
+| --- | --- |
+| Localized, nonblanchable redness in intact skin | **Stage 1.** Redness can appear differently in dark skin. Also assess temperature, firmness, and sensation. A deep maroon or purple color calls for assessment for deeper injury. |
+| Partial-thickness loss with exposed dermis or an intact or ruptured serum-filled blister | **Stage 2.** Look for a viable, moist surface. Visible fat, slough, eschar, or granulation indicates a different assessment. |
+| Full-thickness skin loss, often with visible fat | **Stage 3** if deeper structures aren’t exposed or directly palpable. |
+| Exposed or directly palpable fascia, muscle, tendon, cartilage, or bone | **Stage 4.** |
+| Slough or eschar obscures the extent of full-thickness loss | **Unstageable.** The covering hides the depth you’d need to see. |
 
-If soft slough or firm eschar hides the extent of full-thickness loss, the depth is unknown. Document unstageable instead of guessing. Stable, dry, adherent heel eschar without inflammation needs specialist assessment and should not be removed simply to see underneath.
+Stable heel eschar is dry and adherent, without surrounding redness or fluctuance. Protect it and obtain specialist assessment. Removing it just to see underneath can harm tissue. [NPIAP pressure injury staging definitions](https://npiap.com/resource/resmgr/online_store/npiap_pressure_injury_stages.pdf)
 
 ![Pressure injury staging](pressure-staging.png)
 
@@ -28,7 +36,7 @@ If soft slough or firm eschar hides the extent of full-thickness loss, the depth
 
 ## How does today’s assessment change tomorrow’s wound?
 
-Use Braden findings to ask whether the patient senses pressure, can move, stays damp, eats adequately or experiences friction and shear. Norton adds a view of general and mental condition, activity, mobility and continence. Match the intervention to the finding. Lift during transfers, float heels, individualize turns and protect skin from moisture.
+Use Braden findings to ask whether the patient senses pressure, can move, stays damp, eats adequately, or experiences friction and shear. Norton addresses general and mental condition, activity, mobility, and continence. Link each problem to an action. Lift during transfers to reduce shear, float heels, individualize turns, and protect skin from moisture. [Mobility, neurovascular checks, and fall prevention](mobility-neuro-and-falls.md) · [Nutrition, growth, and bedside assessment](../ndee/nutrition-assessment-and-nutrients.md)
 
 After clotting and initial inflammation, red granulation tissue fills an open wound during proliferation. Remodeling strengthens it over time. Sutured edges heal by primary intention. An open defect fills by secondary intention. A wound left open before later closure uses delayed primary closure. Track dimensions, tissue, drainage, surrounding skin and pain. Choose ordered dressings to manage drainage and protect viable tissue. A smaller stage 4 wound is a healing stage 4, even when new tissue covers bone.
 
@@ -42,11 +50,47 @@ Describe what reaches the dressing. Clear watery fluid is serous. Fresh blood is
 
 A trained assistant can provide assigned routine cleansing, moisture-barrier care, linen changes and repositioning under the care plan. Ask for an immediate report of discoloration, new pain, drainage or broken skin. The nurse examines the area, distinguishes pressure from moisture damage, adjusts the plan and evaluates the response. A report of “turned every two hours” leaves one question unanswered. Did pressure actually come off the vulnerable heel?
 
-**Self-check:** The old dressing is saturated, the surrounding skin is soft and white, and the wound looks smaller. Which findings still need action?
+## Back to June — did the heel actually come off the bed?
+
+At handoff, describe the color and texture, when pressure was relieved, and how you verified that the heel was floating. For the stool-exposed area, report the skin findings and the moisture protection in place. Ask the assistant to report new discoloration, pain, drainage, or broken skin promptly.
+
+## Self-check
+
+Try each case before opening the explanation.
+
+### 1. When does intact skin still need urgent attention?
+
+After hours without movement, a patient’s heel stays maroon and tender after offloading. The skin is closed. What do you assess and report?
 
 ### Show the reasoning
 
-The surrounding skin may be breaking down from excess moisture. Check the source, rate and character of drainage, review dressing capacity and change frequency with the wound team and reassess pain and infection signs. Escalate active bleeding or systemic change promptly. A smaller opening cannot show whether nearby skin is being protected.
+Keep pressure off the heel and report the persistent color, tenderness, temperature, and tissue consistency for assessment of a possible deep tissue pressure injury.
+
+### 2. How would you document a stage 4 injury that’s getting smaller?
+
+A pressure injury was documented as stage 4. New tissue now covers the bone and the opening is smaller. Which stage do you record?
+
+### Show the reasoning
+
+Record it as a healing stage 4 and describe the current dimensions, visible tissue, drainage, and surrounding skin. The original stage and today’s findings together tell the healing story.
+
+### 3. What else matters when the wound opening is smaller?
+
+The old dressing is saturated and the surrounding skin is soft and white. What needs attention?
+
+### Show the reasoning
+
+Assess for moisture damage. Check the drainage amount, character, and rate, and review dressing capacity and change frequency with the wound team. Reassess pain and infection signs. Escalate active bleeding or systemic changes promptly.
+
+## Key terms at a glance
+
+| Term | Meaning |
+| --- | --- |
+| Shear | Tissue layers sliding in different directions, which can stretch or compress small vessels |
+| Slough | Soft, moist dead tissue that may obscure a wound |
+| Eschar | Firm or leathery dead tissue that can cover a wound |
+| Granulation | New connective tissue and small vessels that fill a healing wound |
+| Maceration | Softening and breakdown of skin from prolonged moisture |
 
 ## Course sources and references
 

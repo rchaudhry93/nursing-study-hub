@@ -4,9 +4,9 @@
 
 **Search terms:** pica, prenatal vitamin, iron, folate, Tylenol, Motrin, Pepcid, Tums, Pyridium, PLLR, lactation, formula, food safety, folic acid, weight gain, lower mercury fish
 
-## What can I safely take for heartburn, and why does my nurse keep asking about everything in my medicine cabinet?
+## One symptom, five medicine labels
 
-A patient at 24 weeks brings a prenatal vitamin, an iron tablet, a cold remedy and two pain medicines. Before recommending another product, ask the patient to show how each one is used on an ordinary day. Brand names can hide duplicate ingredients, and a familiar medication may carry different risks at this stage.
+At 24 weeks, Delia asks about heartburn and brings two bags with a prenatal vitamin, iron, cold medicine, and pain relievers. Have her show when and how she takes each one. Start with the symptom and what she’s already taking. Brand names can hide duplicate ingredients, and the stage of pregnancy can affect the safety of a familiar drug.
 
 ## Start with the symptom
 
@@ -18,9 +18,9 @@ A patient says, “I don’t think I have cravings, but I chew a whole cup of ic
 
 Connect the history to the blood count and iron assessment. Giving advice to stop chewing ice alone misses the reason the behavior may have started. If nausea or constipation makes prescribed iron hard to take, ask about the actual routine and work with the prenatal team on a tolerable plan.
 
-## Worked example
+## Worked example — the cold medicine and pain medicine share an ingredient
 
-The patient’s cold medicine contains acetaminophen. The patient also takes Tylenol. Count both toward total exposure and review the indication and dose with the clinician. Switching to Motrin is not a simple solution. Ibuprofen is an NSAID. At or after 20 weeks, avoid self-starting it because of fetal kidney and amniotic fluid risks. Follow specific obstetric advice.
+Delia’s cold medicine contains acetaminophen. She’s also taking Tylenol. Count both toward total exposure and review the reason and dose with the clinician. Motrin contains ibuprofen, an NSAID. At or after 20 weeks, avoid self-starting ibuprofen because of fetal kidney and amniotic fluid risks. Follow specific obstetric guidance. [FDA on NSAIDs in pregnancy](https://www.fda.gov/drugs/drug-safety-and-availability/fda-recommends-avoiding-use-nsaids-pregnancy-20-weeks-or-later-because-they-can-result-low-amniotic) · [Pain medicines, sedation and reversal](../protection-and-regulation/pain-and-reversal.md)
 
 Use the Pregnancy and Lactation Labeling Rule (PLLR) narrative to look at timing, risks and evidence. Ask what a medicine relieves and what it leaves untreated. Phenazopyridine (Pyridium) may ease burning and turn urine orange, but a urinary infection still needs prompt evaluation and treatment.
 
@@ -38,17 +38,52 @@ Ask about birth preferences, movement, breathing support and analgesia options. 
 
 ## Why does the prenatal plan change before a missed period?
 
-The neural tube closes early. For people who could become pregnant, the usual public health recommendation is 400 micrograms of folic acid daily in addition to food folate. Prior neural tube defects or specific medicines warrant individualized advice. During pregnancy, review the supplement label with the team and ask how the patient meets iron and protein needs.
+The neural tube closes early. For people who could become pregnant, the usual public health recommendation is **400 micrograms of folic acid daily** in addition to food folate. Prior neural tube defects or specific medicines warrant individualized advice. During pregnancy, review the supplement label with the team and ask how the patient meets iron and protein needs. [CDC on folic acid](https://www.cdc.gov/folic-acid/about/)
 
 For a singleton pregnancy beginning at a BMI of 18.5–24.9, the usual US total weight-gain range is 25–35 lb. The starting BMI and number of fetuses change the target. A sudden jump with headache requires assessment even if total gain falls inside that range.
 
-Build a meal from cooked protein, washed produce and pasteurized foods. Lower-mercury fish can supply protein and fatty acids. Discuss the usual pregnancy goal of 8–12 ounces each week from lower-mercury choices. Ask about raw foods, unpasteurized milk and how leftovers are refrigerated. A specific shopping or cooking change gives the patient something they can carry out.
+Build a meal from cooked protein, washed produce, and pasteurized foods. Lower-mercury fish can supply protein and fatty acids. The usual U.S. advice is **8–12 ounces each week** from the FDA/EPA “Best Choices” category. Ask about raw foods, unpasteurized milk, and how leftovers are refrigerated. Help the patient choose a shopping or cooking change that fits their routine. [FDA/EPA fish advice](https://www.fda.gov/food/consumers/advice-about-eating-fish)
 
-**Self-check:** A patient has gained weight as expected but relies on crackers because almost everything else causes nausea. Why ask more about food if the scale looks fine?
+## Back to Delia
+
+Ask Delia to show you where the active ingredients are listed and describe when she would call for persistent severe pain instead of taking another product. Agree on one change she can try for her meals or heartburn and follow up on whether it helps.
+
+## Self-check
+
+Try each case before opening the explanation.
+
+### 1. What does chewing ice tell you to assess?
+
+A patient chews ice throughout the day and is eating less. What do you ask and review?
+
+### Show the reasoning
+
+Ask when the craving began, whether it replaces meals, and whether there are other cravings for nonfood items. Review intake, CBC, and iron studies as ordered. Persistent ice chewing can accompany iron deficiency.
+
+### 2. What do you look at before adding another pain medicine?
+
+A patient at 24 weeks has taken a cold product and Tylenol. They ask about switching to Motrin. Which two safety questions matter here?
+
+### Show the reasoning
+
+Check whether both current products contain acetaminophen and total the doses. Motrin contains ibuprofen, and the gestational age changes its safety. Clarify the treatment plan with the prenatal clinician.
+
+### 3. What does an expected weight trend leave unanswered?
+
+A patient has gained weight as expected but relies on crackers because almost everything else causes nausea. What more would you assess?
 
 ### Show the reasoning
 
 Weight gain reflects more than nutrient intake. Fluid, the growing uterus and fetus all contribute. Ask what the patient can keep down, how often they urinate and which protein and iron sources are tolerable. Review the prenatal vitamin and arrange nutrition support. Persistent inability to retain fluids or signs of dehydration need prompt evaluation.
+
+## Key terms at a glance
+
+| Term | Meaning |
+| --- | --- |
+| Pica | Persistent consumption of nonfood substances, such as ice or clay |
+| Folic acid | Form of folate used in supplements and fortified foods to help prevent neural tube defects |
+| PLLR | Pregnancy and Lactation Labeling Rule, which presents drug risk information in narrative sections |
+| Teach-back | Asking the patient to explain or show what they’ll do so you can check how clearly it was taught |
 
 ## Course sources and references
 

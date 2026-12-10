@@ -4,9 +4,9 @@
 
 **Search terms:** OSA, CPAP, BiPAP, rhinitis, pharyngitis, tonsillitis, adenoiditis, tonsillectomy, pseudoephedrine, oxymetazoline, guaifenesin, dextromethorphan
 
-## Why is my patient struggling to breathe only after falling asleep?
+## The snoring stops. The chest is still moving.
 
-A partner describes a repeating sound at night. Loud snoring, silence, a gasp, then snoring again. During the silence the chest still moves. That detail matters. The breathing muscles are trying to draw air through a passage that may be closed.
+Cam’s partner describes a pattern every night. Loud snoring, then silence, then a sudden gasp. During the silence, Cam’s chest still moves. What does that tell you about the difference between trying to breathe and actually moving air?
 
 ## Follow one pause
 
@@ -14,7 +14,7 @@ While awake, throat muscles help hold the airway open. During sleep their tone f
 
 The person may remember none of this. Each arousal interrupts restorative sleep. Repeated oxygen dips and sympathetic surges also stress the cardiovascular system. That connects morning exhaustion and high blood pressure with an observation made hours earlier by someone else.
 
-A sleep study compares airflow, effort and oxygen changes over time. **CPAP** keeps pressure in the passage throughout the breathing cycle so the walls are less likely to meet. Bilevel support can provide a higher pressure on inspiration and a lower one on expiration. When someone removes the mask at midnight, ask about leaks, dryness and discomfort. Four hours without it can mean four hours of recurrent obstruction.
+A sleep study compares airflow, effort, and oxygen changes over time. **CPAP** keeps positive pressure in the passage throughout the breathing cycle so the walls are less likely to meet. Bilevel support can provide a higher pressure during inspiration and a lower one during expiration. Ask what makes Cam remove the mask. Leaks, dryness, or discomfort can point to a change the sleep team can help make. [NHLBI on living with sleep apnea](https://www.nhlbi.nih.gov/health/sleep-apnea/living-with)
 
 ## Why can the sleep study look worse than a daytime exam?
 
@@ -24,13 +24,13 @@ Ask the patient what the next morning feels like. Ask a bed partner, with permis
 
 ## Why the recovery room changes the stakes
 
-Opioids and sedatives can diminish the drive to breathe and the ability to wake up. Report known or suspected apnea at handoff, confirm the monitoring and prescribed airway support plan, and assess effort and arousability directly. A patient who is difficult to rouse with poor breathing needs emergency help.
+Opioids and sedatives can diminish the drive to breathe and the ability to wake up. Report known or suspected apnea at handoff, confirm the monitoring and prescribed airway support plan, and assess effort, airflow, and arousability directly. A patient who is difficult to rouse with poor breathing needs emergency help. [PACU assessment and postoperative complications](../protection-and-regulation/postoperative-priorities.md)
 
-## Worked example
+## Worked example — a child keeps swallowing after tonsil surgery
 
 A child who snored before tonsil surgery now keeps swallowing while resting. The parent thinks the throat is sore. You see pallor and a rising pulse. Why would you worry even if the child spits out no blood?
 
-Blood can trickle down the back of the throat and be swallowed. The pulse may be rising to compensate for blood loss. Assess airway and circulation and urgently alert the surgical or emergency team.
+Blood can trickle down the back of the throat and be swallowed. The pulse may be rising to compensate for blood loss. Assess airway and circulation and urgently alert the surgical or emergency team. [Children’s Hospital of Philadelphia post-tonsillectomy bleeding pathway](https://www.chop.edu/clinical-pathway/postoperative-tonsillectomy-adenoidectomy-bleed-clinical-pathway)
 
 With an ordinary upper respiratory illness, inflammation in the nose (rhinitis), throat (pharyngitis), tonsils or adenoids can make eating and sleeping uncomfortable. Check intake, hydration and swallowing. Testing helps distinguish bacterial causes that may need antibiotics from viral illness. Drooling with inability to swallow, noisy inspiration or increasing retractions changes the question from “What caused this?” to “Can this child keep the airway open?” Seek immediate airway help.
 
@@ -40,11 +40,46 @@ A person with a blocked nose and thick secretions asks for a cough suppressant. 
 
 With obstructive sleep apnea, ask about bedtime alcohol, sedatives and position. More relaxed throat tissue and lying on the back can worsen collapse in susceptible people. Discuss prescribed support and safe positioning with the team.
 
-**Self-check:** A partner says, “The snoring stopped when the pain medicine made him sleep deeply.” What would you check before calling that an improvement?
+## Back to Cam
+
+Explain how the effort during a pause helps you recognize the possibility of obstruction. Ask Cam and their partner what they’ve noticed before and after using prescribed pressure support. Use the answer to discuss mask fit, sleep position, and when difficulty breathing or waking needs urgent help.
+
+## Self-check
+
+Try each case before opening the explanation.
+
+### 1. What does sudden silence after pain medicine tell you?
+
+A partner says, “The snoring stopped when the pain medicine made him sleep deeply.” What do you check?
 
 ### Show the reasoning
 
-Silence can mean smooth airflow, but it can also mean little or no airflow. Check responsiveness, airway, actual air movement, respiratory effort and oxygenation promptly. Chest effort with very little airflow suggests obstruction. Minimal effort raises concern for depressed drive too. Get emergency help for inadequate breathing. Do not judge effectiveness by sound alone.
+Check responsiveness, airway, airflow, effort, and oxygenation promptly. Effort with very little airflow suggests obstruction. Minimal effort raises concern for depressed respiratory drive. Get emergency help for inadequate breathing.
+
+### 2. Why report repeated swallowing after tonsil surgery?
+
+A child who recently had a tonsillectomy is pale and keeps swallowing in their sleep. What do you assess and report?
+
+### Show the reasoning
+
+Assess airway and circulation and alert the surgical or emergency team. The child could be swallowing blood from the surgical site. Report the swallowing, pallor, pulse, and any visible blood.
+
+### 3. What changes with drooling and noisy inspiration?
+
+A child with a sore throat begins drooling, struggles to swallow, and develops a high sound while breathing in. What takes priority?
+
+### Show the reasoning
+
+Seek immediate airway help. These findings raise concern for upper-airway obstruction. Keep the child calm and follow the emergency assessment plan.
+
+## Key terms at a glance
+
+| Term | Meaning |
+| --- | --- |
+| Obstructive sleep apnea | Repeated upper-airway obstruction during sleep |
+| CPAP | Continuous positive airway pressure |
+| Bilevel support | Higher pressure during inspiration and lower pressure during expiration |
+| Arousal | Brief interruption of sleep that can restore airway muscle tone |
 
 ## Course sources and references
 

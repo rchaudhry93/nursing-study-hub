@@ -4,55 +4,102 @@
 
 **Search terms:** GI assessment, nausea and vomiting, gastroenteritis, diarrhea, coffee-ground emesis, H. pylori, ondansetron, ileus, rebound, guarding, melena, rotavirus, Campylobacter, norovirus, antiemetic, loperamide
 
-## My patient stopped vomiting after medication. How do I know whether they are getting better?
+## The nausea is gone. Is the patient getting better?
 
-A patient with vomiting and watery diarrhea says the nausea is gone after ondansetron. They still feel dizzy sitting up and have barely urinated. What did the medication actually change?
+Luis has been vomiting and passing watery stool since last night. After ondansetron he feels well enough to sip fluids. When he sits up, he’s still dizzy. He’s passed very little urine since the start of your shift.
 
-It reduced the drive to vomit. It did not return yesterday’s fluid to the circulation or tell us why the illness started. To judge recovery, follow both the digestive problem and its effects on the rest of the body.
+“Does this mean I’m getting better?” he asks.
 
-## Trace where the losses occurred
+The medicine reduced his nausea. To judge recovery, follow the fluid he drinks, the fluid he continues to lose, and whether circulation is improving.
 
-The stomach mixes food with acidic secretions. Repeated vomiting removes acid and chloride along with water. The small intestine normally receives bile and pancreatic secretions and absorbs most nutrients. The colon reclaims remaining water. When the bowel secretes too much or contents pass too quickly, water and electrolytes leave in stool. Diarrhea can carry away bicarbonate and potassium.
+## Follow the losses from the stomach and bowel
 
-This explains why prolonged vomiting can push toward alkalosis while severe diarrhea can push toward acidosis. With both happening, symptoms alone cannot predict the final lab result. Either route can reduce circulating volume. The heart speeds up and the kidneys conserve water, connecting the dizziness to the almost empty urine container.
+The stomach mixes food with acidic secretions. Repeated vomiting removes acid, chloride, and water. The small intestine absorbs much of the fluid and nutrients that enter it. The colon reclaims more water before stool leaves. With diarrhea, stool can carry away water, potassium, and bicarbonate.
 
-## Worked example
+Losing stomach acid can contribute to metabolic alkalosis. Losing bicarbonate in stool can contribute to metabolic acidosis. When both happen, check the labs and the timeline to see which effects are present. Both losses can reduce circulating volume, so a rising pulse, dizziness, and falling urine output belong in the same report. [Why breathing changes blood pH](../oxygen-circulation/blood-gases.md) · [RAAS, blood pressure, and potassium](raas.md)
 
-Ask when the illness began, who else is sick and about travel, food, recent antibiotics and new medicines. Several family members becoming ill after a shared meal supports an exposure. New diarrhea after antibiotics raises a different infection concern. Use indicated precautions and report bloody stool, fever with deterioration or signs of severe dehydration.
+## Worked example — count the part of the shift you can measure
 
-Assess airway protection during vomiting. Inspect for swelling, listen before palpating and clarify where the pain began and whether gas is passing. Persistent vomiting with progressive distention and severe pain raises concern for obstruction. Dark coffee-ground material can be blood altered by stomach acid. Escalate possible bleeding promptly. An ulcer related to H. pylori is one possible source, but appearance cannot identify its cause.
+Over six hours, Luis drinks **500 mL**. He vomits **300 mL**, passes **450 mL** of liquid stool, and produces **150 mL** of urine. What’s his measured balance?
 
-## What would count as recovery?
+The outputs add to **900 mL**. Intake minus output is **500 − 900 = −400 mL**. Keep track of when the count started. His illness began before this shift, and the record doesn’t capture water lost through breathing and skin or any missed stool or voids. Compare the number with his pulse, blood pressure, alertness, weight, and urine trend.
 
-If swallowing is safe and oral fluids are appropriate, see whether small amounts of oral rehydration solution stay down. Coupled sodium and glucose absorption helps the intestine take up water. Ordered IV replacement may be needed when intake fails or circulation is compromised. Reassess pulse, alertness, output, abdominal findings and labs. Less nausea with worsening perfusion is deterioration.
+If he can swallow safely and oral intake is appropriate, assess whether small amounts of oral rehydration solution stay down. The intestine absorbs sodium and glucose together, helping it absorb water. If he can’t retain intake or circulation is compromised, escalate for assessment and ordered replacement. Follow the pulse, alertness, intake, stool, and urine after treatment. [IDSA infectious diarrhea guidance](https://www.idsociety.org/practice-guideline/infectious-diarrhea/)
 
-## What does the intake and output sheet leave out?
+## Three findings that change the next action
 
-Over six hours, a patient drinks 500 mL, vomits 300 mL, passes 450 mL of liquid stool and produces 150 mL of urine. Measured output is 900 mL. Subtracting it from intake gives a balance of **−400 mL**. The amount swallowed looked encouraging until you accounted for the other routes.
+| What changes | What to do with that information |
+| --- | --- |
+| Repeated vomiting with increasing distention, severe pain, and no flatus | Escalate for possible obstruction. Assess airway protection, hold intake as indicated by the acute abdominal plan, and clarify orders before giving agents that change bowel activity. |
+| Red emesis, coffee-ground material, or black tarry stool | Escalate for possible GI bleeding. Check vital signs, circulation, and the amount and timing. Stomach acid can darken blood into a coffee-ground appearance. |
+| New focal pain, a rigid abdomen, or involuntary guarding | Arrange urgent evaluation. Report where the pain started, how it changed, and any accompanying fever, vomiting, or changes in stool or urine. |
 
-This is a partial record. It excludes water lost through breathing and skin, and a missed stool can distort it further. It also starts at the beginning of the shift, while the illness may have started yesterday. Pair the calculation with weight, pulse, blood pressure, alertness and urine trend. A zero balance this shift can leave an earlier deficit untouched.
+Ask the patient to point to the pain. Inspect for distention, listen before percussion or palpation, and leave the tender area until last if examination is appropriate. After surgery, **ileus** slows or stops propulsion. A **mechanical obstruction** physically blocks passage. The last flatus, change in distention, and timing of pain help the team evaluate the cause. Bowel sounds are one part of that assessment.
 
-## Which detail changes a routine stomach complaint into an emergency?
+If the team suspects an ulcer, tests such as a urea breath test or stool antigen test can help find active **H. pylori** infection. With signs of acute bleeding, assessment and stabilization come first. [NIDDK on GI bleeding](https://www.niddk.nih.gov/health-information/digestive-diseases/gastrointestinal-bleeding/diagnosis) · [NIDDK on diagnosing peptic ulcers](https://www.niddk.nih.gov/health-information/digestive-diseases/peptic-ulcers-stomach-ulcers/diagnosis)
 
-Ask the patient to point to where pain began. Inspect the abdomen, listen before manipulating it, then proceed with percussion and gentle palpation as appropriate, leaving a painful area until last. Involuntary guarding, a rigid abdomen, worsening focal pain or distention with vomiting and absent flatus needs urgent assessment. Protect against aspiration and follow the acute abdominal protocol, including holding oral intake when indicated. Avoid routine laxatives with suspected obstruction.
+## Ask who else is sick and what happened just before
 
-After surgery, reduced propulsion can lead to ileus. A mechanical obstruction physically blocks passage. Cramping waves or quieter sounds can offer clues, yet bowel sounds alone cannot reliably distinguish them. Report the last flatus, output, trend in pain and relevant surgery. Red emesis, coffee-ground material or black tarry stool raises concern for bleeding.
+| History | How it changes the assessment |
+| --- | --- |
+| Several people develop vomiting and watery diarrhea within a short period | Consider a shared exposure or contagious illness such as norovirus. Start indicated precautions and alert the team to the cluster. |
+| A young child has profuse watery diarrhea | Rotavirus is one possible cause. Follow urine, tears, mucous membranes, and alertness because children can dehydrate quickly. |
+| Fever, cramps, and sometimes bloody stool follow undercooked poultry | Campylobacter is one possibility. Report the exposure and assess for signs of dehydration or systemic illness. |
+| Diarrhea begins after recent antibiotics | Tell the team about the antibiotic, timing, and stool frequency. Follow the facility’s precautions and testing plan for possible C. difficile. |
 
-## What does the exposure history change?
+A shared meal, recent travel, sick contacts, and medicines can all change the next question. Use soap and water for hand hygiene when caring for patients with suspected norovirus during an outbreak, as directed by infection prevention. [CDC norovirus infection control](https://www.cdc.gov/infection-control/hcp/norovirus-guidelines/summary-recommendations.html)
 
-Vomiting and watery diarrhea spreading rapidly among people in the same building suggest a shared infectious exposure such as norovirus. A young child with profuse diarrhea from rotavirus can dehydrate quickly. Check urine, tears, mucosa and alertness. Fever, cramps and sometimes bloody stool after undercooked poultry can fit Campylobacter. Use indicated precautions and seek evaluation for blood, systemic illness or dehydration.
+## What can symptom relief hide?
 
-An antiemetic can improve tolerance of fluids, yet sedation with promethazine may increase fall risk and ondansetron calls for attention to QT risk with electrolyte losses. Clarify antidiarrheal use in bloody diarrhea, high fever or suspected C. difficile. Slowing transit can be harmful in some inflammatory infections.
+Ondansetron can help with nausea. In a patient losing potassium or magnesium, review QT risk before giving it. Promethazine can cause sedation, so check alertness and fall risk. [Medication decisions when meals, ECGs or kidney function change](medication-lab-trends.md)
 
-## Is fewer stools always an improvement?
+**Loperamide** slows transit. A lower stool count could reflect that effect while distention and pain worsen. Seek assessment if distention increases and follow the hold instructions. Avoid use in acute dysentery with bloody stool and high fever or suspected C. difficile colitis. Excess doses can cause dangerous arrhythmias. [Loperamide prescribing information](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=580e6cd4-3f05-4996-9dc3-c50d757ae210)
 
-Loperamide slows intestinal transit, giving the intestine more time to absorb water. Imagine a patient whose stool frequency falls while the abdomen becomes more distended and painful. The lower count may reflect impaired passage. Stop and seek assessment for ileus or obstruction. Avoid loperamide in acute dysentery with blood and high fever or suspected C. difficile colitis. Assess fluid losses and the underlying illness before choosing symptom relief. Exceeding labeled doses can cause dangerous cardiac rhythm disturbances.
+## Back to Luis
 
-**Self-check:** The patient can now keep down fluids but still produces very little urine. What tells you whether the loss has really been corrected?
+“Does this mean I’m getting better?”
+
+“Keeping fluids down is a good change. You’re still dizzy and making very little urine, so we’ll keep checking how well your circulation is recovering and how much fluid you’re still losing.”
+
+If output stays low after replacement, verify what was collected, look for ongoing losses, and reassess for retention or kidney injury. [Urine production, bladder emptying, and UTI](urinary-assessment-and-uti.md)
+
+## Self-check
+
+Try each case before opening the explanation.
+
+### 1. How can a patient drink 500 mL and still fall behind?
+
+Over four hours, a patient takes in 500 mL, passes 600 mL of watery stool, and produces 100 mL of urine. What’s the measured balance, and what would you check next?
 
 ### Show the reasoning
 
-Look for a sustained improvement in circulation and urine output, review ongoing stool losses and confirm all voids were measured. Assess for retention or kidney injury if output stays low. Tolerating oral fluid tells you that replacement is possible. It does not establish that enough has already been absorbed.
+Output is 700 mL, for a measured balance of **−200 mL**. Check the interval and earlier losses, then compare circulation, alertness, weight, and urine output before deciding whether replacement is keeping up.
+
+### 2. Which change matters more than fewer stools?
+
+After taking loperamide, a patient has fewer stools but increasing distention, pain, vomiting, and no flatus. What should you do?
+
+### Show the reasoning
+
+Escalate for possible ileus or obstruction. Assess airway and vital signs and clarify intake and medication orders. Report when stool and flatus stopped and when the pain and vomiting increased.
+
+### 3. What should lead the handoff when emesis looks like coffee grounds?
+
+A patient who vomited dark, grainy material is now lightheaded and tachycardic. Which concern comes first?
+
+### Show the reasoning
+
+Lead with possible GI bleeding and signs of impaired circulation. Seek urgent help, assess airway and circulation, and report the appearance, amount, and timing of the emesis along with the vital sign trend.
+
+## Key terms at a glance
+
+| Term | Meaning |
+| --- | --- |
+| Ileus | Reduced or absent propulsion through the intestine |
+| Mechanical obstruction | A physical blockage in the intestine |
+| Melena | Black, tarry stool that can indicate GI bleeding |
+| Flatus | Gas passed from the bowel |
+| Oral rehydration solution | Fluid with glucose and electrolytes formulated to replace losses |
 
 ## Course sources and references
 

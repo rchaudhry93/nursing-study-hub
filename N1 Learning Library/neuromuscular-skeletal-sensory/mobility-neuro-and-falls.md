@@ -4,29 +4,36 @@
 
 **Search terms:** Katz ADL, Banner, BMAT, Morse, Hendrich II, Johns Hopkins, gait belt, ROM, six Ps, Morse versus Braden, toileting, orthostasis
 
-## Yesterday my patient walked independently. Why can’t I assume a trip to the bathroom is safe today?
+## “I just need to get to the bathroom.”
 
-At home your patient bathed, dressed and transferred alone. This morning they have a new leg cast, an opioid dose on board and an urgent need to urinate. Independence describes what they could do under earlier conditions. Before standing, decide what changed.
+Morgan bathed, dressed, and walked without help at home. This morning they have a new leg cast, recently received an opioid, and have an urgent need to urinate. They reach for the walker. What can you check now that yesterday’s assessment couldn’t tell you?
 
 ## Choose the question before the assessment tool
 
-Katz ADL records how much help a person needs with everyday tasks. Morse, Hendrich II and Johns Hopkins estimate fall risk using different combinations of factors. A site’s Banner Mobility Assessment Tool (BMAT) asks what the person can safely demonstrate now to guide equipment and assistance. A low fall score cannot lift someone whose knee buckles.
+| What you need to know | Which tool helps answer it? |
+| --- | --- |
+| How much help does the patient need with everyday tasks? | Katz ADL |
+| What makes a fall more likely? | The facility’s fall-risk tool, such as Morse, Hendrich II, or Johns Hopkins |
+| What can the patient safely demonstrate now, and what help is needed? | The site’s bedside mobility assessment, such as the Banner Mobility Assessment Tool (BMAT) |
+| Has time in bed or wet bedding increased pressure injury risk? | Braden or Norton, together with a skin assessment |
 
 For example, Morse asks about factors such as prior falls, IV access, ambulatory aids and gait. Hendrich II draws attention to dizziness, selected medicines and the ability to rise from a chair. The same patient may score differently because the items and weights differ. Never transfer a cutoff from one scale to another. Translate the specific risk into a plan, such as arranging help to manage IV tubing during a transfer.
 
-Verify weight-bearing restrictions first. Assess alertness, pain, sensation, strength and sitting balance. Watch for dizziness when position changes. If sitting fails, help the patient back to safety and plan appropriate transfer equipment or bedside toileting. If safe to progress, arrange trained assistance, suitable footwear, a clear route and the appropriate aid or gait belt when allowed. Keep needed items within reach afterward.
+Verify weight-bearing restrictions first. Assess alertness, pain, sensation, strength, and sitting balance. Ask about dizziness with position changes. If Morgan can’t sit steadily, guide them back to safety and plan appropriate equipment or bedside toileting. If safe to progress, arrange trained assistance, suitable footwear, a clear route, and the appropriate aid or gait belt when allowed. Keep needed items within reach afterward. [Immobility, contractures, and fragile bone](immobility-contractures-bone.md) · [CDC fall prevention resources](https://www.cdc.gov/steadi/hcp/clinical-resources/)
 
 ## What changed between the morning assessment and the fall?
 
 The fall-risk slides ask you to look at medications as part of the environment. Imagine a patient who walks steadily during morning therapy. After lunch they receive an opioid for pain and a diuretic. The patient may now be sleepier, more lightheaded on standing and in a greater hurry to reach the bathroom.
 
-Ask when the urge usually begins. Offer toileting assistance before that time, reassess sitting and standing tolerance when safe and clear a path that includes the IV pole. Have the patient show how they call for help. Repeating the morning score would miss the interaction between new urgency and reduced steadiness.
+Ask when the urge usually begins. Offer toileting assistance before that time, reassess sitting and standing tolerance when safe, and clear a path that accommodates the IV pole. Have the patient show how they call for help. Update the plan when alertness, blood pressure, pain, or toileting urgency changes.
 
-## Worked example
+## Worked example — the cast feels tighter
 
-The patient now says the cast feels too tight. Pain is increasing despite medication and passive toe movement produces severe pain. You can still feel a pulse. Should you proceed?
+During your assessment, Morgan says the cast feels tighter. Pain is increasing despite medication, and gentle passive toe movement produces severe pain. You can still feel a pulse. What takes priority?
 
-Swelling inside a confined space can squeeze tiny vessels and nerves before a larger artery loses its pulse. Stop the mobility attempt and obtain emergency assessment for possible compartment syndrome. Compare both limbs for pain, pallor, paresthesia, weakness or paralysis, coolness and pulses, along with refill. Waiting for all six classic findings risks waiting too long.
+Stop the mobility attempt and obtain emergency assessment for possible **compartment syndrome**. Pressure within the compartment can compromise small vessels and nerves while a pulse is still detectable. Compare both limbs for pain, skin color and temperature, sensation, movement, pulses, and capillary refill. Report the increasing pain and pain with passive stretch promptly. [AAOS on compartment syndrome](https://orthoinfo.aaos.org/en/diseases--conditions/compartment-syndrome/)
+
+The course’s **six Ps** are pain, pallor, paresthesia, paralysis, poikilothermia (coolness), and pulselessness. Pain with passive stretch can appear early, while loss of movement or pulse can occur late.
 
 ## Describe the movement another nurse needs to reproduce
 
@@ -42,11 +49,46 @@ A patient rushes because the bathroom feels too far away. A catheter introduces 
 
 If the question asks who might fall, use the site’s Morse, Hendrich II or Johns Hopkins fall tool. If the patient spends hours sitting in wet bedding, the skin question calls for Braden or Norton assessment too. A falling Braden or Norton score signals increasing risk. Read the individual items to find what changed.
 
-**Self-check:** An assistant says, “The walker is beside the bed, so the patient can go alone.” Which observation would make you stop the attempt even with the walker in reach?
+## Back to Morgan
+
+Before the next transfer, have Morgan show how to call for assistance. Agree on toileting that fits the current restrictions and symptoms. Tell the assistant exactly what help and equipment are ordered and which changes to report right away.
+
+## Self-check
+
+Try each case before opening the explanation.
+
+### 1. What can a walker help with today?
+
+An assistant points out that a walker is in reach, but the patient sways and feels faint sitting at the edge of the bed. What do you do?
 
 ### Show the reasoning
 
-New dizziness, inability to sit steadily, poor alertness or a knee giving way means the patient may be unable to use the walker safely. Assist them to safety and reassess. A device can broaden the base of support only if the person can control it and follow the mobility plan.
+Guide the patient back to safety and reassess before attempting the transfer. They need enough alertness, balance, and strength to control the walker. Plan toileting and help based on today’s findings.
+
+### 2. What does a palpable pulse tell you about swelling under a cast?
+
+A patient with a new cast reports escalating pain and tingling. Passive toe movement hurts sharply, and a foot pulse is still palpable. What would you report?
+
+### Show the reasoning
+
+Escalate immediately for possible compartment syndrome. Lead with escalating pain, pain with passive stretch, and tingling. A large artery can still carry a pulse while pressure compromises smaller vessels and nerves.
+
+### 3. Which assessment answers the skin question?
+
+A patient’s fall risk improves after they learn to use the call bell, but they’re still in wet bedding and need help turning. Which other assessment guides the plan?
+
+### Show the reasoning
+
+Use the skin exam and a pressure injury risk tool such as Braden or Norton. Address moisture, offload pressure, and plan repositioning. Review fall risk and skin risk separately because they guide different care decisions.
+
+## Key terms at a glance
+
+| Term | Meaning |
+| --- | --- |
+| ADLs | Activities of daily living, such as bathing, dressing, and toileting |
+| Active range of motion | Movement the patient makes without someone moving the joint for them |
+| Passive range of motion | Movement of the joint by another person or an external force |
+| Compartment syndrome | Dangerous pressure buildup in a confined muscle compartment |
 
 ## Course sources and references
 

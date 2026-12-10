@@ -4,20 +4,17 @@
 
 **Search terms:** Punnett square, autosomal dominant, autosomal recessive, carrier, X-linked dominant, X-linked recessive, trisomy, genetics
 
-## How can two healthy parents have a child with a recessive condition?
+## “Our first child has the condition. Does that change the next pregnancy?”
 
-Most human body cells have 23 chromosome pairs. An egg and a sperm usually contribute 23 chromosomes each. For a gene on one of the 22 pairs of autosomes, imagine each parent handing over one of two copies. What matters is which copies the child receives and how many altered copies are sufficient for the condition.
+Two parents each carry one variant in the same autosomal recessive gene. Their first child has the condition, and they want to know the chance for another pregnancy. For a gene on one of the 22 pairs of autosomes, each parent usually passes one of their two copies. Draw the possible contributions afresh for the next pregnancy. [MedlinePlus Genetics on inheritance probabilities](https://medlineplus.gov/genetics/understanding/inheritance/riskassessment/)
 
-## Worked example
+## Worked example — which outcomes belong in the denominator?
 
 Two parents each carry one altered copy of the same autosomal recessive gene. Write A for the usual copy and a for the altered one. Put the possible contributions from one parent across the top and the other down the side.
 
 | Copies | A | a |
-
 | --- | --- | --- |
-
 | **A** | AA | Aa |
-
 | **a** | aA | aa |
 
 Read the four equally likely boxes. One has two usual copies, two have a single altered copy and one has two altered copies. For this simple model, each pregnancy has a 25% chance of an affected child, a 50% chance of an unaffected carrier and a 25% chance of an unaffected noncarrier. An affected first child leaves the same four possibilities for the next pregnancy.
@@ -34,23 +31,47 @@ In the usual XX/XY classroom model, a father contributes his X to daughters and 
 
 Trisomy 21 involves extra chromosome 21 material. Its risk assessment follows the chromosome finding and family history. Use the actual report and offer genetic counseling, including the choice to decline testing.
 
-## Which would you choose?
+## Back to the family
 
-In the usual XX/XY model a father carries an X-linked dominant variant. His partner lacks that variant. Which children receive his altered X? Pick a response and open it to compare your reasoning.
+Ask whether they mean the chance for any pregnancy or the chance among children already known to be unaffected. The question changes the denominator. Use the actual family results and offer genetic counseling for individual interpretation. [Contraception, genetic risk, and preconception care](contraception-and-preconception.md)
 
-### Choose A — All daughters
+## Self-check
 
-Each daughter receives his X. Each son receives his Y. This asks about transmission of a particular chromosome. Clinical severity can vary among people who inherit the variant.
+Try each case before opening the explanation.
 
-### Choose B — Half of the sons
+### 1. How does knowing the child is unaffected change the question?
 
-The one-half rule fits a parent passing one of two X chromosomes. Here the father passes a Y to sons. Draw the contribution from each parent separately.
+A child of two carriers is known to be unaffected in the simple recessive model. What’s the chance the child is a carrier?
 
-**Self-check:** A carrier mother asks, “Does half of my sons mean half of all pregnancies?” Assume an unaffected father and an X-linked recessive condition.
+### Show the reasoning
+
+Among the three unaffected outcomes, two have one altered copy. That gives a **two-thirds** chance in the simplified model.
+
+### 2. Who receives a father’s altered X?
+
+In the usual XX/XY classroom model, a father has an X-linked dominant variant that the mother lacks. Which children receive his altered X?
+
+### Show the reasoning
+
+Each daughter receives his X chromosome, so all daughters inherit the variant. Sons receive his Y. Severity among people who inherit a variant can vary.
+
+### 3. Does half of the sons mean half of all pregnancies?
+
+Assume an X-linked recessive condition, a mother with one altered X, and an unaffected father. What’s the chance of an affected son among all pregnancies in the simplified model?
 
 ### Show the reasoning
 
 Among sons, the chance is one half. Across all pregnancies in the simplified model, multiply the chance of a son (one half) by the chance of receiving the altered maternal X (one half). That gives one quarter for an affected son. Ask which group the family is asking about before giving a number.
+
+## Key terms at a glance
+
+| Term | Meaning |
+| --- | --- |
+| Autosome | A chromosome other than X or Y |
+| Autosomal recessive | In the simple model, a condition usually requires a relevant variant in both copies of a gene |
+| Autosomal dominant | One relevant copy can be enough to cause the condition |
+| Carrier | A person with a variant that can be passed on, often without the condition in a recessive model |
+| Trisomy | An extra copy of a chromosome or its material |
 
 ## Course sources and references
 

@@ -6,15 +6,15 @@
 
 [Medication section](../medications.md)
 
-## The pain score is still eight. What changes if the patient keeps falling asleep?
+## The pain is still an eight. The breaths are getting smaller.
 
-A person can hurt and be dangerously sedated at the same time. Pain intensity tells you how much relief the person needs. Arousal, breathing depth and rate tell you whether another opioid could make ventilation worse. Ask both questions every time you reassess.
+After morphine, Robin tells you the pain is still eight out of ten and falls asleep midsentence. Check breathing depth, rate, and how easily Robin wakes. Pain relief and safe ventilation both belong in the reassessment.
 
-## Worked example
+## Worked example — read the oxygen setting with the saturation
 
-After morphine, a patient briefly opens their eyes to voice and drifts off. Respirations are shallow at 7/min, SpO₂ 96% on oxygen, pulse 58 and BP 94/56. A family member asks for another dose. What explains the reassuring saturation?
+Robin briefly opens their eyes to voice and drifts off. Respirations are shallow at **7/min**, saturation is **96% on oxygen**, pulse is 58, and BP is 94/56. A family member asks when Robin can have another dose. What takes priority?
 
-Morphine activates opioid receptors and can blunt the drive to breathe. Supplemental oxygen can keep hemoglobin loaded while carbon dioxide accumulates. A patient who cannot sustain alertness or ventilation needs emergency help now. Stop further opioid administration, support airway and ventilation and use naloxone according to the emergency protocol. Continue monitoring after improvement because naloxone can wear off sooner than the opioid. Recurrent sedation needs immediate reassessment.
+**Get emergency help now and support airway and ventilation.** Stop further opioid administration and follow the emergency protocol for naloxone. Morphine can blunt the drive to breathe. Supplemental oxygen can maintain saturation while carbon dioxide rises. Continue monitoring after improvement because naloxone can wear off sooner than the opioid. Recurrent sedation needs immediate reassessment. [CDC on naloxone](https://www.cdc.gov/overdose-prevention/reversing-overdose/about-naloxone.html) · [Ventilation, diffusion, transport, and perfusion](../oxygen-circulation/oxygen-pathway.md)
 
 Significant respiratory depression, unmonitored acute severe asthma and known or suspected GI obstruction are major contraindications to morphine. Check other sedatives, recent doses, kidney function and sleep apnea. Sedation and falls may appear early. Constipation and urinary retention can complicate recovery later. Reassess comfort and function alongside ventilation after intervention.
 
@@ -24,15 +24,50 @@ Significant respiratory depression, unmonitored acute severe asthma and known or
 
 Suppose the record shows three 650 mg doses plus two combination tablets containing 325 mg each in the past 24 hours. That is 1,950 + 650 = 2,600 mg. A proposed 650 mg would bring the total to 3,250 mg. If this patient’s written maximum is 3,000 mg in 24 hours, defer and clarify. The maximum in this example belongs to this particular order.
 
-**Ibuprofen** inhibits prostaglandin production. This helps inflammatory pain but reduces protection of the stomach and can impair kidney perfusion when circulating volume is low. Check dehydration, creatinine, ulcer or bleeding history, anticoagulants and pregnancy. Prior serious NSAID reactions and use around coronary bypass surgery are major contraindications. Avoid NSAIDs at or after 20 weeks of pregnancy unless specifically directed by the obstetric clinician. Black tarry stool, reduced urine or new wheezing changes the plan.
+**Ibuprofen** inhibits prostaglandin production. This helps inflammatory pain but reduces protection of the stomach and can impair kidney perfusion when circulating volume is low. Check dehydration, creatinine, ulcer or bleeding history, anticoagulants, and pregnancy. Prior serious NSAID reactions and use around coronary bypass surgery are major contraindications. Avoid ibuprofen at or after 20 weeks of pregnancy unless specifically directed by the obstetric clinician. Black tarry stool, reduced urine, or new wheezing changes the plan. [FDA on NSAIDs during pregnancy](https://www.fda.gov/drugs/drug-safety-and-availability/fda-recommends-avoiding-use-nsaids-pregnancy-20-weeks-or-later-because-they-can-result-low-amniotic)
 
 **Prednisone** suppresses inflammatory signaling by another route. Infection can be less obvious and blood glucose can rise. Review infection concerns, glucose trends and duration of therapy. Long-term therapy may suppress normal cortisol production. Clarify a missed or abruptly discontinued chronic dose with the team, especially around surgery.
 
-**Self-check:** After naloxone the patient is awake, reports pain and wants to sleep. Why is the repeat breathing check still urgent?
+## Back to Robin
+
+Report the opioid, time given, ventilation findings, reversal, and response. Once breathing is supported, assess pain and function again and clarify a plan for relief and monitoring with the team.
+
+## Self-check
+
+Try each case before opening the explanation.
+
+### 1. What changes after naloxone starts wearing off?
+
+After naloxone a patient wakes, reports pain, and wants to sleep. Why do you keep checking their breathing?
 
 ### Show the reasoning
 
 The opioid may still be active as reversal fades. Recheck responsiveness, respiratory effort, rate, oxygen support and monitoring needs. Plan further analgesia with the team and continue surveillance for recurrent depression.
+
+### 2. How much acetaminophen is already on board?
+
+Over 24 hours, a patient received two 650 mg tablets and three combination tablets containing 325 mg of acetaminophen each. What total do you include when reviewing another dose?
+
+### Show the reasoning
+
+The total is **2,275 mg** (1,300 + 975). Compare the planned dose and the total from all products and routes with the patient’s order and prescribed maximum.
+
+### 3. What do black stools and falling urine output change?
+
+A patient with poor intake asks for ibuprofen. They have new black tarry stool and are making less urine. What do you report?
+
+### Show the reasoning
+
+Report possible GI bleeding and the change in urine output promptly. Review pressure, perfusion, and relevant kidney and bleeding findings. Clarify the pain plan before giving a drug that can contribute to GI bleeding or impair renal perfusion.
+
+## Key terms at a glance
+
+| Term | Meaning |
+| --- | --- |
+| Respiratory depression | Breathing becomes too slow or shallow to ventilate effectively |
+| Naloxone | Medicine that reverses opioid effects temporarily |
+| APAP | Abbreviation for acetaminophen |
+| NSAID | Nonsteroidal anti-inflammatory drug, such as ibuprofen |
 
 ## Course sources and references
 

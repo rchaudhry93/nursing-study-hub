@@ -6,9 +6,11 @@
 
 [Medication section](../medications.md)
 
-## Two patients have lower blood pressure after treatment. Why check potassium in opposite directions?
+## The swelling improved. Should the potassium supplement stay?
 
-Start with what the kidney is being asked to do. Aldosterone helps retain sodium while promoting potassium excretion. A drug that reduces this signal can leave more potassium in blood. A drug that delivers more sodium downstream for exchange can increase urinary potassium loss. Blood pressure alone cannot tell you which happened.
+Leon’s swelling improved on a loop diuretic. His blood pressure is lower, and he asks whether to continue the potassium supplement from that plan. You notice lisinopril and spironolactone on the new discharge list. Which direction could potassium move now?
+
+Remember what aldosterone does in the distal nephron. It helps retain sodium and promotes potassium excretion. Reducing that signal can leave more potassium in the blood. Delivering more sodium farther down the nephron with a loop diuretic can increase potassium loss. Review the current medicines and renal function alongside the potassium result. [RAAS, blood pressure, and potassium](../ndee/raas.md)
 
 ## Follow the order to the kidney
 
@@ -24,9 +26,9 @@ A tickling cough on lisinopril deserves review. New tongue swelling or hoarsenes
 
 **Read the trend.** Compare daily weights under similar conditions, breathing, edema, intake, urine, BP and labs. Reduced breathlessness can show benefit while falling pressure and rising creatinine flag a separate problem. Furosemide is contraindicated in anuria. Spironolactone is contraindicated with hyperkalemia. Ask about potassium supplements and salt substitutes.
 
-## Worked example
+## Worked example — the supplement stayed on the list
 
-The discharge list contains lisinopril, spironolactone and a potassium supplement left over from a prior loop regimen. Potassium has risen from 4.2 to 5.9 mmol/L and urine output has dropped. The patient feels fine. Should the nurse treat the supplement as routine?
+Leon’s potassium has risen from **4.2 to 5.9 mmol/L**, and urine output has dropped. He feels fine. Before giving his usual supplement, account for what the new plan does to potassium.
 
 Both prescriptions reduce potassium loss. Reduced urine output raises concern about clearance and the supplement adds potassium. Promptly assess the patient and rhythm, escalate the result, verify the specimen and obtain urgent review of the supplement and potassium-raising drugs before administration. New ECG changes or instability demand emergency action. A repeat specimen must never delay support for an unstable patient.
 
@@ -38,11 +40,46 @@ Reverse the case. A patient on a loop has K 2.9 and ventricular ectopy. Urgently
 
 **Clonidine** reduces sympathetic outflow. Sedation, a slow pulse and dizziness fit that effect. Ask about missed doses when BP surges because abrupt interruption can cause rebound hypertension. **Atorvastatin** lowers LDL over time. New unexplained muscle pain with dark urine needs urgent assessment for muscle breakdown and kidney injury. Check for interacting drugs and acute liver failure or decompensated cirrhosis before use.
 
-**Self-check:** A patient on lisinopril has BP 128/76 and sudden difficulty swallowing with tongue swelling. Which number should you wait for before calling for help?
+## Back to Leon
+
+In the handoff, include the medicines that can reduce potassium excretion, the supplement that adds potassium, and the change in renal function or urine output. Have Leon show you which pills he intends to take at home once the list is reconciled. Ask about salt substitutes as well. [Hypokalemia versus hyperkalemia](../ndee/potassium-low-and-high.md)
+
+## Self-check
+
+Try each case before opening the explanation.
+
+### 1. What takes priority when the tongue begins to swell?
+
+A patient taking lisinopril has BP 128/76 and sudden difficulty swallowing with tongue swelling. What do you do first?
 
 ### Show the reasoning
 
-None. A threatened airway takes priority even with a normal pressure and saturation. Activate emergency assistance, stop further exposure and support airway and breathing. Report the medication and onset.
+A threatened airway takes priority. Activate emergency assistance, stop further exposure, and support airway and breathing. Report the medication and the time symptoms began.
+
+### 2. What would make a routine supplement unsafe today?
+
+A patient takes spironolactone, uses a potassium-based salt substitute, and has rising creatinine and potassium. The scheduled potassium supplement is due. What belongs in the report?
+
+### Show the reasoning
+
+Report all sources of potassium and the medicine that reduces its excretion. Include the potassium trend, creatinine, and urine output. Assess symptoms and rhythm and obtain prompt review before giving the supplement.
+
+### 3. Which history changes the nitroglycerin decision?
+
+A patient with new chest pain reports taking tadalafil. What do you tell the responding team?
+
+### Show the reasoning
+
+Activate the urgent chest-pain pathway and report the drug and when it was taken before any nitrate is administered. Combining a nitrate with recent PDE-5 inhibitor exposure can cause profound hypotension. Verify medication timing and the treatment plan with the team.
+
+## Key terms at a glance
+
+| Term | Meaning |
+| --- | --- |
+| ACE inhibitor | Medication that reduces conversion of angiotensin I to angiotensin II |
+| ARB | Medication that blocks angiotensin II at a receptor |
+| Potassium-sparing diuretic | Diuretic that tends to reduce urinary potassium loss |
+| Angioedema | Sudden swelling that can involve the lips, tongue, or airway |
 
 ## Course sources and references
 
@@ -52,6 +89,7 @@ None. A threatened airway takes priority even with a normal pressure and saturat
 - DailyMed product labeling — [lisinopril](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3121a4c6-d5c2-4608-a0be-2d9f4b955d5f) · [furosemide](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3fd02fb5-98a0-4eda-a0ec-41faabe04706) · [spironolactone](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=cd64e343-e15e-43b1-88b5-a3d5ba23fedf) · [potassium chloride concentrate](https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=559a0a8c-a8fe-40a5-b196-21f9308780ab) · [nitroglycerin](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=486f53ce-e3c6-48b0-a6ef-9d08cde387e3) · [atorvastatin](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7fc58ce3-f069-409b-b36f-bb23ce21fb6f).
 
 ## Related lessons
+
 - [RAAS, blood pressure, and potassium](../ndee/raas.md)
 - [Hypokalemia versus hyperkalemia](../ndee/potassium-low-and-high.md)
 - [Fluid deficit, overload, and IV fluid tonicity](../ndee/volume-status-and-iv-fluids.md)

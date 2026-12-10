@@ -4,9 +4,9 @@
 
 **Search terms:** HPO axis, GnRH FSH LH, ovulation, PMS, perimenopause, MHT, hormone therapy, menarche, puberty, spinnbarkeit, luteal, proliferative, secretory
 
-## Why do my cramps start just as my premenstrual symptoms begin to fade?
+## The breast tenderness eased. Then the cramps started.
 
-Imagine two calendars laid over one another. On one, the ovary prepares to release an egg. On the other, the uterus prepares a lining that could support implantation. Hormones keep the calendars aligned. Symptoms become easier to understand once you locate them on both.
+Arielle notices breast tenderness and irritability for several days before bleeding. Those symptoms ease as the period starts, but cramps begin that morning. Track the ovary and uterus alongside each other. What changes in the lining when hormone support falls?
 
 ## Why bleeding is called day one
 
@@ -22,9 +22,9 @@ The class starts with a 28-day cycle so you can see the hormone sequence. A comm
 
 For a rough illustration, count back 14 days from the expected end of a 32-day cycle. That places ovulation around day 18. In a 24-day cycle the same estimate lands near day 10. These are estimates for understanding the pattern, never a guarantee of safe or fertile days.
 
-## Worked example
+## Worked example — locate the symptom in the cycle
 
-A patient records irritability and breast tenderness for several days before bleeding, then cramps on day one. The first symptoms easing with menses supports a premenstrual pattern. The new cramping fits prostaglandin activity. Heat can improve comfort and an appropriate NSAID can reduce prostaglandin production when safe. Ask about pregnancy possibility, medication risks and impact on daily life.
+Arielle’s irritability and breast tenderness easing with menses supports a premenstrual pattern. The new cramping fits increased prostaglandin activity and uterine contractions. Heat can improve comfort. An appropriate NSAID can reduce prostaglandin production when safe. Ask about pregnancy possibility, medicine risks, and how much the pain affects daily life.
 
 Change the history to progressively worse pain between periods or with intercourse. That deserves evaluation for a secondary cause such as endometriosis. Ask about heavy bleeding, discharge and products used. Gentle external hygiene will not correct pelvic disease.
 
@@ -40,11 +40,48 @@ Breast development (thelarche), pubic hair development (pubarche) and the first 
 
 A growing ovarian follicle produces estrogen while the uterine lining proliferates. The same stretch of time can therefore be called follicular in the ovary and proliferative in the uterus after menstruation. Stretchy mucus near ovulation is called spinnbarkeit. After ovulation, the ovarian luteal phase corresponds to the uterine secretory phase as progesterone prepares the lining. Picture the two calendars when a question switches from a hormone to a tissue.
 
-**Self-check:** Why might a patient tracking fertility see clear, stretchy mucus before seeing a sustained rise in morning temperature?
+## Back to Arielle
+
+Have Arielle describe when symptoms start and stop, then mark the days bleeding occurred. Ask whether there’s pain between periods or any change in bleeding. The timing helps guide what to assess next.
+
+## Self-check
+
+Try each case before opening the explanation.
+
+### 1. Why does cramping begin as bleeding starts?
+
+A patient has cramps on day one of bleeding. Connect the fall in hormones to a change in the uterus.
+
+### Show the reasoning
+
+When the corpus luteum regresses, estrogen and progesterone fall. The uterine lining starts to shed, and local prostaglandins stimulate contractions that can cause cramps.
+
+### 2. Which bleeding pattern needs evaluation after menopause?
+
+A patient had no periods for 15 months, with other causes excluded, and now notices spotting. How should you respond?
+
+### Show the reasoning
+
+New bleeding after menopause needs evaluation. Ask when it started, how much there is, and whether there are other symptoms or medicines that matter, and arrange prompt follow-up.
+
+### 3. What does the timing of mucus and temperature tell you?
+
+Why might a patient see clear, stretchy cervical mucus before a sustained rise in morning temperature?
 
 ### Show the reasoning
 
 The signs come from different parts of the cycle. Rising estrogen before ovulation changes cervical mucus. Progesterone from the corpus luteum after ovulation tends to raise basal temperature. The mucus can suggest approaching fertility, while a sustained temperature rise is usually retrospective. Illness and disrupted sleep can also affect temperature.
+
+## Key terms at a glance
+
+| Term | Meaning |
+| --- | --- |
+| Follicular phase | Ovarian phase when follicles develop before ovulation |
+| Luteal phase | Ovarian phase after ovulation, when the corpus luteum produces progesterone |
+| Proliferative phase | Growth of the uterine lining under estrogen |
+| Secretory phase | Progesterone-driven changes to the uterine lining after ovulation |
+| Dysmenorrhea | Painful menstruation |
+| Menopause | Identified after 12 months without menstruation when other causes are excluded |
 
 ## Course sources and references
 

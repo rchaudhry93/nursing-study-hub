@@ -4,9 +4,9 @@
 
 **Search terms:** Nightingale, grand theory, middle-range, practice-specific, Erikson, LVN, RN, ADN, BSN, LTACH, SNF, cost containment, Benner, Orem, history, NSNA, NAM, ANA, DNP, PhD
 
-## Two patients have the same diagnosis. Why does one go home and the other need a facility?
+## Who will help with the first trip to the bathroom?
 
-Both patients survived a stroke. One can transfer, swallow safely and practice exercises with a willing caregiver. The other needs extensive breathing support and cannot sit through a meal. The diagnosis tells you what happened. To plan the next setting, ask what care must be available at two in the morning.
+Return to Grace after her stroke. The family can visit after work, but she needs help from two people to transfer in the morning. Another patient with a stroke needs extensive breathing support. The same diagnosis leads to different discharge questions. Ask what help must be available before breakfast, in the middle of the night, and on arrival at the next setting. [Who pays for care and who checks its quality?](coverage-and-quality.md)
 
 ## What does nursing theory add to that decision?
 
@@ -16,9 +16,14 @@ A grand theory offers a broad way to understand person, health, environment and 
 
 Erikson adds a developmental question. An adolescent losing privacy may worry about identity. An older adult may be making sense of a life’s work. Family development asks how responsibilities change when an adult child becomes a caregiver. Ask what matters to this family instead of assuming who can help.
 
-## Worked example
+## Worked example — match the setting to the work the patient needs
 
-The second patient remains unstable and needs acute hospital care. If medically stabilized but still needing prolonged hospital-level treatment such as complex ventilatory support, a long-term acute care hospital (LTACH) may fit. A person able to participate in intensive coordinated therapy may benefit from inpatient rehabilitation. Someone needing skilled nursing and a slower therapy pace may need a skilled nursing facility.
+| What the patient needs | Setting the team may evaluate |
+| --- | --- |
+| Acute instability or a new emergency | Acute hospital care |
+| Prolonged hospital-level treatment after stabilization, such as complex ventilatory support | Long-term acute care hospital (LTACH) |
+| Intensive coordinated therapy the patient can participate in | Inpatient rehabilitation |
+| Skilled nursing or rehabilitation at a slower pace | Skilled nursing facility, depending on needs and services |
 
 Assisted living offers varying help with daily activities. Long-term care addresses sustained support needs. Verify actual services and caregiver capacity. Palliative care can help with symptoms across settings. Hospice depends on end-of-life goals and eligibility.
 
@@ -46,11 +51,46 @@ Clara Barton organized relief and founded the American Red Cross. Dorothea Dix a
 
 Students can practice leadership through the National Student Nurses’ Association and its publication Imprint. The ANA addresses professional standards and ethics. The National Academy of Medicine, formerly the Institute of Medicine, draws on evidence to inform health policy. Identify whether a scenario calls for professional advocacy, public policy or a licensing decision.
 
-**Self-check:** A patient is medically stable but still needs complex respiratory care and prolonged ventilator weaning. Does “stable” automatically mean a standard rehabilitation unit is appropriate?
+## Back to Grace
+
+Ask Grace what she hopes to do independently first. Confirm who can assist her when she needs it and have the patient and caregiver practice agreed tasks with therapy when safe. If the morning help is still missing, bring that specific gap back to the team.
+
+## Self-check
+
+Try each case before opening the explanation.
+
+### 1. Can a stable patient still need hospital-level support?
+
+A patient is medically stable but still needs complex respiratory care and prolonged ventilator weaning. What would you verify before choosing a setting?
 
 ### Show the reasoning
 
 Stability for transfer and readiness for intensive therapy are separate judgments. Ask which respiratory services the receiving unit can provide and what activity the person can sustain. A long-term acute care hospital may be appropriate when extended hospital-level support remains necessary. Verify actual staffing and services before selecting a destination.
+
+### 2. Which discipline helps identify part of the dressing task the patient can keep doing?
+
+A patient can choose clothes and dress the upper body except for one sleeve. How could the team support self-care?
+
+### Show the reasoning
+
+Ask occupational therapy to assess the task and help the patient find a safe way to complete as much as possible. Agree on assistance for the difficult step and reassess. That applies Orem’s self-care approach.
+
+### 3. What changes when “family can help” means after work?
+
+Grace needs two people to transfer before breakfast. Her daughter is available in the evening. What belongs in the discharge discussion?
+
+### Show the reasoning
+
+State the required assistance and the hours when it’s missing. Confirm staffing, equipment, and caregiver availability, and ask case management and therapy to help plan a setting or services that meet the need.
+
+## Key terms at a glance
+
+| Term | Meaning |
+| --- | --- |
+| LTACH | Long-term acute care hospital for patients who need extended hospital-level services |
+| SNF | Skilled nursing facility |
+| Middle-range theory | Theory focused on a more specific phenomenon such as comfort |
+| Self-care | What a person can do to maintain their own health and daily function |
 
 ## Course sources and references
 

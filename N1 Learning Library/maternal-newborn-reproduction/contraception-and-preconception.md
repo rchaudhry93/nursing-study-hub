@@ -4,9 +4,9 @@
 
 **Search terms:** LARC, IUD, Nexplanon, DMPA, Depo-Provera, LAM, Billings, ACHES, folic acid, carrier screening, ACHES warning signs, GINA, carrier risk
 
-## How do I help someone choose contraception when every option sounds reasonable?
+## The night shift changes the routine. The flashing lights change the safety check.
 
-“I work rotating shifts. I want a baby in a few years, and I sometimes see flashing lights before a migraine.” Start with what each detail changes. A daily routine may be difficult, reversibility matters and the visual symptoms may be aura. Clarify the history before discussing an estrogen-containing pill, patch or ring. Migraine with aura makes combined hormonal contraception unsafe because of stroke risk.
+Lina works rotating shifts, wants a baby in a few years, and sometimes sees flashing lights before a migraine. Ask what the visual symptoms are and when they occur. Migraine with aura changes the safety of a combined hormonal pill, patch, or ring because of stroke risk. Shift work and plans for pregnancy help you discuss which eligible method fits. [CDC U.S. Medical Eligibility Criteria for contraception](https://www.cdc.gov/contraception/hcp/usspr/classifications-mec-contraception.html)
 
 ## Move the decision into an ordinary week
 
@@ -16,33 +16,62 @@ If the patient prefers a daily method, discuss the particular progestin-only pil
 
 An etonogestrel implant such as Nexplanon suppresses ovulation. A hormonal IUD makes cervical mucus harder for sperm to traverse. Copper interferes with sperm function without hormones. These long-acting reversible methods remove daily timing from the equation. Discuss bleeding preferences, insertion, removal and privacy before assuming convenience decides the choice.
 
-## Worked example
+## Worked example — breastfeeding and an unexpected longer night
 
-A breastfeeding patient asks whether the absence of periods protects them. Ovulation can precede the first period. Lactational amenorrhea (LAM) requires all three conditions together. The infant is under six months, periods have not returned and breastfeeding is full or nearly full with appropriate short feeding intervals. If long gaps develop, arrange another method before relying on the previous pattern.
+A breastfeeding patient asks whether the absence of periods protects them. Ovulation can precede the first period. **Lactational amenorrhea (LAM)** requires all three conditions together. The infant is under six months, periods have not returned, and breastfeeding is full or nearly full with intervals no longer than four hours by day or six hours at night. Ask about actual feeds, including nights and time away from the baby. Discuss another method before relying on a pattern that has changed. [CDC on LAM](https://www.cdc.gov/contraception/hcp/usmec/lactational-amenorrhea-method.html)
 
 Likewise a basal temperature rise usually confirms ovulation after it happens. The Billings method follows cervical mucus changes to recognize fertile days. Neither observation should be improvised as a guarantee. After unprotected intercourse, discuss emergency contraception promptly because options depend on timing. Sterilization is intended to be permanent, and vasectomy needs follow-up confirmation before reliance.
 
 ## What changes when the goal becomes pregnancy?
 
-Review folic acid before conception because early development begins before many missed periods. Review medicines, chronic disease control, vaccines, substance exposures and family history. Offer voluntary carrier screening and genetic counseling. Ask the patient to explain their chosen plan and when to seek help. The classroom reminder ACHES groups abdominal, chest, headache, eye and severe leg symptoms. Sudden chest pain, breathlessness, severe headache, vision loss, severe abdominal pain or one-sided leg swelling warrant urgent evaluation.
-
-## When the baby sleeps longer, what changes for contraception?
-
-The lecture spends time on the spacing of feeds because a monthly period is a late signal that fertility may have returned. Frequent nursing helps suppress the hormonal signals that drive ovulation. As gaps lengthen, that suppression becomes less predictable. Ovulation can happen before the next period gives any warning.
-
-For LAM, check the whole day and night. In addition to no return of periods, full or nearly full breastfeeding and an infant younger than six months, feeding intervals should be no longer than four hours by day or six hours at night. Ask when the baby actually feeds, including changes after a return to work. Help the patient arrange a backup plan before the routine changes.
+Review folic acid before conception because early development begins before many missed periods. Review medicines, chronic disease control, vaccines, substance exposures, and family history. Offer voluntary carrier screening and genetic counseling. Ask the patient to explain their chosen plan and when to seek help. [Inheritance patterns and pregnancy probabilities](inheritance-patterns.md)
 
 ## What should the patient remember three months from now?
 
 Ask the patient to imagine a new severe symptom while using combined hormonal contraception. The ACHES reminder pairs **A** with severe abdominal pain, **C** with chest pain or sudden breathlessness, **H** with a new severe headache, **E** with sudden eye or vision changes and **S** with severe leg pain or swelling. A painful swollen calf followed by breathlessness can signal a clot that has reached the lungs. Obtain emergency help for acute symptoms. The patient needs to recognize the danger before they can name its cause.
 
-Before carrier screening, ask what the patient wants to learn and who might see the results. In the US, GINA addresses genetic discrimination in many employment and health insurance settings. Life, disability and long-term care coverage fall outside those federal protections. Offer a genetics referral for individual questions.
+Before carrier screening, ask what the patient wants to learn and who might see the results. In the U.S., GINA addresses genetic discrimination in many employment and health insurance settings. Life, disability, and long-term care coverage fall outside those federal protections. Offer a genetics referral for individual questions. [NHGRI on genetic discrimination](https://www.genome.gov/about-genomics/policy-issues/Genetic-Discrimination)
 
-**Self-check:** A four-month-old now sleeps eight hours at night. The parent has no periods and breastfeeds exclusively. Can they still rely on LAM alone?
+## Back to Lina
+
+Ask which issues matter most to Lina, such as STI protection, daily effort, bleeding, privacy, or plans for pregnancy. Confirm what the migraine history means for eligibility. Then compare eligible options and ask how Lina would use the one she prefers in a typical week.
+
+## Self-check
+
+Try each case before opening the explanation.
+
+### 1. Which history changes the safety of a combined pill?
+
+A patient describes flashing lights followed by a migraine and asks about a combined hormonal pill. What should you clarify?
+
+### Show the reasoning
+
+Clarify whether the symptoms are migraine aura and report them before selecting the method. Combined hormonal contraception is contraindicated with migraine with aura. Discuss eligible alternatives guided by the patient’s goals.
+
+### 2. Which two goals might require different protection?
+
+A patient wants pregnancy prevention for several years and protection against sexually transmitted infections. What could you discuss?
+
+### Show the reasoning
+
+Discuss a long-acting reversible method if it fits their preferences, and discuss condoms for STI risk reduction. Ask what they want from each method and what they can use consistently.
+
+### 3. What changes when the baby sleeps longer?
+
+A four-month-old now sleeps eight hours at night. The parent has no periods and breastfeeds exclusively. What changes for LAM?
 
 ### Show the reasoning
 
 The overnight gap exceeds the interval used for this method. Exclusive breastfeeding and no period are only part of the assessment. Discuss another method promptly and ask about recent unprotected intercourse because emergency contraception may be time-sensitive. A longer sleep stretch changes the contraceptive plan without requiring a change to the family’s feeding goals.
+
+## Key terms at a glance
+
+| Term | Meaning |
+| --- | --- |
+| Combined hormonal contraception | Contraception containing estrogen and a progestin |
+| LARC | Long-acting reversible contraception, such as an IUD or implant |
+| LAM | Lactational amenorrhea method, which relies on a specific breastfeeding and postpartum pattern |
+| Carrier screening | Testing that can identify whether someone carries variants associated with certain inherited conditions |
 
 ## Course sources and references
 

@@ -4,13 +4,13 @@
 
 **Search terms:** HIV, CD4, opportunistic infection, transplant, rejection, autoimmune, lupus, latex allergy, anaphylaxis, epinephrine
 
-## Why can a medicine that protects a transplanted kidney increase the risk of infection?
+## “I think I’ll skip the medicine until the fever goes away.”
 
-Immune cells recognize differences between the recipient’s tissue and the donor organ. That recognition can lead to an attack on the graft. Suppressing selected responses lowers rejection risk. The same cells also help control infection. One treatment can therefore protect the graft while reducing a defense the patient needs.
+Isaac has a transplanted kidney. Today he’s tired, has a low fever, and is passing less urine. He wonders whether to skip his anti-rejection medicine. Think back to the immunity lesson. What can happen when treatment turns down part of the response that recognizes donor tissue and helps control infection? [Innate, adaptive, active, and passive immunity](immune-defenses.md)
 
-## Worked example
+## Worked example — protect the graft while you look for the cause
 
-A transplant recipient reports unusual fatigue, a low fever and less urine. The patient assumes the medicine caused the symptoms and plans to skip it. Reduced output can reflect infection, impaired perfusion, drug effects or graft dysfunction. The patient needs prompt transplant-team evaluation. Ask about onset, medication timing, missed doses, intake and local symptoms. Explain why changing immunosuppression independently could put the graft at risk.
+Immune cells can recognize differences between Isaac’s tissue and the donor kidney. Selected immunosuppression reduces rejection risk, and it can make infection harder to control. Reduced output can reflect infection, impaired perfusion, drug effects, or graft dysfunction. Seek prompt transplant-team evaluation. Ask about onset, medication timing, missed doses, intake, and symptoms. Check the plan with the team before changes to immunosuppression.
 
 Someone receiving chemotherapy may have few neutrophils to mount an early inflammatory response. A small temperature change can matter, and pus may be scant. Follow the oncology team’s urgent fever instructions. HIV affects CD4 helper cells, which coordinate other immune responses. When these defenses are weakened, infections usually controlled by the body can cause illness. These are called opportunistic infections. Effective antiretroviral therapy limits viral replication and supports immune recovery.
 
@@ -20,25 +20,49 @@ In an autoimmune condition such as lupus, immune activity can injure the person�
 
 ## Why is a changing voice after an injection urgent?
 
-A patient develops generalized hives, hoarseness and dizziness. Swelling can narrow the airway while dilation and fluid leakage reduce circulating pressure. Trouble breathing or circulatory collapse can occur even without obvious hives. Activate the emergency response immediately. IM epinephrine is first-line treatment for anaphylaxis under emergency protocols. Support airway and circulation and continue reassessment. Antihistamines may reduce itching but cannot reliably reverse airway swelling or shock.
+A patient develops generalized hives, hoarseness, and dizziness. Swelling can narrow the airway while dilation and fluid leakage reduce circulating pressure. Trouble breathing or circulatory collapse can occur without obvious hives. Activate the emergency response immediately. **Intramuscular epinephrine** is first-line treatment for anaphylaxis under emergency protocols. Support airway and circulation and continue reassessment. Antihistamines may reduce itching. Epinephrine addresses the immediate threats to breathing and circulation. [AAAAI anaphylaxis practice parameter](https://www.aaaai.org/Aaaai/media/MediaLibrary/PDF%20Documents/Practice%20and%20Parameters/Anaphylaxis-2020-grade-document.pdf)
 
-## Which would you choose?
+## Back to Isaac
 
-Minutes after vaccination a patient becomes hoarse and dizzy. There is no rash. Which response fits? Pick a response and open it to compare your reasoning.
+Lead the call with the change in urine output, fever, and the transplant and medication history. Ask Isaac what he understands about the medication plan once the team has reviewed it.
 
-### Choose A — Start the emergency anaphylaxis response
+## Self-check
 
-Yes. Rapid airway and circulation changes can occur without skin findings. Activate help and follow the emergency protocol for immediate IM epinephrine and supportive care.
+Try each case before opening the explanation.
 
-### Choose B — Watch for hives before acting
+### 1. Which finding matters when neutrophils are very low?
 
-Waiting for a skin change loses time while the airway may be narrowing. Treat suspected anaphylaxis immediately under the emergency protocol.
+A patient receiving chemotherapy develops a fever, but a wound has very little redness or drainage. What should you do?
 
-**Self-check:** After a vaccine, one patient has soreness at the injection site and another develops wheezing and throat tightness. Why do their next steps differ?
+### Show the reasoning
+
+Follow the oncology team’s urgent fever protocol. Reduced neutrophils can blunt local signs. Report the fever timing, current symptoms, and neutrophil count if available.
+
+### 2. How would you prepare for a possible latex allergy?
+
+A patient reports that gloves used during a previous procedure caused swelling and trouble breathing. What do you verify before this procedure?
+
+### Show the reasoning
+
+Clarify what happened, document and communicate the suspected allergy, and arrange suitable alternatives before exposure. If airway or circulation symptoms are happening now, activate emergency help.
+
+### 3. Which change after vaccination needs emergency action?
+
+One patient has soreness at the injection site. Another rapidly develops wheezing and throat tightness. What comes first?
 
 ### Show the reasoning
 
 Local soreness can accompany the expected inflammatory response. Rapid airway symptoms raise concern for systemic anaphylaxis. Begin emergency management as soon as it is suspected. Record the sequence, product and response after immediate care is underway.
+
+## Key terms at a glance
+
+| Term | Meaning |
+| --- | --- |
+| Graft rejection | Immune response directed against transplanted tissue |
+| Immunosuppression | Reduction of selected immune responses |
+| Autoimmunity | Immune activity directed against the body’s own tissues |
+| Opportunistic infection | Infection that can take hold when normal defenses are weakened |
+| Anaphylaxis | A serious systemic allergic reaction that can threaten breathing or circulation |
 
 ## Course sources and references
 

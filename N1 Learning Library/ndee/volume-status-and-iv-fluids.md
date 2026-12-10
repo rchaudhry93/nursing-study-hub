@@ -4,53 +4,103 @@
 
 **Search terms:** hypovolemia, hypervolemia, third spacing, edema, osmosis, isotonic hypotonic hypertonic, D5W, I&O, daily weight, diffusion, filtration, active transport, specific gravity, oncotic pressure, hemoconcentration
 
-## How can someone have swollen ankles and too little blood reaching the kidneys?
+## Her ankles are swollen. Why is she making so little urine?
 
-A patient has gained two kilograms, their socks leave deep marks and they have made very little urine. A classmate wants to give more fluid because the kidneys seem dry. Another wants to remove fluid because the legs are swollen. What information are they each missing?
+Mae’s weight has risen since yesterday. Her socks leave deep marks and her urine output is down. One student sees the swollen legs and thinks the extra fluid must be reaching the kidneys. Where in the body is the fluid you can see?
 
-## Put the water in the right place
+Now compare Luis, who lost fluid through vomiting and diarrhea. His urine output fell, too. The output tells you how much was collected. Their histories and exams help explain why.
 
-Most body water is inside cells. Outside the cells, some water travels in vessels and some bathes tissues. Only the circulating portion is being pumped directly to organs. Water in a swollen ankle counts on the scale but cannot immediately fill the heart.
+## Locate the fluid before you interpret the output
 
-At a capillary, pressure tends to push fluid outward. Plasma proteins help oppose that movement, and lymph vessels return escaped fluid. If venous pressure backs up behind a weak pump, more fluid filters into tissue. At the same time the pump may send too little forward to the kidneys. The kidneys respond by conserving sodium and water. Now the extra fluid can worsen the very swelling that caught your eye.
+Most body water is inside cells. Outside the cells, some fluid occupies the blood vessels and some sits between cells. Fluid in the tissues adds weight. The heart pumps the portion in the vessels directly to organs.
 
-Large fluid shifts into tissues or spaces such as the abdomen are often called **third spacing**. Ask where the fluid is and whether it is circulating effectively before interpreting a low urine total.
+At a capillary, hydrostatic pressure pushes fluid outward. Proteins in the plasma create **oncotic pressure**, which helps oppose that movement. Lymph vessels return fluid from the tissues. In heart failure, rising venous pressure can push more fluid out and contribute to edema. Reduced forward flow and venous congestion can impair kidney function. The kidneys may retain sodium and water as the swelling continues. [RAAS, blood pressure, and potassium](raas.md)
 
-## Why does the scale sometimes disagree with the chart?
+A large shift of fluid into tissues or spaces such as the abdomen is often called **third spacing**. Ask where fluid is accumulating and examine how well the organs are being perfused.
 
-Yesterday’s weight was 68.0 kg. Today it is 69.2 kg. If these are comparable measurements and the increase is mainly water, that suggests roughly 1.2 L gained. The chart records only 300 mL more intake than output. Before choosing a treatment, try to explain the missing 900 mL.
+## Worked example — the weight and the intake chart disagree
 
-Ask whether one weight included a blanket, whether the patient voided first and whether the same scale was used. Then look for missing drinks, IV medications or flushes. Losses through the lungs and skin also make exact agreement unlikely. If the patient is breathless with new crackles, assess and escalate now while the team reconciles the numbers.
+Mae weighed **68.0 kg** yesterday and **69.2 kg** today. A 1.2 kg increase can represent roughly **1.2 L of fluid** if the weights are comparable and most of the change is water. Her intake and output record shows **+300 mL**. Where might the difference come from?
 
-## Worked example
+- Check the time, scale, bedding or clothing, and whether the patient voided first.
+- Look for unrecorded drinks, IV medicines or flushes, and missed outputs. Skin and breathing losses are also hard to measure.
+- Compare lung sounds, breathing, blood pressure, neck veins, edema, mentation, and urine output. Escalate new breathlessness or crackles promptly while the team reconciles the measurements.
 
-Compare that patient with a child who has diarrhea, fewer wet diapers and a falling weight. Here fluid is leaving the body. Less filling can explain a fast pulse, weak pulses and reduced urine. Infants have little reserve. Older adults may have muted thirst or need help reaching fluids.
+Assistive staff can obtain assigned weights and intake or output measurements. The nurse interprets the trends and evaluates the response. [NICE hospital IV fluid recommendations](https://www.nice.org.uk/guidance/cg174/chapter/Recommendations)
 
-A sudden kilogram change roughly corresponds to a liter of water when fluid is the main change. Compare weights at the same time on the same scale. Reconcile intake and output with mentation, pressure, neck veins, lung sounds, edema, sodium, hematocrit, BUN and creatinine. Assistive staff can obtain assigned weights and outputs. The nurse connects the changes and evaluates the response.
+### Change the story to a patient losing fluid
 
-## Predict what a cell will do in the ordered fluid
+A child with diarrhea has a falling weight and fewer wet diapers. Less circulating volume can explain a fast pulse, poor peripheral perfusion, and less urine. Children can deteriorate quickly. An older adult may have less thirst or need help getting a drink. In both cases, assess the trend and whether the patient can take in and retain fluid. [GI assessment, vomiting, and diarrheal illness](upper-gi-nausea-and-diarrhea.md)
 
-Water moves across a membrane toward the side with more effective dissolved particles. Imagine adding salt outside a cell. Water leaves and the cell shrinks. Dilute the outside instead and water enters.
+A drop in plasma water can concentrate red cells and raise hematocrit. BUN may rise with reduced kidney perfusion. Urine can become concentrated, but urine specific gravity can also change with glucose and impaired kidney function. Put those results beside the weight, output, perfusion, and IV fluid history. A volume deficit can occur with low, normal, or high serum sodium because the concentration depends on how much water and sodium were lost. [Sodium, calcium, and magnesium imbalances](sodium-calcium-and-magnesium.md)
+
+## Predict how a cell will respond to an IV fluid
+
+Water moves across a membrane toward the side with more effective dissolved particles. A more concentrated fluid outside the cell draws water out. A more dilute fluid permits water to move in.
 
 ![IV fluids and cell water](iv-fluid-tonicity.png)
 
-**Text description:** Isotonic fluid has little immediate effect on cell size. Hypotonic fluid moves water into cells, so cells swell. Hypertonic fluid moves water out of cells, so cells shrink. Labels describe the direction water moves relative to a cell.
+**Text description:** Isotonic fluid has little immediate effect on cell size. Hypotonic fluid moves water into cells. Hypertonic fluid moves water out of cells.
 
-With isotonic saline or lactated Ringer’s, little water initially shifts across cell membranes. These fluids expand extracellular volume, only part of which stays in vessels. Half-normal saline is hypotonic. D5W looks close to isotonic in the bag, but once glucose is used, water distributes widely. Hypertonic 3% saline pulls water out of cells and requires close protocol monitoring.
+| Example | What happens after infusion? |
+| --- | --- |
+| 0.9% saline or lactated Ringer’s | These isotonic crystalloids primarily expand extracellular fluid. Only a portion remains in the vessels. |
+| 0.45% saline | Hypotonic relative to plasma. It favors movement of water into cells. |
+| D5W (5% dextrose in water) | The dextrose contributes to concentration in the bag. Once it’s metabolized, the remaining water distributes across fluid compartments. |
+| 3% saline | Hypertonic. It draws water out of cells and requires a specific order and close monitoring. |
 
-If new crackles and breathlessness appear during an infusion, reassess breathing immediately and escalate. Check the IV, order and rate. More urine would be little reassurance if breathing were worsening.
+A patient can develop pulmonary congestion during an isotonic infusion. Extra volume can raise capillary pressure even when cell size changes very little. If new crackles or breathlessness develop, assess breathing immediately, check the infusion, and escalate under the facility protocol. [NICE hospital IV fluid recommendations](https://www.nice.org.uk/guidance/cg174/chapter/Recommendations)
 
-## Is a particle moving, or is water moving?
+## Which thing is moving?
 
-Imagine a capillary beside a working muscle. Oxygen diffuses down its partial pressure gradient. Blood pressure pushes fluid across the capillary wall by filtration. Proteins left in the vessel contribute to oncotic pressure that opposes filtration. Across a cell membrane, water moves by osmosis toward the side with more effective solute. The sodium-potassium pump spends energy moving ions against their gradients.
+| Process | Bedside connection |
+| --- | --- |
+| Diffusion | Oxygen moves down its partial-pressure gradient toward tissue. |
+| Filtration | Pressure pushes fluid across a capillary wall. |
+| Osmosis | Water moves across a membrane toward more effective solute. |
+| Active transport | The sodium-potassium pump uses energy to move ions against their gradients. |
 
-After heavy losses, less plasma water can make hematocrit and BUN rise even without producing new red cells. Concentrated urine may have a higher specific gravity. Compare those clues with urine volume, kidney function, glucose, weight and recent IV fluid. A patient losing both water and salt can be volume depleted with a low, normal or high serum sodium.
+## Back to Mae
 
-**Self-check:** An isotonic infusion improves blood pressure, but the patient becomes more breathless. How can a fluid that leaves cell size nearly unchanged still cause a problem?
+Tell the next nurse what changed from yesterday. Give the weight and time, the measured fluid balance, what you found on the lung exam, and the urine and blood pressure trends. A better pressure reading or more urine is one sign to consider alongside how the patient is breathing.
+
+## Self-check
+
+Try each case before opening the explanation.
+
+### 1. Why can fluid cause trouble when it doesn’t change cell size much?
+
+During an isotonic infusion, a patient’s pressure improves, but they become more breathless and develop new crackles. What takes priority?
 
 ### Show the reasoning
 
-Tonicity predicts movement across cell membranes. It does not set a limit on how much fluid can accumulate between cells. Expanding the circulation can raise capillary pressure and push fluid into lung tissue if the heart cannot handle the extra volume. Assess respiratory status immediately, review the infusion and seek urgent help for deterioration.
+Assess breathing and escalate promptly while checking the order, IV, and rate. Tonicity predicts how water moves across cell membranes. An isotonic infusion still increases extracellular volume and can raise pressure in lung capillaries.
+
+### 2. How much fluid might account for the weight change?
+
+Two comparable morning weights are 71.0 and 71.9 kg. The intake and output record shows +200 mL. How would you interpret that difference?
+
+### Show the reasoning
+
+If fluid is the main change, the gain could be roughly **0.9 L**. Check how the weights were taken and whether drinks, flushes, medicines, or output were missed. Compare the findings with the exam and symptoms.
+
+### 3. Where does the water from D5W go?
+
+A student expects D5W to stay mainly in the vessels because it contains dextrose. What happens after the body metabolizes the dextrose?
+
+### Show the reasoning
+
+The remaining water distributes across intracellular and extracellular fluid. Think about what happens to the dissolved particles after infusion when predicting where the water will go.
+
+## Key terms at a glance
+
+| Term | Meaning |
+| --- | --- |
+| Intravascular fluid | Fluid within blood vessels |
+| Interstitial fluid | Fluid between cells |
+| Oncotic pressure | The effect of proteins that helps retain water within blood vessels |
+| Edema | Excess fluid in tissue spaces |
+| Tonicity | The effect of a solution on water movement across cell membranes and on cell size |
 
 ## Course sources and references
 

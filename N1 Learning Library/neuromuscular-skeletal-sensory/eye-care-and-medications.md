@@ -6,43 +6,90 @@
 
 ## How could an eye drop slow someone’s pulse?
 
-A patient starts timolol for glaucoma and reports lightheadedness. “But it only goes in my eye.” Picture the route tears take when you cry and your nose runs. A drop can travel through the same drainage passage into the nose, where drug can enter the circulation.
+Since starting timolol for glaucoma, Ruth gets lightheaded. You check her pulse and it’s 48 beats per minute, below her usual rate. She looks at the bottle and asks, “How could this get to my heart?”
 
-## Use that route to explain technique
+Assess her symptoms and vital signs promptly and escalate symptomatic bradycardia. Then follow the route tears take when you cry and your nose runs. A drop can drain through the same passage. Some of the drug can enter the blood from the nose. [Timolol ophthalmic prescribing information](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9db7322d-eb31-4fff-9b14-8a0294d01704)
 
-Timolol reduces production of aqueous fluid inside the eye. Its beta-blocking action elsewhere can slow the heart or provoke bronchospasm. Assess symptoms, pulse, respiratory history and other medications. Escalate significant bradycardia, fainting or breathing difficulty.
+## Use that route to explain the technique
 
-After hand hygiene, verify drug and eye, then have the patient look up while gently drawing down the lower lid. The pocket holds the prescribed drop. Keep the tip clear to prevent contamination. Close the eye gently. When directed, punctal occlusion uses light pressure at the inner corner over the tear drainage route to reduce escape into the nose. Space different drops as instructed so the next one does not wash away the first.
+Timolol lowers pressure by reducing production of **aqueous humor**, the fluid inside the front of the eye. Beta blockade elsewhere can slow the heart or cause bronchospasm. Review pulse, breathing, asthma history, and other heart rate–lowering medicines before giving another dose. Verify concerns with the prescriber. [Beta blockers, digoxin and the PR interval](../oxygen-circulation/rate-and-conduction.md)
 
-## Worked example
+1. After hand hygiene, verify the prescribed bottle and which eye needs it.
+2. Have the patient look up and pull down the lower lid gently. Place the drop in that pocket and keep the tip from touching the eye or skin.
+3. Have the patient close the eye gently. When directed, apply light pressure at the inner corner over the tear drainage opening. This is **punctal occlusion**. It helps limit drainage into the nose.
+4. Space different drops as instructed so the next drop has less chance of washing away the first. [American Academy of Ophthalmology on eye drops](https://www.aao.org/eye-health/treatments/how-to-put-in-eye-drops)
 
-After an examination a patient says, “Light bothers me and I can’t read my phone.” A mydriatic widens the pupil, letting in more light. Atropine also interrupts accommodation (cycloplegia), making it harder to focus up close. A miotic such as pilocarpine mimics parasympathetic activity and constricts the pupil. A sympathomimetic such as phenylephrine can stimulate the muscle that pulls the pupil open. A lubricant instead supports the tear film. If a patient calls all three “my eye drops,” ask to see each bottle and have them explain its purpose. Ask which drug was used before explaining the change. Severe pain or sudden loss of vision requires urgent review.
+## Worked example — “Now I can’t read my phone”
 
-The same complaint about a phone developing slowly with age suggests presbyopia as the lens loses flexibility. In myopia, distant objects are blurry. In astigmatism, uneven curvature prevents light in different planes from sharing one focus. Compare acuity in each eye with usual correction. In a child whose eyes point in different directions (strabismus), the developing brain may suppress one image. Early treatment can prevent lasting reduced vision (amblyopia).
+A patient has blurry near vision and light sensitivity right after an eye exam. Which bottle was used, and what would you expect it to do?
+
+| Drop | What changes in the eye |
+| --- | --- |
+| **Atropine** | Dilates the pupil and temporarily reduces the ability to focus up close, called cycloplegia. |
+| **Phenylephrine** | Stimulates the muscle that dilates the pupil. A larger pupil lets in more light. |
+| **Pilocarpine** | Constricts the pupil. A drop that does this is called a miotic. |
+| **Lubricant** | Supports the tear film. |
+
+Ask when the symptoms began and what was given. Severe pain or sudden loss of vision requires urgent review. In a patient with narrow angles, dilation can crowd the eye’s drainage angle and raise pressure abruptly. Clarify the plan before dilation if the patient reports prior angle closure. New severe pain, halos, and nausea need emergency assessment. [Vision changes and eye emergencies](vision-change-triage.md)
+
+### Change the time course
+
+If difficulty reading the phone has developed slowly with age, consider **presbyopia** as the lens loses flexibility. **Myopia** typically makes distant objects blurry. **Astigmatism** means uneven curvature affects focus. Check each eye separately with the patient’s usual correction. In a child with **strabismus**, the eyes don’t point in the same direction. Suppression of one image during development can lead to **amblyopia**. Arrange early evaluation.
 
 ## Why the procedure matters at discharge
 
-A cloudy lens can be broken up and removed by phacoemulsification. A drainage problem needs a different solution. Laser trabeculoplasty improves outflow through existing drainage tissue. Iridotomy creates an opening through the iris to relieve a pressure difference in pupillary block.
+| Procedure | Which problem is it meant to address? |
+| --- | --- |
+| Phacoemulsification | Breaks up and removes a cloudy lens during cataract surgery. |
+| Laser trabeculoplasty | Improves outflow through existing drainage tissue. |
+| Laser iridotomy | Creates an opening in the iris so fluid can bypass pupillary block. |
 
-Have the patient demonstrate prescribed drops and explain shield, activity and follow-up instructions. New worsening pain, drainage or declining vision after surgery needs prompt reporting. Redness with discharge can fit conjunctivitis, but pain, light sensitivity or reduced acuity deserves a deeper assessment.
+Ask the patient to show how they’ll use prescribed drops and explain shield, activity, and follow-up instructions. After surgery, new or worsening pain, drainage, or declining vision needs prompt reporting. Redness with discharge can fit conjunctivitis. Pain, light sensitivity, or reduced acuity calls for evaluation of other causes. [Protecting vision after surgery and with diabetes](protecting-vision.md)
 
-## Why take a pressure-lowering drop when vision feels unchanged?
+## Back to Ruth — why take drops when reading is fine?
 
-The eye continually makes aqueous fluid. Its pressure depends in part on the balance between production and drainage. Imagine a sink with a partly blocked drain. Turning down the tap and improving the drain can both lower the water level. Timolol works mainly on the production side. Prostaglandin analogs help fluid leave.
+Aqueous humor is constantly made and drained. Timolol reduces production. Prostaglandin analogs improve outflow through a different mechanism. Either can lower pressure and help preserve optic nerve function. Reading vision can seem normal while areas of peripheral vision are already affected.
 
-Preserving remaining optic nerve function may feel like nothing has happened. This makes it easy to stop therapy when a bottle runs out. Ask the patient to show how they obtain refills and use each bottle. A pressure measurement checks one risk factor. Visual fields and examination of the nerve help show what function and tissue remain.
+Discuss the lightheadedness and pulse with the eye team and verify a safe plan. At follow-up, pressure is one measurement. Visual fields show what the patient can see, and the optic nerve exam helps track damage. Ask how the patient gets refills and which part of using the bottles is difficult.
 
-## What history would make you pause before dilating a pupil?
+## Self-check
 
-Imagine an eye with a very narrow space where fluid drains. As the pupil dilates, iris tissue can crowd that angle further and obstruct drainage in a susceptible eye. Clarify the order with the eye team if the patient reports narrow angles or previous angle closure. New severe pain, halos and nausea require emergency assessment.
+Try each case before opening the explanation.
 
-For a patient with asthma who is about to start timolol, report the respiratory history before administration. Systemic absorption can affect beta receptors in the airways. Have the patient demonstrate gentle eye closure and prescribed punctal occlusion. These techniques help limit absorption while the clinician reviews whether the drug is appropriate.
+### 1. Why check the respiratory history before timolol?
 
-**Self-check:** A patient says, “My pressure was better at the visit, so I stopped the drops. I can still read.” How would you explain why follow-up matters?
+A patient with asthma is starting timolol. A classmate says the drop is given locally. What should you report before administering it?
 
 ### Show the reasoning
 
-The improved pressure may reflect treatment working. Central reading can remain useful while peripheral vision declines. Established optic nerve damage is generally irreversible. Encourage prompt contact with the eye team about interrupted treatment and confirm the prescribed plan. Ask whether cost, side effects or difficulty squeezing the bottle contributed.
+Report the asthma history and verify the medication plan before administration. Asthma or a history of asthma is a labeled contraindication because topical timolol can enter the circulation and cause bronchospasm. Punctal occlusion helps limit systemic exposure when using an appropriate prescribed drop. [Timolol ophthalmic prescribing information](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9db7322d-eb31-4fff-9b14-8a0294d01704)
+
+### 2. Which change after dilation needs urgent care?
+
+One patient has glare and blurred near vision after dilation. Another develops severe eye pain, halos, and nausea. What changes your response?
+
+### Show the reasoning
+
+Escalate severe pain, halos, and nausea for possible acute angle closure. Ask which drops were used and when, and get urgent eye assessment.
+
+### 3. How would you explain why glaucoma follow-up matters?
+
+A patient stopped drops after a better pressure reading because they could still read. What about that reading would you explain?
+
+### Show the reasoning
+
+The pressure may have improved because the drops were working. Central reading can remain useful even as peripheral vision changes. Review the prescribed plan with the eye team and ask what made the drops hard to continue.
+
+## Key terms at a glance
+
+| Term | Meaning |
+| --- | --- |
+| Aqueous humor | Clear fluid in the front of the eye |
+| Punctal occlusion | Gentle pressure at the tear drainage opening to reduce drainage |
+| Mydriatic | A medicine that dilates the pupil |
+| Miotic | A medicine that constricts the pupil |
+| Accommodation | Changing focus for near vision |
+| Visual field | The area a person can see while looking straight ahead |
 
 ## Course sources and references
 

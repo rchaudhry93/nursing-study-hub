@@ -4,9 +4,9 @@
 
 **Search terms:** handoff, telephone order, read-back, MAR, EHR, nursing informatics, teach-back, assertive, ISBARR, closed loop, consult, referral, incivility, lateral violence
 
-## My patient says, “Something is wrong.” How do I turn that into a useful call without losing what they meant?
+## “I don’t think I can do this.”
 
-You are preparing a patient for discharge. They say, “I don’t think I can do this.” If you answer “You’ll be fine,” you may never learn whether they mean stairs, wound care, money or a new physical symptom. Introduce yourself and your role, sit if possible and ask, “What feels hardest right now?” Give them time.
+You’re preparing Noelle for discharge. When you show her the papers, she says, “I don’t think I can do this.” Introduce yourself and your role, sit if possible, and ask, “What feels hardest right now?” Give her time to answer. The next action depends on what she means.
 
 ## Let the answer change your plan
 
@@ -14,9 +14,9 @@ You are preparing a patient for discharge. They say, “I don’t think I can do
 
 If the answer had been “I can’t look at the incision,” acknowledge the fear, ask permission to demonstrate one step and offer a pause. Use a qualified interpreter when indicated. “I want to check how I explained it. Can you show me what you’ll do at home?” puts responsibility for clarity on the teacher.
 
-## Worked example
+## Worked example — the discharge conversation becomes an urgent call
 
-You find new dizziness, pallor and a pressure of 86/52 after surgery. Activate the appropriate urgent response. For the responding clinician, organize the story as SBAR.
+You find new dizziness, pallor, and a pressure of 86/52 after surgery. Activate the appropriate urgent response. Organize the call around the patient’s current change and what you need now. [AHRQ SBAR](https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/sbar.html)
 
 **Situation.** “This is the RN on the surgical unit calling about the patient in room 12. They nearly fainted and are now hypotensive.” Use the required patient identifiers during the call. A room number only locates the patient.
 
@@ -46,11 +46,46 @@ ISBARR adds an introduction and a final read-back or repeat to SBAR. Imagine a c
 
 A consult asks for another professional’s input on a question. A referral connects the patient with a service for further care. State the problem and who will follow up. When dismissive behavior blocks communication, state the unresolved safety concern and escalate appropriately. Incivility can occur in one exchange. Repeated targeted mistreatment can be bullying, and peer-directed mistreatment may be described as lateral violence. Record specific behaviors and consequences through appropriate channels.
 
-**Self-check:** A handoff says, “The provider knows. Keep an eye on them.” What would you clarify before accepting that plan?
+## Back to Noelle
+
+Tell her what you observed, who’s coming, and what you’ll do to keep her safe while she waits. Chart her words, the change in blood pressure, the time and recipient of the urgent call, and what happened after it.
+
+## Self-check
+
+Try each case before opening the explanation.
+
+### 1. What belongs in the first sentence of an urgent call?
+
+A patient who was stable after surgery becomes faint and hypotensive. How would you open the SBAR?
+
+### Show the reasoning
+
+Identify yourself and the patient using approved identifiers. Lead with the new faintness and low pressure. Then give the surgical background, your assessment, and the request for immediate bedside help.
+
+### 2. Which sentence belongs in an objective note?
+
+After the patient says, “I’m going to pass out,” their BP is 86/52. What would you chart besides the reading?
+
+### Show the reasoning
+
+Record the patient’s words, the time and position, associated findings, safety actions, notification, response, and any reassessment. Those details make the change and the follow-up visible.
+
+### 3. How do you confirm that help is underway?
+
+A handoff says, “The provider knows. Keep an eye on them.” What would you clarify?
 
 ### Show the reasoning
 
 Ask what changed, when it was reported, what response came back, which interventions occurred and how the patient responded. Establish who owns the next check, when it is due and what requires immediate escalation. If the patient remains unstable, act now. A message having been sent does not mean the problem was addressed.
+
+## Key terms at a glance
+
+| Term | Meaning |
+| --- | --- |
+| SBAR | Situation, background, assessment, and recommendation |
+| Read-back | Repeating a message or authorized order for confirmation |
+| Closed-loop communication | Request, receiver’s repeat-back, and confirmation or correction from the sender |
+| Teach-back | Asking a patient to explain or show what they will do, to check how clearly it was taught |
 
 ## Course sources and references
 

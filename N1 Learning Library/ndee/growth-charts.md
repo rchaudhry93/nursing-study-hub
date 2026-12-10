@@ -4,59 +4,136 @@
 
 **Search terms:** growth chart, pediatric nutrition, percentile, growth trajectory, weight for age, weight for length, BMI for age, growth faltering, WHO growth standards, CDC growth charts
 
-## A child is at the 10th percentile. Does that mean they need to eat more?
+## Two children, one dot
 
-A parent looks at the growth chart and says, “Ten sounds like a failing grade. How do I get her up to fifty?” Before you answer, ask which measurement they’re looking at and where the child plotted before.
+At Maya’s four-year checkup, her parent points to the growth chart. “The 10th percentile? That sounds like a failing grade. How do we get her up to 50?”
 
-Imagine lining up 100 children of the same age and sex in the reference population by weight. Near the 10th percentile, roughly ten would weigh less. That tells you the child’s position in the group. It tells you nothing yet about how much of her nutritional needs she meets. A child can grow steadily near that line.
+Later that morning, you see Jo. She’s also four, and her weight falls at the 10th percentile on the same chart.
 
-## How to find the point
+Maya’s visit ends with routine follow-up. Jo’s care team wants to take a closer look at how she’s eating. If you could see only today’s dot, could you explain why?
 
-Picture the child’s age along the bottom and weight up the side. Start at the correct age and move straight up. From the measured weight move across. Where those two paths meet, place a dot. The curved lines show how the reference weights change as children grow. A dot between two curves can be described as between those percentiles.
+## What does the 10th percentile mean?
 
-Now add the earlier visits. A child can gain weight in pounds while moving down through the curves if other children gained faster. That is why “she gained weight” and “her growth slowed” can both be true.
+Picture 100 girls Maya’s age from the group used to create the chart. Line them up from lightest to heaviest. At the 10th percentile for weight, Maya would weigh more than about 10 of them.
 
-## Worked example
+Now think about what you still don’t know. How tall is Maya? Has she been gaining weight steadily? Does she have the energy to play? A weight percentile alone can’t answer any of those questions.
 
-These are illustrative weight-for-age readings already plotted for two children on the same type of chart. Cover the first two visits and decide what you can say from the last one alone.
+The **50th percentile** marks the middle of the comparison group. Children can grow well along many different curves.
 
-| Age | Maya | Jo |
-| --- | --- | --- |
-| 3 years | 12th | 60th |
-| 3½ years | 11th | 32nd |
-| 4 years | 10th | 10th |
+## Start with the chart’s title
 
-**Read down each column.** Maya has followed a similar path across the year. Jo has moved down through the reference group at successive visits. Today’s dots overlap. Their histories give you different questions.
+Suppose a parent tells you, “She’s at the 10th percentile.” Your first question might be, “Which measurement were you looking at?”
 
-First verify the dates, scale, units and plotted points. A value entered in pounds on a kilogram scale can transform the story. Once the measurements check out, look at height and BMI for age too. Weight for age alone cannot tell you how heavy a child is relative to height.
+| Chart | What question does it answer? |
+| --- | --- |
+| Weight for age | How does the child’s weight compare with that of children the same age and sex? |
+| Length or height for age | How does the child’s length or height compare with that of peers? |
+| Weight for length | How does an infant’s weight compare with that of infants of the same length and sex? |
+| BMI for age | How does the child’s weight relative to height compare with that of peers of the same age and sex? |
 
-Maya is active, has been growing taller along a consistent curve and eats varied meals. Continue routine assessment and follow her trend. For Jo, review the downward change with the pediatric team. Ask, “Walk me through a meal now compared with six months ago.” That invites details about food access, illness, pain, swallowing, fatigue and changes in routine.
+A shorter child and a taller child can weigh exactly the same. They’ll share a weight-for-age percentile if their age and sex are the same, but their BMI-for-age percentiles can be quite different.
 
-Suppose Jo’s parent says meals now take an hour and she coughs with drinks. The new information changes the priority. Assess feeding safety and involve the team promptly. Asking the family to give bigger drinks could increase the risk of aspiration. Follow the connection to [swallowing and feeding safety](therapeutic-diets-and-feeding.md).
+## How to plot a visit
+
+Let’s plot Maya’s weight at her visit six months ago. She was 3 years and 6 months old.
+
+1. Choose the girls’ weight-for-age chart that covers her age. Check that the scale on the chart matches the units you recorded.
+2. Find **3½ years** along the bottom. Trace straight up from there.
+3. Find her measured weight on the side. Trace across until the two paths meet. Place a dot.
+4. Look at the curves on either side of the dot. If it falls between the 10th and 25th lines, you can report that range. You don’t have to guess an exact percentile.
+
+Before moving on, check the bottom axis again. On a weight-for-length chart, you’d start with the infant’s **length** instead of age.
+
+## Worked example — uncover the earlier visits
+
+Here are illustrative weight-for-age percentiles for Maya and Jo. Read the last value in each row first. Then follow each child’s progress from age 3 to age 3½ to age 4.
+
+| Child | Weight percentiles at 3, 3½, and 4 years |
+| --- | --- |
+| Maya | 12th → 11th → 10th |
+| Jo | 60th → 32nd → 10th |
+
+**Maya** has stayed close to the same curve. **Jo** has moved down across several curves over two visits. That path over time is called a **growth trajectory**.
+
+Could Jo have gained weight while her percentile fell? Yes. Imagine she gained a little weight while most girls her age gained more. Her weight on the scale would go up even as her position in the group moved down.
+
+Jo’s pattern raises concern for **growth faltering**. The chart gives you a reason to investigate. It can’t tell you why her growth slowed.
+
+## At the bedside
+
+First, make sure the change is real. Check the birth date, visit dates, scale, units, and plotted points. Repeat an unexpected measurement. Then compare the weight trend with height and BMI for age.
+
+Maya has been growing taller along a steady curve. She eats a variety of foods and has energy to play. Those details help explain why routine follow-up makes sense.
+
+For Jo, try asking, “Walk me through dinner last night. How was it different six months ago?”
+
+Her parent says, “Dinner takes an hour now. She coughs almost every time she drinks.”
+
+That answer changes what you need to assess first. Coughing with liquids can signal trouble swallowing. Liquid may enter the airway, a complication called **aspiration**. Assess breathing and feeding safety promptly and involve the pediatric team. Encouraging bigger drinks could put Jo at risk.
+
+Once immediate safety is addressed, ask about illness, pain, fatigue, changes in routine, and whether the family has enough food. See [swallowing and feeding safety](therapeutic-diets-and-feeding.md) for more practice.
 
 ## What changes at the second birthday?
 
-In US practice, clinicians generally use WHO standards before age two and CDC charts from age two onward. Infants are measured lying down. Older children are usually measured standing. Weight for length gives way to BMI for age, which relates weight to height squared and compares that result with age- and sex-specific values.
+Imagine a toddler whose percentile shifts at the two-year visit. Before assuming the child’s growth has changed, check whether the clinic changed how it measured and plotted growth.
 
-A point may shift simply because the measurement method, reference population or indicator changed. Look for the transition before attributing a one-visit jump to the family’s feeding choices. Adult BMI cutoffs can misclassify a growing child.
+| Age in U.S. practice | How growth is measured |
+| --- | --- |
+| Before age 2 | Measure length lying down. Plot weight for length on the WHO chart. |
+| From age 2 | Measure height standing up. Plot BMI for age on the CDC chart. |
 
-## Which would you choose?
+A child usually measures slightly shorter standing up than lying down. The comparison group changes, too. And instead of comparing weight with length directly, the team calculates **body mass index (BMI)** by dividing weight in kilograms by height in meters squared, then interprets it for the child’s age and sex.
 
-A child’s chart shows a sudden jump at a transfer visit. The new clinic recorded 28 kg. The parent remembers the previous measurement as 28 pounds. The child looks well. What would you do first?
+All three changes can affect where the new dot falls. Review the surrounding visits before drawing conclusions. Adult BMI cutoffs don’t account for how children grow.
 
-### Choose A — Repeat the measurement and check the original units
+## Back to Maya’s parent
 
-Yes. Twenty-eight pounds is about 12.7 kg. Copying the number while changing the unit more than doubles the recorded weight. Confirm a current measured weight before using it for nutrition decisions or weight-based dosing. Correct and communicate the discrepancy through the clinical record process.
+“How do we get her up to 50?”
 
-### Choose B — Begin counseling about rapid weight gain
+“Fifty just means the middle. What I’m looking at is how Maya’s growing over time. See how these three dots follow the same curve? She’s getting taller, too, and you’ve told me she has plenty of energy. What have you noticed about her eating lately?”
 
-That assumes both values represent true measurements on the same scale. Start by checking the measurement and records. Counseling based on a transcription error could undermine trust and obscure a medication safety risk.
+Showing the parent the earlier dots makes the explanation easier to see. Asking about meals leaves room for something the chart might have missed. That’s how we learned about Jo’s cough.
 
-**Self-check:** How would you answer the parent who wants to get Maya to the 50th percentile?
+## Self-check
+
+Try each question in your own words before opening the explanation.
+
+### 1. Did the child’s weight really double?
+
+At a transfer visit, the new record lists 28 kg. The parent remembers 28 pounds at the last visit. A weight-based medication is due. What do you do first?
 
 ### Show the reasoning
 
-“Her measurements show she’s growing along a steady path. Fifty is the middle of the comparison group. We look at her height, weight, energy and eating together. Have you noticed any changes at mealtimes?” This explains the graph and leaves room for a concern the graph cannot show.
+Reweigh the child in kilograms and verify the original units before calculating the dose. Twenty-eight pounds is about 12.7 kg. Copying the number and changing the unit more than doubles the recorded weight. Communicate and correct the discrepancy through the clinical record process.
+
+### 2. Which child needs a closer look?
+
+One child has tracked near the 10th percentile for a year. Another has dropped from the 75th to the 50th and then to the 25th. Whose weight trend raises more concern, and why?
+
+### Show the reasoning
+
+The second child’s repeated downward shift deserves a closer look even though today’s percentile is higher. Verify the measurements, review height and BMI for age when appropriate, and ask what has changed at meals or in the child’s health.
+
+### 3. What would you ask before recommending more calories?
+
+Jo’s parent asks whether giving her a larger drink at dinner would help her gain weight. Which detail from the history changes your response?
+
+### Show the reasoning
+
+Jo repeatedly coughs with liquids. Before increasing the amount she drinks, the team needs to assess whether she can swallow safely. Ask what happens with different foods and drinks and whether breathing changes during meals. The cough is a warning sign, but it doesn’t prove aspiration.
+
+## Key terms at a glance
+
+| Term | Meaning |
+| --- | --- |
+| Percentile | A measurement’s position within a comparison group |
+| Growth trajectory | The pattern formed by measurements over time |
+| Growth faltering | Growth that slows or falls below the expected pattern |
+| Recumbent length | Length measured while the child lies down |
+| Stature | Height measured while standing |
+| Weight for length | Weight compared with that of children of the same length and sex |
+| BMI for age | BMI interpreted using age- and sex-specific values |
+| Aspiration | Food, liquid, or other material entering the airway below the vocal cords |
 
 ## Course sources and references
 

@@ -4,43 +4,66 @@
 
 **Search terms:** placenta previa, abruption, abruptio placentae, preeclampsia, eclampsia, postpartum hemorrhage, uterine atony, fundus, lochia
 
-## Why would the first question about bleeding be “Has the baby been born?”
+## Two patients are bleeding. Where could the blood be coming from?
 
-Before birth, bleeding may signal a problem with the placenta and therefore oxygen delivery to the fetus. After birth, the uterus must compress the vessels where the placenta separated. At either time, heavy or ongoing bleeding, faintness or instability demands emergency care. Start the obstetric response as you assess.
+One patient at 34 weeks has new bleeding and abdominal pain. Another has blood pooling on the bed just after birth. Start the appropriate obstetric response while you assess. Before birth, placental bleeding can threaten oxygen delivery to the fetus. After birth, one question is whether the uterus is compressing the vessels at the placental site.
 
 ## Before birth, ask where the placenta is
 
 A placenta covering the cervical opening can bleed as the lower uterus changes. **Placenta previa** classically produces painless, bright red bleeding. A digital cervical examination can disturb the placenta and cause severe hemorrhage. Avoid it until previa has been excluded by the obstetric team. Report timing, amount, pain, contractions, maternal status and fetal movement.
 
-In **placental abruption**, part of the placenta separates from the uterine wall prematurely. Pain, uterine tenderness, a tense abdomen and fetal compromise raise concern. Blood can collect behind the placenta. Little visible blood can accompany major loss. These patterns overlap, so every new episode of late-pregnancy bleeding needs immediate assessment.
+In **placental abruption**, part of the placenta separates from the uterine wall prematurely. Pain, uterine tenderness, a tense abdomen, and fetal compromise raise concern. Blood can collect behind the placenta, so major loss may produce little visible bleeding. These patterns can overlap. Seek immediate assessment for new bleeding late in pregnancy. [Merck Manual on late pregnancy bleeding](https://www.msdmanuals.com/professional/gynecology-and-obstetrics/symptoms-during-pregnancy/vaginal-bleeding-during-late-pregnancy)
 
-## Worked example
+## Worked example — the fundus tells you where to look next
 
 After delivery, the patient becomes pale and blood is pooling on the bed. The uterus feels soft and enlarged. Imagine the placental vessels running between muscle fibers. When the muscle contracts, the fibers compress those vessels. A boggy uterus suggests **atony**. Call for help, quantify loss, monitor circulation and follow the hemorrhage protocol, including trained uterine assessment and massage when indicated.
 
-Now change one finding. The fundus is firm and bleeding continues. Alert the team to possible trauma such as a laceration. Retained tissue and clotting problems also need assessment. The four Ts organize the search for cause — tone, trauma, tissue and thrombin. Continue responding to blood loss while the cause is investigated.
+Now change one finding. The fundus is firm and bleeding continues. Alert the team to possible trauma such as a laceration. Retained tissue and clotting problems also need assessment. The **four Ts** organize the search for cause: tone, trauma, tissue, and thrombin. Continue responding to blood loss while the cause is investigated. [WHO postpartum hemorrhage guidance](https://www.who.int/publications/i/item/9789240116115/)
 
 ## What if there is a severe headache instead?
 
-After 20 weeks or postpartum, high pressure with persistent headache, visual changes, upper abdominal pain or breathlessness raises concern for preeclampsia with organ involvement. Seek immediate obstetric evaluation. New seizures in this setting raise concern for eclampsia. Activate emergency help, protect against injury, support the airway, position laterally when feasible and time the seizure. Keep objects out of the mouth. With ordered magnesium sulfate, respiratory rate, reflexes and urine output matter because impaired clearance increases toxicity risk.
+After 20 weeks or postpartum, high pressure with persistent headache, visual changes, upper abdominal pain, or breathlessness raises concern for preeclampsia with organ involvement. Seek immediate obstetric evaluation. A new seizure in this setting raises concern for eclampsia. Activate emergency help, protect against injury, support the airway, position laterally when feasible, and time the seizure. Keep objects out of the mouth. With ordered magnesium sulfate, monitor respiratory rate, reflexes, and urine output. Impaired clearance increases toxicity risk. [CDC urgent maternal warning signs](https://www.cdc.gov/hearher/maternal-warning-signs/index.html) · [Sodium, calcium, and magnesium imbalances](../ndee/sodium-calcium-and-magnesium.md)
 
-## Which would you choose?
+## Put the timing first in the handoff
 
-Heavy bleeding continues after birth. The fundus is already firm. Which finding should the responding team evaluate promptly? Pick a response and open it to compare your reasoning.
+Say whether the bleeding began before or after birth, how quickly it’s changing, and the current circulation findings. Before birth, include uterine pain and fetal concerns. After birth, include fundal tone and the time since delivery. For new severe headache or a seizure, include the blood pressure and whether the patient recently gave birth.
 
-### Choose A — A possible genital tract laceration
+## Self-check
 
-Yes. A firm uterus can compress the placental bed while a separate injury keeps bleeding. Continue the hemorrhage response and quantify loss while the team assesses the source.
+Try each case before opening the explanation.
 
-### Choose B — Atony as the only explanation
+### 1. What does a firm fundus change during ongoing hemorrhage?
 
-Atony classically produces a soft uterus. With a firm uterus and ongoing bleeding, consider trauma, retained tissue and impaired clotting while emergency care continues.
+Heavy bleeding continues after birth. The fundus is firm. What do you communicate to the responding team?
 
-**Self-check:** A pregnant patient has severe abdominal pain, a tense uterus and faintness, but only a small stain on the pad. Why is a pad count alone unsafe?
+### Show the reasoning
+
+Continue the hemorrhage response and quantify loss. Report the firm fundus and ongoing bleeding so the team can evaluate trauma, retained tissue, and clotting problems alongside uterine tone.
+
+### 2. Which finding makes a small visible loss less reassuring?
+
+A pregnant patient has severe abdominal pain, a tense uterus, and faintness, but only a small stain on the pad. What could explain the difference?
 
 ### Show the reasoning
 
 Blood can stay trapped behind a separating placenta. The patient’s circulation and the placenta’s exchange surface can both deteriorate. Escalate immediately and communicate maternal vital signs, pain, uterine findings, fetal concerns and the small visible loss together.
+
+### 3. Does a headache need reassessment after delivery?
+
+Three days after birth, a patient develops a severe persistent headache and flashing spots. Their blood pressure is markedly elevated. What comes next?
+
+### Show the reasoning
+
+Seek immediate obstetric evaluation for possible postpartum preeclampsia or another urgent cause. Report the date of delivery, symptoms and onset, and current vital signs.
+
+## Key terms at a glance
+
+| Term | Meaning |
+| --- | --- |
+| Placenta previa | Placenta covering the cervical opening |
+| Placental abruption | Premature separation of the placenta from the uterine wall |
+| Uterine atony | Inadequate uterine contraction after birth |
+| Eclampsia | Seizures associated with preeclampsia |
 
 ## Course sources and references
 

@@ -4,9 +4,9 @@
 
 **Search terms:** primary secondary tertiary prevention, Healthy People 2030, hourly rounding, falls, safety checks, incident, near miss, sentinel event, safety reporting
 
-## Is taking a blood pressure primary, secondary or tertiary prevention?
+## One blood pressure cuff, three prevention goals
 
-It depends on what you are trying to prevent. Imagine taking the same cuff to a community center, a clinic and a stroke rehabilitation unit. The act of wrapping it around an arm looks identical. The decision that follows is different.
+At a community center, you check Ben’s blood pressure while he feels well. Years later after a stroke, a rehabilitation nurse uses the same cuff. What are the two nurses trying to prevent? Start with the purpose of the action.
 
 ## Follow one person over time
 
@@ -16,11 +16,11 @@ At the community center, an adult who feels well volunteers for a blood pressure
 
 Years later, after a stroke, the patient practices transferring safely and monitors pressure as part of a plan to reduce further disability and complications. That plan is **tertiary prevention**. The person can receive all three levels in the same week for different health problems. Always name the outcome you are trying to prevent.
 
-## Worked example
+## Worked example — the follow-up visit needs a ride
 
 The patient says, “I know I’m supposed to come back. I don’t drive anymore.” Would repeating the consequences of high blood pressure improve follow-up?
 
-The barrier is transportation. Ask about clinic access, cost, preferred language and who can help. Explore an accessible appointment or community service together. Have the patient explain where they will go, when and what they will do if the ride falls through. Healthy People 2030 connects individual outcomes to conditions such as transportation, housing and access to care. The barrier is part of the assessment.
+The barrier is transportation. Ask about clinic access, cost, preferred language, and who can help. Explore an accessible appointment or community service together. Have Ben explain where he’ll go, when, and what he’ll do if the ride falls through. Healthy People 2030 connects individual outcomes to conditions such as transportation, housing, and access to care. [Healthy People 2030 social determinants of health](https://odphp.health.gov/healthypeople/priority-areas/social-determinants-health)
 
 ## Apply the same idea during tonight’s shift
 
@@ -36,15 +36,50 @@ The lecture’s three Ps give each round a purpose. **Pain** can make staying in
 
 ## What should a team learn from a fall that almost happened?
 
-A patient slips during a transfer, but an assistant supports them safely. Assess for injury and follow local reporting requirements. Ask whether the call light worked, whether an urgent need went unanswered and whether the transfer plan matched current strength. A near miss can reveal a system problem before severe harm occurs.
+A patient slips during a transfer, but an assistant steadies them before they go down. Assess the patient and follow local reporting requirements. Ask whether the call light worked, whether an urgent need went unanswered, and whether the transfer plan matched current strength. A near miss can reveal a system problem before serious harm occurs.
 
 A sentinel event is a defined serious safety event that calls for investigation under applicable standards. “Never event” refers to specified serious preventable events. The labels overlap in some settings. Focus first on the patient and report what actually occurred. To test an improvement, compare unassisted attempts and falls with mobility and access to help. Preventing every walk can conceal a loss of independence.
 
-**Self-check:** The alarm was quiet all night. Does that prove the prevention plan worked?
+## Back to Ben and the patient on the night shift
+
+For Ben, confirm he has a workable way to get to follow-up. For the patient taking the diuretic, check whether help arrived in time to toilet safely. Both outcomes depend on access as well as instruction.
+
+## Self-check
+
+Try each case before opening the explanation.
+
+### 1. Why is a community blood pressure screen secondary prevention?
+
+An adult with no symptoms has a high reading at a health fair. What’s the goal of screening?
+
+### Show the reasoning
+
+It helps identify possible disease early. Check that the measurement was taken correctly and arrange follow-up for confirmation. Compare this with primary prevention, which aims to reduce the chance of disease developing.
+
+### 2. What can the team learn from a slip that didn’t become a fall?
+
+During a transfer, an assistant steadies a patient who nearly falls. What would you assess and report?
+
+### Show the reasoning
+
+Assess for injury and follow the reporting process. Document what happened and investigate factors such as delayed help, a poorly placed device, or a change in mobility. Update the plan and check that it works.
+
+### 3. What tells you that a quiet alarm came from a safe night?
+
+The bed alarm stayed quiet. What more would you check to evaluate the plan?
 
 ### Show the reasoning
 
 First ask what the patient actually did. They might have received timely help, stayed in pain to avoid moving or turned the alarm off. Check comfort, safe transfers, toileting and any near falls. The best evidence is that needs were met safely with the patient’s participation.
+
+## Key terms at a glance
+
+| Term | Meaning |
+| --- | --- |
+| Primary prevention | Reducing the chance that disease or injury will occur |
+| Secondary prevention | Detecting a problem early so it can be addressed |
+| Tertiary prevention | Limiting complications or disability from an existing condition |
+| Near miss | A safety event that could have caused harm and was intercepted or avoided |
 
 ## Course sources and references
 

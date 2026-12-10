@@ -4,9 +4,9 @@
 
 **Search terms:** true labor, contractions, cervical change, newborn transition, skin-to-skin, dry and warm, vitamin K, erythromycin, safe sleep, cord clamping, postpartum bleeding
 
-## Contractions are five minutes apart. Does that mean the baby is coming now?
+## The contractions are five minutes apart. What else do you ask?
 
-A patient calls because contractions are regular. A friend says, “Wait until you can’t talk through them.” Pain varies between people, and a clock only tells you when the uterus tightens. The missing question is what those contractions are accomplishing.
+Tessa calls at 39 weeks to say the contractions are five minutes apart. A friend told her to wait until she can’t talk through them. Ask how long they last, what else has changed, and whether there’s leaking fluid, bleeding, or reduced movement. The interval is one clue. Progressive cervical change helps the obstetric team assess labor.
 
 ## How a contraction changes the route out
 
@@ -18,7 +18,7 @@ Ask how far along the pregnancy is, how long each contraction lasts and the inte
 
 Before birth the placenta handles gas exchange. The lungs are fluid-filled and relatively little blood flows through them. As the newborn takes effective breaths, air enters the sacs, lung vessels relax and more blood flows through to collect oxygen. Breathing and circulation change together.
 
-Observe breathing or crying and muscle tone immediately. Poor tone, apnea or gasping needs prompt neonatal team evaluation and support. For a stable newborn, dry and keep warm with monitored skin-to-skin contact and a visible, unobstructed airway. Evaporation removes heat. Replacing that heat consumes glucose and oxygen just when breathing is getting established. Routine suction can interrupt transition. The team clears secretions if they obstruct ventilation.
+Observe breathing or crying and muscle tone immediately. Poor tone, apnea, or gasping needs prompt neonatal team evaluation and support. For a stable newborn, dry and keep warm with monitored skin-to-skin contact and a visible, unobstructed airway. Evaporation removes heat. Replacing that heat consumes glucose and oxygen during transition. Clear secretions when they obstruct ventilation and follow the neonatal protocol. [AHA neonatal resuscitation guidance](https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/neonatal-resuscitation/)
 
 ## Why can a premature newborn struggle even when the airway is open?
 
@@ -26,13 +26,13 @@ Think about blowing up a new balloon. Getting it started takes effort. Inside th
 
 An immature lung may have too little effective surfactant. Some air sacs collapse with exhalation and must reopen over and over. The chest wall can pull inward as the baby works harder. Grunting may be an effort to maintain pressure at the end of expiration. These signs require immediate neonatal assessment. The first appearance of surfactant during development cannot, by itself, predict how well a particular newborn will breathe.
 
-## Worked example
+## Worked example — the two infants are breathing differently
 
 One newborn cries strongly, flexes arms and legs and starts rooting. Another is limp and makes occasional gasping sounds. Which infant is ready for routine feeding support?
 
 The first infant’s breathing and tone support continued observation and feeding help. The second needs immediate resuscitation assessment. Occasional gasps cannot reliably inflate the lungs.
 
-Once stable, verify identity, observe latch or coordinated bottle feeding and track urine and stool. Explain that vitamin K helps prevent bleeding and eye prophylaxis helps prevent certain serious infections. Check maternal hepatitis B results and the current newborn prevention plan. When the caregiver becomes sleepy, move the baby to a separate, firm, flat, clear sleep surface on their back.
+Once stable, verify identity, observe latch or coordinated bottle feeding, and track urine and stool. Explain that vitamin K helps prevent bleeding and eye prophylaxis helps prevent certain serious infections. Check maternal hepatitis B results and the current newborn prevention plan. When the caregiver becomes sleepy, place the baby on their back on a separate, firm, flat sleep surface free of loose bedding and objects.
 
 ## Why does a healthy newborn receive two different preventive medicines?
 
@@ -48,11 +48,46 @@ For the newborn, effective lung expansion lowers resistance in the lung vessels.
 
 For the parent, the placental attachment site needs sustained uterine contraction to compress blood vessels. Check the amount and rate of bleeding, uterine tone and maternal status according to the postpartum plan. Heavy loss with a firm fundus still requires immediate action. Assign responsibility for both patients explicitly during handoff.
 
-**Self-check:** A newborn cries initially, then develops persistent grunting and pulling in between the ribs. Why should the team reassess even though the infant already cried?
+## Back to Tessa and the newborn
+
+At handoff, give the parent’s bleeding and uterine tone and the newborn’s breathing, tone, temperature, and feeding readiness. Confirm who is following each patient. The transition involves two assessments and the findings can change quickly. [Bleeding and severe symptoms around birth](obstetric-emergencies.md)
+
+## Self-check
+
+Try each case before opening the explanation.
+
+### 1. What urgency clue matters apart from the clock?
+
+At term, a patient calls about irregular contractions and says the baby is moving much less than usual. What should you do?
+
+### Show the reasoning
+
+Direct the patient to prompt obstetric triage according to the local plan. Report the movement change and any leaking fluid, bleeding, or other symptoms. The contraction interval doesn’t settle the concern about reduced movement.
+
+### 2. Why are vitamin K and eye ointment given for different reasons?
+
+A parent thinks both newborn medicines are antibiotics. How would you explain their purposes?
+
+### Show the reasoning
+
+Vitamin K helps the newborn make functional clotting factors. Erythromycin eye ointment helps prevent serious gonococcal eye infection. Confirm the products and routes and review the prevention plan.
+
+### 3. What does persistent grunting add after the first cry?
+
+A newborn cries initially, then develops persistent grunting and pulling in between the ribs. What should happen?
 
 ### Show the reasoning
 
 A cry shows that air moved at that moment. It tells you little about the work required to keep the lungs expanded over the next several minutes. Escalate to the neonatal team immediately and reassess breathing, tone, oxygenation and temperature per protocol. Delay routine feeding while breathing is unsafe.
+
+## Key terms at a glance
+
+| Term | Meaning |
+| --- | --- |
+| Effacement | Shortening and thinning of the cervix |
+| Dilation | Opening of the cervix |
+| Surfactant | Substance that lowers surface tension and helps keep alveoli open |
+| Retractions | Inward pulling of soft tissue during increased breathing effort |
 
 ## Course sources and references
 

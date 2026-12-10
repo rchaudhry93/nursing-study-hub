@@ -4,9 +4,9 @@
 
 **Search terms:** rubor calor tumor dolor, histamine, bradykinin, prostaglandins, CRP, ESR, CBC differential, left shift, cultures, sepsis, lactate, bacteremia, NSAID, COX, corticosteroids
 
-## A clean surgical incision is red and warm. What would make me worry about infection?
+## The incision looked better yesterday
 
-Imagine two photographs of the same incision. In the first, a narrow pink rim hugs the edges the evening after surgery. In the second, redness has spread across the abdomen and the patient says the pain got worse after improving. A photograph tells you color. The sequence tells you whether the response is settling or expanding.
+When you first assessed Victor’s incision, a narrow pink rim hugged the edges. Today the redness has spread and he reports that the pain got worse after improving. Put those two assessments next to each other. What did you learn from the sequence that a single photograph wouldn’t show?
 
 ## Why a clean incision can look inflamed
 
@@ -16,17 +16,24 @@ Bradykinin stimulates pain endings and prostaglandins make them more sensitive. 
 
 ## Read yesterday’s and today’s findings together
 
-In the course trend exercise, yesterday’s incision was clean and dry. Today it is tender and red. Over the same interval, temperature rises from 37.0 to 38.4 °C, pulse from 78 to 104, respirations from 16 to 22 and white cells from 7,500 to 14,200/mm³.
+Use the course trend exercise to put numbers beside Victor’s wound. Yesterday it was dry. Today it’s tender and red.
+
+| Finding | Yesterday → today |
+| --- | --- |
+| Temperature | 37.0 → 38.4 °C |
+| Pulse | 78 → 104 beats/min |
+| Respiratory rate | 16 → 22 breaths/min |
+| White blood cell count | 7,500 → 14,200/mm³ |
 
 Cover the white count. Would you still be concerned? The new wound change and rising temperature, pulse and breathing rate already give you a reason to assess promptly. Uncover the count. It adds evidence of a response but cannot tell you its cause. Injury, physiologic stress and some medicines can also increase the circulating count.
 
 Now ask what is missing from the slide. You need current pressure, alertness, urine output, oxygenation and a closer look at the incision to judge whether organs are being affected. Report the direction and timing of the changes while arranging appropriate evaluation.
 
-## Worked example
+## Worked example — the wound is only part of the assessment
 
-On day three the wound drains cloudy material. The patient is breathing faster, confused and making little urine. Temperature is only slightly elevated. A classmate suggests waiting for the white count.
+On day three, Victor’s wound drains cloudy material. He’s breathing faster, is newly confused, and is making little urine. His temperature is now only slightly elevated. A classmate suggests waiting for a repeat white count.
 
-Look beyond the incision. Altered thinking and falling urine suggest that organs may be affected. With suspected infection, that raises concern for sepsis. Activate urgent assessment according to protocol, support airway and circulation, compare vital signs and report the timeline. Older or immunocompromised patients may deteriorate without a striking fever. A low temperature can also be concerning.
+Look beyond the incision. Altered thinking and falling urine suggest that organs may be affected. With suspected infection, that raises concern for sepsis. Activate urgent assessment according to protocol, support airway and circulation, compare vital signs, and report the timeline. Older or immunocompromised patients may deteriorate without a striking fever. A low temperature can also be concerning. [CDC on caring for patients with sepsis](https://www.cdc.gov/sepsis/hcp/clinical-care/)
 
 ## What can the lab add after you act?
 
@@ -40,11 +47,46 @@ An NSAID reduces prostaglandin formation through cyclooxygenase inhibition. Pain
 
 Bacteremia means bacteria are present in blood. Sepsis involves life-threatening organ dysfunction from a dysregulated response to infection. A rising lactate in a patient with falling pressure and new confusion adds concern for physiologic stress and impaired perfusion. Other conditions also raise lactate. Escalate the whole pattern, obtain ordered cultures promptly before antibiotics when feasible without delaying urgent therapy, and follow circulation, output, mentation and repeat results.
 
-**Self-check:** A second patient’s white count falls toward normal, but pressure is dropping and the patient has become confused. Which trend drives your next action?
+## Back to Victor
+
+Report the wound change and the new signs of poor organ function together. After treatment begins, reassess the same cues: alertness, pressure, breathing, urine output, and the incision. That gives the next nurse a baseline for deciding whether Victor is improving.
+
+## Self-check
+
+Try each case before opening the explanation.
+
+### 1. What does new spreading redness add to the story?
+
+A surgical incision has a small pink rim on the first evening. The next day, redness extends beyond the edges and pain is worsening. What would you compare now?
+
+### Show the reasoning
+
+Reassess the wound, pain pattern, drainage, and vital signs. A change after initial improvement raises concern and warrants evaluation in context.
+
+### 2. Why can a lower fever coexist with worsening illness?
+
+A patient receives an NSAID. Their temperature falls, but they become lightheaded and produce less urine. What should you reassess?
+
+### Show the reasoning
+
+Assess pressure and perfusion, alertness, breathing, and measured urine output. An NSAID can lower the fever response while the underlying problem continues. Escalate new deterioration promptly.
+
+### 3. Which trend drives the urgent call?
+
+A patient’s white count falls toward normal, but pressure is dropping and the patient has become confused. Which change matters most for immediate action?
 
 ### Show the reasoning
 
 The immediate danger is worsening organ perfusion. Get urgent help and assess airway, breathing and circulation. The laboratory trend cannot outweigh deteriorating consciousness and pressure. Tell the responding clinician when each change occurred and what the patient was like before it began.
+
+## Key terms at a glance
+
+| Term | Meaning |
+| --- | --- |
+| Left shift | Increase in immature neutrophils in the circulating blood |
+| Bacteremia | Bacteria present in the blood |
+| Sepsis | Life-threatening organ dysfunction caused by a dysregulated response to infection |
+| Lactate | A lab value that can rise with physiologic stress or impaired perfusion |
 
 ## Course sources and references
 

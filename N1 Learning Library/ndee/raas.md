@@ -4,67 +4,113 @@
 
 **Search terms:** RAS, RAAS, renin, angiotensinogen, angiotensin I II, ACE, ACE inhibitors, ARB, aldosterone, ADH, spironolactone, captopril, losartan, loop versus thiazide, potassium sparing, aldosterone antagonist
 
-## Why do the kidneys hold on to salt when the problem started with diarrhea?
+## Two patients are making less urine. One is gaining weight.
 
-Your patient has barely urinated since breakfast. After two days of diarrhea, standing makes them dizzy. They ask, “If my kidneys are working, shouldn’t they be making more urine?”
+After two days of diarrhea, Ari feels dizzy on standing and has passed little urine since breakfast. Across the hall, Leon has heart failure. He’s gained 2 kg, his legs are more swollen, and he needed extra pillows to breathe last night. He’s also making less urine.
 
-Imagine the kidneys kept sending the usual amount of water into the bladder while fluid was also leaving through the bowel. Less blood would return to the heart. Each beat would eject less, and pressure could fall further. Conserving water buys time. The puzzle is how the kidney recognizes the problem and why potassium gets involved.
+Ari asks, “Why would my kidneys hold on to salt when I’m losing water?”
 
-## 1. What does the kidney actually sense?
+Follow the signal from Ari’s kidneys to the blood vessels and back again. Then see why a similar response can leave Leon with more swelling.
 
-It cannot see the diarrhea. Cells in the wall of the incoming kidney arteriole sense reduced stretch as pressure falls. Nearby **macula densa** cells can detect less sodium chloride arriving in the tubule. Sympathetic nerves can also signal that circulation is under stress. Each can prompt juxtaglomerular cells to release **renin**.
+## What tells the kidney to release renin?
 
-## 2. Why are there two angiotensins?
+With less circulating fluid, less blood may return to the heart and each beat may eject less. As pressure at the kidney’s incoming arteriole falls, cells in its wall detect less stretch. The **macula densa** can detect less sodium chloride arriving in the tubule. Sympathetic nerves can also signal that circulation is under stress. Each signal can prompt nearby juxtaglomerular cells to release **renin**. [The cardiac pump, blood pressure, and tissue perfusion](../oxygen-circulation/pump-and-pressure.md)
 
-The liver has already supplied a large precursor called angiotensinogen. Renin is an enzyme. It cuts a piece from that precursor, forming angiotensin I. Another enzyme, **ACE**, on the lining of vessels including the many capillaries in the lungs, converts I into angiotensin II. Now there is a strong signal that several organs can respond to.
+## Follow the signal through the blood
 
-Pause here. If a drug blocks ACE, the kidney may still release plenty of renin. The interruption happens farther along, where I would become II.
+The liver supplies **angiotensinogen**, a precursor already circulating in the blood. Renin cuts it to form **angiotensin I**. Angiotensin-converting enzyme (**ACE**), found on the lining of blood vessels including those in the lungs, converts I to **angiotensin II**.
 
-## 3. How can pressure improve before the person drinks?
+Pause there. If you give a medicine that inhibits ACE, where does the sequence change? The kidney can still release renin, and renin can still form angiotensin I. With ACE inhibited, less angiotensin I becomes angiotensin II. [Physiology of the renin–angiotensin system](https://www.ncbi.nlm.nih.gov/books/NBK470410/)
 
-Angiotensin II makes small arteries narrow. Pushing blood through narrower vessels creates greater resistance. That can defend arterial pressure quickly, even though the lost fluid is still gone. This explains why a better cuff reading alone cannot establish that volume has recovered.
+## Angiotensin II supports pressure and helps retain fluid
 
-## 4. How does the body rebuild volume?
+**The blood vessels respond quickly.** Angiotensin II narrows arterioles. That increases resistance and can help maintain blood pressure while fluid is still being lost. Interpret a better cuff reading alongside dizziness, ongoing losses, and urine output.
 
-Angiotensin II stimulates the adrenal cortex to release **aldosterone**. Follow a drop of filtered fluid toward the end of the nephron. Sodium left in the tubule will leave in urine. Under aldosterone’s influence, cells reclaim more sodium into the body and secrete more potassium into the tubule. That potassium can now leave in urine.
+**The kidneys change what goes into the urine.** Angiotensin II signals the adrenal cortex to release **aldosterone**. In the distal nephron, aldosterone promotes sodium reabsorption and potassium secretion. More sodium returns to the body, and more potassium enters the tubule to leave in urine.
 
-Angiotensin II also increases thirst and promotes **ADH** release. Thirst brings water in. ADH lets more water cross back out of the collecting duct into the body. Together, retained sodium and available water help refill extracellular fluid. Serum sodium is a ratio, so retaining both does not automatically mean a high sodium result.
+Angiotensin II also promotes thirst and the release of **antidiuretic hormone (ADH)**. Thirst brings in water. ADH helps the collecting duct take more water back into the body. Together, the responses support circulating volume. To interpret serum sodium, think about the relative amounts of sodium and water. Retaining both can leave the concentration about the same. [Physiology of the renin–angiotensin system](https://www.ncbi.nlm.nih.gov/books/NBK470410/)
 
 ![RAAS from signal to response](raas.png)
 
 **Text description:** Lower kidney perfusion stimulates renin release. Renin cleaves liver-made angiotensinogen in circulation into angiotensin I. ACE makes angiotensin II. Angiotensin II constricts vessels and stimulates adrenal aldosterone. Aldosterone increases sodium reabsorption and potassium secretion in the distal nephron. Water retention with sodium supports circulating volume.
 
-## 5. When should the signal quiet down?
+## When should the signal quiet down?
 
-As kidney perfusion and salt delivery recover, the stimulus for renin generally falls. That feedback completes the renin–angiotensin–aldosterone system (RAAS). You may also hear the shorter name renin–angiotensin system (RAS). Persistent low urine after treatment deserves another assessment. Check circulation, ongoing losses, kidney function and whether the bladder is emptying.
+As kidney perfusion and sodium delivery recover, the signals that prompted renin release usually weaken. That feedback completes the **renin–angiotensin–aldosterone system (RAAS)**. Some references use the shorter name **renin–angiotensin system (RAS)**. If urine output stays low after treatment, reassess circulation, ongoing losses, kidney function, and whether the bladder is emptying. [Urine production, bladder emptying, and UTI](urinary-assessment-and-uti.md)
 
 ## Why can this helpful response worsen swelling in heart failure?
 
-Return to the kidney’s point of view. After diarrhea, less blood reaches it because fluid has left the body. With a weak heart, less may reach it because the pump cannot move enough forward. The kidney can receive a similar low-perfusion signal in both cases, even when the second patient has gained weight.
+In Ari’s case, fluid has left the body. In Leon’s case, fluid is accumulating in the legs and may be accumulating in the lungs. With heart failure, reduced forward flow and pressure backing up in the veins can impair kidney function. The body may keep signaling the kidneys to conserve sodium and water even as Leon’s weight rises.
 
-Follow the consequences in the second patient. Retained sodium and water increase filling, but a struggling heart may be unable to turn that extra filling into much more forward flow. Pressure builds behind it. More fluid can move into lung tissue or the legs. Narrowing arteries also makes it harder for the ventricle to eject. A response that helped during a brief fluid loss can become a burden when sustained.
+Follow what happens if the signal continues. More fluid increases filling pressures, which can drive fluid into tissues. Arteriole narrowing also raises the resistance the heart pumps against. A response that helps support pressure during a brief fluid loss can add to congestion when it persists in heart failure. [Heart failure congestion and kidney function](https://pmc.ncbi.nlm.nih.gov/articles/PMC11499970/) · [Heart failure, pulmonary edema and shock](../oxygen-circulation/heart-failure-and-shock.md)
 
-## Worked example
+At the bedside, compare the breathing, lung findings, edema, blood pressure, and weight trend. Ask about intake and losses, and check urine output and renal labs. Leon’s new trouble breathing when flat deserves prompt assessment. The cause of the low output helps determine the next action.
 
-The patient takes losartan and spironolactone. A classmate predicts low potassium from diarrhea. Is that a safe prediction?
+## Worked example — follow each medication to its step
 
-Stool losses do favor low potassium. But losartan, an ARB, blocks an important angiotensin II receptor. Spironolactone blocks aldosterone’s action farther downstream. Both can reduce potassium excretion, especially if kidney function has worsened. Check the actual potassium, creatinine, pressure and medication plan with the team before assuming the direction.
+You review Ari’s chart and see **losartan** and **spironolactone**. A student predicts low potassium because Ari has had diarrhea. What else would you want to know?
 
-Captopril reaches a similar result earlier by inhibiting ACE. A persistent dry cough can occur. Lip or tongue swelling raises concern for angioedema and requires emergency assessment. To reconstruct the pathway tomorrow, start with one question. Which part of the response can tighten a vessel now, and which part needs time to change what leaves in urine?
+| Medication | Where it acts and what to watch |
+| --- | --- |
+| Captopril (ACE inhibitor) | Reduces conversion of angiotensin I to II. Less angiotensin II can reduce vessel narrowing and aldosterone release. |
+| Losartan (angiotensin II receptor blocker, or ARB) | Reduces angiotensin II signaling at a receptor. Potassium excretion can fall as the aldosterone response decreases. |
+| Spironolactone (aldosterone blocker) | Blocks aldosterone’s action in the kidney. More sodium can leave in the urine while less potassium is secreted. |
+
+Diarrhea can take potassium out of the body. Losartan, spironolactone, and declining kidney function can limit potassium excretion. Ask about supplements and salt substitutes, review the actual potassium and creatinine trends, check blood pressure, and clarify today’s medication plan with the team. [Hypokalemia versus hyperkalemia](potassium-low-and-high.md) · [Spironolactone prescribing information](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=eb27a2d2-1d28-4780-8e69-5fe613a0335e)
+
+Captopril and other ACE inhibitors can cause a persistent dry cough. New lip or tongue swelling raises concern for **angioedema** and needs emergency assessment. [Captopril prescribing information](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ccbffd30-4b21-4522-bdb8-abba8d592017)
 
 ## Why can two water pills move potassium in opposite directions?
 
-Loop diuretics such as furosemide and thiazides such as hydrochlorothiazide reduce sodium reabsorption upstream. More sodium can arrive at the later nephron, where reclaiming sodium can favor potassium secretion. Volume loss may stimulate aldosterone as well. This helps explain why a patient whose edema improves can develop cramps and low potassium.
+Loop diuretics such as furosemide and thiazides such as hydrochlorothiazide reduce sodium reabsorption earlier in the nephron. More sodium can reach the later segments. When sodium is reclaimed there, potassium secretion can increase. The loss of fluid can also stimulate aldosterone. A patient whose edema is improving may still develop cramps and low potassium.
 
-Spironolactone blocks aldosterone’s effect at that later site. Sodium and water can still leave while more potassium stays in the body. If the patient also takes an ACE inhibitor and has impaired renal function, review the potassium trend carefully. Check pressure, symptoms, same-condition weights, intake and output and kidney results before deciding whether the treatment is helping safely.
+Spironolactone acts farther downstream. Blocking aldosterone lets more sodium leave while the body retains more potassium. Check the potassium trend closely when the patient also takes an ACE inhibitor or has renal impairment. Follow symptoms, blood pressure, daily weights under similar conditions, intake and output, and kidney labs to see how the patient is responding. [Blood pressure medicines, diuretics and potassium](../oxygen-circulation/pressure-and-diuretics.md)
 
-**Self-check:** A patient asks, “If this medicine lowers my blood pressure, how could it help my weak heart?” How would you explain one benefit and one reason for follow-up?
+## Back to Ari and Leon
+
+To Ari, you could say, “When you’re losing water, the kidneys try to conserve salt and water to support circulation. We’ll assess what you’ve lost and follow your blood pressure, urine, and labs as we treat it.”
+
+Leon asks, “How could lowering my blood pressure help my weak heart?” You can explain that relaxing blood vessels can lower the resistance the heart has to pump against. The team follows his blood pressure and symptoms, as well as kidney function and potassium, because the same pathway affects all of them.
+
+## Self-check
+
+Try each case before opening the explanation.
+
+### 1. Does an ACE inhibitor block renin?
+
+The kidneys of a patient taking captopril sense reduced perfusion. Where in the pathway does the medication act, and what happens to the signal to the vessels?
 
 ### Show the reasoning
 
-“Part of the medicine’s job is to relax the blood vessels so your heart can push blood forward more easily. We’ll check how you feel and watch your blood pressure, kidneys and potassium because this same system helps control all three.”
+Renin can still be released in response to low perfusion. Captopril blocks ACE, so less angiotensin I becomes angiotensin II. That weakens one of the signals that narrows the vessels.
 
-For an ACE inhibitor or ARB, connect the monitoring to less angiotensin II signaling and potentially less aldosterone-driven potassium excretion. Avoid promising that every low pressure is safe.
+### 2. Which way will potassium go?
+
+A patient taking losartan and spironolactone has diarrhea and is now making less urine. A classmate predicts low potassium. What do you check before acting on that prediction?
+
+### Show the reasoning
+
+Check the latest potassium and creatinine, the urine output trend, and medication and supplement use. Stool loss can lower potassium, while reduced kidney clearance and weaker aldosterone signaling can raise it. Report all of these clues and clarify the plan using the current result.
+
+### 3. Does improving swelling mean the potassium is fine?
+
+Two patients have less ankle swelling today. One takes furosemide, and the other takes spironolactone. Why could their potassium results move in different directions?
+
+### Show the reasoning
+
+Furosemide can increase potassium loss in urine as more sodium reaches the later nephron. Spironolactone blocks aldosterone there, which limits potassium secretion. Check the actual trends along with kidney function and the rest of the medication list.
+
+## Key terms at a glance
+
+| Term | Meaning |
+| --- | --- |
+| Renin | Kidney enzyme that cleaves circulating angiotensinogen into angiotensin I |
+| Macula densa | Nephron cells that detect sodium chloride delivery and help regulate renin release |
+| ACE | Enzyme that converts angiotensin I to angiotensin II |
+| Angiotensin II | Hormone that narrows vessels and promotes aldosterone, thirst, and ADH release |
+| Aldosterone | Adrenal hormone that promotes sodium reabsorption and potassium secretion in the distal nephron |
+| ADH | Hormone that promotes water reabsorption in the collecting duct |
+| Afterload | The resistance the ventricle pumps against |
 
 ## Course sources and references
 

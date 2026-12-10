@@ -4,9 +4,9 @@
 
 **Search terms:** PACU, ABCs, postoperative hemorrhage, atelectasis, aspiration, urinary retention, surgical site infection, PACU report, anticoagulants, pulmonary disease, anemia, atelectasis, splinting, shallow breathing, postoperative lung expansion
 
-## My patient rates pain eight out of ten but keeps falling asleep. What should I do before giving more medication?
+## The patient drifts off before finishing the pain report
 
-In the recovery unit, a patient briefly wakes, reports severe pain and drifts off midsentence. The oxygen saturation is 96% on supplemental oxygen. The last opioid was given minutes ago. Both the pain and the sedation can be real. Which one could prevent the next effective breath?
+Robin is in the recovery unit after surgery. Their saturation is 96% on supplemental oxygen, and the last opioid was minutes ago. They wake briefly, report severe pain, and drift off midsentence. Assess airway, breathing depth and rate, and how easily they wake before another sedating dose. Call for immediate help if ventilation is inadequate. [Pain medicines, sedation and reversal](pain-and-reversal.md)
 
 ## Listen through a whole breathing cycle
 
@@ -14,9 +14,9 @@ Snoring can mean relaxed tissue is narrowing the airway. Watch for chest movemen
 
 Get immediate help for obstruction or inadequate ventilation and intervene within recovery protocols. Defer further sedating medication pending assessment and review. Once breathing is supported, reassess pain, position, the surgical site and ordered options with the team. Uncontrolled pain can also reduce lung expansion by making the patient guard each breath.
 
-## Worked example
+## Worked example — the dressing is dry and pressure is falling
 
-Breathing is now adequate, but the pulse rises from 88 to 122 and pressure falls. Skin is cool. The dressing looks dry. Where could the blood be?
+After Robin’s breathing is supported, the pulse rises from **88 to 122 beats/min** and blood pressure falls. Skin is cool. The dressing looks dry. Where could blood have collected?
 
 Blood can collect inside a cavity, under the patient or in a drain. Compare operative blood loss, fluids and baseline pressure with the new trend. Check visible sites, drains, abdomen as appropriate, mentation and urine output. Escalate possible hemorrhage urgently. A dry square of gauze samples only one location.
 
@@ -48,11 +48,46 @@ Imagine receiving two patients with the same postoperative oxygen reading. One n
 
 Ask when the last anticoagulant was taken, what the surgeon and anesthesia team decided, and when the next dose is due under the current plan. Tie those answers to the dressing, drains, pulse and pressure. If the patient reports sudden chest pain and breathlessness after a period of immobility, activate emergency assessment for possible embolism or another acute cardiopulmonary event.
 
-**Self-check:** A postoperative patient is due to void by the time specified at handoff. The bed is dry, no urine was recorded and the patient denies discomfort. Is that enough to conclude the kidneys have stopped making urine?
+## Back to Robin — what does the floor nurse need to hear?
+
+Once Robin is stable and cleared for transfer, report the earlier ventilation problem and response to support, when the last sedating dose was given, and the change in pulse and pressure. Identify what the receiving nurse should recheck first. [Therapeutic communication, SBAR, and charting](../ron-bio/communication-and-documentation.md)
+
+## Self-check
+
+Try each case before opening the explanation.
+
+### 1. Can the patient wait for the next routine check because the dressing is dry?
+
+After surgery, the patient is cool, the pulse is rising, and the pressure is falling. The dressing is dry. What do you assess and report?
+
+### Show the reasoning
+
+Escalate immediately. Compare blood loss, fluids, drains, mentation, and output with baseline, and assess for possible bleeding in places the dressing can’t show.
+
+### 2. What do you do first when tissue protrudes through an incision?
+
+A patient coughs, feels the incision pull, and sees tissue protrude. How does this change the response?
+
+### Show the reasoning
+
+Activate emergency surgical help, stay with the patient, and assess circulation. Protect the tissue with sterile saline-moistened dressings per protocol. Leave it in place for the surgical team.
+
+### 3. What does a missed void tell you about the bladder?
+
+A postoperative patient is due to void. No urine is recorded, and they deny discomfort. What do you check?
 
 ### Show the reasoning
 
 Anesthesia can dull the sensation of a full bladder. Verify the last void and any unrecorded output, assess the bladder and check a scan when indicated. A full bladder suggests an emptying problem. An empty bladder with falling pressure and a rising pulse raises an urgent perfusion concern. Use the patient’s actual postoperative orders for timing.
+
+## Key terms at a glance
+
+| Term | Meaning |
+| --- | --- |
+| PACU | Post-anesthesia care unit |
+| Atelectasis | Loss of air and volume in part of the lung |
+| Dehiscence | Separation of wound layers |
+| Evisceration | Protrusion of internal organs through a wound |
 
 ## Course sources and references
 

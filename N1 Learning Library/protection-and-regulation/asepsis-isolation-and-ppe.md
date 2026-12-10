@@ -4,9 +4,9 @@
 
 **Search terms:** standard precautions, contact, droplet, airborne, sterile field, clean technique, N95, donning, doffing, C. difficile, strike-through
 
-## My gloves are still clean-looking. Why change them halfway through care for the same patient?
+## The gloves look clean. Where have they been?
 
-You help a patient with toileting, then reach for the supplies to care for their IV site. You have stayed in the same room with the same person. What changed? You are about to carry material from one body site to a place where the skin barrier has been interrupted.
+You help Ren with toileting and then reach for the supplies to care for their IV site. Before touching the supplies, trace where the gloves have been and where your hands would go next. The IV site is a break in the skin barrier.
 
 ## Follow the route your hands would take
 
@@ -20,7 +20,7 @@ Removing the used gloves, performing hand hygiene and preparing fresh protection
 
 ## What protection belongs at the door?
 
-Standard precautions apply to every patient. Anticipate what the task may expose. Emptying a container that might splash calls for facial and eye protection even when there is no isolation sign. Add the posted transmission precautions for suspected or confirmed conditions.
+Standard precautions apply to every patient. Anticipate what the task could expose. Emptying a container that might splash calls for facial and eye protection even when there is no isolation sign. Add the posted transmission precautions for suspected or confirmed conditions. [CDC standard and transmission-based precautions](https://www.cdc.gov/infection-control/hcp/isolation-precautions/precautions.html)
 
 For contact precautions, consider how your clothing and hands touch bedding and equipment. Use gown and gloves as directed. For droplets, protect the nose and mouth with the specified medical mask and use indicated eye protection. Airborne precautions require appropriate room controls and a fit-tested respirator with a seal check. A protective environment has a different aim, reducing environmental exposure for selected highly immunocompromised patients.
 
@@ -32,7 +32,7 @@ The instructor asks you to change the task while keeping the same room sign. On 
 
 Start with the protection required for the posted precautions. Then mentally rehearse the task. Where could fluid land? What could your sleeves touch? Protect those areas before starting. Gloves protect hands, but a gloved hand that adjusts your glasses has just connected the task to your face. Clean hands and a change of gloves matter at transitions, even within one visit.
 
-## Worked example
+## Worked example — sterile gloves touched your glasses
 
 You put on sterile gloves for a procedure and reach up to adjust your glasses. Can you continue because the glasses look clean?
 
@@ -46,11 +46,47 @@ With suspected C. difficile, follow contact precautions, use dedicated equipment
 
 Now imagine saline soaking through a sterile drape onto a nonsterile surface underneath. Moisture can carry contamination across a permeable barrier. Treat the affected area as contaminated, just as you would a sterile item that fell outside your view. Pause and replace compromised supplies before continuing.
 
-**Self-check:** A patient on droplet precautions needs help with a task that may splash the eyes. Does wearing the required medical mask finish the preparation?
+## Back to Ren’s IV site
+
+Remove the gloves used for toileting, clean your hands, and set up for the IV care with the protection and aseptic technique the procedure requires. The transition between tasks is when you can interrupt transmission.
+
+## Self-check
+
+Try each case before opening the explanation.
+
+### 1. Which exposure changes what you wear?
+
+A patient on droplet precautions needs help with a task that may splash the eyes. What protection do you add?
 
 ### Show the reasoning
 
 The mask covers the nose and mouth but leaves the eyes exposed. Add appropriate eye protection and any other barriers required by the task and posted precautions. A useful way to check yourself is to name each area you expect to be exposed and which barrier protects it.
+
+### 2. What if the sterile drape becomes soaked?
+
+Saline goes through a permeable sterile drape to the nonsterile surface beneath it. What do you do before continuing?
+
+### Show the reasoning
+
+Pause and treat the affected area as contaminated. Replace the compromised supplies and reestablish the field according to procedure.
+
+### 3. What changes before you move shared equipment?
+
+You’re finishing care in a room on contact precautions. The next patient needs the same portable equipment. What do you check first?
+
+### Show the reasoning
+
+Use dedicated equipment when required. If the equipment can be shared, clean and disinfect it according to the facility’s guidance before taking it to the next patient. Remove PPE and perform hand hygiene as directed.
+
+## Key terms at a glance
+
+| Term | Meaning |
+| --- | --- |
+| Reservoir | Place where an infectious agent lives |
+| Portal of entry | How an infectious agent enters a host |
+| Standard precautions | Infection prevention practices used for every patient |
+| Transmission-based precautions | Added protection based on how an infection can spread |
+| Strike-through | Contamination that can pass through a permeable barrier when it gets wet |
 
 ## Course sources and references
 

@@ -4,47 +4,129 @@
 
 **Search terms:** humoral immunity, cell-mediated, natural killer, T cells, B cells, antibodies, hematopoiesis, lymph nodes, natural artificial active passive, IgG, IgA, neutrophils, macrophages
 
-## Why does one injection give protection right away while another takes time?
+## Two injections, one question
 
-Two patients receive injections. One receives prescribed immune globulin containing antibodies. The other receives a vaccine. Both may eventually have antibodies in blood. If you saw only that lab result, could you tell which patient’s immune system had practiced making them?
+Two patients each receive an injection. One gets prescribed immune globulin, which contains ready-made antibodies. The other gets a vaccine. Later, both may have antibodies in their blood.
 
-## Start before an antibody exists
+If that lab result were all you saw, could you tell which patient’s immune system had practiced making them? Keep the question in mind as you read.
 
-Picture a scraped knee. Intact skin had been doing much of the protective work. Now local cells signal injury. Nearby blood vessels change, neutrophils arrive and macrophages engulf debris and threats. These rapid **innate** responses recognize broad patterns. Natural killer cells can also respond to abnormal host cells without waiting for a new antibody response.
+## The first response — innate immunity
 
-Some cells carry information about the encounter through lymph to a lymph node. There, many immune cells have a chance to encounter the same identifying feature, or antigen. Activation and multiplication of the cells that recognize it take time. That delay helps explain why a first active response is rarely immediate.
+Picture a scraped knee. Until that moment, intact skin was doing much of the protective work. Once the skin breaks, local cells signal injury, nearby blood vessels change, neutrophils arrive, and macrophages engulf debris and microbes.
 
-## Why does the body need more than one kind of adaptive response?
+These **innate defenses** respond quickly because they recognize broad patterns. Skin acts as a barrier at the body’s surface. **Natural killer cells** work inside the body, where they can destroy abnormal cells without waiting for a new antibody response.
 
-An antibody can bind a target in body fluid, block its action or flag it for clearance. Activated B cells can become plasma cells that secrete those antibodies. That is the **humoral** response. Now put the problem inside a host cell. Circulating antibody has limited access. Cytotoxic T cells can recognize and remove affected cells. Helper T cells coordinate responses, including help for B cells. The branches cooperate.
+## Why adaptive immunity takes time
 
-Bone marrow supplies blood cell precursors. T cells mature in the thymus. Nodes sample lymph draining tissues, while the spleen surveys blood. The appendix contains lymphoid tissue associated with the gut. Each location brings immune cells close to a different stream of information.
+Meanwhile, some cells carry material from the scrape through lymph vessels to a nearby lymph node. There, they show T cells fragments of an **antigen**, a target the immune system can recognize.
 
-## Why does the lecture keep returning to bone marrow?
+The cells that recognize the target need time to activate and multiply. That’s why a first adaptive response is rarely immediate.
 
-Picture an adult whose marrow is producing fewer cells after treatment. In one week the patient becomes unusually tired, develops easy bruising and has fewer neutrophils. Three unrelated problems? All three blood cell lines start with precursors in active red marrow. Fewer red cells can reduce oxygen delivery. Fewer platelets can impair the initial plug that limits bleeding. Fewer neutrophils can weaken the early response to infection.
+Some of the responding B and T cells stay behind as **memory cells**. If the same antigen appears again, these cells can respond faster. That’s what it means for the immune system to have “practiced.”
 
-The instructor also asks where that work happens. In children active marrow is widely distributed. In adults it is concentrated in the pelvis, vertebrae, ribs, sternum and skull, with some near the upper ends of the femur and humerus. The location changes with age. The job of supplying cells continues.
+## Two branches that work together
 
-## Worked example
+Why does the body need more than one kind of adaptive response? One reason is that threats hide in different places.
 
-A newborn has maternal IgG acquired through the placenta. The antibodies can bind their targets immediately. As those proteins break down, the infant cannot replace them simply because they crossed the placenta. That is **passive** protection, like the immune globulin injection.
+**Humoral immunity** deals with targets in body fluids. Activated B cells can become plasma cells, which secrete antibodies. An antibody can bind its target, block its action, or flag it for clearance.
 
-Vaccination asks the recipient to respond. After the initial delay, memory cells may respond faster on another encounter. This is **active** protection. Active versus passive asks who did the learning. Humoral versus cell-mediated asks what is doing the work. An antibody response can therefore be both active and humoral.
+**Cell-mediated immunity** helps deal with threats inside host cells, where circulating antibodies have limited access. Cytotoxic T cells recognize and destroy infected cells. Helper T cells coordinate the response, including helping B cells.
 
-At the bedside, review medicines, history and the CBC differential. Very few neutrophils can blunt the usual local response. A quiet-looking wound in that patient deserves more caution.
+## Where immune cells develop and gather
 
-## Sort four examples by who did the work
+| Location | Role |
+| --- | --- |
+| Bone marrow | Supplies blood cell precursors and supports B cell maturation |
+| Thymus | Where T cells mature |
+| Lymph nodes | Sample lymph draining from tissues |
+| Spleen | Surveys the blood |
+| Appendix | Contains lymphoid tissue associated with the gut |
 
-After recovering from an infection, the person’s own immune response may leave memory. That is naturally acquired active immunity. A vaccine also asks the recipient to respond, this time through a deliberate exposure to an immunizing product. The lecture calls that artificial active immunity.
+## Why bone marrow matters
 
-Placental IgG and secretory IgA in breast milk are ready-made maternal antibodies. IgG reaches the fetus through the placenta. Milk IgA helps protect mucosal surfaces. Both illustrate natural passive immunity. Prescribed immune globulin supplies ready-made antibody through medical care, often called artificial passive immunity. Ask who made the antibody first, then how the recipient encountered it.
+After treatment, an adult’s marrow is producing fewer cells. The patient feels unusually tired, bruises easily, and has a low neutrophil count. Could one problem explain all three findings?
 
-**Self-check:** A student says, “The lymph node got bigger because that’s where all blood cells are made.” How would you correct the explanation?
+Yes. Red cells, white cells, and platelets all start from precursors in active red marrow.
+
+- **Fewer red cells** can reduce oxygen delivery, which can cause fatigue.
+- **Fewer platelets** can impair the initial plug that limits bleeding, so bruising comes easily.
+- **Fewer neutrophils** can weaken the early response to infection.
+
+In children, active marrow is widely distributed. In adults, it is concentrated in the pelvis, vertebrae, ribs, sternum, and skull, with some near the upper ends of the femur and humerus. The location changes with age, but the job stays the same.
+
+## Active and passive immunity
+
+First ask whether the person’s immune system mounted its own response (**active**) or received ready-made antibodies (**passive**). Then ask how the person acquired that protection. Did it happen naturally or through medical care? The term for the second route is **artificial**.
+
+| Type | Where does protection come from? |
+| --- | --- |
+| Natural active | Your immune system responds to an infection. |
+| Artificial active | Your immune system responds to a vaccine. |
+| Natural passive | A baby receives maternal IgG through the placenta or IgA in breast milk. |
+| Artificial passive | An immune globulin injection supplies antibodies from donors. |
+
+Active protection takes time to develop and can leave immune memory. Passive protection is immediate and temporary.
+
+Placental IgG reaches the fetus before birth. Secretory IgA in breast milk helps protect the infant’s mucosal surfaces.
+
+**Active or passive** asks whose immune system did the learning. **Humoral or cell-mediated** asks what is doing the work. An antibody response to a vaccine, for example, is both active and humoral.
+
+## Worked example — the newborn
+
+A newborn has maternal IgG that crossed the placenta. These antibodies can bind their targets immediately. Over time, they break down.
+
+Babies can make their own antibodies. Receiving maternal IgG alone, though, doesn’t teach the baby’s immune system to make those same antibodies or create memory cells for that target. That’s why this protection fades.
+
+An immune globulin injection works on the same principle. Vaccination gives the recipient’s immune system a chance to practice, so memory cells can respond faster at the next encounter.
+
+## At the bedside
+
+Review the patient’s medicines, history, and CBC with differential. A very low neutrophil count can blunt the usual local signs of infection, so a quiet-looking wound in that patient deserves extra caution.
+
+## Back to the two patients
+
+An antibody result alone may not tell them apart. You need the history. The vaccinated patient’s immune system is learning to respond. That’s active immunity. The patient who received immune globulin has passive protection. The injected antibodies work right away, but they fade without giving the recipient immune memory.
+
+## Self-check
+
+Try each question in your own words before opening the answer.
+
+### 1. Why did the lymph node enlarge?
+
+A student says, “The lymph node got bigger because that’s where all blood cells are made.” How would you correct this?
 
 ### Show the reasoning
 
-Start with the difference between producing precursors and responding to an encounter. Marrow supplies blood cell precursors. A draining node brings immune cells and material from nearby tissues together. Activation and multiplication of responding cells can enlarge it. Enlargement alone cannot establish what triggered the response, so assess location, time course and associated symptoms.
+Blood cells develop from precursors in active red marrow. A lymph node can enlarge when lymphocytes recognize an antigen, activate, and multiply there. Enlargement alone doesn’t tell you what triggered the response.
+
+### 2. Can one patient receive both kinds of protection?
+
+A patient receives immune globulin and a vaccine at the same visit. Which provides immediate antibodies? Which can help the patient respond faster months later?
+
+### Show the reasoning
+
+Immune globulin supplies ready-made antibodies for immediate, temporary protection. That’s artificial passive immunity. The vaccine stimulates the patient’s own response, which can produce memory cells. That’s artificial active immunity. Both came through medical care, so the route alone can’t tell you which is active.
+
+### 3. What changes when a virus enters a cell?
+
+Antibodies bind virus particles in the blood. In the same patient, cytotoxic T cells destroy infected cells. Which action is humoral and which is cell-mediated? Why does the difference matter?
+
+### Show the reasoning
+
+Antibodies binding free virus particles illustrate humoral immunity. Once the virus is inside a host cell, circulating antibodies have limited access to it. Cytotoxic T cells can recognize and destroy the infected cell. That’s cell-mediated immunity. Both branches can work during the same infection.
+
+## Key terms at a glance
+
+| Term | Meaning |
+| --- | --- |
+| Antigen | A target the immune system recognizes |
+| Innate immunity | Rapid defenses that recognize broad patterns |
+| Adaptive immunity | Antigen-specific responses that can leave memory |
+| Memory cells | B or T cells that can respond faster when a familiar antigen returns |
+| Humoral immunity | Antibody-based adaptive immunity |
+| Cell-mediated immunity | T cell-based adaptive immunity |
+| Active immunity | Protection developed by the person’s own immune system |
+| Passive immunity | Protection from ready-made antibodies |
 
 ## Course sources and references
 

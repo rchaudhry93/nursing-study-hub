@@ -4,57 +4,76 @@
 
 **Search terms:** left-sided, right-sided, JVD, orthopnea, PND, EF, BNP, cardiogenic, hypovolemic, distributive, obstructive shock
 
-## Why does a patient with swollen ankles suddenly need three pillows to sleep?
+## Leon needed three pillows last night
 
-Follow the blood in a circle. Body veins return blood to the right heart. The right heart pumps through the lungs. The left heart receives that blood and pumps it to the body. At each pump, ask where pressure builds behind it and what receives too little flow ahead of it.
+In the RAAS lesson, Leon gained weight and made less urine. Today his ankles are still swollen, and he tells you that lying flat made him short of breath. He used three pillows last night instead of one. Where has pressure been building? And how would you tell whether enough blood is moving forward? [RAAS, blood pressure, and potassium](../ndee/raas.md)
 
 ## Follow the pressure backward
 
-If the left ventricle struggles to fill or eject, pressure can rise behind it in the left atrium and lung veins. Fluid filters into lung tissue and eventually air sacs. Stiffer lungs take more work to expand. Fluid-filled sacs receive less fresh air, even as blood keeps passing them. Breathlessness, crackles and falling saturation can follow.
+Body veins return blood to the right heart, which pumps through the lungs. The left heart receives it and pumps to the body. If the left ventricle is stiff or struggles to eject, pressure can rise in the left atrium and lung veins. Fluid filters into lung tissue and can enter the air sacs. Stiffer lungs take more effort to expand. Fluid-filled sacs receive less fresh air even while blood flows past them. Breathlessness, crackles, and falling saturation can follow.
 
 Lying down shifts blood from dependent areas toward the chest. A heart with little reserve may struggle with that return. Breathlessness while flat is **orthopnea**. Waking suddenly short of breath after sleeping for a while describes **paroxysmal nocturnal dyspnea**. Ask how many pillows the person used last month and what made them change.
 
-Right-sided congestion backs up into systemic veins. Look for neck vein distention, dependent pitting edema, abdominal fluid and a rising weight. Both sides can be involved. Acute distress, pink frothy sputum or rapidly increasing oxygen needs warrant emergency assistance. Support breathing and position upright if tolerated while following the emergency plan.
+Right-sided congestion backs up into systemic veins. Look for neck vein distention, dependent pitting edema, abdominal fluid, and a rising weight. Both sides can be involved. Acute distress, pink frothy sputum, or rapidly increasing oxygen needs warrant emergency assistance. Support breathing and position upright if tolerated while following the emergency plan. [AHA heart failure signs and symptoms](https://www.heart.org/en/health-topics/heart-failure/warning-signs-of-heart-failure)
 
-## Worked example
+## Worked example — same ejection fraction, different volume
 
-A ventricle fills with 120 mL and ejects 72 mL. Ejection fraction is 72 ÷ 120, or 60%. A stiff ventricle fills with only 70 mL and ejects 42 mL. Its fraction is also 60%. At the same heart rate, the second heart sends much less blood forward. Heart failure can occur with preserved EF. BNP or NT-proBNP can support concern about stretch, while an echocardiogram helps evaluate filling, valves and pumping.
+A ventricle fills with 120 mL and ejects 72 mL. Its **ejection fraction (EF)** is **72 ÷ 120 = 60%**. A stiff ventricle fills with 70 mL and ejects 42 mL. Its EF is also **60%**. With an equal heart rate, the second heart would move less blood each minute in this example. EF is a percentage of the filled volume. Heart failure can occur with preserved EF when filling pressures are high. BNP or NT-proBNP can support assessment for heart failure, and echocardiography helps evaluate heart structure, filling, valves, and pumping. [AHA on ejection fraction](https://www.heart.org/en/health-topics/heart-failure/diagnosing-heart-failure/ejection-fraction-heart-failure-measurement)
 
 ## When does low flow become shock?
 
-The patient is now cool, confused and passing very little urine. These clues suggest organs may be getting too little flow. Get urgent help, assess breathing and circulation, monitor trends and report the change immediately. Shock can develop before a striking fall in cuff pressure.
+Leon sits upright and says breathing is easier. You notice his hands are cool. He’s newly confused and has made very little urine. These clues suggest poor organ perfusion. Get urgent help, assess breathing and circulation, and report the changes immediately. Shock can develop before a striking fall in cuff pressure. [Merck Manual on shock](https://www.merckmanuals.com/professional/critical-care-medicine/shock-and-fluid-resuscitation/shock)
 
 | What failed? | How the story might start |
-
 | --- | --- |
-
-| Filling volume | Bleeding reduces venous return in hypovolemic shock. |
-
-| Pump function | A large myocardial injury reduces ejection in cardiogenic shock. |
-
-| Vascular tone or distribution | Sepsis or anaphylaxis can dilate vessels and cause fluid leakage. Skin may be warm early. |
-
-| Physical passage of blood | A large pulmonary embolus, cardiac tamponade or tension pneumothorax can obstruct flow. |
+| Filling volume | Bleeding reduces venous return in **hypovolemic shock**. |
+| Pump function | A large myocardial injury reduces ejection in **cardiogenic shock**. |
+| Vascular tone or distribution | Sepsis or anaphylaxis can dilate vessels and cause fluid leakage in **distributive shock**. Skin may be warm early. |
+| Physical passage of blood | A large pulmonary embolus, cardiac tamponade, or tension pneumothorax can impede flow in **obstructive shock**. |
 
 The same low pressure can accompany all four. Increasing volume may help a patient with losses and worsen lung congestion in a patient with severe pump failure. Communicate lung findings, recent events and changes in mentation alongside pressure.
 
-## Which would you choose?
+## Back to Leon — what goes first in the report?
 
-Sitting upright helps a patient with crackles breathe more easily. Their hands are cool and they have produced very little urine. What should the nurse emphasize in the urgent report? Pick a response and open it to compare your reasoning.
+“He’s newly confused, his hands are cool, and urine output has fallen. He still has crackles. His breathing is easier upright.” Add current blood pressure, pulse, oxygen support, and when the changes began. Mention the breathing response and the new signs of poor perfusion so the team can act on both. [Fluid deficit, overload, and IV fluid tonicity](../ndee/volume-status-and-iv-fluids.md)
 
-### Choose A — The improvement in breathing alone
+## Self-check
 
-Positioning can ease pulmonary congestion while systemic flow remains poor. Include the new peripheral and kidney findings, which change the assessment of urgency.
+Try each case before opening the explanation.
 
-### Choose B — Both the breathing response and evidence of low flow
+### 1. Does a preserved EF tell you the whole pumping story?
 
-Yes. Report support requirements, current pressure and pulse, mentation and measured urine over time. These help the team judge both lung congestion and perfusion.
+Two ventricles have an EF of 60%. One ejects 60 mL per beat and the other ejects 36 mL. How can the percentages match?
 
-**Self-check:** A patient’s legs are still swollen after treatment. Breathing has improved, but urine output has fallen sharply and the patient is newly confused. What needs attention now?
+### Show the reasoning
+
+The first ventricle filled with 100 mL and the second with 60 mL. Both ejected 60% of the filled volume. Compare stroke volume and the other clinical findings when evaluating perfusion.
+
+### 2. Same low pressure. What points to different causes?
+
+One patient has lost blood after surgery. Another becomes hypotensive with new crackles after a large myocardial infarction. Which clues change the urgent report?
+
+### Show the reasoning
+
+Report evidence of blood loss and reduced filling for the first patient. For the second, lead with the myocardial injury, lung congestion, and signs of poor pump function. Both need urgent assessment, and the mechanisms guide different treatment plans.
+
+### 3. Does easier breathing rule out poor perfusion?
+
+A patient’s legs are still swollen after treatment. Breathing has improved, but urine output has fallen sharply and the patient is newly confused. What needs attention now?
 
 ### Show the reasoning
 
 Escalate the change in organ function immediately. Reassess circulation, oxygenation, rhythm and current treatments. Congestion can improve while forward flow remains inadequate. Both halves of the story belong in the report.
+
+## Key terms at a glance
+
+| Term | Meaning |
+| --- | --- |
+| Orthopnea | Breathlessness when lying flat |
+| Paroxysmal nocturnal dyspnea | Waking suddenly short of breath after a period of sleep |
+| Pulmonary edema | Fluid accumulation in the lung tissue or air sacs |
+| Ejection fraction | Percentage of the filled ventricular volume ejected with a beat |
+| Shock | A state of inadequate tissue perfusion |
 
 ## Course sources and references
 
@@ -64,6 +83,7 @@ Escalate the change in organ function immediately. Reassess circulation, oxygena
 - [Merck Manual on mechanisms of shock](https://www.merckmanuals.com/professional/critical-care-medicine/shock-and-fluid-resuscitation/shock).
 
 ## Related lessons
+
 - [The cardiac pump, blood pressure, and tissue perfusion](pump-and-pressure.md)
 - [Ventilation, diffusion, transport, and perfusion](oxygen-pathway.md)
 - [Fluid deficit, overload, and IV fluid tonicity](../ndee/volume-status-and-iv-fluids.md)

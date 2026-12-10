@@ -4,19 +4,19 @@
 
 **Search terms:** SAM, HPA, CRH ACTH cortisol, sympathetic, epinephrine, general adaptation syndrome, anxiety, negative feedback, autonomic, parasympathetic, fight or flight
 
-## Why did my patient’s glucose rise before surgery even though they skipped breakfast?
+## Breakfast was canceled. His glucose rose anyway.
 
-The patient was fasting overnight. Now the preoperative glucose is higher, the pulse is fast and they cannot remember instructions you explained ten minutes ago. Before assuming that someone ate or ignored you, ask what the body needs when it believes danger is close.
+Before surgery, Joel’s glucose is higher than it was overnight. His pulse is fast, and he asks you to repeat instructions you gave ten minutes ago. He’s been fasting. What could raise glucose when there is no food coming in? What else would you assess before attributing the changes to stress?
 
 ## What happens in the first few seconds?
 
 Imagine a car horn sounding as you step off a curb. Your heart is already racing before you have put the event into words. Sympathetic signals reach the adrenal medulla, which releases epinephrine and norepinephrine. The heart pumps faster and stored fuel becomes available for muscle. This fast sympathetic–adrenal–medullary response is often abbreviated **SAM**.
 
-The liver is a source of glucose even without food. Pain, illness, uncertainty and the threat of surgery can all activate this response. The result is real hyperglycemia that still needs assessment and the ordered management plan.
+Remember the fasting liver from glucose regulation. Stress signals can increase the amount of glucose the liver releases even without food. Pain, illness, uncertainty, and an upcoming procedure can contribute. Check the current glucose, symptoms, and medicines and follow the ordered plan. [Glucose regulation, diabetes types, and testing](../ndee/glucose-regulation-and-diabetes.md)
 
 ## What keeps the response going?
 
-The hypothalamus releases CRH. The anterior pituitary responds with ACTH, which tells the adrenal cortex to release cortisol. Follow the initials of the three organs and you have the **HPA** axis. Cortisol supports glucose availability and responsiveness of blood vessels over a longer period. Rising cortisol normally feeds back to reduce further signaling.
+The hypothalamus releases CRH. The anterior pituitary responds with ACTH, which tells the adrenal cortex to release cortisol. This is the **hypothalamic–pituitary–adrenal (HPA) axis**. Cortisol supports glucose availability and blood vessel responsiveness over a longer period. Rising cortisol normally feeds back to limit CRH and ACTH release. [Stress physiology, Endotext](https://www.ncbi.nlm.nih.gov/books/NBK278995/)
 
 Think about the two parts of the adrenal gland. The medulla helps meet the immediate demand. The cortex helps sustain it. Both aim to preserve internal function as circumstances change, a dynamic balance called homeostasis.
 
@@ -26,7 +26,7 @@ In the lecture case, a person recovering from a heart attack is afraid of dying,
 
 Try asking, “What do you think the rehabilitation visits will help you do?” The answer tells you whether the patient sees a reason to go or simply agreed under pressure. If the patient says the event was minor, explore what they were told and what feels hardest to believe. Arguing about denial may close off the very information you need.
 
-## Worked example
+## Worked example — teach one action when distress is high
 
 You begin discharge teaching while the patient is gripping the rails and asking the same question repeatedly. Mild anxiety can sharpen attention. Severe anxiety narrows it so much that only the perceived danger gets through. Assess for physical causes such as hypoxia, bleeding, pain or a glucose problem first. Then reduce distractions, name the concern and teach one immediate action. Ask for a demonstration once distress has eased.
 
@@ -38,11 +38,46 @@ Sketch hypothalamus → CRH → pituitary → ACTH → adrenal cortex → cortis
 
 During immediate sympathetic activation, a faster pulse, wider airways and slower digestion support short-term effort. Parasympathetic activity supports slowing of the heart and digestive activity during recovery. Ask which finding should improve when the stressor resolves and which persistent finding deserves a separate assessment.
 
-**Self-check:** A student attributes a racing pulse to anxiety because the patient looks frightened. What goes wrong if you stop there?
+## Back to Joel
+
+Assess what might be raising glucose and pulse. Once immediate needs are addressed, ask which instruction feels most important to Joel right now. Explain it briefly and have him show or tell you what he’ll do next.
+
+## Self-check
+
+Try each case before opening the explanation.
+
+### 1. Where can glucose come from without breakfast?
+
+A fasting patient has a higher glucose during a painful procedure. How can the stress response contribute?
+
+### Show the reasoning
+
+Stress signaling can increase glucose release from the liver. Review the measured glucose, pain, medicines, and other possible sources of stress before interpreting the change.
+
+### 2. Which signal responds if the adrenal cortex can’t make enough cortisol?
+
+Assume the hypothalamus and pituitary are working. What could happen to ACTH when cortisol falls?
+
+### Show the reasoning
+
+ACTH can rise because less cortisol is available to limit upstream signaling. In this case, the problem is in the adrenal cortex. A pituitary problem could produce a different pattern.
+
+### 3. What would you check before attributing a racing pulse to fear?
+
+A patient looks frightened and their pulse is rising. What do you assess first?
 
 ### Show the reasoning
 
 Fear can raise the pulse, but a physical threat can cause both a fast pulse and fear. Check for new chest symptoms, breathing problems and circulatory changes first. After urgent causes have been addressed, ask what support helped and whether the person can take part in the next step. The sequence matters because reassurance cannot correct impaired perfusion.
+
+## Key terms at a glance
+
+| Term | Meaning |
+| --- | --- |
+| SAM response | Rapid sympathetic and adrenal medulla response to a stressor |
+| HPA axis | Signaling pathway linking hypothalamus, pituitary, and adrenal cortex |
+| Negative feedback | A later signal reduces activity earlier in the pathway |
+| Homeostasis | Regulation that helps keep internal conditions within a workable range |
 
 ## Course sources and references
 

@@ -4,9 +4,9 @@
 
 **Search terms:** EKG, ECG, NSR, sinus bradycardia, sinus tachycardia, P-QRS-T, six-second strip, SA AV Bundle His Purkinje, ST elevation, ischemia, ventricular tachycardia
 
-## Two people have a pulse of 48. Why might only one need immediate intervention?
+## Both monitors show 48. One patient feels faint.
 
-One is asleep, wakes easily and tells you they run every morning. The other is pale and says the room is going dark. Before you measure a single interval, check responsiveness, breathing, pulse and pressure. Get urgent help for poor perfusion. The monitor records electricity. You need to find out whether each electrical event produces enough blood flow.
+In one room, Jordan wakes easily and tells you they run every morning. In another, Ruth is pale and says the room is going dark after starting a rate-slowing medicine. Both rates are 48 beats/min. Before measuring intervals, check responsiveness, breathing, the actual pulse, and blood pressure. Get urgent help for signs of poor perfusion. [AHA adult bradycardia algorithm](https://cpr.heart.org/-/media/CPR-Files/CPR-Guidelines-Files/2025-Algorithms/Algorithm-ACLS-Bradycardia-250514.pdf)
 
 ## Read a heartbeat as a sequence
 
@@ -18,17 +18,21 @@ The **QRS** records ventricular activation. A rapid trip through the usual condu
 
 **Text description:** A small rounded P wave comes first. A sharp QRS complex follows, with a small downward deflection, a tall upward deflection, and a downward deflection. A broader rounded T wave comes after the QRS. The teaching sketch shows shape and order. Use calibrated ECG paper to measure duration.
 
-## Worked example
+## Worked example — read the pattern, then calculate the rate
 
 At standard speed (25 mm/s), each small box lasts 0.04 seconds. A PR of four small boxes lasts 0.16 seconds, within the usual adult 0.12–0.20. A QRS two small boxes wide lasts 0.08 seconds, comfortably under 0.12.
 
 Suppose there are six large boxes from one R peak to the next. Five large boxes make a second, so 300 fit in a minute. Divide 300 by six and you get 50 beats per minute. Check several intervals before relying on that shortcut. On a confirmed six-second strip, five QRS complexes also give an estimate of 50 because ten such strips make a minute.
 
-With that sinus sequence, 50 is **sinus bradycardia**. At four large boxes the rate would be 75, normal adult sinus rhythm (60–100). At two and a half boxes it would be 120, **sinus tachycardia**.
+| If the rhythm has a sinus pattern and is regular | Rate and name |
+| --- | --- |
+| 6 large boxes between R peaks | 300 ÷ 6 = **50 beats/min**, sinus bradycardia |
+| 4 large boxes | 300 ÷ 4 = **75 beats/min**, normal sinus rhythm (adult range 60–100) |
+| 2½ large boxes | 300 ÷ 2.5 = **120 beats/min**, sinus tachycardia |
 
 ## Now give the strip back to the patient
 
-At 50 beats per minute, a conditioned person may eject enough blood per beat to maintain flow. Someone newly symptomatic after a rate-slowing medicine may not. Compare the actual pulse with the tracing, the baseline and recent medications. Check leads if the tracing disagrees with the patient.
+At about 50 beats per minute, Jordan may eject enough blood per beat to maintain flow. Ruth’s pallor and near-fainting raise concern for reduced perfusion. Compare the actual pulse with the tracing, baseline, and recent medicines. Check leads if the tracing disagrees with what you see at the bedside. [Eye assessment, drops, and postoperative care](../neuromuscular-skeletal-sensory/eye-care-and-medications.md)
 
 At 120 after repeated vomiting, what could the rate be accomplishing? Less blood returns to the heart, so each beat may eject less. Speed can temporarily preserve output. Look for volume loss, pain, fever or low oxygen before assuming that slowing the rate would solve the problem.
 
@@ -42,13 +46,45 @@ Lay the edge of a piece of paper along the strip and mark two successive R peaks
 
 From the bundle of His the impulse travels down right and left bundle branches and out through Purkinje fibers. Rapid distribution activates the ventricles together. Delayed spread can widen the QRS. The ST segment follows that activation and precedes the T wave. With new chest pressure and concerning ST elevation, activate the urgent chest-pain pathway and obtain prompt 12-lead assessment. Troponin can take time to rise. A bedside tracing alone cannot establish the cause.
 
-If the monitor suddenly shows a rapid wide-complex rhythm, check the patient immediately. Unresponsiveness, absent normal breathing and no definite pulse within the trained assessment interval require the emergency response, CPR and prompt defibrillator access per resuscitation protocol. Pulseless ventricular tachycardia follows the shockable arrest pathway. A conscious patient with a pulse needs urgent rhythm and stability assessment.
+If the monitor suddenly shows a rapid wide-complex rhythm, check the patient immediately. Unresponsiveness, absent normal breathing, and no definite pulse within the trained assessment interval require the emergency response, CPR, and prompt defibrillator access per protocol. Pulseless ventricular tachycardia follows the shockable arrest pathway. A patient with a pulse needs urgent rhythm and stability assessment. [AHA adult basic life support](https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support)
 
-**Self-check:** A monitor shows 90 electrical beats per minute, but you count fewer pulses at the wrist. Can you chart the monitor rate as the radial pulse?
+## Self-check
+
+Try each case before opening the explanation.
+
+### 1. What if the electrical rate and wrist pulse disagree?
+
+A monitor shows 90 electrical beats per minute, but you count fewer pulses at the wrist. What do you verify before documenting the difference?
 
 ### Show the reasoning
 
-No. Some contractions may eject too little blood to create a palpable peripheral pulse, or one measurement may be inaccurate. Assess the patient’s perfusion first. Verify the tracing, then compare apical and radial rates simultaneously when appropriate. Report the discrepancy and any symptoms. The electrical event and the pressure wave are separate observations.
+Assess perfusion first. Some contractions may eject too little blood to produce a palpable peripheral pulse, or one measurement may be inaccurate. Verify the tracing and compare apical and radial rates simultaneously when appropriate. Document what you measured and report symptoms.
+
+### 2. Can you use the 300 rule on one short interval in an irregular rhythm?
+
+A six-second strip has eight QRS complexes. Two R peaks sit two large boxes apart, but the distance between other pairs varies. Which rate estimate would you report?
+
+### Show the reasoning
+
+Eight complexes in six seconds give an average estimate of **80 beats/min**. The two-box interval only tells you about that pair of beats. Report the irregularity and the measured method.
+
+### 3. What else matters at 120 beats a minute?
+
+A patient with a regular sinus rate of 120 has been vomiting and becomes dizzy on sitting up. What would you assess before deciding why the rate is high?
+
+### Show the reasoning
+
+Check pressure, alertness, perfusion, intake and losses, pain, temperature, and oxygenation. A faster rate can temporarily compensate for reduced filling. Report the relevant changes and follow the assessment and treatment plan.
+
+## Key terms at a glance
+
+| Term | Meaning |
+| --- | --- |
+| P wave | Electrical activation of the atria |
+| PR interval | From the start of atrial activation to the start of ventricular activation |
+| QRS complex | Electrical activation of the ventricles |
+| T wave | Electrical recovery of the ventricles |
+| Pulse deficit | Difference between the apical rate and palpable peripheral pulse rate |
 
 ## Course sources and references
 

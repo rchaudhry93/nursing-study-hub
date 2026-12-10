@@ -4,17 +4,17 @@
 
 **Search terms:** ego defenses, denial, displacement, projection, self-concept, dementia, delirium, pain, sensory impairment, hallucination, agnosia, aphasia, apraxia, delusion, sublimation, Erikson stages, body image, role performance, self-esteem, family transition
 
-## My patient with dementia suddenly seems “more confused.” What makes that urgent?
+## Yesterday Dale followed the conversation. Today they can’t.
 
-Yesterday the patient needed reminders about the date but followed a conversation and fed themselves. Today they lose track halfway through a question, pull at the blanket and later become unusually sleepy. A family member says, “They were fine at breakfast.” That timeline is one of your most important assessment findings.
+Yesterday Dale needed reminders about the date but followed a conversation and fed themselves. Today they lose track halfway through a question, pull at the blanket, and later become unusually sleepy. A family member says, “They were fine at breakfast.” What does that timeline tell you that a known diagnosis of dementia can’t?
 
 ## Separate memory from attention
 
 Slower recall with preserved everyday function can accompany aging. Dementia usually causes a persistent decline that interferes with familiar tasks over time. Delirium often changes attention and awareness over hours and fluctuates. A person can have both dementia and delirium. A quiet, sleepy change can be as significant as agitation.
 
-Assess immediate safety, oxygenation, vital signs and glucose when indicated, and escalate the acute change. Investigate medications, acute illness, pain, retention, constipation and disrupted sleep with the team. Restore glasses and hearing aids, reduce background noise and provide simple orientation. These steps improve communication while urgent causes are evaluated.
+Assess immediate safety, oxygenation, vital signs, and glucose when indicated, and escalate the acute change. Investigate medications, acute illness, pain, retention, constipation, and disrupted sleep with the team. Restore glasses and hearing aids, reduce background noise, and provide simple orientation while urgent causes are evaluated. [Clinical review of recent-onset altered mental status](https://www.aafp.org/afp/2021/1100/p461) · [Hearing loss, ear assessment, and procedures](../neuromuscular-skeletal-sensory/hearing-and-vestibular.md)
 
-## Worked example
+## Worked example — the coat looks like a person
 
 The patient points to a coat in a dim corner and says a stranger is there. Turn on the light and move the coat. Misinterpreting a real object is an illusion. Seeing someone when there is no corresponding stimulus may be a hallucination. Try “That sounds frightening. I’m here with you. I don’t see anyone there.” Assess danger and the new symptom without arguing or confirming the frightening belief.
 
@@ -58,11 +58,49 @@ After ostomy surgery, a patient turns away when the supplies arrive. Their partn
 
 The outward behavior looked identical. The next assessment changed because the patient told you what the behavior meant. Document the patient’s words, what they agreed to attempt and how it went. A useful follow-up question is “What would you like to try yourself next time?”
 
-**Self-check:** A grieving patient says alcohol is the only way they can sleep. Why would labeling the behavior “bad coping” be an inadequate response?
+## Back to Dale
+
+Report when Dale last followed a conversation, when the attention and alertness changed, what you’ve already checked, and whether pain, medicines, or losses may be contributing. Ask the family what helps Dale hear and orient while the team evaluates the acute change.
+
+## Self-check
+
+Try each case before opening the explanation.
+
+### 1. Can someone with dementia also have delirium?
+
+A patient with dementia is newly sleepy and loses track of simple questions over one shift. Their family says this is unusual. What takes priority?
 
 ### Show the reasoning
 
-The label tells you nothing about immediate safety, amount, frequency, other sedating medicines, withdrawal risk or how the loss has affected functioning. Explore these without judgment, assess self-harm risk and involve the appropriate team. Help the person identify support for both grief and sleep. A safer plan has to address the need the behavior was serving.
+Assess safety, oxygenation, vital signs, and glucose as indicated, and escalate the acute change. A new, fluctuating problem with attention and alertness can signal delirium, even in someone with dementia.
+
+### 2. What changes when the lights come on?
+
+A patient mistakes a coat in the dark for a stranger. They recognize the coat when you turn on the light. What did they experience?
+
+### Show the reasoning
+
+That’s an illusion, a misperception of a real stimulus. Acknowledge the fear and use lighting, orientation, and a calm explanation. Report a new perceptual change and assess its cause and safety.
+
+### 3. What need is the coping behavior serving?
+
+A grieving patient says alcohol is the only way they can sleep. What would you ask before suggesting a different plan?
+
+### Show the reasoning
+
+Explore immediate safety, amount and frequency, other sedating medicines, withdrawal risk, and how grief has affected their days and nights. Assess self-harm risk and involve the appropriate team. Address the need for grief and sleep support.
+
+## Key terms at a glance
+
+| Term | Meaning |
+| --- | --- |
+| Delirium | Acute, often fluctuating change in attention and awareness |
+| Dementia | Persistent decline in cognition that interferes with daily function |
+| Illusion | Misperception of a real stimulus |
+| Hallucination | Perception without a corresponding external stimulus |
+| Agnosia | Difficulty recognizing something despite being able to sense it |
+| Apraxia | Difficulty carrying out a learned movement that isn’t explained by weakness alone |
+| Aphasia | Impaired ability to understand or use language |
 
 ## Course sources and references
 

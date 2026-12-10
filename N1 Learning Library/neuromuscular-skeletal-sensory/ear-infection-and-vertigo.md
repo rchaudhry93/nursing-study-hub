@@ -4,53 +4,81 @@
 
 **Search terms:** otitis externa, otitis media, Ménière, Meniere, labyrinthitis, myringotomy, meclizine, Antivert, scopolamine, ear trauma, mastoiditis, perforation, dry ear, vertigo precautions
 
-## A patient says the room is spinning. How could the ear make the room seem to move?
+## The room spins, then the left ear feels blocked
 
-Imagine sitting still while one inner ear sends a strong turning signal and the other does not. Your eyes report a stationary room. The brain tries to reconcile those messages. The result can be apparent rotation, involuntary eye movement, nausea and an unsafe gait.
+Sam reaches for the wall as the room seems to turn. This has happened several times. During an attack, the left ear feels full, rings, and hears less clearly. Between attacks, some hearing returns.
 
-First help the patient sit or lie safely. Ask whether they feel spinning, faintness or imbalance. Sudden vertigo with new inability to walk, double vision, weakness, speech change or severe headache needs emergency neurologic evaluation. An ear explanation cannot safely be assumed.
+Help Sam sit or lie safely and assess the onset, breathing, vital signs, and neurologic symptoms. New double vision, weakness, speech changes, a severe headache, or sudden inability to walk with vertigo needs emergency neurologic evaluation. Ask whether the feeling is spinning, faintness, or imbalance. Each points to a different set of questions.
 
-## Worked example
+## Why ask about hearing in a balance assessment?
 
-A patient describes episodes of spinning with left ear pressure, ringing and hearing that worsens during attacks and partly recovers. Why ask about hearing in a balance assessment?
+Picture one inner ear sending a turning signal while the eyes see a stationary room. The mismatch can cause apparent motion, involuntary eye movements, and nausea. The balance organs sit near the cochlea. A process affecting both can change hearing as well as balance.
 
-The balance organs and cochlea share the inner ear. A process affecting fluid there can disturb both. Repeated attacks with fluctuating hearing support evaluation for Ménière disease. More sustained vertigo with hearing change may suggest labyrinthitis. Sudden hearing loss is urgent. Record onset and duration, reduce stimulation during an attack and assess vomiting and hydration. Meclizine (Antivert) or scopolamine may ease symptoms but can add sedation. Reassess walking safety before the next bathroom trip.
+Sam’s repeated attacks with fluctuating hearing, ringing, and fullness support evaluation for **Ménière disease**. More sustained vertigo with hearing changes can occur with labyrinthitis. A new sudden hearing loss needs urgent evaluation. Note the duration, hearing in each ear, vomiting, and hydration. Help with transfers and reduce stimulation during an attack. [NIDCD on Ménière disease](https://www.nidcd.nih.gov/health/menieres-disease) · [Hearing loss, ear assessment, and procedures](hearing-and-vestibular.md)
 
-Why might a clinician also prescribe a diuretic for Ménière disease? The longer-term goal is to reduce fluid-related symptoms and attacks. A drug that increases urine output can also make standing dizziness worse. Compare spinning at rest with lightheadedness on standing, check pressure and review the specific drug’s electrolyte effects.
+### Change one clue. The dizziness happens only when Sam stands.
 
-## Move outward and predict where pain will appear
+A prescribed diuretic may be part of longer-term Ménière treatment. If Sam now feels faint when standing, check blood pressure, recent losses, and the specific drug’s electrolyte effects. Familiar spinning and new lightheadedness with standing may need different assessments. [Blood pressure medicines, diuretics and potassium](../oxygen-circulation/pressure-and-diuretics.md)
 
-A swimmer has pain when the small flap in front of the canal is pressed. Moving the tragus moves inflamed canal tissue, making otitis externa more likely. An ordered antibiotic drop targets susceptible bacteria, while a steroid component can reduce swelling. With prescribed drops, verify the product and eardrum status, warm the container in the hand, position the affected ear up and avoid touching the tip. Follow age-specific instructions and water precautions.
+## Worked example — where is the pain coming from?
 
-A child develops pain after a cold. Swelling can obstruct the tube connecting the middle ear to the throat. Fluid collects behind the eardrum. Fever and a bulging drum support acute otitis media. A myringotomy with a tube gives fluid another exit and allows ventilation. Ask the family to explain follow-up and when to report drainage.
+| Finding | Where to look |
+| --- | --- |
+| A swimmer has pain when the tragus is pressed or the outer ear moves. | The ear canal may be inflamed, as in otitis externa. |
+| A child has pain after a cold, with fever and a bulging eardrum. | The middle ear may be infected, as in acute otitis media. Eustachian tube swelling can trap fluid behind the drum. |
+| A child recently treated for otitis media develops fever and redness behind the ear. The ear is pushed outward. | The mastoid air spaces communicate with the middle ear. Seek urgent evaluation for possible mastoiditis. |
 
-## When would drops be unsafe?
+A myringotomy creates a small opening in the eardrum. A tube can keep that opening available for ventilation and drainage. Review the specific follow-up instructions and when to report drainage. [Acute otitis externa guideline](https://www.entnet.org/resource/aao-hnsf-updated-cpg-acute-otitis-externa-press-release-fact-sheet/)
 
-Trauma with bleeding or clear drainage raises concern for deeper injury. A perforated drum can let a product reach the middle ear. Avoid probing, irrigation or unverified drops and obtain prompt evaluation. A suspected button battery requires immediate emergency removal by qualified staff because tissue injury can progress rapidly.
+## Which route will the ear drop take?
 
-## Why ask about the eardrum before giving a drop?
+With an intact eardrum, a drop placed in the ear bathes the canal. A perforation or a functioning tube lets it reach the middle ear. Verify the prescribed product and eardrum status first. An appropriate drop may be ordered to reach the middle ear through a tube. Have the family show you the bottle and check which ear it’s for. Warm the container in the hand, keep the tip clean, and follow positioning, age-specific technique, and water precautions.
 
-Imagine the canal as a passage ending at a thin barrier. With an intact eardrum, the drop bathes the canal. A perforation or functioning tube creates a route into the middle ear. Some preparations are unsuitable for that exposure. Ask about tubes, drainage, recent injury and surgery and check the prescribed product before using it.
+If bleeding or clear drainage follows injury, avoid probing, irrigation, and unverified drops. Obtain prompt assessment of the eardrum, hearing, and dizziness. Keep a suspected perforation dry until cleared. A suspected button battery in the ear requires emergency evaluation and removal by qualified staff.
 
-A parent asks why drops are sometimes used after tubes are placed for repeated middle-ear trouble. The opening that changes the safety check can also allow an appropriate prescribed medicine to reach the intended site. Have the parent explain which ear, which bottle and how to keep the tip clean. Leftover drops from a sibling’s swimmer’s ear cannot answer those questions.
+## Back to Sam — the spinning eased. Can they walk alone?
 
-## When pain moves behind the ear
+Meclizine (Antivert) or scopolamine can reduce vestibular symptoms, and both can add sedation. Check alertness and walking safety before the next transfer, especially with alcohol or other sedating medicines. Anticholinergic effects can also worsen urinary retention. Ask about the last void and lower abdominal fullness, particularly with prostate symptoms. [Retention, stones, BPH, and post-TURP care](../ndee/urinary-obstruction-and-turp.md)
 
-A child recently treated for middle-ear infection now has fever, redness and tenderness over the bone behind the ear. The ear appears pushed outward. The middle ear communicates with air spaces in the mastoid bone. New swelling in that location raises concern for mastoiditis and needs urgent assessment.
+Scopolamine patches are contraindicated in angle-closure glaucoma. Meclizine calls for caution with glaucoma or prostate enlargement. New eye pain and halos after scopolamine need urgent evaluation. Wash hands after handling the patch to avoid transfer into the eye. [Scopolamine prescribing information](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=800b6421-48eb-47f5-b255-c12f75e59068) · [Meclizine prescribing information](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=21d4a6ee-0a66-45d7-bab9-c5eef399713d)
 
-With a suspected ruptured drum, keep the ear dry and avoid swimming until cleared. Ask about sudden pressure change, a blow, foreign objects and drainage. During a severe Ménière attack, support the patient in a still, safe position and help with transfers. Between attacks, review any prescribed sodium plan, symptom triggers and diuretic monitoring. New standing dizziness with low potassium after a diuretic may have a different cause from the familiar spinning.
+## Self-check
 
-## What if the dizziness improves but the patient cannot urinate?
+Try each case before opening the explanation.
 
-Meclizine and scopolamine can reduce vestibular symptoms while also blocking some acetylcholine effects. Less bladder contraction can worsen retention. Ask about prostate symptoms, the last void and lower abdominal fullness. Sedatives and alcohol can compound drowsiness, so reassess transfers even when the spinning improves.
+### 1. Which vertigo finding changes the urgency?
 
-Check the type of glaucoma. Scopolamine patches are contraindicated in angle-closure glaucoma. Meclizine also calls for caution in glaucoma and prostatic enlargement. New eye pain with halos after a patch needs urgent evaluation. Wash hands after handling the patch to avoid transferring drug to the eye.
-
-**Self-check:** A child is crying and covering an ear after a cotton swab injury. The parent wants to rinse out a little blood. What part of the history changes the plan?
+A patient with previous Ménière attacks now has sudden spinning, double vision, and a new inability to walk. What do you do?
 
 ### Show the reasoning
 
-The injury may extend to the eardrum. Rinsing or probing could cause additional harm. Avoid further manipulation and seek prompt assessment, including hearing change, dizziness and drainage. Ask what went into the ear and when, rather than relying on the amount of visible blood to estimate the injury.
+Protect the patient from falling and activate emergency neurologic evaluation. The new double vision and inability to walk point to a possible central cause and change the priority.
+
+### 2. Why pause before rinsing the ear?
+
+A child has a little bleeding and muffled hearing after a cotton swab injury. The parent wants to rinse the canal. What changes your response?
+
+### Show the reasoning
+
+The injury may extend to the eardrum. Avoid rinsing or probing. Report the timing, hearing change, bleeding, and any dizziness for prompt assessment.
+
+### 3. Which finding fits a new medication effect?
+
+A patient feels less spinning after meclizine, but is drowsy and hasn’t voided despite lower abdominal pressure. What do you assess?
+
+### Show the reasoning
+
+Assess alertness, transfer safety, and possible urinary retention. Review the last void, other sedating or anticholinergic drugs, and the bladder assessment plan with the team.
+
+## Key terms at a glance
+
+| Term | Meaning |
+| --- | --- |
+| Vertigo | A false sense of movement or rotation |
+| Tragus | The small flap at the entrance to the ear canal |
+| Otitis externa | Inflammation or infection of the outer ear canal |
+| Otitis media | Inflammation or infection in the middle ear |
+| Mastoiditis | Infection of the mastoid air cells behind the ear |
 
 ## Course sources and references
 

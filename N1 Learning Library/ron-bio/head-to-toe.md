@@ -4,13 +4,13 @@
 
 **Search terms:** physical assessment, checkoff, vital signs, ADIET, HEENT, PERRLA, IPPA, IAPP, pulse, percussion, assessment sequence
 
-## How do I remember what comes next without losing sight of the patient?
+## The assessment begins before you touch the stethoscope
 
-Imagine walking into a room to complete a head-to-toe assessment. Your patient answers in a clear sentence, reaches for their glasses and turns toward you. You already have clues about alertness, speech, breathing, hearing and movement. Compare that with a patient who opens their eyes briefly and cannot finish a sentence. Which conversation can safely continue?
+On entering Mira’s room, you say her name. She answers in a clear sentence, turns toward you, and reaches for her glasses. You already have clues about alertness, speech, breathing, hearing, and movement. If she opened her eyes only briefly and couldn’t finish a sentence, you’d assess and address that change before continuing the routine exam.
 
-## Worked example
+## Worked example — begin with “What changed?”
 
-The patient is awake and reports feeling weak after vomiting. Clean your hands, introduce yourself, explain what you will do and how long it may take, provide privacy, verify identity and allergies, and ask permission. Use your program’s introduction sequence. Ask what changed, when it started and what would make the exam more comfortable. Compare your first observations with the last assessment.
+Mira is awake and reports weakness after vomiting. Clean your hands, introduce yourself, verify identity and allergies, explain the exam, and provide privacy. Ask permission using your program’s introduction sequence. Find out when the weakness began and compare your observations with the last assessment.
 
 Check temperature with appropriate clean equipment. Feel rate, rhythm and strength at the radial pulse and watch the depth, effort and pattern of respiration. Count for the interval appropriate to age and regularity. A full minute can reveal pauses or irregularity missed by multiplying a short sample. For blood pressure, choose an appropriate cuff, support the arm at heart level and center the bladder over the brachial artery. Ask about pain location, intensity, duration and effect on function.
 
@@ -30,23 +30,47 @@ Ask when the patient last passed urine, how much, what it looked like and whethe
 
 In this case, a fast pulse, dizziness, low urine and recent vomiting raise concern about circulation. Protect against falls, report the change, follow the treatment plan and reassess the same cues. Restore comfort, leave the call device in reach and document measurements, patient statements, actions and response. Use the linked rubric for the exact evaluation criteria.
 
-## Which would you choose?
+## Back to Mira
 
-Your patient becomes pale and dizzy while sitting at the edge of the bed. What do you do next? Pick a response and open it to compare your reasoning.
+Report the recent vomiting, fast pulse, and measured low output alongside the dizziness. Check what changed after treatment and what she can do safely. [The cardiac pump, blood pressure, and tissue perfusion](../oxygen-circulation/pump-and-pressure.md)
 
-### Choose A — Stand the patient to complete the blood pressure series
+## Self-check
 
-Standing shifts blood toward the legs. If the patient cannot compensate, standing could lead to fainting and a fall. The symptoms already give you a reason to stop.
+Try each case before opening the explanation.
 
-### Choose B — Support the patient and help them back to a safe position
+### 1. Should you continue the standing blood pressure series?
 
-Stay with the patient, call for assistance and reassess symptoms, pulse, pressure and responsiveness. Report the change promptly. Document the position in which symptoms started so the next nurse can interpret the readings.
-
-**Self-check:** Halfway through the assessment the patient develops slurred speech and cannot lift one arm. What should happen to the rest of the sequence?
+A patient becomes pale and dizzy while sitting at the edge of the bed. What comes next?
 
 ### Show the reasoning
 
-Activate the emergency stroke response immediately, establish when the patient was last known well and assess airway, breathing, circulation and glucose per protocol. Communicate the new deficit and timing. A focused emergency assessment takes priority over completing the routine sequence.
+Support the patient back to a safe position, call for assistance, and reassess symptoms, responsiveness, pulse, and pressure. Report when the change occurred and the patient’s position.
+
+### 2. When do you listen during the abdominal exam?
+
+A patient points to a painful area before you start. What order will you follow if a routine exam is appropriate?
+
+### Show the reasoning
+
+Inspect and then auscultate before percussion and gentle palpation. Leave the tender area until last when safe. Escalate severe or worsening findings before continuing a routine exam.
+
+### 3. Which finding interrupts the routine sequence?
+
+Halfway through the assessment the patient develops slurred speech and cannot lift one arm. What should happen now?
+
+### Show the reasoning
+
+Activate the emergency stroke response immediately. Establish when the patient was last known well and assess airway, breathing, circulation, and glucose per protocol. Communicate the new deficit and timing. [American Stroke Association stroke symptoms](https://www.stroke.org/en/about-stroke/stroke-symptoms)
+
+## Key terms at a glance
+
+| Term | Meaning |
+| --- | --- |
+| Inspection | Looking for relevant findings |
+| Auscultation | Listening to body sounds |
+| Percussion | Tapping to assess the sound produced |
+| Palpation | Feeling for qualities such as tenderness, temperature, and texture |
+| Focused assessment | Assessment directed at a particular concern or change |
 
 ## Course sources and references
 

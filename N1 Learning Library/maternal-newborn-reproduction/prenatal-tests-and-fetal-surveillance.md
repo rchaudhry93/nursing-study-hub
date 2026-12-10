@@ -4,9 +4,9 @@
 
 **Search terms:** AFP, MSAFP, quad screen, NIPT, cfDNA, amniocentesis, CVS, RhIG, NST, BPP, ultrasound, rubella, Rhogam, GBS, gestational diabetes testing, nonstress test, non-stress test, 15 by 15, fetal accelerations, modified biophysical profile
 
-## My prenatal screen came back high risk. Does my baby have the condition?
+## “The screen says high risk. What does that tell us?”
 
-A caller is crying after reading a result online. Begin with what the result can establish. “This screen tells us the chance is high enough to discuss more testing. It cannot tell us for certain whether your baby has the condition.” Then look up the actual test. A result about chromosomes and a result about today’s heart-rate pattern answer very different questions.
+Jada calls after seeing a high-risk cell-free DNA result. Ask which condition and test the report refers to. “This result raises the estimated chance of that condition. We can discuss which diagnostic test could help confirm it and whether that’s something you want.” Monitoring how the fetus is doing today answers a separate question. [SMFM cell-free DNA guidance](https://obgyn.onlinelibrary.wiley.com/doi/full/10.1002/pmf2.70139)
 
 ## Why dates can change a screen
 
@@ -26,11 +26,11 @@ Notice the two questions. “How many affected pregnancies did the screen find?�
 
 That distinction is why the professor repeatedly asks what a positive screen means. A positive result changes the estimated chance. Review the actual report and offer counseling about appropriate follow-up, timing, limitations and the patient’s right to decide.
 
-## Worked example
+## Worked example — a low-risk screen, a new fetal monitoring question
 
 At 34 weeks a patient with a reassuring genetic screen has a nonreactive nonstress test (NST). Why repeat testing when the earlier screen was fine?
 
-The NST looks for fetal heart accelerations associated with current responsiveness. At this gestation, two rises of at least 15 beats/min lasting at least 15 seconds within 20 minutes commonly meet reactive criteria. A sleep period can delay them. A nonreactive tracing needs timely interpretation and follow-up. A full biophysical profile adds ultrasound observations of breathing movements, body movement, tone and amniotic fluid. Earlier gestation uses different criteria.
+The NST looks for fetal heart accelerations associated with current responsiveness. At 34 weeks, two rises of at least **15 beats/min** lasting at least **15 seconds** within a 20-minute period commonly meet reactive criteria. A sleep period can delay the accelerations. A nonreactive tracing needs timely interpretation and follow-up. A full biophysical profile adds ultrasound observations of fetal breathing movements, body movement, tone, and amniotic fluid. Earlier gestation uses different criteria. [Antenatal fetal surveillance review](https://www.ncbi.nlm.nih.gov/books/NBK537123/)
 
 ## Do three rises make this test reactive?
 
@@ -58,13 +58,50 @@ At the first visit, blood type and antibody testing help identify sensitization 
 
 Placental hormones increase insulin resistance as pregnancy progresses. That helps explain routine gestational diabetes screening around 24–28 weeks for many patients. In a two-step approach an abnormal initial glucose challenge leads to a diagnostic tolerance test. Follow pregnancy-specific cutoffs.
 
-An eligible unsensitized Rh-negative patient commonly receives Rh immune globulin around 28 weeks and within 72 hours after birth if the newborn is Rh-positive, plus assessment after possible sensitizing events. The antibodies help clear fetal red cells before the parent develops lasting immune memory. A group B streptococcus swab near term instead guides antibiotic planning during labor to reduce newborn exposure. Check current obstetric orders and results.
+An eligible unsensitized Rh-negative patient commonly receives Rh immune globulin around 28 weeks and within 72 hours after birth if the newborn is Rh-positive, plus assessment after possible sensitizing events. The antibodies help clear fetal red cells before the parent develops lasting immune memory. A group B streptococcus swab near term guides antibiotic planning during labor to reduce newborn exposure. Check current obstetric orders and results. [Rh immune globulin prescribing information](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d87e4d0b-2442-4135-b3f9-5c4f74845b87)
 
-**Self-check:** A patient says, “My screening result was low risk, so a new decrease in movement can’t be serious.” Which two questions are being confused?
+## Back to Jada
+
+Ask what she wants to know before discussing follow-up. Review which conditions the screen covered and the options for counseling and diagnostic testing, including declining. Explain separately which new symptoms or changes in movement should prompt a call.
+
+## Self-check
+
+Try each case before opening the explanation.
+
+### 1. What comes after a high-risk chromosome screen?
+
+A patient asks whether a high-risk cell-free DNA result is a diagnosis. What choices can the team discuss?
+
+### Show the reasoning
+
+Explain that the screen estimates likelihood. Review the actual result, offer genetic counseling, and discuss diagnostic options such as CVS or amniocentesis based on the pregnancy timing and the condition. Include the option to decline testing.
+
+### 2. Which rises count in a 34-week tracing?
+
+The baseline is 140 beats/min. One abrupt rise reaches 156 for 17 seconds and another reaches 162 for 12 seconds in the same 20-minute window. How many meet the usual acceleration criteria?
+
+### Show the reasoning
+
+One qualifies: **156 − 140 = 16 beats/min** for 17 seconds. The second rises by 22 beats/min but lasts only 12 seconds. Review the full tracing and follow the monitoring plan.
+
+### 3. Does a prior low-risk screen answer today’s movement question?
+
+A patient reports that fetal movement is clearly less than usual but remembers a low-risk screening result. What needs attention now?
 
 ### Show the reasoning
 
 The earlier screen estimated the chance of selected conditions. Today’s change in movement concerns current well-being. Contact obstetric care promptly for evaluation. A test designed to answer a chromosome question cannot clear a new change in fetal activity.
+
+## Key terms at a glance
+
+| Term | Meaning |
+| --- | --- |
+| Cell-free DNA screening | A screening test that examines fragments largely from the placenta in maternal blood |
+| CVS | Chorionic villus sampling, which obtains placental tissue for diagnosis |
+| Amniocentesis | Sampling of amniotic fluid for diagnostic evaluation |
+| NST | Nonstress test that assesses fetal heart rate responsiveness |
+| BPP | Biophysical profile, which uses ultrasound findings and, in the full profile, an NST |
+| RhIG | Rh immune globulin used to help prevent Rh sensitization in eligible patients |
 
 ## Course sources and references
 

@@ -4,11 +4,11 @@
 
 **Search terms:** CBC, Hgb, Hct, MCV, ferritin, microcytic, B12, folate, hypochromic, intrinsic factor, pernicious anemia
 
-## Why does walking to the bathroom leave someone breathless when the pulse oximeter says 98%?
+## The oximeter says 98%. Why does the walk leave him breathless?
 
-At rest, Luis can finish a conversation. On the short walk back to bed his heart races and he has to sit. His saturation barely changes. The first temptation is to doubt the symptom. Instead, ask what changed when he stood up and walked.
+At rest, Andre can finish a conversation. On the short walk back to bed his heart races and he has to sit. His saturation still reads **98%**. The CBC shows a hemoglobin of **8.1 g/dL**. What does the pulse oximeter measure, and what does the CBC add?
 
-His muscles needed more oxygen each minute. Most oxygen travels attached to hemoglobin inside red cells. Saturation describes the fraction of available binding sites in use. A nearly full bus with ten seats moves far fewer people than a nearly full bus with forty. When each heartbeat carries less oxygen, a faster pulse can help make up the difference. Walking may use up that reserve.
+His muscles need more oxygen when he walks. Most oxygen travels attached to hemoglobin inside red cells. Saturation describes the percentage of hemoglobin binding sites occupied by oxygen. At the same saturation, blood with less hemoglobin carries less oxygen. A faster pulse can help compensate, and walking may use up that reserve. [Ventilation, diffusion, transport, and perfusion](oxygen-pathway.md)
 
 ## Why order several numbers from the same tube of blood?
 
@@ -20,7 +20,7 @@ Once you recognize anemia, ask how the marrow has been building cells. **MCV** i
 
 Making hemoglobin takes iron. With repeated blood loss the body draws on stored iron. When the stores run low, it struggles to fill new cells with hemoglobin. They often come out small. A low ferritin supports depleted stores. Inflammation can raise ferritin and obscure that clue.
 
-If Luis has a low MCV and low ferritin, ask about gastrointestinal blood loss as well as intake and absorption. Replacing iron without finding ongoing loss can give only temporary improvement. Explain why prescribed iron may darken stool or cause constipation. Tarry stool with new dizziness deserves urgent assessment even in someone taking iron.
+Andre’s MCV and ferritin are low. Ask about blood loss, including gastrointestinal blood loss, as well as intake and absorption. Replacing iron while blood loss continues may give only temporary improvement. Explain why prescribed iron may darken stool or cause constipation. Black tarry stool with new dizziness still deserves urgent assessment. [NHLBI on iron-deficiency anemia](https://www.nhlbi.nih.gov/health/anemia/iron-deficiency-anemia)
 
 ## Why can anemia cause chest pain even when the lungs work normally?
 
@@ -28,11 +28,11 @@ Follow the heart’s side of the bargain. Each milliliter of blood now brings le
 
 A person with limited coronary reserve may tolerate that trade while resting and develop chest pressure on the walk back from the bathroom. The oxygen saturation can stay nearly unchanged. For new chest pressure, breathlessness at rest, fainting or unstable vital signs, stop the activity and obtain urgent evaluation. Attributing the symptom to a known low hemoglobin could delay recognition of cardiac injury.
 
-## Worked example
+## Worked example — same fatigue, larger cells
 
 Another patient has similar fatigue, but the cells are large. She has numb toes and is unsteady after stomach surgery. Would iron explain all three clues?
 
-Cells need vitamin B12 and folate to copy DNA before dividing. When division lags, cells can grow unusually large. Stomach surgery can interfere with B12 absorption, and B12 deficiency can also injure nerves. That connects the surgical history to both the blood count and the gait change. Protect her from falls and report the neurologic findings for evaluation.
+Cells need vitamin B12 and folate to copy DNA before dividing. When division lags, cells can grow unusually large. Stomach surgery can interfere with B12 absorption, and B12 deficiency can also injure nerves. Her surgical history helps explain both the blood count and the gait change. Protect her from falls and report the neurologic findings. [NHLBI on vitamin B12–deficiency anemia](https://www.nhlbi.nih.gov/health/anemia/vitamin-b12-deficiency-anemia)
 
 Folate alone may improve the count while B12-related nerve injury continues. A high MCV can also reflect alcohol use or medications. The size steers the investigation. The history tells you which possibility would be especially costly to miss.
 
@@ -40,13 +40,49 @@ Folate alone may improve the count while B12-related nerve injury continues. A h
 
 The stomach normally supplies intrinsic factor, which helps vitamin B12 reach its absorption site in the terminal ileum. In pernicious anemia, autoimmune injury interferes with that system. Stomach surgery or disease affecting the ileum can also change absorption. Ask about procedures and neurologic symptoms alongside intake. A diet history rich in eggs, meat or dairy leaves the absorption question open.
 
-Compare the cell appearance. With less iron available for hemoglobin, red cells may be small (microcytic) and relatively pale (hypochromic). Pair a plant source of iron with vitamin C to improve absorption. Ask the pharmacist how to space a prescribed supplement from calcium or antacids. Address constipation and check whether treatment and the investigation of blood loss are both continuing.
+With less iron available for hemoglobin, red cells may be small (**microcytic**) and relatively pale (**hypochromic**). Pair a plant source of iron with vitamin C to improve absorption. Ask the pharmacist how to space a prescribed supplement from calcium or antacids. Address constipation and follow both the treatment response and investigation of possible blood loss. [Nutrition, growth, and bedside assessment](../ndee/nutrition-assessment-and-nutrients.md)
 
-**Self-check:** Two patients have the same low hemoglobin. One has adapted over months. The other dropped rapidly after surgery. What would you check before deciding they are equally stable?
+## Back to Andre
+
+Report what happened during the walk, how quickly Andre recovered, and the hemoglobin trend. The oximeter reading and the CBC answer different questions. Put both alongside the symptoms and history when you explain what the team is checking.
+
+## Self-check
+
+Try each case before opening the explanation.
+
+### 1. Two patients have the same low hemoglobin. What does timing add?
+
+One patient’s hemoglobin has been low for months. The other had a rapid drop after surgery. What would you check before deciding they are equally stable?
 
 ### Show the reasoning
 
 Compare actual trends, bleeding evidence, pulse, pressure, alertness, breathing and symptoms at rest. A rapid loss can reduce both oxygen-carrying capacity and circulating volume before the body has adjusted. A patient with chronic anemia can also deteriorate, especially with limited cardiac reserve. The identical hemoglobin tells you only one part of the risk.
+
+### 2. Why ask about numb toes after stomach surgery?
+
+A patient is fatigued with a high MCV, tingling feet, and a history of stomach surgery. What connection should you report?
+
+### Show the reasoning
+
+Report possible B12 malabsorption and the neurologic symptoms. B12 is involved in red cell production and nerve function. Protect gait safety and confirm the evaluation plan before attributing the high MCV to folate alone.
+
+### 3. How could low hemoglobin matter at a saturation of 98%?
+
+A patient with anemia develops chest pressure while walking. The pulse oximeter reads 98%. What takes priority, and how can the two findings fit?
+
+### Show the reasoning
+
+Stop the activity and seek urgent assessment for new chest pressure. A high percentage of a smaller amount of hemoglobin can still mean lower oxygen content, and activity increases cardiac demand. Report the new symptoms, vital signs, and hemoglobin trend.
+
+## Key terms at a glance
+
+| Term | Meaning |
+| --- | --- |
+| Hemoglobin | Oxygen-carrying protein inside red blood cells |
+| Hematocrit | Fraction of the blood volume made up of red cells |
+| MCV | Mean corpuscular volume, the average size of a red cell |
+| Ferritin | Iron-storage protein measured to help assess iron stores |
+| Intrinsic factor | Stomach-made protein needed for normal vitamin B12 absorption |
 
 ## Course sources and references
 

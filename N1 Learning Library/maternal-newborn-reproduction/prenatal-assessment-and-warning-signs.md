@@ -4,9 +4,9 @@
 
 **Search terms:** fundal height, FHR, kick counts, quickening, supine hypotension, vena cava syndrome, hyperemesis, preeclampsia, fetal movement, warning signs, placenta, HELLP
 
-## Why might dizziness improve just by turning a pregnant patient onto their side?
+## Lying flat made her dizzy. Turning helped.
 
-At 32 weeks, your patient feels nauseated and lightheaded a few minutes into a flat examination. Their face becomes pale. You assist them onto their side, often the left, check vital signs and symptoms and alert the team. Within moments they begin to feel better. How could a position change affect the heart?
+At 32 weeks, Maren feels nauseated and lightheaded a few minutes into an examination while lying flat. She turns pale. Help her onto her side, check vital signs and symptoms, and alert the team. Within moments she feels better. What happens to blood returning from her legs when she changes position?
 
 ## Trace the return trip from the legs
 
@@ -18,15 +18,15 @@ The improvement supports a positional explanation. Persistent dizziness, faintin
 
 The instructor describes a change that sounds contradictory until you picture the sample tube. During pregnancy, the liquid part of blood expands. Red cell mass increases too, but plasma volume generally increases more. Each measured volume of blood can therefore contain a smaller proportion of red cells even though the body has made additional cells. This is physiologic dilution.
 
-Imagine 40 units of cells in 100 total units. Increase the cells to 45 and total volume to 125. There are now more cells, yet their share fell from 40% to 36%. This simplified example illustrates hematocrit. Hemoglobin concentration can fall for the same reason.
+Imagine 40 units of cells in 100 total units. Increase the cells to 45 and total volume to 125. There are more cells, and their share falls from **40% to 36%**. This simplified example illustrates hematocrit. Hemoglobin concentration can fall for the same reason. [Iron-deficiency and macrocytic anemia](../oxygen-circulation/anemia-and-oxygen-carrying.md)
 
 Pregnancy also raises iron needs. Dilution and iron deficiency can coexist. Compare the trimester, prior results, symptoms, red cell size and iron studies when indicated. A worsening result or marked symptoms deserve evaluation rather than automatic reassurance.
 
-## Worked example
+## Worked example — the headache stays after a position change
 
-Later the patient reports a severe headache and flashing spots that do not go away on their side. Should you recommend more rest?
+Later, Maren reports a severe headache and flashing spots that persist while she’s on her side. What changed from the earlier episode?
 
-The symptoms persist when pressure on the vein is relieved. Severe headache and visual changes raise concern for preeclampsia and other urgent conditions. Arrange immediate obstetric assessment, including blood pressure and associated symptoms such as upper abdominal pain. A normal reading last week cannot clear today’s symptoms.
+The earlier lightheadedness eased with position. Severe headache and visual changes raise concern for preeclampsia and other urgent conditions. Arrange immediate obstetric assessment, including blood pressure and associated symptoms such as upper abdominal pain. Use Maren’s current findings to guide the response. [CDC urgent maternal warning signs](https://www.cdc.gov/hearher/maternal-warning-signs/index.html)
 
 Apply the same reasoning to nausea. Mild nausea with preserved intake is very different from repeated vomiting with weight loss and scant dark urine. The latter suggests dehydration and possible hyperemesis. Seek prompt assessment without waiting for a particular weight cutoff or urine ketone result.
 
@@ -44,11 +44,46 @@ A patient in late pregnancy reports persistent pain under the right ribs, a seve
 
 The same symptoms deserve immediate attention after birth. Include the date of delivery when calling for help. If fetal movement has clearly decreased during pregnancy, report that change promptly even if earlier surveillance was reassuring.
 
-**Self-check:** A pregnant patient has fatigue, a declining hemoglobin, small red cells and low ferritin. Does normal plasma expansion explain the full pattern?
+## Back to Maren
+
+Report what changed with position and which symptoms persisted. Include gestational age, current blood pressure, and when the headache and vision changes started. For a postpartum patient, include the time since birth. [Bleeding and severe symptoms around birth](obstetric-emergencies.md)
+
+## Self-check
+
+Try each case before opening the explanation.
+
+### 1. Why can lying flat make a patient feel faint in late pregnancy?
+
+A patient at 32 weeks becomes pale while flat and feels better after turning onto their side. How can position affect perfusion?
+
+### Show the reasoning
+
+The uterus can compress the vena cava while the patient is flat, reducing venous return and the amount the heart ejects. Turning can relieve the pressure. Reassess symptoms and vital signs and report any persistent or severe findings.
+
+### 2. Which current finding changes the plan after a normal prenatal visit?
+
+A patient had a reassuring visit yesterday but reports a clear reduction in usual fetal movement today. What needs to happen?
+
+### Show the reasoning
+
+Arrange immediate obstetric evaluation. Report the change in movement and when it started. Earlier results describe the earlier assessment. The current change needs its own review.
+
+### 3. Which results suggest more than physiologic dilution?
+
+A pregnant patient has fatigue, a declining hemoglobin, small red cells, and low ferritin. What do you report?
 
 ### Show the reasoning
 
 Dilution can lower concentration, but it does not adequately explain depleted iron stores and small cells. Report the pattern for assessment of iron deficiency. Ask about diet, tolerance of prescribed supplements and bleeding. Severe breathlessness, chest discomfort, syncope or active bleeding changes the urgency immediately.
+
+## Key terms at a glance
+
+| Term | Meaning |
+| --- | --- |
+| Physiologic dilution | Lower measured blood concentrations when plasma expands more than cell mass |
+| Fundal height | Measurement of uterine size used to screen fetal growth |
+| Preeclampsia | Hypertensive disorder that can begin in pregnancy or postpartum, with proteinuria or other signs of organ involvement |
+| HELLP | Hemolysis, elevated liver enzymes, and low platelets |
 
 ## Course sources and references
 

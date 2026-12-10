@@ -4,47 +4,84 @@
 
 **Search terms:** hyponatremia, hypernatremia, hypocalcemia, hypercalcemia, hypomagnesemia, hypermagnesemia, Chvostek, Trousseau, BMP CMP, DTR, magnesium toxicity, calcium gluconate, phosphorus
 
-## My patient is confused and weak. How do I decide which electrolyte result matters?
+## Three ways a patient can seem weak
 
-Think about three different bedside observations. A patient becomes confused after a rapid shift in water balance. Another has tingling around the mouth and hands that tighten painfully. A third can barely lift an arm and has very weak reflexes. The word “weak” hides three different processes.
+Taylor has a new headache and trouble following directions. Their sodium was **141 mmol/L** yesterday and is **127 mmol/L** this morning. In another room, a patient describes tingling around the mouth and an involuntary hand spasm. A third patient has barely detectable reflexes and is breathing slowly.
 
-## Why the brain notices changes in sodium
+Assess new confusion and slow breathing urgently. As you call for help and assess, ask what each finding points toward. Did water shift into brain cells? Are the nerves firing too easily? Are the muscles getting too little signal to work?
 
-Sodium is a major contributor to the concentration of fluid outside cells. If water increases faster than sodium, the outside fluid becomes dilute. Water enters brain cells. Within a rigid skull, sudden swelling can cause headache, confusion or seizures. This is why a rapid fall from a previously normal sodium can be especially dangerous.
+## Sodium — which way did the water move?
 
-Reverse the movement. An older adult with fever cannot reach a water cup. Water loss concentrates sodium, drawing water out of cells. Thirst, lethargy and confusion can follow. Both patients can be confused, yet the direction of water movement is opposite. Check the trend, intake, losses, medications and volume findings. Acute neurologic change needs urgent assessment. Correction requires ordered rates and repeat measurements because rapid changes can also injure the brain.
+Sodium is a major contributor to the concentration of fluid outside cells. When that fluid becomes dilute relative to the inside of cells, as in **hypotonic hyponatremia**, water moves into cells. In the rigid skull, a quick drop can cause brain swelling, confusion, and seizures. Taylor’s timeline matters because the brain has had little time to adjust. Check the glucose and serum osmolality as ordered to help clarify the cause of the low sodium.
 
-For scale, a common adult sodium range is 135–145 mEq/L. A change from 141 to 127 overnight is different from a stable value of 127 under treatment. Ask when the sample was drawn and what was given between draws. Both results need clinical review.
+Now picture an older adult with a fever who can’t reach the water cup. Losing more water than sodium can cause **hypernatremia**. The fluid outside cells becomes more concentrated, drawing water out of brain cells. This patient may also become lethargic or confused. A common adult sodium range is **135–145 mmol/L**. Compare the trend, mental status, intake and losses, medicines, and volume findings. Sodium disorders need ordered correction and repeat labs. The cause, severity, and duration guide the rate. [Merck Manual on hyponatremia](https://www.msdmanuals.com/professional/nephrology/electrolyte-disorders/hyponatremia) · [Merck Manual on hypernatremia](https://www.msdmanuals.com/professional/nephrology/electrolyte-disorders/hypernatremia)
 
-## Why does a low sodium result sometimes come with swollen legs?
+### Can sodium be low when the legs are swollen?
 
-Imagine two identical cups of broth. Add plain water to one. Each spoonful now tastes less salty even though the total amount of salt in that cup has not fallen. A blood sodium result also describes an amount per volume.
+Remember Leon’s swelling in the RAAS lesson. A sodium result measures **concentration**. In heart failure, water retention can outpace sodium retention, diluting the blood sodium while edema increases. A patient with diarrhea who replaces salty losses mostly with water can also have a low sodium result, along with a fluid deficit. Compare the weight and intake trends, edema, blood pressure, and ongoing losses before deciding what the patient needs. [RAAS, blood pressure, and potassium](raas.md)
 
-In some patients with heart failure, the body retains both sodium and water, but proportionally more water. The legs can swell while measured sodium falls. A person losing sodium in diarrhea and replacing losses with water alone can also have a low result, this time with poor circulating volume. Compare weight, edema, blood pressure, intake, losses and the time course before trying to explain the value.
+## Calcium — how easily can the nerves fire?
 
-## Why fingers curl when calcium falls
+**Low ionized calcium** makes nerves and muscles more excitable. Tingling around the mouth can progress to painful spasms or **tetany**. A hand that spasms during blood pressure cuff inflation is a **Trousseau sign**. Facial twitching after tapping over the facial nerve is a **Chvostek sign**. Use these as clues and check the clinical picture and lab results. [Merck Manual on hypocalcemia](https://www.msdmanuals.com/professional/nephrology/electrolyte-disorders/hypocalcemia)
 
-Calcium helps determine how easily nerves fire. Low ionized calcium makes spontaneous firing easier. Tingling can progress to spasm or tetany. A hand curling during cuff inflation is the pattern called Trousseau sign. Facial twitching after facial nerve stimulation is Chvostek sign. Neither alone establishes the calcium level.
+When calcium is high, weakness and constipation can fit reduced neuromuscular activity. Frequent urination can worsen dehydration, which may contribute to confusion. [Merck Manual on hypercalcemia](https://www.msdmanuals.com/professional/nephrology/electrolyte-disorders/hypercalcemia)
 
-Excess calcium tends to quiet neuromuscular activity. Weakness and a slow bowel fit that pattern. Increased urination can add dehydration and confusion. Compare total calcium with the laboratory interval, often around 8.5–10.5 mg/dL in adults. Check albumin when interpreting total calcium because some calcium travels bound to protein. Ionized calcium measures the active fraction.
+### Worked example — total calcium is low. What about the active fraction?
 
-## Worked example
+Some calcium travels bound to albumin. **Ionized calcium** measures the free, active fraction. A patient with low albumin can have a low total calcium result while ionized calcium stays in range. This can explain a low total with no tingling or spasms. A common adult total calcium range is about **8.5–10.5 mg/dL**. Check which form was measured and compare with that lab’s interval. [Nutrition, growth, and bedside assessment](nutrition-assessment-and-nutrients.md)
 
-A patient with kidney impairment takes a magnesium-containing laxative. Now reflexes are depressed, pressure is falling and breathing is slow. The kidneys may be failing to clear magnesium. Excess magnesium can suppress neuromuscular transmission, including the muscles needed to breathe. Get emergency help and support breathing immediately.
+## Magnesium — compare the reflexes and breathing
 
-Change the story to prolonged diarrhea, tremor, brisk reflexes and potassium that keeps falling after replacement. Low magnesium can promote urinary potassium loss and disturb calcium regulation. Check whether magnesium was measured. A basic metabolic panel includes sodium, potassium, calcium and kidney markers, and a comprehensive panel adds liver and protein studies. Magnesium often needs its own order. Always match units and the reporting lab’s ranges before comparing results.
+| Bedside picture | Where to look next |
+| --- | --- |
+| Kidney impairment, magnesium-containing laxative, weak reflexes, low blood pressure, slow breathing | Magnesium can build up when the kidneys can’t clear it. Excess suppresses neuromuscular function, including breathing. Activate emergency help and support breathing immediately. |
+| Prolonged diarrhea, tremor, brisk reflexes, potassium keeps falling after replacement | Magnesium may have been lost. A magnesium deficit can promote continued potassium loss and disrupt calcium regulation. Check whether magnesium was measured. |
 
-## Why units can turn a memorized range into the wrong answer
+If magnesium toxicity is suspected, follow the emergency protocol for stopping the exposure and supporting breathing. Ordered IV **calcium gluconate** can temporarily counter magnesium’s effects. The team may still need to remove magnesium, including with dialysis when indicated. [Merck Manual on hypermagnesemia](https://www.msdmanuals.com/professional/nephrology/electrolyte-disorders/hypermagnesemia) · [Hypokalemia versus hyperkalemia](potassium-low-and-high.md)
 
-A magnesium result of 2.4 mg/dL and a result of 2.4 mEq/L represent different concentrations. Check the printed interval and units before calling either abnormal. An example adult magnesium interval is 1.7–2.4 mg/dL. Check reflexes and respiratory status alongside the value, particularly with impaired renal clearance or a magnesium infusion.
+Look at the printed units. A magnesium of **2.4 mg/dL** and **2.4 mEq/L** are different concentrations. One example reference interval is **1.7–2.4 mg/dL**. The basic metabolic panel (BMP) typically includes sodium, potassium, calcium, glucose, and kidney markers. A comprehensive metabolic panel (CMP) adds liver and protein tests. Magnesium usually requires a separate order. In a patient who recently restarted nutrition after prolonged poor intake, also consider phosphate. Severe phosphate depletion can cause weakness. [Therapeutic diets, dysphagia, and nutrition support](therapeutic-diets-and-feeding.md)
 
-With suspected magnesium toxicity and slow respirations, activate emergency assistance and follow the protocol for stopping the exposure and supporting breathing. Ordered IV calcium gluconate can temporarily counter magnesium’s effects. Kidney clearance or dialysis may still be needed. Compare this with the weakness of severe phosphate depletion after feeding, where cells lack adequate phosphate for normal energy transfer.
+## Back to the three patients
 
-**Self-check:** A patient’s total calcium is low, albumin is also low and ionized calcium is within the lab’s range. Why might the patient have no tingling or spasms?
+Lead with the change that needs action. For Taylor, report new confusion and how quickly sodium fell. For the patient whose hand spasms, relate the symptoms to the **ionized** calcium result. For the patient breathing slowly after magnesium exposure, prioritize breathing and emergency help while the team evaluates magnesium and kidney function.
+
+## Self-check
+
+Try each case before opening the explanation.
+
+### 1. Same sodium. How do you tell the volume stories apart?
+
+Two patients have a sodium of 128 mmol/L. One has diarrhea, weight loss, and dizziness. The other has ankle edema, weight gain, and heart failure. What would you compare?
 
 ### Show the reasoning
 
-Imagine two pools of calcium. Some travels attached to protein, and some circulates freely. With less albumin, the bound pool may shrink while the active, ionized pool remains adequate. The total includes both pools. Review symptoms and the ionized result with the team instead of inferring symptomatic deficiency from total calcium alone.
+Compare blood pressure, weight trend, edema, intake, and losses. The first patient may be both volume depleted and low in sodium concentration. The second may be retaining proportionally more water than sodium. Put the value and the volume findings in the same report.
+
+### 2. Why might there be no tingling with a low total calcium?
+
+A patient’s total calcium and albumin are both low. Their ionized calcium is within range. Which result describes the free, active fraction?
+
+### Show the reasoning
+
+Ionized calcium describes the active fraction. With less albumin, there can be less bound calcium and a lower total result even when the active fraction remains adequate.
+
+### 3. Why check magnesium after replacing potassium?
+
+A patient with prolonged diarrhea still has low potassium after replacement. They’re tremulous and their reflexes are brisk. What additional lab helps explain that pattern?
+
+### Show the reasoning
+
+Check the magnesium result and whether it was ordered. Low magnesium can coexist with diarrhea-related potassium loss and make the kidneys continue losing potassium. Report both results and check the replacement and monitoring plan.
+
+## Key terms at a glance
+
+| Term | Meaning |
+| --- | --- |
+| Hyponatremia and hypernatremia | Sodium concentration below or above the lab’s reference range |
+| Ionized calcium | Calcium circulating freely in blood |
+| Tetany | Involuntary muscle spasms from increased nerve and muscle excitability |
+| Deep tendon reflexes (DTRs) | Muscle responses checked by tapping a tendon |
+| Hypomagnesemia and hypermagnesemia | Magnesium below or above the lab’s reference range |
 
 ## Course sources and references
 

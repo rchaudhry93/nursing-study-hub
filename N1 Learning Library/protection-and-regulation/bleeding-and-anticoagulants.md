@@ -6,9 +6,11 @@
 
 [Medication section](../medications.md)
 
-## Why can a patient bleed with a normal platelet count or an INR in range?
+## The INR is in range. The patient is dizzy.
 
-Think of sealing a small injury. Platelets adhere and recruit one another to make a plug. Clotting proteins help form fibrin strands that reinforce it. A platelet count measures how many platelets are present. It says little about how well they stick. An INR tells you about part of the clotting process. Neither test measures blood already lost into the gut.
+On warfarin, Carmen’s INR is within her prescribed range. She now reports black, sticky stools and feels dizzy. While you assess her, ask what the INR measures and what it leaves for you to find at the bedside.
+
+Platelets adhere and recruit one another to make a plug. Clotting proteins build fibrin strands that reinforce it. A platelet count tells you how many platelets are present. The INR describes part of the clotting process. To look for bleeding, you also need the symptoms, exam, vital signs, and hemoglobin trend. [Reading CBC, clotting and kidney results together](lab-trends.md)
 
 ## Match the test to the drug
 
@@ -20,23 +22,58 @@ Before a dose, check the most recent INR and trend, bleeding, hemoglobin, last d
 
 **Aspirin** irreversibly reduces platelet activation. A normal platelet count can coexist with weaker plug formation. Clarify active bleeding, serious aspirin sensitivity or prior aspirin-triggered wheezing. Combining aspirin, NSAIDs and anticoagulants can increase bleeding risk. Confirm intentional combinations and ask about over-the-counter products. Children and teens with viral illness need special caution because of Reye syndrome.
 
-## Worked example
+## Worked example — put the hemoglobin and pressure beside the INR
 
-A patient taking warfarin reports black, sticky stools and dizziness. BP has fallen from 132/78 to 88/52, pulse is 118, hemoglobin has fallen from 12 to 8 g/dL and INR is 2.6 within the prescribed 2–3 range. They also take iron. What should drive the decision?
+Carmen’s BP has fallen from **132/78 to 88/52**, her pulse is **118**, and hemoglobin has fallen from **12 to 8 g/dL**. Her INR is **2.6**, within her prescribed range of 2–3. She also takes iron. What belongs at the top of the report?
 
-Iron can darken stool. It cannot explain away worsening perfusion and a large hemoglobin decline. Treat this as possible major bleeding. Activate emergency assistance, assess circulation and mental status, protect against falls, defer further anticoagulant pending urgent review and report the last dose, interacting drugs and trends. Prepare for ordered resuscitation and reversal. The target INR describes anticoagulation intensity. It cannot guarantee that a vessel is intact.
+Iron can darken stool. Carmen’s worsening perfusion and large hemoglobin decline raise concern for major bleeding. Activate emergency assistance, assess circulation and mental status, protect against falls, and defer further anticoagulant pending urgent review. Report the last dose, interacting drugs, and trends, and prepare for ordered resuscitation and reversal. An INR in range can coexist with active bleeding.
 
 ## When a lower platelet count means more clotting
 
 On day six of heparin the platelet count falls from 320,000 to 145,000/µL. That is a drop of about 55%. A new painful swollen leg makes this especially concerning. In immune heparin-induced thrombocytopenia, antibodies activate platelets. Platelets are consumed while clots can form. Compare the percentage change, timing, new thrombosis and alternative causes.
 
-Suspected HIT requires urgent escalation and stopping heparin exposure per protocol, including flushes. Flag the history before any heparin product. Switching independently to enoxaparin is unsafe. The team evaluates non-heparin anticoagulation. Uncontrolled active bleeding and relevant HIT history are major reasons to question heparin orders.
+Suspected HIT requires urgent escalation and stopping heparin exposure per protocol, including flushes. Flag the history before any heparin product. The team evaluates non-heparin anticoagulation because enoxaparin is also a heparin product. Uncontrolled active bleeding and relevant HIT history are major reasons to question heparin orders. [ASH guidelines on heparin-induced thrombocytopenia](https://ashpublications.org/bloodadvances/article/2/22/3360/16129/American-Society-of-Hematology-2018-guidelines-for)
 
-**Self-check:** A classmate pairs vitamin K with every “blood thinner.” What would you correct?
+## Back to Carmen
+
+Report the low pressure, rising pulse, hemoglobin decline, stool change, and time of her last warfarin dose. Include the INR, but make the evidence of active bleeding and impaired circulation easy for the responding team to hear. [GI assessment, vomiting, and diarrheal illness](../ndee/upper-gi-nausea-and-diarrhea.md)
+
+## Self-check
+
+Try each case before opening the explanation.
+
+### 1. Does the platelet count explain how well platelets work?
+
+A patient taking aspirin has a platelet count in range and new bleeding. How can both be true?
+
+### Show the reasoning
+
+Aspirin inhibits platelet activation. The count measures how many platelets are present. Assess the bleeding and report the medication history and relevant trends.
+
+### 2. What does a large platelet drop with new leg swelling suggest?
+
+On day six of heparin, a patient’s platelets fall from 300,000 to 135,000/µL and one leg becomes swollen and painful. What changes the next action?
+
+### Show the reasoning
+
+This is a fall of **55%** with a new finding that could represent thrombosis. Escalate urgently for possible HIT and follow the protocol to stop heparin exposure while the team evaluates.
+
+### 3. Which medication was given before you discuss reversal?
+
+A classmate pairs vitamin K with every “blood thinner.” How would you explain the differences?
 
 ### Show the reasoning
 
 Vitamin K helps restore production of functional factors affected by warfarin. Severe warfarin bleeding may also require rapid factor replacement. Protamine can reverse unfractionated heparin and only partly reverses enoxaparin. Neither approach directly restores aspirin-inhibited platelets. Identify the actual drug, last dose, bleeding severity and ordered emergency plan first.
+
+## Key terms at a glance
+
+| Term | Meaning |
+| --- | --- |
+| Anticoagulant | Medicine that reduces clotting factor activity or production |
+| Antiplatelet | Medicine that reduces platelet activation or aggregation |
+| INR | Standardized prothrombin time used to monitor warfarin |
+| HIT | Immune reaction to heparin that can cause falling platelets and thrombosis |
 
 ## Course sources and references
 

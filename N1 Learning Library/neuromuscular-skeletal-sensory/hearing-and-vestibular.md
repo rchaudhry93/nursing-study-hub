@@ -4,47 +4,92 @@
 
 **Search terms:** Weber, Rinne, Romberg, presbycusis, otosclerosis, hearing aid, cochlear implant, stapedectomy, tympanoplasty, mastoidectomy, Weber Rinne practice, left ear, mixed hearing loss
 
-## Why does a tuning fork sound louder in the ear that cannot hear conversation?
+## Speech sounds muffled on the left. The fork sounds louder there.
 
-Try explaining this puzzle. A patient says speech sounds muffled on the left. A tuning fork placed in the center of the forehead sounds louder on that same side. The patient is giving you useful information about the path sound takes.
+Mr. Chen says his left ear has gradually become harder to hear through. During a Weber test, a tuning fork at the center of his forehead sounds louder on the left.
 
-## Give sound two routes
+How can the sound seem louder in the ear that misses conversation? Trace two paths to the same inner ear.
 
-Ordinary speech travels through air down the canal. The eardrum vibrates, tiny bones transmit that movement and the stapes moves fluid in the cochlea. Hair cells convert movement into signals that travel along the auditory nerve. A fork vibrating against bone can reach the cochlea without relying on the canal and middle ear.
+## Follow sound through air and bone
 
-Suppose the left stapes is fixed by otosclerosis. Speech loses energy on the way in, but vibration through bone still reaches a working cochlea. With less competing outside sound on that side, the bone-conducted tone can stand out. In unilateral **conductive loss**, Weber often sounds louder in the affected ear.
+In ordinary hearing, sound travels down the canal and vibrates the eardrum. The small bones of the middle ear transmit that motion. The stapes moves fluid in the **cochlea**, where hair cells turn movement into signals carried by the auditory nerve.
 
-## Why does “I can hear you” sometimes end in a medication error?
+Vibration through bone can reach the cochlea while bypassing the ear canal and middle ear. If the left stapes is fixed, as can occur in otosclerosis, less sound gets through by air. Bone vibration still reaches a working cochlea on that side. With less competing sound from outside, the fork can seem louder there.
 
-Imagine someone hears the vowels clearly but misses higher-frequency consonants. Speech is loud enough to notice, yet important differences between words disappear. Background conversation removes even more clues. Turning up the volume may make every voice louder without separating the one voice that matters.
+## Worked example — read Weber and Rinne together
 
-Ask the patient which ear is clearer. Face them in good light, reduce background noise, check that the hearing aid is functioning and use a natural pace. Write down critical numbers. Then ask them to show you the instructions they will follow. This tests whether the message survived the trip from the speaker to the listener.
+| Test | Question it answers |
+| --- | --- |
+| Weber | With the fork at the center of the head, does one ear hear it louder? |
+| Rinne | In each ear, does the patient hear the fork longer through air or through bone? Air usually lasts longer. |
 
-## Worked example
+For Mr. Chen, **Weber goes left**, and on the left **bone lasts at least as long as air**. Together, those findings suggest a left **conductive** problem. Look for canal or middle-ear causes and arrange formal audiometry. The fork alone gives you a pattern.
 
-The Weber goes left. On the left, the patient still hears the fork against bone as well as or longer than through air. Normally air conduction lasts longer on Rinne. The left ear has lost that advantage, supporting a left conductive problem. Inspect the canal and arrange formal testing before assuming otosclerosis.
+### Change one clue. This time the left hearing change is sudden.
 
-Now damage the left cochlea instead. Both routes end at the same impaired receptor. Weber tends toward the better right ear, while air can still beat bone on the left. A normal-looking Rinne relationship cannot exclude **sensorineural loss**. Sudden hearing loss needs urgent evaluation.
+A patient wakes up with sudden muffling in the left ear. Weber now goes **right**, and **air lasts longer than bone** on both sides. Both routes on the left lead to a cochlea that may be receiving or transmitting less sound. Weber toward the better right ear can fit left **sensorineural** loss even when Rinne keeps its usual relationship. Sudden hearing change needs urgent evaluation. [Merck Manual hearing assessment](https://www.msdmanuals.com/professional/ear-nose-and-throat-disorders/hearing-loss/hearing-loss) · [NIDCD on sudden hearing loss](https://www.nidcd.nih.gov/health/sudden-deafness)
 
-## Why turning up the volume sometimes disappoints
+Weber to the right could also fit a **right conductive** problem. If bone lasts longer than air on the right, that clue favors right conductive loss. Mixed or bilateral loss can blur these classroom patterns. Audiometry measures hearing thresholds and helps distinguish the type of loss.
 
-With age-related high-frequency loss (presbycusis), consonants can disappear into background noise. Face the patient, reduce competing sound and check understanding. A hearing aid amplifies sound. For selected severe losses a cochlear implant provides electrical input to the auditory nerve and requires rehabilitation.
+## Why might turning up the volume still leave out the instructions?
 
-A stapedectomy or stapedotomy addresses a mechanical problem with the stapes. Tympanoplasty repairs the drum or related structures. Mastoidectomy removes diseased mastoid tissue. Reinforce the specific water and pressure restrictions after surgery.
+In age-related hearing loss (**presbycusis**), higher-frequency sounds can be harder to hear. A patient may hear the vowels but miss consonants that tell similar words apart. Background conversation makes that harder.
 
-If balance is also affected, ask how the person manages in dim light. During a guarded Romberg assessment, closing the eyes removes visual compensation. Increased sway reveals dependence on vision, but cannot by itself distinguish vestibular dysfunction from impaired position sense.
+Ask which ear is clearer. Face the patient in good light, reduce background noise, and check whether their hearing aid is working. Speak clearly at a natural pace. Write down critical numbers such as the time of the next dose, and ask the patient to show you how they’ll follow the instructions. [NIDCD on age-related hearing loss](https://www.nidcd.nih.gov/health/age-related-hearing-loss)
 
-## Try the fork test with the sides reversed
+## Match the intervention to the part of the pathway
 
-Weber sounds louder on the right. Resist naming the affected ear yet. A right conductive problem and a left sensorineural problem could both give that finding. Now suppose air lasts longer than bone on both sides, and the patient reports sudden muffling on the left. That combination favors left sensorineural loss and requires urgent evaluation.
+| Intervention | What it helps address |
+| --- | --- |
+| Hearing aid | Amplifies sound. Ask what the patient hears well with it and which settings are still difficult. |
+| Cochlear implant | Provides electrical stimulation to the auditory nerve in selected patients. Hearing rehabilitation is part of learning to use it. |
+| Stapedectomy or stapedotomy | Addresses impaired movement of the stapes. |
+| Tympanoplasty | Repairs the eardrum or related middle-ear structures. |
+| Mastoidectomy | Removes diseased tissue from the mastoid bone. |
 
-Change only the Rinne result on the right so that bone lasts longer there. Right conductive impairment becomes more likely. Inspect the ear and arrange appropriate assessment. Mixed or bilateral loss can blur these classroom patterns. A formal hearing test measures thresholds across frequencies and helps separate the contributions.
+Reinforce the specific postoperative water and pressure restrictions. If a patient also has balance difficulty, ask what happens in dim light. In a guarded Romberg assessment, closing the eyes removes visual input. Increasing sway suggests the patient was using vision to compensate. Interpret it with the rest of the exam because both vestibular and position-sense problems can contribute. [Ear pain, Ménière disease, and vertigo safety](ear-infection-and-vertigo.md)
 
-**Self-check:** A patient hears the tuning fork longer through air than through bone on both sides but struggles to follow conversation. Does that exclude a hearing problem?
+## Back to Mr. Chen
+
+Explain that speech uses the canal and middle ear to reach the cochlea. The fork on his forehead tests another route. His results suggest where to look, and the formal hearing test will guide next steps. Before he leaves, check that he can explain when the appointment is and how he’ll get the written instructions.
+
+## Self-check
+
+Try each case before opening the explanation.
+
+### 1. Weber goes right. What extra clue helps you find the side?
+
+A patient gradually notices muffled hearing. Weber is louder on the right. On the right, Rinne shows bone longer than air. Which pattern fits?
 
 ### Show the reasoning
 
-No. Rinne compares two routes to the same inner ear. Both can be impaired by a cochlear problem while air still has its usual advantage. Ask about speech in noise, onset, laterality and exposure history. Arrange appropriate hearing assessment and address communication barriers now. A sudden change requires urgent evaluation.
+The two findings support a right conductive problem. Check the canal and middle ear and arrange formal testing to identify the cause.
+
+### 2. What if both Rinne results are air longer than bone?
+
+A patient wakes up unable to hear a call on the right side. Air lasts longer than bone in both ears. Weber is louder on the left. What should you do?
+
+### Show the reasoning
+
+Arrange urgent evaluation for sudden hearing loss. Both pathways can be impaired in the right inner ear while air still has its usual advantage over bone. Weber toward the better left side supports concern for right sensorineural loss.
+
+### 3. Which change helps when the patient hears your voice but misses the words?
+
+A patient with hearing aids keeps mixing up two medication names while a television is on. What changes would you try?
+
+### Show the reasoning
+
+Reduce the background noise, face the patient in good light, and check the hearing aids. Write the names and timing clearly. Ask the patient to explain which medicine they will take and when.
+
+## Key terms at a glance
+
+| Term | Meaning |
+| --- | --- |
+| Conductive loss | Sound is blocked or reduced as it travels through the outer or middle ear |
+| Sensorineural loss | Hearing loss involving the cochlea or auditory nerve |
+| Weber test | Compares how a bone-conducted tone is heard in the two ears |
+| Rinne test | Compares air and bone conduction in one ear |
+| Audiometry | Formal measurement of hearing thresholds |
 
 ## Course sources and references
 

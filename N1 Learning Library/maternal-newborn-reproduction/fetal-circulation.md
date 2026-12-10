@@ -4,9 +4,9 @@
 
 **Search terms:** fetal shunts, foramen ovale, ductus venosus, ductus arteriosus, fossa ovalis, ligamentum venosum, ligamentum arteriosum
 
-## Why would a healthy fetus send blood around the lungs?
+## Where does oxygen enter the blood before the first breath?
 
-Before birth, oxygen enters fetal blood at the placenta. The lungs are filled with fluid and their vessels offer considerable resistance. Imagine following oxygen-rich blood from the placenta to the developing brain. Three connections change the usual route. Each connects two places for a specific reason.
+At the delivery bedside you’re preparing to assess the newborn’s breathing. Rewind to just before birth. Oxygen enters fetal blood at the placenta. The lungs are filled with fluid and their vessels offer considerable resistance. Trace the blood from the placenta to the brain, then ask how those routes change once the lungs expand.
 
 ## Follow one portion of blood
 
@@ -16,7 +16,7 @@ Before birth, oxygen enters fetal blood at the placenta. The lungs are filled wi
 
 **Right ventricle → pulmonary artery → ductus arteriosus → descending aorta.** Blood entering the right ventricle is pumped toward the lungs. Some reaches them. High resistance makes the ductus arteriosus an easier route for much of that flow into the descending aorta. Blood returns to the placenta through two umbilical arteries.
 
-## Worked example
+## Worked example — name the endpoints before the shunt
 
 A classmate draws an arrow from the pulmonary artery to the left atrium and calls it the foramen ovale. How can you fix the drawing without memorizing a finished picture?
 
@@ -24,35 +24,54 @@ Start with the endpoints. The opening between atria has an atrium on each side. 
 
 ## Why do the connections close?
 
-The first effective breaths lower pulmonary vascular resistance. More blood reaches the lungs and returns to the left atrium, raising pressure there. Loss of placental venous return also changes right-sided filling. The pressure difference presses the flap of the foramen ovale closed. Rising oxygen and changing prostaglandin signals promote constriction of the ductus arteriosus. The ductus venosus loses its umbilical flow. Functional closure and permanent tissue remodeling happen on different timelines.
+The first effective breaths lower pulmonary vascular resistance. More blood reaches the lungs and returns to the left atrium, raising pressure there. Loss of placental venous return also changes right-sided filling. The pressure difference presses the flap of the foramen ovale closed. Rising oxygen and changing prostaglandin signals promote constriction of the ductus arteriosus. The ductus venosus loses its umbilical flow. Functional closure and permanent tissue remodeling happen on different timelines. [Physiology of fetal circulation](https://www.ncbi.nlm.nih.gov/books/NBK539710/)
 
 | Fetal structure | Later landmark |
-
 | --- | --- |
-
 | Foramen ovale | Fossa ovalis |
-
 | Ductus venosus | Ligamentum venosum |
-
 | Ductus arteriosus | Ligamentum arteriosum |
 
-## Which would you choose?
+## Back to the first assessment
 
-A fetal blood cell moves straight from the right atrium to the left atrium. Which connection did it use? Pick a response and open it to compare your reasoning.
+Watch breathing, tone, and the newborn’s transition over time. A breath can bring air into the lungs. Pulmonary blood flow also has to increase so blood can pick up that oxygen. [Labor cues and the newborn’s first assessment](labor-and-newborn-transition.md)
 
-### Choose A — Ductus arteriosus
+## Self-check
 
-Find the right ventricle on your path. Blood that uses the ductus arteriosus first reaches the pulmonary artery after leaving that ventricle. This cell crossed sooner.
+Try each case before opening the explanation.
 
-### Choose B — Foramen ovale
+### 1. Which connection lets blood cross directly between the atria?
 
-Yes. The atrial opening lets blood enter the left heart directly. Increased return from the expanded lungs normally helps press this flap closed after birth.
+A fetal blood cell goes directly from the right atrium to the left atrium. Which route did it use, and what change helps close it after birth?
 
-**Self-check:** If the lungs remain hard to perfuse after birth, why could oxygenation stay poor even when air enters them?
+### Show the reasoning
+
+It crossed the **foramen ovale**. Increased blood return from the lungs raises pressure in the left atrium, helping press the flap closed.
+
+### 2. Which vessel leaves the right ventricle before the shortcut?
+
+A fetal blood cell leaves the right ventricle, reaches the pulmonary artery, then enters the descending aorta. Which connection did it use?
+
+### Show the reasoning
+
+It used the **ductus arteriosus**. The endpoints are the pulmonary artery and aorta. The shortcut takes part of the blood around the high-resistance lung circuit.
+
+### 3. Why might oxygenation stay poor even when air enters the lungs?
+
+After birth, the lungs remain hard to perfuse. Why does that matter when you’ve seen effective chest movement?
 
 ### Show the reasoning
 
 Air and blood must meet. Persistently high pulmonary resistance can divert blood around ventilated lungs through fetal connections. A newborn with central cyanosis, grunting or poor transition needs immediate neonatal evaluation. The mechanism explains the concern while the team investigates the cause.
+
+## Key terms at a glance
+
+| Term | Meaning |
+| --- | --- |
+| Ductus venosus | Connection that directs some umbilical venous blood toward the inferior vena cava |
+| Foramen ovale | Opening between the fetal atria |
+| Ductus arteriosus | Connection between the pulmonary artery and aorta |
+| Pulmonary vascular resistance | Resistance to blood flow through vessels in the lungs |
 
 ## Course sources and references
 

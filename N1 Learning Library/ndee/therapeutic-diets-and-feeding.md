@@ -4,71 +4,106 @@
 
 **Search terms:** aspiration, speech-language pathology, clear liquids, DASH, cardiac diet, consistent carbohydrate, IDDSI, NG, PEG, enteral, TPN, refeeding, low residue, TPN interruption, gastric residual, pureed, gout, enteral tube, carb counting, Nutrition Facts, serving size, sodium per serving, total carbohydrate
 
-## Why can a perfectly clear glass of water be the wrong thing to give?
+## The juice is clear. Will it be easier to swallow?
 
-A patient recovering from a stroke is cleared for a clear-liquid diet after a procedure. They cough with the first sip and their voice sounds wet. Someone suggests switching to apple juice because it is also clear. Would that fix the problem?
+Eli is recovering from a stroke. After a procedure, a clear-liquid tray arrives. He coughs on the first sip of water, and his voice sounds wet. His daughter holds up the apple juice. “This is clear, too. Should I try it?”
 
-## Two orders can answer different questions
+**Pause oral intake and assess Eli’s breathing.** Get urgent help if he’s in distress and follow the swallowing safety plan. Water and regular apple juice are both thin. The next sip can pose the same risk. [ASHA adult dysphagia guidance](https://www.asha.org/practice-portal/clinical-topics/adult-dysphagia/)
 
-“Clear liquid” describes what is in the drink for a digestive or procedural purpose. It says almost nothing about how quickly the liquid travels through the throat. Swallowing requires the airway to close at just the right moment. A thin liquid can reach the airway before a delayed swallow protects it. Juice can move just as quickly as water.
+## The tray has to answer two questions
 
-Pause unsafe intake, assess breathing and airway, and follow the swallowing and escalation plan. Aspiration can also be silent. A quiet second sip would not establish safety. Reconcile orders with the speech-language pathologist and team. Use the prescribed IDDSI consistency, positioning, pacing and supervision. Do not improvise a thickness.
+| Order or finding | What it tells you |
+| --- | --- |
+| Clear-liquid diet | What’s allowed for a digestive or procedural reason. Clear broth may fit this order. Milk generally fits a full-liquid diet when permitted. |
+| Swallowing plan | How thick the drink and what texture of food the patient can manage, with specific directions for position, pacing, and supervision. |
 
-## Why can a patient swallow a spoonful safely and still struggle by the end of lunch?
+Swallowing has to protect the airway while moving food or liquid toward the esophagus. If the airway closes late, a thin liquid can reach it first. Aspiration can be silent, so a quiet sip alone provides limited information. Reconcile the procedural order and swallowing plan with the team and speech-language pathologist. Use the prescribed **IDDSI** level and preparation instructions. [IDDSI texture and thickness framework](https://www.iddsi.org/standards/framework)
 
-A swallow is a coordinated movement repeated dozens of times. A person may manage the first few bites while rested and sitting upright. As they tire, the trunk may slump and food may collect in one cheek. A second bite now arrives while part of the first remains. The next swallow has a different job.
+### Why might the first bite go well and the last one cause trouble?
 
-Watch several bites when the meal is permitted. Notice pace, changes in voice or breathing, alertness and whether the mouth clears. Tell the team when the problem started and with what texture. Follow the swallow plan and stop if intake becomes unsafe. That time sequence can explain why a brief observation earlier in the day looked reassuring.
+When a meal is permitted, watch how the patient manages it over time. Eli may sit upright and clear each bite at first. As he tires, food may collect in one cheek or breathing and voice may change. If intake becomes unsafe, stop and report what the patient was eating and when the change began. Ask how to adapt a familiar soup if it contains thin broth and chunks. Each consistency moves differently in the mouth and throat. [ASHA adult dysphagia guidance](https://www.asha.org/practice-portal/clinical-topics/adult-dysphagia/)
 
-## Worked example
+If Eli declines the recommended texture, ask what’s difficult about it. A drink he dislikes may be left untouched all day. Discuss choices, goals, and risks with him and the care team. Involve an interpreter as needed, document the decision, and monitor actual hydration.
 
-The family brings a favorite soup. The broth is thin and it contains chunky vegetables. Even if the patient manages an approved smooth texture, they must now control two textures moving at different speeds. Ask the team how to adapt the recipe safely while preserving a familiar flavor.
+## Worked example — match the diet to the reason for it
 
-Then consider the nutritional purpose. DASH-style choices and sodium limits can support pressure control. Consistent carbohydrate portions make meal insulin easier to match. A renal plan depends on kidney function, treatment and actual potassium, phosphorus, protein, sodium and fluid needs. Ask what the patient wants and can obtain before recommending substitutes.
+A soft, bite-sized diet changes the chewing task. A short-term low-residue plan limits selected high-fiber foods to reduce stool bulk. For uncomplicated constipation, the plan may call for gradually adding fiber and appropriate fluids. Each order answers something about the patient today.
 
-If the patient declines the recommended texture, find out why. A drink that feels unpleasant may be left untouched all day. Discuss risks, acceptable alternatives and goals with the patient and team, involve an interpreter when needed, document the informed decision and monitor actual hydration.
+| Diet goal | What you could look for with the patient |
+| --- | --- |
+| DASH or heart-healthy eating | Compare sodium per serving. Choose less salty foods and favor unsaturated fats. Check whether a substitute contains potassium chloride. |
+| Consistent carbohydrate | Compare total carbohydrate and portion sizes so meal insulin can be matched to the food. |
+| Renal nutrition | Check the prescribed potassium, phosphorus, protein, sodium, and fluid targets. Needs vary with labs and kidney treatment. |
+| Lower purine intake | Review frequent higher-purine foods when the goal is to reduce uric acid production. |
 
-## What if swallowing is unsafe for longer?
+Ask what the patient enjoys, can afford, and can prepare or swallow safely. [Nutrition, growth, and bedside assessment](nutrition-assessment-and-nutrients.md) · [Kidney stones, imaging and prevention](kidney-stones.md)
 
-If the gut works, an NG tube or gastrostomy such as a PEG can deliver nutrition into it. Reflux and aspiration remain possible. Confirm placement by the required method before use, including radiographic confirmation for a blindly placed feeding tube per protocol. Follow ongoing checks, head elevation, medication compatibility and flush instructions. Watch breathing, abdomen, tube site, hydration and delivered volume.
+## If eating stays unsafe, where will the nutrition go?
 
-When the GI tract cannot meet needs, parenteral nutrition enters a vein. That shifts attention to line safety, glucose and electrolytes. After prolonged undernutrition, restarting carbohydrate increases insulin. Phosphate, potassium and magnesium can move rapidly into cells, leaving too little in blood for normal muscle and heart function. This is why a severely undernourished patient needs supervised advancement and monitoring for refeeding syndrome even when the feeding route is correct.
+If the gut can be used, **enteral nutrition** can reach it through a nasogastric (NG) tube or a gastrostomy such as a PEG. Reflux, saliva, or a tube that moves can still put the airway at risk. Confirm initial placement of a blindly inserted feeding tube by the required method before use, including radiographic confirmation per facility protocol. A sound after pushing air through a tube is an unreliable position check. Follow orders for positioning, markings, flushes, medicines, and ongoing placement checks. Assess breathing, abdominal distention, the tube site, and the volume delivered. Interpret any gastric residual measurement in context and per policy. [ASPEN safe practices for enteral nutrition](https://aspenjournals.onlinelibrary.wiley.com/doi/10.1177/0148607116673053)
 
-## Can a tray pass one diet check and fail another?
+When the gut can’t meet the patient’s needs, **parenteral nutrition** delivers nutrients through a vein. Follow the plan for line safety, glucose, and electrolytes. In someone who has had prolonged undernutrition, restarting carbohydrate can increase insulin and shift phosphate, potassium, and magnesium into cells. Severe decreases can affect the heart and respiratory muscles. The team plans a supervised start and monitoring for **refeeding syndrome**, whichever route is used. [ASPEN recommendations on refeeding syndrome](https://aspenjournals.onlinelibrary.wiley.com/doi/10.1002/ncp.10474)
 
-After surgery, clear broth may meet a clear-liquid order. Milk belongs on a full-liquid plan when permitted. A smooth purée and soft bite-sized food require different chewing skills. A short-term low-residue plan limits selected fiber to reduce stool bulk. Contrast that with gradually adding fiber and appropriate fluids for uncomplicated constipation. Ask which problem the current order addresses.
+### The feeding pump stops after insulin has been given
 
-For DASH teaching, compare two tomato juice labels at the same serving size. The lower-sodium version may fit better, while a potassium-containing substitute may matter in kidney disease. Replace some processed meats and trans or saturated fats with appropriate unsaturated fats and less salty protein choices. A low-purine plan targets uric acid production. Kidney restrictions depend on the patient’s findings and treatment.
+Remember the lunch tray that went back after Alex received lispro. An occluded feeding tube can create the same mismatch between carbohydrate and active insulin. Check glucose promptly and follow the interrupted-feeding plan. For an unplanned parenteral nutrition interruption, notify the clinical team and pharmacy, monitor glucose, and follow the ordered replacement plan. [Insulin and noninsulin medication safety](insulin-and-diabetes-medicines.md)
 
-## What if a feeding stops unexpectedly?
+## How much carbohydrate made it into the patient?
 
-The patient already received nutritional insulin when the tube occluded. Carbohydrate delivery has stopped while insulin action continues. Check glucose and follow the interrupted-feeding plan promptly. For an unexpected parenteral nutrition interruption, notify the team and pharmacy, monitor glucose and follow the ordered replacement pathway. A delayed bag needs a coordinated response.
+A patient points to 2 g of sugar on a soup label. Beans also contribute starch. On a U.S. Nutrition Facts label, **total carbohydrate** includes starches, sugars, and fiber. Start there and apply the patient’s individual meal plan. The example serving size is **1 cup**. [CDC carbohydrate counting](https://www.cdc.gov/diabetes/healthy-eating/carb-counting-manage-blood-sugar.html)
 
-Confirm initial placement of a blindly inserted feeding tube by the required radiographic process. A sound heard after injecting air cannot prove safe position. Later, assess changes in tube marking, respiratory symptoms, distention and tolerance. Interpret gastric residuals using site policy, route and the patient’s condition. A single memorized volume cannot determine the plan for every tube.
+| Label item | One cup and the patient's 1½-cup bowl |
+| --- | --- |
+| Total carbohydrate | 20 g per cup → **30 g** in the bowl |
+| Total sugars | 2 g per cup → 3 g in the bowl, already included in total carbohydrate |
+| Sodium | 480 mg per cup → **720 mg** in the bowl |
 
-## How much carbohydrate was in the bowl?
+If the patient eats one third of the bowl, they’ve eaten half a cup, or **10 g of carbohydrate**. If insulin was already given for the full meal, check glucose and act under the interrupted-intake plan. For teach-back, ask the patient to show you their usual bowl and use the label to calculate their own portion.
 
-A patient with diabetes and a sodium limit says, “The soup has only two grams of sugar, so I didn’t count it.” Ask to look at the label together. The patient is reading a real number. The trouble is that the number answers a different question.
+## Back to Eli
 
-Beans supply protein and also contain starch. Digestion breaks that starch down into sugars that can enter the blood. On a US Nutrition Facts label, **total carbohydrate** includes sugars, starches and fiber. Start with that line for basic carbohydrate counting and apply the person’s individual meal plan.
+“Should I try the apple juice?”
 
-| Example soup label | One cup | Bowl of 1½ cups |
-| --- | --- | --- |
-| Total carbohydrate | 20 g | 30 g |
-| Of which total sugars | 2 g | 3 g |
-| Sodium | 480 mg | 720 mg |
+“Let’s pause and check Eli’s breathing. Both of those drinks are thin. We’ll check which thickness he can swallow safely and what’s allowed after his procedure.” When the order is clarified, show Eli and his daughter how to recognize the approved consistency and what changes to report.
 
-**Follow the portion.** The bowl holds one serving plus half of another. Add 20 g and 10 g to get 30 g of carbohydrate. The 3 g of sugar is already included. The same multiplier gives 480 mg plus 240 mg of sodium.
+## Self-check
 
-Now the patient eats only one third of the bowl. That is half a cup, or **10 g of carbohydrate**. If mealtime insulin was already given for the full meal, assess glucose and act promptly under the interrupted-intake plan. The number that matters has changed from what the kitchen sent to what the patient actually ate.
+Try each case before opening the explanation.
 
-Invite the patient to show you their usual bowl and a food they enjoy. Ask them to point to the serving size and work out the amount they would eat at home. This checks whether they can use the label with their own foods.
+### 1. Is the family’s soup safe if purée is allowed?
 
-**Self-check:** A patient receives tube feeding and starts coughing with new breathing difficulty. A classmate says, “The food bypasses the throat, so aspiration is impossible.” What did they miss?
+A patient has an order for puréed food and a prescribed drink thickness. Their family brings thin broth with soft vegetable chunks. What do you check before offering it?
 
 ### Show the reasoning
 
-Material can reflux toward the throat and saliva still needs to be managed. A tube can also move. Pause feeding, assess airway and breathing, obtain urgent help for distress and follow the placement and aspiration protocol. A correct tube position at the start of the shift cannot rule out a new problem.
+Check both the food texture and liquid thickness against the swallowing plan. Broth and chunks need different skills at the same time. Ask the team how to adapt the familiar soup to the prescribed consistency.
+
+### 2. What does new coughing during a tube feeding mean?
+
+A patient receiving tube feeding develops coughing and breathing difficulty. What takes priority?
+
+### Show the reasoning
+
+Pause the feeding, assess airway and breathing, and obtain urgent help for distress. Tube feeding may reflux, and a tube can move. Follow the aspiration and placement protocol before resuming.
+
+### 3. Which number on the label changes the insulin question?
+
+A soup contains 24 g of total carbohydrate per cup, including 4 g of sugar. The patient ate half a cup after receiving insulin for a full cup. How much carbohydrate did they eat, and what do you do with that information?
+
+### Show the reasoning
+
+They ate **12 g of total carbohydrate**. Report the amount actually eaten, check the current glucose, and follow the plan for interrupted intake and repeat checks.
+
+## Key terms at a glance
+
+| Term | Meaning |
+| --- | --- |
+| Dysphagia | Difficulty swallowing |
+| Aspiration | Material entering the airway below the vocal cords |
+| IDDSI | International Dysphagia Diet Standardisation Initiative, which specifies levels for food texture and drink thickness |
+| Enteral nutrition | Nutrition delivered into the gastrointestinal tract |
+| Parenteral nutrition | Nutrition delivered through a vein |
+| Refeeding syndrome | Metabolic and electrolyte changes after restarting nutrition in a person at risk |
 
 ## Course sources and references
 

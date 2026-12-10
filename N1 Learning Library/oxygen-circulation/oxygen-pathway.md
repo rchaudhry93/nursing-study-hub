@@ -4,13 +4,11 @@
 
 **Search terms:** oxygenation, gas exchange, V/Q, hypoxia, hypoxemia, lung sounds, crackles, rhonchi, stridor, Cheyne-Stokes, stertor, cyanosis, clubbing, dead space, shunt
 
-## How can a patient be breathing eight times a minute and still have a saturation of 96%?
+## Kira’s saturation reads 96%. Count the breaths.
 
-You walk in after a patient has received an opioid. The nasal cannula is in place. The monitor reads 96%. When you say the patient’s name, they briefly open their eyes. You count eight small breaths in a minute. A classmate says, “At least they’re getting enough oxygen.”
+Return to Kira after surgery. She received an opioid and is wearing a nasal cannula. When you say her name, she opens her eyes briefly. You count eight shallow breaths in a minute. A classmate points to the 96% reading and asks whether to wait.
 
-**What can the monitor tell you?** It estimates the percentage of available hemoglobin binding sites occupied by oxygen in pulsating arterial blood. It cannot tell you how much fresh air reached the lungs in the last minute, how much carbon dioxide accumulated, or how much oxygen reached the brain.
-
-Get emergency help now, assess the airway and breathing, and support ventilation within your training and protocol. Stay with the patient. Here’s why waiting for a lower number can cost time.
+**Get emergency help now.** Assess the airway and breathing and support ventilation within your training and protocol. Pulse oximetry estimates the percentage of available hemoglobin binding sites occupied by oxygen in pulsating arterial blood. Chest rise, alertness, and a ventilation assessment answer other urgent questions. [Oxygen delivery and airway support](oxygen-devices.md)
 
 ## Take one of those shallow breaths apart
 
@@ -56,7 +54,7 @@ At the bedside, assess the patient while checking the signal and the oxygen path
 
 Now listen to matching places on the right and left. A loud, hollow sound over the trachea is expected. Hearing a similar sound over a peripheral area that normally sounds soft can mean sound is traveling through unusually dense lung tissue. Describe the location and change. A label alone loses that information.
 
-## Worked example
+## Worked example — after IV fluid, breathing is fast and the bases crackle
 
 The patient next door is awake, sitting forward and breathing rapidly. Saturation is falling and you hear new crackles on both sides after IV fluids. How does this differ from the first patient?
 
@@ -78,11 +76,45 @@ Listen over several cycles. Cheyne–Stokes breathing waxes and wanes with pause
 
 Try one final change. A mucus plug only partly blocks the airway. Blood still arrives, and some fresh air gets through. Call that low V/Q. If the plug clears, ventilation can rise toward the available blood flow. The patient may need less oxygen support as the match improves.
 
-**Self-check:** Two patients both read 94%. One is speaking more comfortably on less oxygen. The other needs more oxygen than an hour ago and is too tired to finish a sentence. Who worries you more, and why?
+## Self-check
+
+Try each case before opening the explanation.
+
+### 1. Which half of the match did the clot interrupt?
+
+A lung region receives fresh air but almost no blood after a pulmonary embolus. Is this closer to shunt or dead space?
 
 ### Show the reasoning
 
-The second patient is spending more effort and receiving more support to maintain the same reading. Assess and escalate immediately. Report the previous and current device or settings, the saturation trend and what changed in speech and alertness. The first patient’s reduced support requirement and improved function point in the opposite direction.
+It’s closer to dead space. Air arrives, but little blood reaches it to carry oxygen away. With a complete airway blockage and continuing blood flow, the region would be at the shunt extreme.
+
+### 2. What does saturation miss when hemoglobin falls?
+
+Two blood samples each have a saturation of 96%. The second has half as much hemoglobin. Which carries less oxygen bound to hemoglobin?
+
+### Show the reasoning
+
+The second sample has about half as much bound oxygen. Saturation tells you the fraction of sites occupied. The hemoglobin concentration helps tell you how many sites there are. [Iron-deficiency and macrocytic anemia](anemia-and-oxygen-carrying.md)
+
+### 3. What matters when both readings show 94%?
+
+One patient is speaking more comfortably on less oxygen. The other needs more oxygen than an hour ago and can’t finish a sentence. Who needs immediate attention?
+
+### Show the reasoning
+
+The second patient is deteriorating despite greater support. Assess and escalate immediately. Report the previous and current oxygen settings, saturation, work of breathing, speech, and alertness.
+
+## Key terms at a glance
+
+| Term | Meaning |
+| --- | --- |
+| Ventilation | Movement of air into and out of the lungs |
+| Diffusion | Movement of oxygen or carbon dioxide across the exchange surface |
+| Perfusion | Flow of blood through an organ or tissue |
+| Shunt | Blood flow through a lung region without ventilation |
+| Dead space | Air reaching regions that don’t participate in gas exchange |
+| Hypoxemia | Low oxygen in arterial blood |
+| Hypoxia | Inadequate oxygen at the tissue level |
 
 ## Course sources and references
 

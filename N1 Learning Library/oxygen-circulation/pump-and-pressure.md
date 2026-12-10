@@ -4,9 +4,9 @@
 
 **Search terms:** cardiac cycle, systole, diastole, S1 S2, cardiac output, stroke volume, orthostatic hypotension, hypertension, APETM, Erb’s point, S3, S4, cardiac landmarks, orthostatic
 
-## How can the blood pressure look acceptable while the organs are getting less blood?
+## The pressure barely changed. The urine output did.
 
-After losing fluid, your patient becomes cool and restless. The pulse climbs from 76 to 112, urine output falls, yet the pressure has barely changed. Imagine squeezing a garden hose. Pressure upstream can stay high while less water gets through. The body can tighten small arteries to defend pressure even as flow to some tissues falls.
+After losing fluid, Amina becomes cool and restless. Her pulse climbs from **76 to 112 beats/min** and urine output falls. The blood pressure has barely changed. Which signs tell you the tissues may be getting less flow? The body can tighten arterioles to support pressure while some organs receive less blood. [Heart failure, pulmonary edema and shock](heart-failure-and-shock.md)
 
 ## Where did the blood go on the last beat?
 
@@ -20,15 +20,15 @@ Use the valves to locate yourself in time. Just after S1, the ventricles are squ
 
 The circulation deck also asks you to locate the sound. A murmur is heard over the heart. Turbulent arterial flow can produce a bruit over a vessel. A scratchy friction rub can arise when inflamed layers around the heart move against one another. Describe timing, location, new symptoms and change from baseline. New chest pain, breathlessness or instability takes priority over naming the sound.
 
-## Worked example
+## Worked example — a faster rate can’t fully make up for a smaller stroke volume
 
-At 75 beats per minute and 70 mL per beat, cardiac output is 5,250 mL/min. Vomiting reduces venous return and preload. If stroke volume falls to 40 mL, even 110 beats per minute gives only 4,400 mL/min. A very fast rate also leaves less time to fill.
+Use **cardiac output = heart rate × stroke volume**. At 75 beats/min and 70 mL/beat, the output is **5,250 mL/min (5.25 L/min)**. Vomiting reduces venous return and preload. If stroke volume falls to 40 mL, 110 beats/min gives **4,400 mL/min (4.4 L/min)**. A very fast rate can also leave less time to fill. [Physiology of cardiac output](https://www.ncbi.nlm.nih.gov/books/NBK470455/)
 
 Now change the story. There is plenty of filling, but the muscle contracts weakly. Reduced **contractility** can also lower stroke volume. Blood may back up, producing lung crackles or neck vein fullness and edema. Giving both patients the same fluid plan simply because both have low output could harm the second.
 
 ## How do you tell whether compensation is failing?
 
-Compare mentation, pulse strength, capillary refill, urine and breathing with earlier findings. Check cuff size and technique. At 84/50, estimated mean arterial pressure is (84 + 2 × 50) ÷ 3, about 61 mm Hg. With dizziness and cool skin, get urgent help. Do not stand an unstable patient to prove a pressure drop. When safe, a fall of at least 20 systolic or 10 diastolic within three minutes of standing supports orthostatic hypotension.
+Compare mentation, pulse strength, capillary refill, urine, and breathing with earlier findings. Check cuff size and technique. At 84/50, estimated mean arterial pressure is **(84 + 2 × 50) ÷ 3**, about **61 mm Hg**. With dizziness and cool skin, get urgent help and keep the patient in a safe position. When safe to assess standing, a fall of at least 20 mm Hg systolic or 10 mm Hg diastolic within three minutes supports orthostatic hypotension. [CDC fall assessment resources](https://www.cdc.gov/steadi/hcp/clinical-resources/)
 
 Choose tests by the question. Troponin helps investigate myocardial injury. BNP can rise with ventricular stretch. Electrolytes help explain an irregular rhythm. None tells you alone how well the patient is perfusing right now.
 
@@ -44,11 +44,48 @@ After S2 the ventricle fills. An S3 during early rapid filling can be physiologi
 
 For dizziness on standing, help the patient sit or lie safely first. Review new diuretics, vasodilators and pulse-slowing medicines. A symptomatic low pulse before a beta blocker calls for assessment and order review. Check prescribed hold parameters and communicate concerns before administration.
 
-**Self-check:** One patient has a pressure of 120/60. Another has 90/75. Why could their estimated mean pressures look similar while their pulse pressures are very different?
+## Back to Amina
+
+At handoff, report the rise in pulse, fall in urine output, cool skin, restlessness, and fluid-loss history along with the current pressure. Those changes help explain why you’re concerned about perfusion even though the cuff reading has barely moved.
+
+## Self-check
+
+Try each case before opening the explanation.
+
+### 1. What does one average pressure leave out?
+
+One patient has a pressure of 120/60. Another has 90/75. How do their estimated mean pressures and pulse pressures compare?
 
 ### Show the reasoning
 
 Both examples yield an estimated MAP of 80 mm Hg. Pulse pressure is systolic minus diastolic, so the differences are 60 and 15 mm Hg. A newly narrow gap with cool skin and a rising pulse can accompany reduced stroke volume. Recheck the measurement and assess perfusion urgently if the patient is deteriorating. A single calculated mean hides the shape of the pressure change.
+
+### 2. How much blood moves each minute?
+
+A patient has a heart rate of 80 beats/min and a stroke volume of 60 mL/beat. What’s the cardiac output? What happens if stroke volume falls to 40 mL and rate rises to 100?
+
+### Show the reasoning
+
+The first output is **4.8 L/min** (80 × 60), and the second is **4.0 L/min** (100 × 40). The faster rate only partly compensates for the smaller amount ejected per beat.
+
+### 3. Where in the cycle is a sound between S1 and S2?
+
+You hear a new murmur after S1 and before S2. What does that timing tell you, and what else do you report?
+
+### Show the reasoning
+
+The sound is during systole, when the ventricles contract. Report the location, timing, change from baseline, and symptoms. New pain, breathlessness, or instability changes the urgency.
+
+## Key terms at a glance
+
+| Term | Meaning |
+| --- | --- |
+| Stroke volume | Amount of blood ejected with one ventricular contraction |
+| Cardiac output | Amount of blood pumped per minute |
+| Preload | Stretch of the ventricle at the end of filling |
+| Afterload | Load the ventricle must overcome to eject blood |
+| Contractility | Strength of contraction at a given filling condition |
+| Pulse pressure | Systolic pressure minus diastolic pressure |
 
 ## Course sources and references
 

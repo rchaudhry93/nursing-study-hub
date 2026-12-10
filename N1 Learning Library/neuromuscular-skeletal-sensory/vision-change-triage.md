@@ -4,9 +4,9 @@
 
 **Search terms:** cataract, open-angle glaucoma, acute angle closure, retinal detachment, AMD, corneal abrasion, eye burn, curtain, chemical injury, shield, fluorescein, contact lenses
 
-## Which patient needs help first, the one with eye pain or the one who sees a painless shadow?
+## “There’s a curtain across my eye, but it doesn’t hurt.”
 
-A patient calls about flashes followed by a dark curtain across one eye. “It doesn’t hurt. Can I wait for my glasses appointment?” Ask them to seek emergency eye evaluation now. The absence of pain tells you very little about whether the retina is still attached.
+Alma calls about flashes followed by a dark curtain across one eye. She asks if she can wait for her glasses appointment. Arrange emergency eye evaluation now. A new missing part of the visual field can come from retinal detachment, which can be painless. Ask when it began and which eye is affected while arranging safe transport. [National Eye Institute on retinal detachment](https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/retinal-detachment)
 
 ## Trace a ray of light from a streetlamp
 
@@ -30,23 +30,63 @@ The macula supplies fine central detail. Macular degeneration can distort straig
 
 Open-angle glaucoma can quietly damage optic nerve fibers carrying peripheral information. A good central reading can conceal that field loss. Ask about missing parts of the scene and compare each eye separately when safe.
 
-## When pain changes the possibilities
+## When pain changes the assessment
 
-A red, intensely painful eye with halos and nausea suggests sudden blockage of fluid drainage. Pressure can rise rapidly in acute angle closure. Seek emergency treatment. A scratched cornea can also be intensely painful because the surface is richly innervated. A painful red eye in a contact lens wearer raises concern for a corneal ulcer and needs urgent evaluation.
+| What you hear or see | What to do with the clue |
+| --- | --- |
+| Intense eye pain, redness, halos, and nausea | Seek emergency care for possible acute angle closure. A blocked drainage angle can raise pressure rapidly. |
+| A painful red eye in a contact lens wearer | Seek urgent assessment for a corneal infection or ulcer. |
+| Pain after a superficial scratch | A corneal abrasion can be very painful. After deeper injury is excluded, fluorescein can reveal a surface defect. |
 
-For a chemical splash, start immediate irrigation per emergency protocol. For an embedded object, shield without pressure and get emergency help. Trying to remove it or pushing on the eye can worsen injury. The mechanism determines what is safe before the eye examination.
+Ask what happened just before the pain began. The mechanism can change the first action. [Eye assessment, drops, and postoperative care](eye-care-and-medications.md)
 
 ## Which action comes before the history?
 
-For an isolated chemical splash, start copious irrigation immediately under the emergency protocol. Have someone obtain the substance details and contact emergency eye care while irrigation proceeds. A chemical continues injuring the surface for as long as it remains there. Prompt dilution and removal take priority over a complete chart or acuity test.
+For a chemical splash, start copious irrigation immediately under the emergency protocol. Have someone obtain the substance details and contact emergency eye care while irrigation proceeds. Prompt dilution and removal take priority over a full history or acuity test. [AAO on acute chemical injuries](https://www.aao.org/eyenet/article/treating-acute-chemical-injuries-of-cornea)
 
-A high-velocity fragment followed by sudden vision loss raises concern for an open globe. Prevent pressure, use a rigid shield and obtain emergency care. Leave an embedded object in place. For a suspected superficial abrasion after deeper injury has been excluded, fluorescein can reveal a surface defect. Ask about contact lenses because a painful red eye in a lens wearer raises concern for corneal infection.
+A high-velocity fragment followed by sudden vision loss raises concern for an open globe. Prevent pressure, protect the eye with a rigid shield without touching the injury, and obtain emergency care. Leave an embedded object in place. [AAO on eye trauma](https://www.aao.org/education/disease-review/anterior-segment-injuries)
 
-**Self-check:** A parent notices that an infant avoids bright light and one eye appears unusually large with a cloudy front surface. Why wouldn’t you wait for the child to describe blurry vision?
+## Back to Alma
+
+Lead the handoff with the new field loss, the time it started, and the flashes that preceded it. A reading chart later can tell you how sharply Alma sees individual letters. Her first call described a different problem: part of the scene has disappeared.
+
+## Self-check
+
+Try each case before opening the explanation.
+
+### 1. What happens while someone identifies the chemical?
+
+A cleaner splashes into a patient’s eye. They can’t say which product it was. What do you do while another person retrieves the label?
+
+### Show the reasoning
+
+Start irrigation immediately under the emergency protocol. Arrange urgent eye care while the chemical is being diluted and removed.
+
+### 2. What changes if the patient was grinding metal?
+
+A fragment struck the eye and an object appears embedded. What do you do before the eye team arrives?
+
+### Show the reasoning
+
+Protect the eye from pressure with a rigid shield and obtain emergency care. Leave the fragment in place and avoid pressure or manipulation.
+
+### 3. Which findings matter in an infant who can’t describe vision?
+
+A parent notices that their infant avoids bright light and one eye appears unusually large with a cloudy front surface. What concern does this raise?
 
 ### Show the reasoning
 
 Infants cannot describe halos or missing vision. The combination of light sensitivity, enlargement and corneal clouding raises concern for childhood glaucoma or another serious eye problem. Arrange urgent pediatric eye assessment. Looking for the adult complaint of lost peripheral vision could postpone care during visual development.
+
+## Key terms at a glance
+
+| Term | Meaning |
+| --- | --- |
+| Visual acuity | How sharply a person sees detail |
+| Visual field | The area a person can see while looking straight ahead |
+| Tonometry | Measurement of pressure inside the eye |
+| Retinal detachment | Separation of the light-sensitive retina from the tissue beneath it |
+| Open globe | A full-thickness injury to the outer wall of the eye |
 
 ## Course sources and references
 
