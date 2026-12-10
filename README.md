@@ -5,8 +5,8 @@ An offline N1 nursing dashboard for six lecture units. Open `index.html` in a br
 ## Study
 
 - Search lessons and file titles from the dashboard. Press `/` to focus search.
-- Browse 48 lessons with nine diagrams, or open a unit and choose **Practice this unit**.
-- Review 242 flashcards or launch the bundled N1 Arcade. Browser progress is local to the browser and location.
+- Browse 69 lessons with nine diagrams, or open a unit and choose **Practice this unit**.
+- Review 1,901 flashcards or launch the bundled N1 Arcade. Browser progress is local to the browser and location.
 - Use the light or dark theme. Assignment dates are examples from the Fall 2026 prototype.
 
 ## Local course documents
@@ -27,3 +27,11 @@ On December 8, 2026 the full local workspace passed a check of 1,380 link and as
 ## December 9, 2026 — Interface checkpoint
 
 The local site update adds Lessons and Files search filters, lesson resume and section shortcuts, flashcard search and saved review, and an Essential Games view for existing rounds. Assignment resources now direct students to D2L for current dates. Desktop and phone checks covered the updated workflows. The interface update is available in the local workspace.
+
+## December 10, 2026 — Learning and feedback update
+
+The six units include a medication reference, patient charts and linked symptom practice. Rapid Recall shows the reasoning when you reveal the answer. Practice rounds explain incorrect choices and let you try again.
+
+Run `node scripts/check-study-feedback.cjs` to check the 535 Arcade rounds and compare the 242 core recall answers against the final review deck. Automated checks cover behavior and consistency. Clinical review is still important.
+
+With the local course resources restored, run `node scripts/rebuild-learning-center.mjs` after editing lessons, then `node scripts/rebuild-learning-center.mjs --check`. The public copy excludes student rosters, the client tracker, the course archive, private link mappings and local backups.

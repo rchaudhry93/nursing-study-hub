@@ -123,3 +123,50 @@ details[open]>summary{color:var(--accent)}
 .reader main .jump{margin-top:36px;border-top:1px solid var(--line);padding-top:18px}
 .reader main .description{font-size:.91rem;color:var(--muted)}
 @media(max-width:440px){.study-shortcut strong{font-size:1rem}.study-shortcut{padding:12px;justify-content:flex-start;padding-top:65px}.reader main{font-size:1rem}}
+
+/* Dashboard, assignment library and practice controls */
+.welcome{display:flex;gap:16px;justify-content:space-between;align-items:center;margin:4px 0 20px}
+.welcome h1{margin:4px 0 0;font-size:clamp(1.7rem,4vw,2.15rem)}
+.eyebrow{color:var(--accent);font-weight:700;letter-spacing:.12em;font-size:.75rem;text-transform:uppercase}
+#resume{max-width:46%;padding:10px 15px;background:var(--panel);border:1px solid var(--line);border-radius:12px;font-size:.95rem}
+.resource-heading{margin:24px 0 14px}
+.quick-links{margin-top:0}
+.assignment-link:after{content:"›";margin-left:auto;color:var(--muted);font-size:1.25rem}
+.assignment-link{padding-block:12px}
+.assignments .sample{padding-top:12px;border-top:1px solid var(--line);background:var(--shade)}
+.study-shortcut{padding-top:80px}
+.art{height:58px;top:13px}
+.subpage>.panel,.guide-index>.panel{overflow-wrap:anywhere}
+.subpage .rows li>a:only-child{display:block}
+.rows li:has(>.resource-link):hover{background:color-mix(in srgb,var(--hover) 50%,transparent)}
+#flashcards>.panel{max-width:900px}
+.flashcard-controls:has(select){display:grid;grid-template-columns:auto minmax(0,1fr)}
+.card-tools{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.card-tools input{flex:1 1 180px}
+#card-progress{display:block;width:100%;height:6px;margin-top:10px;accent-color:var(--accent)}
+#why{color:var(--muted);margin-top:14px}
+button[aria-pressed=true]:not(.theme){color:var(--accent);border-color:var(--accent)}
+.flashcard-face{overflow-wrap:anywhere}
+.reader main .lesson-tools{margin-block:0 22px;gap:8px}
+.lesson-tools button{font-size:.9rem;font-weight:600;color:var(--accent)}
+.reader main .jump{justify-content:space-between}
+.reader main .reasoning{margin-top:10px;border-color:color-mix(in srgb,var(--accent) 42%,var(--line))}
+.reader main h2,.reader main .check{scroll-margin-top:22px}
+.reader main .check:focus,.reader main h2:focus{outline-offset:4px}
+.reader main tr:nth-child(even){background:var(--shade)}
+@media(max-width:760px){
+.welcome{align-items:start;flex-direction:column;gap:10px;margin-bottom:14px}
+#resume{max-width:100%}
+.study-shortcut{padding-top:65px}
+.art{top:7px;height:48px}
+.card-tools input{flex-basis:100%}
+.card-tools button{font-size:.85rem;padding:7px;flex:auto}
+.flashcard-controls:has(select){grid-template-columns:1fr}
+.flashcard-controls:last-child{display:grid;grid-template-columns:1fr 1fr}
+.flashcard-controls button{min-height:46px}
+#flashcard-reveal{grid-area:1/1/2/2}
+#flashcard-next{grid-area:2/2/3/3}
+}
+.search-scope{display:flex;gap:8px;margin:12px 0;flex-wrap:wrap}
+.search-scope button{font-size:.9rem;padding:6px 14px;min-height:40px}
+.search-scope button[aria-pressed=true]{background:var(--hover)}

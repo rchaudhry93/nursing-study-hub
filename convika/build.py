@@ -1,0 +1,343 @@
+"""Build the self-contained Convika edition using verified Google Drive links."""
+
+import argparse
+import base64
+import html
+from html.parser import HTMLParser
+import json
+import mimetypes
+from pathlib import Path
+import re
+from urllib.parse import unquote, urlsplit
+
+
+ROOT = Path(__file__).resolve().parents[1]
+HUB = ROOT / "Nursing_Study_Hub_Layout_Revised.html"
+LIBRARY = ROOT / "learning-center"
+ARCADE_PATH = (
+    "../../../Desktop/N%20one%20course%20materials%20final%20exam/"
+    "09%20Final%20Exam%20Games/Clarks_N1_Finals_Arcade.html"
+)
+DRIVE_HOSTS = {"drive.google.com", "docs.google.com"}
+URL_ATTRIBUTE = re.compile(r'\b(href|src)="([^"]*)"')
+LINK_TAG = re.compile(r"<a\b[^>]*>", re.I)
+FILE_LIST_ROW = re.compile(r'<li><a\b[^>]*\bhref="([^"]+)"[^>]*>[^\n]*?</li>\n?')
+
+
+def replace_once(text, old, new):
+    if text.count(old) != 1:
+        raise ValueError(f"Expected one occurrence of {old[:90]!r}")
+    return text.replace(old, new, 1)
+
+
+def library_route(path):
+    return "#learn-" + "--".join(path.relative_to(LIBRARY).with_suffix("").parts)
+
+
+def omit_unavailable_files(markup, unavailable):
+    omitted = set()
+
+    def filter_row(match):
+        key = unquote(html.unescape(urlsplit(match[1]).path))
+        if key not in unavailable:
+            return match[0]
+        omitted.add(key)
+        return ""
+
+    filtered = FILE_LIST_ROW.sub(filter_row, markup)
+    if omitted != unavailable:
+        raise ValueError(f"Could not find the course-file rows for {sorted(unavailable - omitted)}")
+    return filtered
+
+
+class PublishBuild:
+    def __init__(self, links, allow_folder_fallback):
+        self.links = links
+        self.allow_folder_fallback = allow_folder_fallback
+        self.images = {}
+        self.missing = set()
+        self.used_files = set()
+        self.unavailable = {path for path, url in links.items() if url is None}
+        self.pages = {path: library_route(path) for path in sorted(LIBRARY.rglob("*.html"))}
+
+    def rewrite_links(self, markup, source, route=None):
+        def rewrite(match):
+            attr, escaped = match.groups()
+            value = html.unescape(escaped)
+            url = urlsplit(value)
+            if value == "#top" and route:
+                return f'href="{route}" data-scroll-top'
+            if not url.path or url.scheme or url.netloc:
+                return match[0]
+            if value == ARCADE_PATH:
+                return 'href="#arcade"'
+            target = (source.parent / unquote(url.path)).resolve()
+            if target == ROOT / "assets/arcade.html":
+                return 'href="#essential-games"' if url.fragment == "essential-games" else 'href="#arcade"'
+            if target == HUB:
+                return f'href="#{html.escape(url.fragment or "dashboard")}"'
+            if target in self.pages:
+                return f'href="{self.pages[target]}"'
+            key = target.relative_to(ROOT).as_posix()
+            if attr == "src" and key.startswith("N1 Learning Library/"):
+                if key not in self.images:
+                    media = mimetypes.guess_type(target)[0]
+                    content = base64.b64encode(target.read_bytes()).decode("ascii")
+                    self.images[key] = f"data:{media};base64,{content}"
+                return f'src="{self.images[key]}"'
+            if attr == "href" and (key.startswith("resources/") or key == "D2L-course-content-index.txt"):
+                self.used_files.add(key)
+                drive_url = self.links.get(key)
+                if not drive_url:
+                    self.missing.add(key)
+                    drive_url = self.links["."]
+                return f'href="{html.escape(drive_url)}" data-file-path="{html.escape(key)}"'
+            raise ValueError(f"Unhandled {attr} {value!r} in {source.name}")
+
+        def set_link_target(match):
+            tag = match[0]
+            if " data-file-path=" in tag:
+                tag = re.sub(r'\s+(?:target|rel)="[^"]*"|\s+download(?:="[^"]*")?', "", tag)
+                return tag[:-1] + ' target="_blank" rel="noopener">'
+            if 'href="#' in tag:
+                return re.sub(r'\s+(?:target|rel)="[^"]*"', "", tag)
+            return tag
+
+        return LINK_TAG.sub(set_link_target, URL_ATTRIBUTE.sub(rewrite, markup))
+
+    def reader(self, source, route):
+        markup = source.read_text()
+        _, opening, tail = markup.partition("<main>")
+        body, closing, _ = tail.partition("</main>")
+        if not (opening and closing):
+            raise ValueError(f"No lesson body in {source.name}")
+        identifier = route[1:]
+        title_id = identifier + "-title"
+        body = replace_once(body, "<h1>", f'<h1 id="{title_id}" tabindex="-1">')
+        body = self.rewrite_links(body, source, route)
+        return (
+            f'<section class="wrap subpage library-page" id="{identifier}" '
+            f'aria-labelledby="{title_id}" hidden><article class="library-reader">'
+            f"{body}</article></section>"
+        )
+
+    def build(self):
+        html_source = omit_unavailable_files(HUB.read_text(), self.unavailable)
+        markup, boundary, after = html_source.partition("</main>")
+        if not boundary:
+            raise ValueError("No hub body found")
+        css = (ROOT / "assets/hub.css").read_text().replace(".reader main", ".library-reader")
+        css += """
+.library-reader{width:min(760px,100%);padding-top:0}
+.library-reader img{margin-inline:auto}
+.drive-access{font-size:.92rem;color:var(--muted)}
+#arcade .arcade-frame{display:block;width:100%;height:max(570px,calc(100vh - 12rem));height:max(570px,calc(100svh - 12rem));border:1px solid var(--line);border-radius:16px;background:#101724}
+"""
+        markup = replace_once(
+            markup, '<link rel="stylesheet" href="assets/hub.css">', f"<style>\n{css}</style>"
+        )
+        markup = self.rewrite_links(markup, HUB)
+        markup = replace_once(
+            markup,
+            '<h1 id="course-documents-title" tabindex="-1">Course documents</h1>',
+            '<h1 id="course-documents-title" tabindex="-1">Course documents</h1>'
+            '<p class="drive-access">Course files use your Google Drive permissions. '
+            f'<a href="{html.escape(self.links["."])}" target="_blank" rel="noopener">'
+            'Open the Nursing Study Hub folder in Drive</a>.</p>',
+        )
+        markup += """
+<section class="wrap subpage" id="arcade" aria-labelledby="arcade-title" hidden>
+  <h1 id="arcade-title" tabindex="-1">N1 Finals Arcade</h1>
+  <div id="essential-games">
+    <iframe class="arcade-frame" id="arcade-frame" title="N1 Finals Arcade study games" allow="fullscreen"></iframe>
+  </div>
+</section>
+"""
+        markup += "\n".join(self.reader(path, route) for path, route in self.pages.items())
+        if self.missing and not self.allow_folder_fallback:
+            raise ValueError(f"{len(self.missing)} Drive links are missing: {sorted(self.missing)[:8]}")
+
+        arcade = (ROOT / "assets/arcade.html").read_text()
+        arcade_data = json.dumps(arcade, ensure_ascii=False).replace("<", "\\u003c")
+        after = (
+            f'\n<script type="application/json" id="arcade-document">{arcade_data}</script>'
+            + edit_javascript(after)
+        )
+        return markup + boundary + after
+
+
+def edit_javascript(script):
+    script = replace_once(
+        script,
+        'function showView(moveFocus) {',
+        """const arcadeFrame = document.getElementById("arcade-frame");
+let arcadeView;
+function sendArcadeRoute() {
+  if (arcadeView) {
+    arcadeFrame.contentWindow.postMessage({ type: "n1-arcade-route", view: arcadeView },
+      window.origin === "null" ? "*" : window.origin);
+  }
+}
+arcadeFrame.addEventListener("load", sendArcadeRoute);
+
+function showView(moveFocus) {""",
+    )
+    script = replace_once(
+        script,
+        'const activePage = subpages.find((page) => "#" + page.id === route);',
+        'const viewRoute = route === "#essential-games" ? "#arcade" : route;\n'
+        '  const activePage = subpages.find((page) => "#" + page.id === viewRoute);',
+    )
+    script = replace_once(
+        script,
+        """// Keep the original local URL for students who already have saved Arcade progress.
+const arcadeLink = document.querySelector('a[href$="Clarks_N1_Finals_Arcade.html"]');
+if (location.protocol === "file:") {
+  const legacy = document.createElement("a");
+  legacy.href = arcadeLink.href;
+  legacy.textContent = "Original Arcade · previous local progress";
+  legacy.className = "route-link quick";
+  document.querySelector(".quick-links").append(legacy);
+}
+arcadeLink.href = "assets/arcade.html";
+""",
+        "",
+    )
+    script = replace_once(
+        script,
+        """  headerBack.textContent = activePage?.querySelector('a[href="#upcoming-assignments"]') ? "← Assignment resources" : "← Dashboard";
+  headerBack.href = headerBack.textContent.includes("Assignment") ? "#upcoming-assignments" : "#dashboard";""",
+        """  if (activePage?.classList.contains("library-page")) {
+    headerBack.textContent = "Learning Center";
+    headerBack.href = "#learning-center";
+  } else if (activePage?.querySelector('a[href="#upcoming-assignments"]')) {
+    headerBack.textContent = "Assignment resources";
+    headerBack.href = "#upcoming-assignments";
+  } else {
+    headerBack.textContent = "Dashboard";
+    headerBack.href = "#dashboard";
+  }
+  if (activePage?.id === "arcade") {
+    const nextArcadeView = route === "#essential-games" ? "essential-games" : "arcade";
+    const changed = nextArcadeView !== arcadeView || arcadeView === "essential-games";
+    arcadeView = nextArcadeView;
+    activePage.querySelector("h1").textContent =
+      arcadeView === "essential-games" ? "Essential Games" : "N1 Finals Arcade";
+    if (!arcadeFrame.hasAttribute("srcdoc")) {
+      arcadeFrame.srcdoc = JSON.parse(document.getElementById("arcade-document").textContent);
+    } else if (changed) {
+      sendArcadeRoute();
+    }
+  }""",
+    )
+    script = replace_once(
+        script,
+        'main a[href^="resources/"], [data-file-title]',
+        'main a[data-file-path], [data-file-title]',
+    )
+    script = replace_once(
+        script,
+        '  const url = link.getAttribute("href");\n  const section = link.closest(".subpage");',
+        '  const url = link.getAttribute("href");\n'
+        '  const lookupKey = link.dataset.filePath || url;\n'
+        '  const section = link.closest(".subpage");',
+    )
+    script = replace_once(
+        script,
+        'const previous = searchableFiles.get(url);',
+        'const previous = searchableFiles.get(lookupKey);',
+    )
+    script = replace_once(
+        script,
+        'searchableFiles.set(url, {',
+        'searchableFiles.set(lookupKey, {',
+    )
+    script = replace_once(
+        script,
+        'const filename = decodeURIComponent(url.split("/").at(-1));',
+        'const filename = link.dataset.filePath?.split("/").at(-1) || url.slice(1);',
+    )
+    script = replace_once(
+        script,
+        'if (previous && section?.id === "study-guide")',
+        'if (previous && section?.matches("#study-guide,.library-page"))',
+    )
+    script = replace_once(
+        script, '!file.url.startsWith("learning-center/")', '!file.url.startsWith("#")'
+    )
+    script = replace_once(
+        script, 'file.url.startsWith("learning-center/")', 'file.url.startsWith("#learn-")'
+    )
+    script = replace_once(
+        script,
+        'window.addEventListener("hashchange", () => showView(true));',
+        """document.querySelectorAll("[data-scroll-top]").forEach(link => {
+  link.addEventListener("click", event => {
+    event.preventDefault();
+    link.closest(".library-page").querySelector("h1").focus({ preventScroll: true });
+    window.scrollTo(0, 0);
+  });
+});
+window.addEventListener("hashchange", () => showView(true));""",
+    )
+    theme = (ROOT / "assets/theme.js").read_text()
+    return replace_once(script, '<script src="assets/theme.js"></script>', f"<script>\n{theme}</script>")
+
+
+class VerifyHTML(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.ids = set()
+        self.fragments = set()
+
+    def handle_starttag(self, tag, attrs):
+        attrs = dict(attrs)
+        identifier = attrs.get("id")
+        if identifier:
+            if identifier in self.ids:
+                raise ValueError(f"Duplicate ID {identifier}")
+            self.ids.add(identifier)
+        for attr in ("href", "src"):
+            value = attrs.get(attr)
+            if not value:
+                continue
+            uri = urlsplit(value)
+            if value.startswith("#"):
+                self.fragments.add(uri.fragment)
+            elif uri.scheme not in ("https", "http", "data", "mailto"):
+                raise ValueError(f"Unexpected relative or unsafe URL {value!r}")
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--links", required=True, type=Path)
+    parser.add_argument("--output", required=True, type=Path)
+    parser.add_argument("--allow-folder-fallback", action="store_true")
+    args = parser.parse_args()
+    links = json.loads(args.links.read_text())
+    for url in links.values():
+        if url is None:
+            continue
+        parts = urlsplit(url)
+        if parts.scheme != "https" or parts.netloc not in DRIVE_HOSTS:
+            raise ValueError(f"Expected a Google Drive URL, received {url!r}")
+    build = PublishBuild(links, args.allow_folder_fallback)
+    page = build.build()
+    checker = VerifyHTML()
+    checker.feed(page)
+    checker.close()
+    unmatched = checker.fragments - checker.ids
+    if unmatched:
+        raise ValueError(f"Links pointing to missing sections: {sorted(unmatched)}")
+    byte_count = len(page.encode("utf-8"))
+    if byte_count >= 4_000_000:
+        raise ValueError(f"Convika page exceeds its 4 MB limit: {byte_count:,} bytes")
+    args.output.write_text(page)
+    print(f"{len(build.pages)} library pages, {len(build.images)} embedded illustrations, "
+          f"{len(build.used_files)} resource links, {len(build.unavailable)} omitted rows, "
+          f"{len(build.missing)} folder fallbacks, "
+          f"{byte_count:,} bytes")
+
+
+if __name__ == "__main__":
+    main()

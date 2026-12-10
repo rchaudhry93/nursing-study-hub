@@ -2,28 +2,56 @@
 
 [Library index](../README.md) · [Topic map](../topic-map.md)
 
-**Search terms:** HPO axis, GnRH FSH LH, ovulation, PMS, perimenopause, MHT, hormone therapy.
+**Search terms:** HPO axis, GnRH FSH LH, ovulation, PMS, perimenopause, MHT, hormone therapy, menarche, puberty, spinnbarkeit, luteal, proliferative, secretory
 
-## Why do bleeding, cramps, and hormone-related symptoms change across the cycle and lifespan?
+## Why do my cramps start just as my premenstrual symptoms begin to fade?
 
-The hypothalamus signals with GnRH. The pituitary releases FSH and LH. FSH supports follicle development and rising estrogen rebuilds the uterine lining. A sustained rise in estrogen before ovulation helps trigger the LH surge, releasing an oocyte. The remaining follicle forms the corpus luteum, which makes progesterone to support a receptive lining. Without a pregnancy, the corpus luteum regresses and falling hormones trigger shedding.
+Imagine two calendars laid over one another. On one, the ovary prepares to release an egg. On the other, the uterus prepares a lining that could support implantation. Hormones keep the calendars aligned. Symptoms become easier to understand once you locate them on both.
 
-## Match the symptom to the mechanism
+## Why bleeding is called day one
 
-- **Premenstrual symptoms:** Physical or mood symptoms recur before menses and ease around its onset. A symptom diary helps establish timing and burden. Teach supportive sleep, activity and symptom management, and refer for persistent or severe problems.
-- **Primary dysmenorrhea:** Prostaglandin-related contractions cause cramping around menses. Heat and an appropriate NSAID may help if safe for the patient. **Secondary dysmenorrhea** accompanies pelvic pathology, such as endometriosis. New worsening pain, heavy bleeding or pain outside menses calls for evaluation.
-- **Menopause:** Declining and erratic ovarian function during the transition can produce hot flashes, sleep changes and vaginal dryness. Menopause is identified retrospectively after 12 months without menstruation when other causes are excluded. Bleeding after menopause warrants assessment. Discuss bone health, cardiovascular risk, activity, and treatment options. Menopausal hormone therapy depends on symptoms, uterus status, history, and risks. A person with a uterus typically needs endometrial protection when using systemic estrogen.
+A cycle begins with the visible end of the previous cycle’s preparation. If pregnancy did not occur, the old corpus luteum regresses. Estrogen and progesterone fall. Without that support the lining breaks down. Local prostaglandins stimulate uterine contractions, helping expel the tissue and sometimes causing cramps.
 
-Teach gentle external hygiene and symptom reporting. Ask about pain, bleeding, discharge, activities and what products the patient uses. Check pregnancy possibility and medication cautions when relevant.
+Meanwhile, pulses of GnRH from the hypothalamus signal the pituitary to release FSH and LH. FSH supports developing ovarian follicles. As a follicle grows, estrogen rises and rebuilds the lining. Sustained high estrogen helps trigger an LH surge, which leads to ovulation.
+
+The emptied follicle becomes the **corpus luteum**. Its progesterone changes the rebuilt lining into tissue ready to support implantation. This is also when basal temperature usually rises. If there is no continuing pregnancy signal, hormone support falls again. You have arrived back at day one.
+
+## Is day 14 a rule or an example?
+
+The class starts with a 28-day cycle so you can see the hormone sequence. A common mistake is to keep the same ovulation date when the cycle length changes. Most variation in cycle length occurs before ovulation, while a follicle is developing. The time from ovulation to the next period often averages about two weeks, although it varies too.
+
+For a rough illustration, count back 14 days from the expected end of a 32-day cycle. That places ovulation around day 18. In a 24-day cycle the same estimate lands near day 10. These are estimates for understanding the pattern, never a guarantee of safe or fertile days.
 
 ## Worked example
 
-A patient reports new painful bleeding two years after her final period. The timing makes this postmenopausal bleeding, which needs assessment. Gather the amount, duration, associated pain, and medication history and arrange evaluation. Typical menopause counseling about dryness does not answer the cause of new bleeding.
+A patient records irritability and breast tenderness for several days before bleeding, then cramps on day one. The first symptoms easing with menses supports a premenstrual pattern. The new cramping fits prostaglandin activity. Heat can improve comfort and an appropriate NSAID can reduce prostaglandin production when safe. Ask about pregnancy possibility, medication risks and impact on daily life.
+
+Change the history to progressively worse pain between periods or with intercourse. That deserves evaluation for a secondary cause such as endometriosis. Ask about heavy bleeding, discharge and products used. Gentle external hygiene will not correct pelvic disease.
+
+## What happens when ovulation becomes unpredictable?
+
+In perimenopause, inconsistent follicle activity means less predictable estrogen and progesterone patterns. Irregular periods, hot flashes, broken sleep and vaginal dryness can follow. After 12 months without menstruation when other causes are excluded, menopause is identified retrospectively. Bleeding after that point needs evaluation.
+
+Discuss activity, bone and cardiovascular health, and the patient’s symptom goals. Remember what estrogen did to the lining. That growth effect explains why someone with a uterus usually needs endometrial protection when taking systemic estrogen. Review risks and treatment options individually.
+
+## Which tissue is the phase name describing?
+
+Breast development (thelarche), pubic hair development (pubarche) and the first menstrual period (menarche) mark different changes in puberty. Early cycles can be irregular while ovulatory signaling matures. Ask about the bleeding pattern and impact on activity.
+
+A growing ovarian follicle produces estrogen while the uterine lining proliferates. The same stretch of time can therefore be called follicular in the ovary and proliferative in the uterus after menstruation. Stretchy mucus near ovulation is called spinnbarkeit. After ovulation, the ovarian luteal phase corresponds to the uterine secretory phase as progesterone prepares the lining. Picture the two calendars when a question switches from a hormone to a tissue.
+
+**Self-check:** Why might a patient tracking fertility see clear, stretchy mucus before seeing a sustained rise in morning temperature?
+
+### Show the reasoning
+
+The signs come from different parts of the cycle. Rising estrogen before ovulation changes cervical mucus. Progesterone from the corpus luteum after ovulation tends to raise basal temperature. The mucus can suggest approaching fertility, while a sustained temperature rise is usually retrospective. Illness and disrupted sleep can also affect temperature.
 
 ## Course sources and references
 
+- Group review — Cycle tables and semester notes pages 28–29.
+- Page 24, limits of calendar estimates. [N1_day2-september.pptx.pdf](../../resources/maternal-newborn-reproduction/N1_day2-september.pptx.pdf).
+- Pages 7–11, the 28-day example, variable cycles and ovulation clues. Pages 4–9, ovarian hormones and uterine lining. [Maternity Day 1.pdf](../../resources/maternal-newborn-reproduction/transcripts/Maternity%20Day%201.pdf).
 - PDF pages 3–26, reproductive physiology, pain and menopause. [_N1_day1-complete.pdf](../../resources/maternal-newborn-reproduction/_N1_day1-complete.pdf).
-- Pages 4–9, ovarian hormones and uterine lining. [Maternity Day 1.pdf](../../resources/maternal-newborn-reproduction/transcripts/Maternity%20Day%201.pdf).
 - Pages 3–4. [Comprehensive Maternity study guide.pdf](../../resources/maternal-newborn-reproduction/study-guides/Comprehensive%20Maternity%20study%20guide.pdf).
 
 ## Related lessons

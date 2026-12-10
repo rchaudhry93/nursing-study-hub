@@ -2,33 +2,59 @@
 
 [Library index](../README.md) · [Topic map](../topic-map.md)
 
-**Search terms:** LARC, IUD, Nexplanon, DMPA, Depo-Provera, LAM, Billings, ACHES, folic acid, carrier screening.
+**Search terms:** LARC, IUD, Nexplanon, DMPA, Depo-Provera, LAM, Billings, ACHES, folic acid, carrier screening, ACHES warning signs, GINA, carrier risk
 
-## How can I help someone choose a contraceptive method or prepare for pregnancy?
+## How do I help someone choose contraception when every option sounds reasonable?
 
-Start with the patient’s goals, pregnancy timing, medical history, privacy, STI protection, ability to use a method, and preferences about bleeding patterns. Use shared decision-making. For someone planning pregnancy, ask about chronic conditions, medications, immunizations, family history, prior pregnancies, substance exposures and barriers to care.
+“I work rotating shifts. I want a baby in a few years, and I sometimes see flashing lights before a migraine.” Start with what each detail changes. A daily routine may be difficult, reversibility matters and the visual symptoms may be aura. Clarify the history before discussing an estrogen-containing pill, patch or ring. Migraine with aura makes combined hormonal contraception unsafe because of stroke risk.
 
-## Compare what each method requires
+## Move the decision into an ordinary week
 
-- **Barrier:** External and internal condoms reduce STI transmission risk and prevent sperm from entering when used correctly. Diaphragms and cervical caps cover the cervix and require product-specific instructions. A condom can be paired with another method for STI protection.
-- **Combined hormonal:** Pills, patches, or rings use estrogen and progestin. Review contraindications such as migraine with aura or significant clot risk. Teach serious warning signs such as acute chest pain, shortness of breath or one-sided leg swelling.
-- **Progestin-only and LARC:** Progestin-only pills have product-specific timing. Depot medroxyprogesterone (Depo-Provera) requires repeat visits. Implants such as etonogestrel (Nexplanon) and intrauterine devices provide long-acting reversible protection. Copper IUDs impair sperm function. Hormonal IUDs thicken cervical mucus and have additional local effects.
-- **Fertility awareness and lactation:** Basal body temperature rise generally follows ovulation. The Billings approach tracks changes in cervical mucus. LAM requires all three: under six months postpartum, periods have not returned, and fully or nearly fully breastfeeding with appropriate feeding intervals. Teach what to do when criteria change.
-- **Emergency methods and sterilization:** Emergency contraception after unprotected intercourse is time-sensitive and method-dependent. Sterilization is intended to be permanent. A vasectomy needs follow-up confirmation before relying on it.
+Ask when the patient wants to think about contraception. At each sexual encounter, external or internal condoms can reduce STI transmission as well as pregnancy risk. A diaphragm or cervical cap covers the cervix but does not offer equivalent STI protection. A condom can accompany another contraceptive method.
 
-Preconception care includes folic acid counseling, medication and exposure review, optimization of chronic disease, and referral for genetic counseling when indicated. Explain that carrier screening estimates reproductive risk and is voluntary. Offer qualified interpretation and support informed choices without pressure.
+If the patient prefers a daily method, discuss the particular progestin-only pill’s timing and missed-dose instructions. Depot medroxyprogesterone (DMPA) replaces a daily task with repeat injections. Ask about access to appointments and how soon pregnancy might be desired after stopping.
+
+An etonogestrel implant such as Nexplanon suppresses ovulation. A hormonal IUD makes cervical mucus harder for sperm to traverse. Copper interferes with sperm function without hormones. These long-acting reversible methods remove daily timing from the equation. Discuss bleeding preferences, insertion, removal and privacy before assuming convenience decides the choice.
 
 ## Worked example
 
-A patient wants a long-acting method and also wants protection against sexually transmitted infections. Explain that an implant or IUD can cover long-term pregnancy prevention and that a correctly used condom adds STI protection. Ask about preferences, discuss side effects and follow-up, and use teach-back. The two strategies address different goals.
+A breastfeeding patient asks whether the absence of periods protects them. Ovulation can precede the first period. Lactational amenorrhea (LAM) requires all three conditions together. The infant is under six months, periods have not returned and breastfeeding is full or nearly full with appropriate short feeding intervals. If long gaps develop, arrange another method before relying on the previous pattern.
+
+Likewise a basal temperature rise usually confirms ovulation after it happens. The Billings method follows cervical mucus changes to recognize fertile days. Neither observation should be improvised as a guarantee. After unprotected intercourse, discuss emergency contraception promptly because options depend on timing. Sterilization is intended to be permanent, and vasectomy needs follow-up confirmation before reliance.
+
+## What changes when the goal becomes pregnancy?
+
+Review folic acid before conception because early development begins before many missed periods. Review medicines, chronic disease control, vaccines, substance exposures and family history. Offer voluntary carrier screening and genetic counseling. Ask the patient to explain their chosen plan and when to seek help. The classroom reminder ACHES groups abdominal, chest, headache, eye and severe leg symptoms. Sudden chest pain, breathlessness, severe headache, vision loss, severe abdominal pain or one-sided leg swelling warrant urgent evaluation.
+
+## When the baby sleeps longer, what changes for contraception?
+
+The lecture spends time on the spacing of feeds because a monthly period is a late signal that fertility may have returned. Frequent nursing helps suppress the hormonal signals that drive ovulation. As gaps lengthen, that suppression becomes less predictable. Ovulation can happen before the next period gives any warning.
+
+For LAM, check the whole day and night. In addition to no return of periods, full or nearly full breastfeeding and an infant younger than six months, feeding intervals should be no longer than four hours by day or six hours at night. Ask when the baby actually feeds, including changes after a return to work. Help the patient arrange a backup plan before the routine changes.
+
+## What should the patient remember three months from now?
+
+Ask the patient to imagine a new severe symptom while using combined hormonal contraception. The ACHES reminder pairs **A** with severe abdominal pain, **C** with chest pain or sudden breathlessness, **H** with a new severe headache, **E** with sudden eye or vision changes and **S** with severe leg pain or swelling. A painful swollen calf followed by breathlessness can signal a clot that has reached the lungs. Obtain emergency help for acute symptoms. The patient needs to recognize the danger before they can name its cause.
+
+Before carrier screening, ask what the patient wants to learn and who might see the results. In the US, GINA addresses genetic discrimination in many employment and health insurance settings. Life, disability and long-term care coverage fall outside those federal protections. Offer a genetics referral for individual questions.
+
+**Self-check:** A four-month-old now sleeps eight hours at night. The parent has no periods and breastfeeds exclusively. Can they still rely on LAM alone?
+
+### Show the reasoning
+
+The overnight gap exceeds the interval used for this method. Exclusive breastfeeding and no period are only part of the assessment. Discuss another method promptly and ask about recent unprotected intercourse because emergency contraception may be time-sensitive. A longer sleep stretch changes the contraceptive plan without requiring a change to the family’s feeding goals.
 
 ## Course sources and references
 
-- PDF pages 27–48, methods, preconception and genetics. [_N1_day1-complete.pdf](../../resources/maternal-newborn-reproduction/_N1_day1-complete.pdf).
-- Pages 21–26, condom use and dual protection. [Maternity Day 1.pdf](../../resources/maternal-newborn-reproduction/transcripts/Maternity%20Day%201.pdf).
+- [NIH overview of genetic discrimination](https://www.genome.gov/about-genomics/policy-issues/Genetic-Discrimination).
+- Group review — Maternal review charts, semester notes pages 29–30 and final practice cases.
+- [CDC, lactational amenorrhea criteria and feeding intervals](https://www.cdc.gov/contraception/hcp/usmec/lactational-amenorrhea-method.html).
+- Pages 21–22, instructor discussion of breastfeeding frequency. Pages 21–26, condom use and dual protection. [Maternity Day 1.pdf](../../resources/maternal-newborn-reproduction/transcripts/Maternity%20Day%201.pdf).
+- Pages 28–30, lactational amenorrhea and feeding intervals. PDF pages 27–48, methods, preconception and genetics. [_N1_day1-complete.pdf](../../resources/maternal-newborn-reproduction/_N1_day1-complete.pdf).
 - Course method comparison. [Contraceptives study tool.pdf](../../resources/maternal-newborn-reproduction/Contraceptives%20study%20tool.pdf).
 
 ## Related lessons
 
 - [Menstrual physiology, dysmenorrhea, and menopause](menstrual-cycle-and-menopause.md)
 - [Signs of pregnancy, including Chadwick sign](pregnancy-signs-and-development.md)
+- [Inheritance patterns and pregnancy probabilities](inheritance-patterns.md)

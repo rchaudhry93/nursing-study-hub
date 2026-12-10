@@ -2,38 +2,63 @@
 
 [Library index](../README.md) · [Topic map](../topic-map.md)
 
-**Search terms:** standard precautions, contact, droplet, airborne, sterile field, clean technique, N95, donning, doffing.
+**Search terms:** standard precautions, contact, droplet, airborne, sterile field, clean technique, N95, donning, doffing, C. difficile, strike-through
 
-## How do I decide which precautions apply before I go into the room?
+## My gloves are still clean-looking. Why change them halfway through care for the same patient?
 
-Start with standard precautions for everyone and choose protection for the contact, splash, or exposure expected from the task. Add route-specific precautions when an infection is suspected or known to require them. Check room signage and facility protocol.
+You help a patient with toileting, then reach for the supplies to care for their IV site. You have stayed in the same room with the same person. What changed? You are about to carry material from one body site to a place where the skin barrier has been interrupted.
 
-## Find a link you can break
+## Follow the route your hands would take
 
-The chain is infectious agent → reservoir → exit → transmission → entry → susceptible host. Hand hygiene breaks transfer. Safe disposal and environmental cleaning reduce exposure. Covering drainage controls an exit route. Sterile technique protects a vulnerable entry route. Vaccination can reduce host susceptibility.
+In this example, organisms normally present in the bowel have a reservoir. Stool carries them out. A gloved hand could move them to an access site. The break in the skin could provide entry into a person whose defenses are already stressed by illness. No part of that trip requires visible dirt.
 
 ![The chain of infection](infection-chain.png)
 
 **Text description:** An infectious agent starts in a reservoir, leaves through a portal of exit, travels by a transmission route, enters through a portal of entry, and reaches a susceptible host. Nursing actions can interrupt any link.
 
-- **Medical asepsis:** Clean technique reduces the number and spread of organisms.
-- **Surgical asepsis:** Sterile technique protects key items and the field from all microorganisms. Replace a contaminated item. Follow the procedure and policy for which technique a wound or device requires.
-- **Contact:** Gown and gloves as indicated by the isolation policy, with attention to room equipment and surfaces.
-- **Droplet:** Use the specified medical mask and add eye protection based on pathogen and task.
-- **Airborne:** Use an appropriate fit-tested respirator and airborne isolation room when indicated. Perform the required seal check.
-- **Protective environment and splash risk:** A protective environment shields selected immunocompromised patients from environmental hazards. Splash risk can require face and eye protection regardless of the room’s isolation category.
+Removing the used gloves, performing hand hygiene and preparing fresh protection for the next task breaks the route. Covering drainage limits what leaves a wound. Cleaning shared equipment prevents another person’s hands from carrying it farther. Each choice interrupts a different link.
 
-The class donning sequence is gown, mask or respirator, eye protection, gloves. Follow the posted removal sequence and location, avoid touching contaminated surfaces, and perform hand hygiene. For spore-forming infections, follow organism-specific handwashing and environmental disinfection guidance.
+## What protection belongs at the door?
+
+Standard precautions apply to every patient. Anticipate what the task may expose. Emptying a container that might splash calls for facial and eye protection even when there is no isolation sign. Add the posted transmission precautions for suspected or confirmed conditions.
+
+For contact precautions, consider how your clothing and hands touch bedding and equipment. Use gown and gloves as directed. For droplets, protect the nose and mouth with the specified medical mask and use indicated eye protection. Airborne precautions require appropriate room controls and a fit-tested respirator with a seal check. A protective environment has a different aim, reducing environmental exposure for selected highly immunocompromised patients.
+
+The class sequence after hand hygiene is gown, mask or respirator, eye protection, then gloves over cuffs. During removal, think about which outward surfaces were exposed. Follow the posted order and location, clean hands as directed and use organism-specific washing and cleaning procedures.
+
+## Would you wear the same protection for both visits?
+
+The instructor asks you to change the task while keeping the same room sign. On the first visit, you stand at the doorway to discuss the discharge plan with a patient on standard precautions. On the second, you provide care that may spray body fluid toward your face. The patient’s diagnosis has stayed the same. Your exposure has changed.
+
+Start with the protection required for the posted precautions. Then mentally rehearse the task. Where could fluid land? What could your sleeves touch? Protect those areas before starting. Gloves protect hands, but a gloved hand that adjusts your glasses has just connected the task to your face. Clean hands and a change of gloves matter at transitions, even within one visit.
 
 ## Worked example
 
-A patient on contact precautions has a draining wound that must be irrigated. The contact order points to gown and gloves. Irrigation adds splash risk, so choose eye and face protection as indicated. Check the order and infection-control policy for clean versus sterile technique. Each decision addresses a different route of exposure.
+You put on sterile gloves for a procedure and reach up to adjust your glasses. Can you continue because the glasses look clean?
+
+Clean technique reduces spread during ordinary care. Sterile technique protects a field and key items that must remain sterile. Your glasses were outside that field. Pause, replace the contaminated gloves and address anything they touched according to procedure. The useful habit is to reconstruct where your hands have been before deciding what they can touch next.
+
+## What changes when the door sign names a route?
+
+For pulmonary tuberculosis, think airborne protection. Measles also calls for airborne precautions. Varicella adds contact precautions to airborne protection. Influenza and pertussis commonly call for droplet precautions, with task-specific additions. Verify the posted plan for the patient and procedure. A mnemonic that gives only one route can miss another required barrier.
+
+With suspected C. difficile, follow contact precautions, use dedicated equipment and appropriate sporicidal environmental cleaning. Gloves and careful removal matter because spores can remain on hands. Alcohol rub has limited activity against spores. Follow site soap-and-water guidance, especially with soiled hands and during outbreaks.
+
+Now imagine saline soaking through a sterile drape onto a nonsterile surface underneath. Moisture can carry contamination across a permeable barrier. Treat the affected area as contaminated, just as you would a sterile item that fell outside your view. Pause and replace compromised supplies before continuing.
+
+**Self-check:** A patient on droplet precautions needs help with a task that may splash the eyes. Does wearing the required medical mask finish the preparation?
+
+### Show the reasoning
+
+The mask covers the nose and mouth but leaves the eyes exposed. Add appropriate eye protection and any other barriers required by the task and posted precautions. A useful way to check yourself is to name each area you expect to be exposed and which barrier protects it.
 
 ## Course sources and references
 
+- [CDC transmission precautions](https://www.cdc.gov/infection-control/hcp/basics/transmission-based-precautions.html) and [C. difficile guidance](https://www.cdc.gov/c-diff/hcp/clinical-guidance/index.html).
+- Group review — P&R remediation sheet and practice sets, October 25 lab and precautions board.
+- Pages 21–27, changing the task and choosing protection. Asepsis, isolation and PPE discussion. [Infection Asepsis and PPE.pdf](../../resources/protection-and-regulation/transcripts/Infection%20Asepsis%20and%20PPE.pdf).
 - Slides 2–6. [Two Types of Asepsis Student Version.pptx](../../resources/protection-and-regulation/Two%20Types%20of%20Asepsis%20Student%20Version.pptx).
 - Slides 3–10. [Personal Protective Equipment Student Version.pptx](../../resources/protection-and-regulation/Personal%20Protective%20Equipment%20Student%20Version.pptx).
-- Asepsis, isolation and PPE discussion. [Infection Asepsis and PPE.pdf](../../resources/protection-and-regulation/transcripts/Infection%20Asepsis%20and%20PPE.pdf).
 - [CDC standard and transmission-based precautions](https://www.cdc.gov/infection-control/hcp/isolation-precautions/precautions.html).
 
 ## Related lessons

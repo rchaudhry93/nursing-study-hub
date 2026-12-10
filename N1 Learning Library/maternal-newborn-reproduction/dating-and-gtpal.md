@@ -2,31 +2,53 @@
 
 [Library index](../README.md) · [Topic map](../topic-map.md)
 
-**Search terms:** EDD, EDC, EDB, Naegele, Nägele, LMP, gravidity, parity, GPTAL, twins.
+**Search terms:** EDD, EDC, EDB, Naegele, Nägele, LMP, gravidity, parity, GPTAL, twins, gravida, para, GTPAL loss, term cutoff
 
-## How can I count twins, an early loss, and the current pregnancy without mixing up the categories?
+## How can someone be pregnant for the fourth time, have three living children and have given birth only twice?
 
-GTPAL records two kinds of information: pregnancy events for G, T, P and A, and individual living children for L. Ask about all pregnancies, how long they lasted, their outcomes, and how many children are living. Use sensitive language and protect privacy.
-
-## Work through each letter
-
-- **G, gravida:** Every pregnancy, including the current one.
-- **T, term:** Birth events at 37 completed weeks or later in the course classification. Terms such as early term can subdivide this interval clinically.
-- **P, preterm:** Birth events at 20 weeks through 36 weeks 6 days under the course cutoff.
-- **A, abortion or loss:** Pregnancy endings before 20 weeks under the course cutoff, including spontaneous or induced endings.
-- **L, living:** Number of living children. Twins count as one pregnancy event and can contribute two living children.
-
-Use the first day of a reliable last menstrual period for Nägele’s estimate: subtract three months, add seven days, and adjust the year as needed, or calculate 280 days from the LMP using a date tool. The calendar shortcut approximates 280 days and assumes a 28-day cycle. Irregular cycles or uncertain dates may require ultrasound-based dating per obstetric guidance. Use an established obstetric EDD for care.
+Draw a timeline with one space for each pregnancy. In a separate column write how many children from that pregnancy are living. The confusion usually starts when we try to make one number answer both questions.
 
 ## Worked example
 
-Current pregnancy, a prior twin birth at 35 weeks with both children living, a prior singleton at 39 weeks living, and a loss at 9 weeks yields **G4 T1 P1 A1 L3**. The twins count once under P and twice under L. If the first day of the LMP was August 1, 2026, the estimated due date is May 8, 2027 by either method.
+In private, ask permission to review prior pregnancies, including losses. Your patient describes a birth at 39 weeks, twins born at 35 weeks, a loss at 10 weeks and the current pregnancy at 24 weeks. All three children are living.
 
-**Self-check:** Does the current pregnancy add to T or P? **Answer:** It adds to G now. T, P or A describes a completed pregnancy event.
+Start by counting the spaces. There are four, so **G4**. Cover the current pregnancy with your hand. It has no birth outcome yet, even though it has passed 20 weeks.
+
+The 39-week birth adds one to **T**, the course category starting at 37 completed weeks. The twins arrived at 35 weeks, within the course preterm interval of 20 weeks through 36 weeks and 6 days. Their delivery adds one to **P**. It was one pregnancy ending early. The 10-week loss adds one to **A**, the category for pregnancy endings before 20 weeks, whether spontaneous or induced.
+
+Now count living children individually. One plus two gives **L3**. The record reads **G4 T1 P1 A1 L3**. In a shorter gravida/para history, parity would be two because both term and preterm births count. In GTPAL the P slot specifically means preterm.
+
+## Check your work by changing one fact
+
+What if the current pregnancy ends tomorrow with a live preterm singleton who survives? G stays four. You already counted this pregnancy. P increases to two and L increases to four. For the original history, T + P + A equals three, one less than G because one pregnancy is ongoing.
+
+## Where does the due date come from?
+
+Use the first day of the last reliable menstrual period. For April 10, 2026, subtract three months to January 10, add seven days to January 17 and move forward one year. Nägele’s estimate is January 17, 2027. The calendar shortcut can differ by days from counting 280 days.
+
+It assumes a roughly 28-day cycle. If ovulation was much later, that estimate makes the pregnancy seem further along. Clarify uncertain dates and early ultrasound findings with the obstetric team. Use the established obstetric due date for decisions.
+
+## Why do two charts call the same pregnancy six weeks and four weeks?
+
+Draw a line beginning on the first day of the last period. In a typical 28-day cycle, mark ovulation and possible fertilization about two weeks farther along. At six weeks on the obstetric clock, about four weeks may have elapsed since fertilization. The two estimates differ because their starting events differ.
+
+Now change the cycle. If ovulation occurred later than expected, an early scan might show less development than the menstrual date suggests. Clarify menstrual certainty, usual cycle length and the established ultrasound dating plan. Never infer the outcome of a pregnancy from a calendar discrepancy by itself.
+
+## A way to catch a charting mistake
+
+A handoff says G5 T2 P1 A1 L2 during an ongoing pregnancy. The completed events add to four. The current pregnancy brings the count to five. A smaller living count is possible. Ask sensitively about outcomes and who is living, allowing the patient to choose the language used for loss. The course uses 37 weeks exactly for the start of its term column. The clinical subdivision “early term” still belongs in that column.
+
+**Self-check:** The history includes twins delivered at 36 weeks and 6 days, a singleton delivered at exactly 37 weeks, a loss at 9 weeks and a current pregnancy. All three children are living. What changes across the one-day boundary?
+
+### Show the reasoning
+
+The twins contribute one preterm event, the singleton contributes one term event, and the loss contributes one to A. With the current pregnancy that gives **G4 T1 P1 A1 L3**. Had the twins been delivered one day later, the history would read **G4 T2 P0 A1 L3**. Only the timing category of that birth changes.
 
 ## Course sources and references
 
-- PDF pages 19–26, GTPAL and EDD. [N1_day2-september.pptx.pdf](../../resources/maternal-newborn-reproduction/N1_day2-september.pptx.pdf).
+- Group review — November 5 term clarification, dating tables and simplified pregnancy review.
+- Lines 48–50, the term and preterm boundaries. [Maternity Day 4.txt](../../resources/maternal-newborn-reproduction/transcripts/Maternity%20Day%204.txt).
+- Pages 20–24, counting births and estimating dates. PDF pages 19–26, GTPAL and EDD. [N1_day2-september.pptx.pdf](../../resources/maternal-newborn-reproduction/N1_day2-september.pptx.pdf).
 - Page 13, worked rules. [Comprehensive Maternity study guide.pdf](../../resources/maternal-newborn-reproduction/study-guides/Comprehensive%20Maternity%20study%20guide.pdf).
 
 ## Related lessons

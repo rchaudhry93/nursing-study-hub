@@ -2,26 +2,57 @@
 
 [Library index](../README.md) · [Topic map](../topic-map.md)
 
-**Search terms:** immunization, vaccine, live attenuated, inactivated, subunit, toxoid, mRNA, contraindication, VIS.
+**Search terms:** immunization, vaccine, live attenuated, inactivated, subunit, toxoid, mRNA, contraindication, VIS, vaccine examples, MMR, hepatitis B, varicella, pertussis, rabies
 
-## What should I check before giving a vaccine, and what protection should the patient expect?
+## If I got vaccinated this morning, am I protected tonight?
 
-Vaccination is administration of a vaccine. Immunization is acquiring protection, which can follow an active immune response or passive antibody transfer. The product, patient, timing, and exposure history affect how much protection develops.
+A patient is leaving for a family visit and wants to know whether today’s injection has already worked. The dose is documented. The immune response is still developing. **Vaccination** describes giving the product. **Immunization** describes gaining protection. They can occur on different timelines.
 
-## Use the product type to guide your questions
+## Why does a second dose sometimes matter?
 
-Live attenuated vaccines contain a weakened organism. Some people who are pregnant or severely immunocompromised need to avoid particular live products. Inactivated, recombinant or subunit, and toxoid products expose the immune system to killed organisms, selected components, or inactivated toxin. mRNA vaccines provide instructions for a specific antigen. Schedules and intervals depend on the product and indication.
+After a first encounter, the relatively few immune cells that recognize the target have to multiply. Some become memory cells. A later dose can call on that larger prepared group, strengthening or extending protection. In other series, an additional dose gives people who did not respond to the first dose another chance to develop protection. Use the actual product and immunization record to explain what the next dose is for.
 
-Check eligibility, vaccine and allergy history, prior reactions, current illness, pregnancy and immune status as applicable. Confirm the order, product, age indication, dose, route, site, storage and expiry. Give required information such as the applicable VIS, address questions, document product and lot, and observe according to the patient, product and policy. Distinguish common local soreness or brief fever from breathing difficulty, widespread hives or circulatory symptoms that require emergency response.
+## Seven vaccine labels, three questions
+
+The professor’s comparison starts with what reaches the body. Is it a whole organism, a selected target or instructions that let cells briefly make a target? That question gives the seven labels a structure.
+
+**Whole organism.** Live attenuated products use a weakened form that can still reproduce to a limited extent. Inactivated products cannot replicate. That difference is why immune status can change the decision even when two products protect against the same illness.
+
+**Selected target.** A subunit product presents a piece. Recombinant describes how an antigen was made, so a recombinant protein vaccine can also be a subunit vaccine. A toxoid focuses recognition on an inactivated toxin. If toxin causes much of the illness, recognizing the toxin itself is useful.
+
+**Instructions.** A viral vector carries genetic instructions in a modified virus. An mRNA product supplies a temporary message that cells can read. In either case, the immune system learns to recognize the resulting antigen. The classroom categories can overlap, so explain the feature each label describes.
 
 ## Worked example
 
-A patient taking a strongly immunosuppressing medicine is scheduled for vaccination. Identify the exact vaccine and medicine and verify eligibility before preparing the dose. A live product and a nonlive product may lead to different decisions. Explain the reason for checking and arrange appropriate follow-up rather than guessing from the word “vaccine.”
+A patient taking potent immune-suppressing therapy arrives for a live attenuated vaccine. They tolerated a different vaccine last month. Does that settle today’s decision?
+
+A live attenuated product relies on the body being able to control a weakened organism. A prior nonlive product did not present that same issue. Verify the exact product, therapy and degree of immune suppression against current guidance with the clinician before proceeding. Pregnancy can also change eligibility for particular live vaccines. Avoid assuming that all vaccines are excluded.
+
+## What else must be true before the dose counts?
+
+Review age, prior dates and intervals, current illness, allergies and what actually happened after prior doses. A sore arm differs from breathing difficulty. A contraindication can rule out a dose. A precaution calls for weighing timing, risks and benefits.
+
+Confirm the order, product, storage history, expiration, dose, site and route. Provide the applicable Vaccine Information Statement and answer questions. Document the product, lot, site and administration details. Observe according to current product, patient and facility guidance.
+
+Before leaving, ask the patient what they would do for mild soreness versus new wheezing, widespread hives or faintness. Rapid respiratory or circulatory change needs emergency response. Finish by confirming when protection is expected and whether another dose is needed for this particular product.
+
+## What does the product name actually tell you?
+
+Compare a live attenuated MMR or varicella vaccine with a recombinant hepatitis B surface antigen vaccine. The hepatitis B product shows the immune system a selected protein. A tetanus toxoid targets the harm caused by a toxin. Acellular pertussis products present selected components. The injected inactivated polio vaccine and current US rabies vaccines use inactivated virus. Verify the exact formulation because different products for the same disease can use different approaches.
+
+After a significant exposure, a clinician may recommend both a vaccine and specific immune globulin for an eligible person. The antibody provides immediate protection while the vaccine response develops. Explain the different timelines and confirm the individual schedule and sites using current guidance.
+
+**Self-check:** A patient says, “They gave me something that works immediately and wears off, so I must have had a live vaccine.” What question would separate two different ideas?
+
+### Show the reasoning
+
+Ask whether the product contained ready-made antibodies or asked the recipient’s immune system to learn a target. Immediate temporary protection suggests passive antibody transfer. “Live” describes a vaccine’s contents. It does not mean the recipient has already made antibodies. Verify the product in the record before discussing the expected time course.
 
 ## Course sources and references
 
-- Slides 3–14. [Vaccination Student Version.pptx](../../resources/protection-and-regulation/Vaccination%20Student%20Version.pptx).
-- Pages 24–28, vaccine platform and precautions. [Inflammation and Vaccination.pdf](../../resources/protection-and-regulation/transcripts/Inflammation%20and%20Vaccination.pdf).
+- Group review — October 25 vaccine board and P&R practice sets.
+- Slides 7–14, grouping the vaccine types. Slides 3–14. [Vaccination Student Version.pptx](../../resources/protection-and-regulation/Vaccination%20Student%20Version.pptx).
+- Pages 24–29, seven vaccine labels and the material being recognized. Pages 24–28, vaccine platform and precautions. [Inflammation and Vaccination.pdf](../../resources/protection-and-regulation/transcripts/Inflammation%20and%20Vaccination.pdf).
 - [CDC vaccine administration](https://www.cdc.gov/vaccines/hcp/imz-best-practices/vaccine-administration.html).
 
 **Source note:** The lecture gives an observation-time example. Use current product guidance and site protocol for actual observation and scheduling.
@@ -33,3 +64,4 @@ A patient taking a strongly immunosuppressing medicine is scheduled for vaccinat
 - [Asepsis, the chain of infection, and PPE](asepsis-isolation-and-ppe.md)
 - [Pregnancy nutrition, medications, and preparation for birth](../maternal-newborn-reproduction/prenatal-teaching-medicines-and-feeding.md)
 - [Labor cues and the newborn’s first assessment](../maternal-newborn-reproduction/labor-and-newborn-transition.md)
+- [When immunity is weak, misdirected or excessive](immune-problems.md)
