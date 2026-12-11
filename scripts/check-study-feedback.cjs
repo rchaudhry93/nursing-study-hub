@@ -14,12 +14,82 @@ for(const r of recall){
  assert.equal(card.reviewAnswer??card.answer,r.answerText)
 }
 console.log(cards.length,"cards checked,",deck.length,"recall answers matched")
-let click
 const el=()=>({classList:{toggle(){}},dataset:{},setAttribute(){},querySelectorAll:()=>[],querySelector:()=>null,append(){},addEventListener(){},select(){},focus(){},getBoundingClientRect:()=>({width:0,height:0})})
-const document={querySelector:()=>el(),createElement:el,querySelectorAll:()=>[],body:el(),addEventListener:(name,cb)=>{if(name==='click')click=cb}}
-const memory=new Map()
-const press=dataset=>click({target:{closest:()=>({dataset,hasAttribute:()=>false})}})
-vm.runInNewContext(script+String.raw`
+const progressKey = "n1-finals-arcade-v2-progress"
+const legacyPrefix = "n1-finals-arcade-v1-"
+const memory=new Map([
+  [legacyPrefix + "missed", "{}"],
+  [legacyPrefix + "practiced", JSON.stringify(["symptoms-0","priority-0","hard-recall-4","match-999","symptoms-0"])],
+  [legacyPrefix + "mastered", JSON.stringify(["hard-match-0"])],
+  [legacyPrefix + "flagged-rounds", JSON.stringify(["cases-0","hard-cases-0"])],
+])
+function runArcade(source, checks, storage = memory) {
+ let click
+ const document={querySelector:el,createElement:el,querySelectorAll:()=>[],body:el(),addEventListener:(name,cb)=>{if(name==='click')click=cb}}
+ const press=dataset=>click({target:{closest:()=>({dataset,hasAttribute:()=>false})}})
+ vm.runInNewContext(source+checks,{
+  assert,document,window:{addEventListener(){},scrollTo(){},top:1,self:2},location:{hash:'#essential-games'},
+  localStorage:{getItem:key=>storage.get(key)??null,setItem:(key,value)=>storage.set(key,value)},console,press,setTimeout:()=>{}
+ },{filename:'arcade.js',displayErrors:false})
+}
+// Reorder the data before startup and insert a new round at a former legacy position.
+// Both a legacy save and a v2 reload should still find the same questions and feedback.
+const reordered = script.replace('const coreRounds = makeRounds(games);', `
+ games.match.reverse();
+ const {legacyIndex, ...sample} = games.match[0];
+ games.match.unshift({...sample,id:"migration-test-round",title:"New round"});
+ games.symptoms.reverse();
+ games.cases.reverse();
+ hardGames.cases.reverse();
+ const coreRounds = makeRounds(games);
+`)
+assert.notEqual(reordered,script)
+const migrationChecks = String.raw`
+assert.equal(byKey.size,everyRound.length);
+assert.equal(legacyRoundKeys.size,509);
+assert.equal(missed.size,0);
+assert.equal(practiced.size,1);
+assert(practiced.has("symptoms-delirium-and-dementia"));
+assert(mastered.has("hard-match-focused-health-assessment-1"));
+assert(flaggedRounds.has("cases-lunch-is-untouched"));
+assert(flaggedRounds.has("hard-cases-lunch-is-untouched"));
+assert(!legacyRoundKeys.has("priority-0"));
+assert(!legacyRoundKeys.has("hard-recall-4"));
+assert.equal(byKey.get(legacyRoundKeys.get("match-0")).data.title,"Ethics at the bedside");
+assert(itemNotes["match-ethics-at-the-bedside"][0].includes("informed patient"));
+`
+runArcade(reordered, migrationChecks)
+assert.deepEqual(JSON.parse(memory.get(progressKey)),{
+ missed:[],
+ practiced:["symptoms-delirium-and-dementia"],
+ mastered:["hard-match-focused-health-assessment-1"],
+ "flagged-rounds":["cases-lunch-is-untouched","hard-cases-lunch-is-untouched"],
+})
+assert(JSON.parse(memory.get(legacyPrefix + "practiced")).includes("priority-0"))
+const migratedSnapshot = memory.get(progressKey)
+runArcade(script, migrationChecks)
+assert.equal(memory.get(progressKey),migratedSnapshot)
+runArcade(reordered, String.raw`
+hardMode=false;
+selections.unit=-1;
+const symptom = "symptoms-delirium-and-dementia";
+startRound(symptom);
+session.state.symptomLocations = session.state.symptomClues.map(clue=>clue[1]);
+interaction("symptom-check","check");
+assert(app.innerHTML.includes('data-insert-chart="cases-lunch-is-untouched"'));
+toggleRoundFlag("cases-lunch-is-untouched");
+`)
+runArcade(script, String.raw`
+assert(!flaggedRounds.has("cases-lunch-is-untouched"));
+assert(flaggedRounds.has("hard-cases-lunch-is-untouched"));
+assert(practiced.has("symptoms-delirium-and-dementia"));
+assert(mastered.has("symptoms-delirium-and-dementia"));
+`)
+console.log("Arcade progress migration, reordered rounds and reload checked")
+
+runArcade(script, String.raw`
+assert.equal(missed.size, 0)
+assert(practiced.has("symptoms-delirium-and-dementia"))
 let all=0;
 for(const h of [false,true]){
  hardMode=h;selections.unit=-1;
@@ -69,7 +139,9 @@ for (const hard of [false,true]) {
    session.state.symptomLocations=session.state.symptomClues.map(row=>row[1]);
    interaction('symptom-check','check');
    assert(session.state.done);
-   const paired=r.key.replace('symptoms-','cases-');
+   const matches=everyRound.filter(other=>fits(other) && other.mode.id==="cases" && other.data.id===d.caseId);
+   assert.equal(matches.length,1,r.key);
+   const paired=matches[0].key;
    assert(app.innerHTML.includes('data-insert-chart="'+paired+'"'));
    press({insertChart:paired});
    assert.equal(session.position,1);assert.equal(session.queue[1].key,paired);
@@ -100,4 +172,4 @@ for (const hard of [false,true]) {
  }
 }
 console.log(counts);
-`,{assert,document,window:{addEventListener(){},scrollTo(){},top:1,self:2},location:{hash:'#essential-games'},localStorage:{getItem:k=>memory.get(k),setItem:(k,v)=>memory.set(k,v)},console,press,setTimeout:()=>{}},{filename:'arcade.js',displayErrors:false})
+`)
