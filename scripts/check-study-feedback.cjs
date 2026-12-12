@@ -23,6 +23,12 @@ const memory=new Map([
   [legacyPrefix + "mastered", JSON.stringify(["hard-match-0"])],
   [legacyPrefix + "flagged-rounds", JSON.stringify(["cases-0","hard-cases-0"])],
 ])
+const topicOptions = hub.match(/<select id="flashcard-topic">([\s\S]*?)<\/select>/)[1]
+const reversedTopics = [...topicOptions.matchAll(/<option>([^<]+)<\/option>/g)].map(match => match[1]).reverse()
+const shortcuts = [...hub.matchAll(/data-practice-topic="([^"]+)"/g)].map(match => match[1])
+assert.equal(shortcuts.length, 6)
+assert.deepEqual(new Set(shortcuts), new Set(reversedTopics))
+assert(hub.includes("cardTopic.value = link.dataset.practiceTopic;"))
 function runArcade(source, checks, storage = memory) {
  let click
  const document={querySelector:el,createElement:el,querySelectorAll:()=>[],body:el(),addEventListener:(name,cb)=>{if(name==='click')click=cb}}
@@ -77,7 +83,8 @@ startRound(symptom);
 session.state.symptomLocations = session.state.symptomClues.map(clue=>clue[1]);
 interaction("symptom-check","check");
 assert(app.innerHTML.includes('data-insert-chart="cases-lunch-is-untouched"'));
-toggleRoundFlag("cases-lunch-is-untouched");
+setRoundFlag("cases-lunch-is-untouched", false);
+setRoundFlag("cases-lunch-is-untouched", false);
 `)
 runArcade(script, String.raw`
 assert(!flaggedRounds.has("cases-lunch-is-untouched"));

@@ -66,11 +66,11 @@ Report all sources of potassium and the medicine that reduces its excretion. Inc
 
 ### 3. Which history changes the nitroglycerin decision?
 
-A patient with new chest pain reports taking tadalafil. What do you tell the responding team?
+A patient with new chest pain reports taking tadalafil last night. What do you do, and what do you tell the responding team?
 
 ### Show the reasoning
 
-Activate the urgent chest-pain pathway and report the drug and when it was taken before any nitrate is administered. Combining a nitrate with recent PDE-5 inhibitor exposure can cause profound hypotension. Verify medication timing and the treatment plan with the team.
+Activate the chest-pain pathway, withhold nitroglycerin, and report the last tadalafil dose. Tadalafil can magnify the drop in blood pressure from a nitrate. The acute coronary syndrome guideline advises avoiding nitrates within 48 hours of tadalafil. Continue the urgent assessment and verify the treatment plan. [ACC/AHA acute coronary syndrome guideline](https://www.jacc.org/doi/10.1016/j.jacc.2024.11.009)
 
 ## Key terms at a glance
 

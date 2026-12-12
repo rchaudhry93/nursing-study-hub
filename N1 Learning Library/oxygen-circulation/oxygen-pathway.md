@@ -18,7 +18,7 @@ Imagine two breaths. One brings in 500 mL and the other 200 mL. Suppose 150 mL o
 
 Now slow the rate, too. The body keeps making carbon dioxide, but fewer effective breaths carry it out. Rising carbon dioxide can deepen drowsiness. Supplemental oxygen can keep saturation up for a time while this happens. That is why you watched chest excursion and checked responsiveness as well as counting breaths. Together they tell you about **ventilation**.
 
-![The oxygen pathway](oxygen-pathway.png)
+![The oxygen pathway](oxygen-pathway.svg)
 
 **Text description:** Air moves into the alveoli by ventilation. Oxygen crosses into pulmonary capillary blood by diffusion. Hemoglobin carries oxygen in the bloodstream. Blood flow delivers oxygen to the tissues by perfusion. Pulmonary perfusion brings blood to the alveoli before systemic perfusion delivers it to the tissues.
 

@@ -2,7 +2,7 @@
 
 [Library index](../README.md) · [Topic map](../topic-map.md)
 
-**Search terms:** K+, hypokalemia, hyperkalemia, U wave, peaked T, hemolysis, arrhythmia, potassium replacement, insulin and dextrose, salt substitute, peaked T wave, insulin shift
+**Search terms:** K+, hypokalemia, hyperkalemia, ECG, QRS, U wave, peaked T, hemolysis, arrhythmia, potassium replacement, insulin and dextrose, salt substitute, peaked T wave, insulin shift
 
 ## Two patients say their legs feel heavy
 
@@ -18,7 +18,7 @@ When potassium outside a skeletal muscle cell falls, that cell may start farther
 
 When potassium outside the cell rises, the resting voltage becomes less negative. If the membrane stays in that state, some of the sodium channels it needs for another impulse become unavailable. Conduction can slow. That helps explain how Devin and Lucia can both feel weak.
 
-![Low and high potassium](potassium-comparison.png)
+![Low and high potassium](potassium-comparison.svg)
 
 **Text description:** Low potassium commonly follows losses or movement into cells. ECG clues include flattened T waves and prominent U waves. High potassium commonly follows impaired excretion or movement out of cells. ECG clues include peaked T waves or a wider QRS. Both can cause weakness and dangerous rhythms.
 
@@ -135,3 +135,4 @@ Insulin can keep lowering glucose after the initial dextrose effect. Potassium c
 - [Reading CBC, clotting and kidney results together](../protection-and-regulation/lab-trends.md)
 - [Beta blockers, digoxin and the PR interval](../oxygen-circulation/rate-and-conduction.md)
 - [Blood pressure medicines, diuretics and potassium](../oxygen-circulation/pressure-and-diuretics.md)
+- [Medication decisions when meals, ECGs or kidney function change](medication-lab-trends.md)

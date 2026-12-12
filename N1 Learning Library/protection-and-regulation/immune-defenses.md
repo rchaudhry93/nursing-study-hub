@@ -101,11 +101,11 @@ Blood cells develop from precursors in active red marrow. A lymph node can enlar
 
 ### 2. Can one patient receive both kinds of protection?
 
-A patient receives immune globulin and a vaccine at the same visit. Which provides immediate antibodies? Which can help the patient respond faster months later?
+A newborn exposed to hepatitis B receives hepatitis B immune globulin and the hepatitis B vaccine shortly after birth. Which provides immediate antibodies? Which begins building immune memory?
 
 ### Show the reasoning
 
-Immune globulin supplies ready-made antibodies for immediate, temporary protection. That’s artificial passive immunity. The vaccine stimulates the patient’s own response, which can produce memory cells. That’s artificial active immunity. Both came through medical care, so the route alone can’t tell you which is active.
+Hepatitis B immune globulin supplies ready-made antibodies for immediate, temporary protection. That’s artificial passive immunity. The vaccine starts the newborn’s own response, which can produce memory cells. That’s artificial active immunity. The baby still needs the follow-up doses and testing in the prevention plan. [Labor cues and the newborn’s first assessment](../maternal-newborn-reproduction/labor-and-newborn-transition.md)
 
 ### 3. What changes when a virus enters a cell?
 

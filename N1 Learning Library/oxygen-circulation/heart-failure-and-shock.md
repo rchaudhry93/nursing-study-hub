@@ -16,6 +16,10 @@ Lying down shifts blood from dependent areas toward the chest. A heart with litt
 
 Right-sided congestion backs up into systemic veins. Look for neck vein distention, dependent pitting edema, abdominal fluid, and a rising weight. Both sides can be involved. Acute distress, pink frothy sputum, or rapidly increasing oxygen needs warrant emergency assistance. Support breathing and position upright if tolerated while following the emergency plan. [AHA heart failure signs and symptoms](https://www.heart.org/en/health-topics/heart-failure/warning-signs-of-heart-failure)
 
+![Heart failure, congestion and low cardiac output](heart-failure-flow.svg)
+
+**Text description:** Left-sided heart failure backs pressure into the lungs, producing orthopnea, paroxysmal nocturnal dyspnea, crackles, falling oxygen saturation, and in emergencies pink frothy sputum. Right-sided heart failure backs pressure into systemic veins, producing jugular vein distention, dependent pitting edema, rapid weight gain, and abdominal fluid. If cardiac output falls enough to impair oxygen delivery to tissues, cardiogenic shock can develop. Watch for new confusion, cool clammy hands, and falling urine output even before a striking drop in cuff blood pressure.
+
 ## Worked example — same ejection fraction, different volume
 
 A ventricle fills with 120 mL and ejects 72 mL. Its **ejection fraction (EF)** is **72 ÷ 120 = 60%**. A stiff ventricle fills with 70 mL and ejects 42 mL. Its EF is also **60%**. With an equal heart rate, the second heart would move less blood each minute in this example. EF is a percentage of the filled volume. Heart failure can occur with preserved EF when filling pressures are high. BNP or NT-proBNP can support assessment for heart failure, and echocardiography helps evaluate heart structure, filling, valves, and pumping. [AHA on ejection fraction](https://www.heart.org/en/health-topics/heart-failure/diagnosing-heart-failure/ejection-fraction-heart-failure-measurement)

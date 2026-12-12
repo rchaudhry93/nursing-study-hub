@@ -123,6 +123,20 @@ class PublishBuild:
 
     def build(self):
         html_source = omit_unavailable_files(HUB.read_text(), self.unavailable)
+        # Resolve calendar downloads using the same exact-path map as course resources.
+        def calendar_schedule(match):
+            schedule = json.loads(match[2])
+            for record in schedule["assignments"] + schedule["realAssignments"]:
+                for material in record.get("materials", []):
+                    path = material["path"]
+                    if not self.links.get(path):
+                        raise ValueError(f"Missing calendar material: {path}")
+                    self.used_files.add(path)
+                    material["url"] = self.links[path]
+            return match[1] + json.dumps(schedule, ensure_ascii=False).replace("<", "\\u003c") + "</script>"
+
+        html_source = re.sub(r'(<script type="application/json" id="calendar-schedule">)(.*?)</script>',
+                             calendar_schedule, html_source, count=1, flags=re.S)
         markup, boundary, after = html_source.partition("</main>")
         if not boundary:
             raise ValueError("No hub body found")
@@ -280,6 +294,8 @@ arcadeLink.href = "assets/arcade.html";
 });
 window.addEventListener("hashchange", () => showView(true));""",
     )
+    calendar = (ROOT / "assets/calendar.js").read_text()
+    script = replace_once(script, '<script src="assets/calendar.js"></script>', f"<script>\n{calendar}</script>")
     theme = (ROOT / "assets/theme.js").read_text()
     return replace_once(script, '<script src="assets/theme.js"></script>', f"<script>\n{theme}</script>")
 

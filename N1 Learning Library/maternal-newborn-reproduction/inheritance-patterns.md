@@ -31,6 +31,10 @@ In the usual XX/XY classroom model, a father contributes his X to daughters and 
 
 Trisomy 21 involves extra chromosome 21 material. Its risk assessment follows the chromosome finding and family history. Use the actual report and offer genetic counseling, including the choice to decline testing.
 
+![Three classroom inheritance models](inheritance-punnett.svg)
+
+**Text description:** Three side-by-side Punnett squares compare classroom models. In autosomal recessive inheritance between two carriers (Aa by Aa), each pregnancy has a 25% chance of an affected child (aa), 50% carrier (Aa), and 25% noncarrier (AA); among unaffected children, 2 of 3 are carriers. In autosomal dominant inheritance (Aa by aa), 50% inherit the variant. In X-linked recessive inheritance with a carrier mother and unaffected father, 50% of sons are affected (XᵃY) and 50% of daughters are carriers (XᵃX), which is a 25% chance of an affected son across all pregnancies.
+
 ## Back to the family
 
 Ask whether they mean the chance for any pregnancy or the chance among children already known to be unaffected. The question changes the denominator. Use the actual family results and offer genetic counseling for individual interpretation. [Contraception, genetic risk, and preconception care](contraception-and-preconception.md)

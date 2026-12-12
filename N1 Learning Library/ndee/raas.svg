@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="600" viewBox="0 0 680 600" role="img" aria-labelledby="t d">
+  <title id="t">RAAS from signal to response</title>
+  <desc id="d">Six steps of the renin-angiotensin-aldosterone system with ACE inhibitor, ARB, and spironolactone intervention points.</desc>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#0a5d60"/>
+    </marker>
+    <marker id="arr-muted" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#4f6d75"/>
+    </marker>
+    <marker id="arr-warn" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#a84a2a"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="680" height="600" rx="14" fill="#eef6f6"/>
+  <text x="24" y="36" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="750" fill="#102a36">RAAS from signal to response</text>
+  <text x="24" y="57" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#46606a">Kidney volume-conservation pathway and where key medicines act</text>
+  <rect x="24" y="74" width="424" height="64" rx="12" fill="#ffffff" stroke="#bdd4d4" stroke-width="1.5"/>
+  <text x="42" y="101" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#0a5d60">1 · Kidney detects a change</text>
+  <text x="42" y="122" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" fill="#1c3540">Low renal perfusion or low NaCl triggers renin release</text>
+  <line x1="236" y1="140" x2="236" y2="158" stroke="#0a5d60" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="24" y="162" width="424" height="64" rx="12" fill="#ffffff" stroke="#bdd4d4" stroke-width="1.5"/>
+  <text x="42" y="189" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#0a5d60">2 · Renin acts in blood</text>
+  <text x="42" y="210" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" fill="#1c3540">Cleaves liver-made angiotensinogen into angiotensin I</text>
+  <line x1="236" y1="228" x2="236" y2="246" stroke="#0a5d60" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="24" y="250" width="424" height="64" rx="12" fill="#ffffff" stroke="#bdd4d4" stroke-width="1.5"/>
+  <text x="42" y="277" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#0a5d60">3 · ACE converts I to II</text>
+  <text x="42" y="298" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" fill="#1c3540">Vascular endothelium (including lungs) expresses ACE</text>
+  <line x1="236" y1="316" x2="236" y2="334" stroke="#0a5d60" stroke-width="2" marker-end="url(#arr)"/>
+  <line x1="472" y1="282" x2="454" y2="282" stroke="#a84a2a" stroke-width="1.8" marker-end="url(#arr-warn)"/>
+  <rect x="472" y="258" width="184" height="48" rx="9" fill="#fdf1ed" stroke="#d99b84" stroke-width="1.3"/>
+  <text x="484" y="278" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#a84a2a">ACE inhibitors</text>
+  <text x="484" y="296" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#4d3027">captopril, lisinopril</text>
+  <rect x="24" y="338" width="424" height="64" rx="12" fill="#ffffff" stroke="#bdd4d4" stroke-width="1.5"/>
+  <text x="42" y="365" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#0a5d60">4 · Angiotensin II</text>
+  <text x="42" y="386" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" fill="#1c3540">Constricts arterioles · Signals adrenal cortex &amp; ADH/thirst</text>
+  <line x1="236" y1="404" x2="236" y2="422" stroke="#0a5d60" stroke-width="2" marker-end="url(#arr)"/>
+  <line x1="472" y1="370" x2="454" y2="370" stroke="#a84a2a" stroke-width="1.8" marker-end="url(#arr-warn)"/>
+  <rect x="472" y="346" width="184" height="48" rx="9" fill="#fdf1ed" stroke="#d99b84" stroke-width="1.3"/>
+  <text x="484" y="366" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#a84a2a">ARBs</text>
+  <text x="484" y="384" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#4d3027">losartan</text>
+  <rect x="24" y="426" width="424" height="64" rx="12" fill="#ffffff" stroke="#bdd4d4" stroke-width="1.5"/>
+  <text x="42" y="453" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#0a5d60">5 · Aldosterone acts on kidney</text>
+  <text x="42" y="474" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" fill="#1c3540">Distal nephron: reabsorbs Na⁺, secretes K⁺</text>
+  <line x1="236" y1="492" x2="236" y2="510" stroke="#0a5d60" stroke-width="2" marker-end="url(#arr)"/>
+  <line x1="472" y1="458" x2="454" y2="458" stroke="#a84a2a" stroke-width="1.8" marker-end="url(#arr-warn)"/>
+  <rect x="472" y="434" width="184" height="48" rx="9" fill="#fdf1ed" stroke="#d99b84" stroke-width="1.3"/>
+  <text x="484" y="454" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#a84a2a">Aldosterone blocker</text>
+  <text x="484" y="472" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#4d3027">spironolactone</text>
+  <rect x="24" y="514" width="424" height="64" rx="12" fill="#faf0d8" stroke="#d4b572" stroke-width="1.5"/>
+  <text x="42" y="541" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#0a5d60">6 · Circulation supported</text>
+  <text x="42" y="562" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" fill="#1c3540">Sodium and water retention help restore volume &amp; pressure</text>
+</svg>

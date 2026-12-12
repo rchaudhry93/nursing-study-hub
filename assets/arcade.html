@@ -112,6 +112,7 @@
 </head>
 <body>
 <header class="top"><nav class="wrap nav" aria-label="Review navigation"><button class="brand" type="button" data-home><span class="mark" aria-hidden="true">✚</span>Clark&#39;s N1 Finals Arcade</button><div class="nav-actions"><button type="button" class="button ghost" id="hard-toggle" aria-haspopup="dialog" aria-pressed="false">Enter Hard Mode</button><button type="button" class="button ghost" id="projector" aria-pressed="false">Projector mode</button></div></nav></header>
+<div id="progress-warning" class="wrap" hidden><span id="progress-message" role="status"></span> <button type="button" class="button ghost" id="retry-progress">Retry save</button></div>
 <main class="wrap" id="app"></main>
 <dialog class="guide-dialog" id="guide-dialog" aria-labelledby="guide-heading">
  <header class="guide-header"><h2 id="guide-heading">N1 Final Study Guide</h2><button type="button" class="button ghost" data-guide-close autofocus>Close</button></header>
@@ -251,20 +252,61 @@ function restoreRoundProgress(snapshot) {
   }
  }
 }
-function saveRoundProgress() {
- const data = Object.fromEntries(Object.entries(roundProgress).map(([name, keys]) => [name, [...keys]]));
- const snapshot = JSON.stringify(data);
- if (writeStorage(progressKey, snapshot)) progressSnapshot = snapshot;
-}
-function changeRoundProgress(change) {
- const snapshot = readStorage(progressKey);
- if (snapshot !== progressSnapshot) {
-  restoreRoundProgress(snapshot);
-  progressSnapshot = snapshot;
+// Retain explicit updates while storage is unavailable, then replay them over the latest save.
+const pendingProgress = new Map();
+const progressWarning = document.querySelector("#progress-warning");
+const progressMessage = document.querySelector("#progress-message");
+let progressWriteScheduled = false;
+function applyRoundChanges(key, fields) {
+ for (const [field, include] of Object.entries(fields)) {
+  if (include) roundProgress[field].add(key);
+  else roundProgress[field].delete(key);
  }
- change();
+}
+function showProgressFailure() {
+ progressWarning.hidden = false;
+ progressMessage.textContent = "Some Arcade progress is only in this tab. Retry before leaving to keep it.";
+}
+function flushRoundProgress() {
+ try {
+  const latest = localStorage.getItem(progressKey);
+  if (latest !== progressSnapshot) {
+   restoreRoundProgress(latest);
+   progressSnapshot = latest;
+  }
+  for (const [key, fields] of pendingProgress) applyRoundChanges(key, fields);
+  const data = Object.fromEntries(Object.entries(roundProgress).map(([field, rounds]) => [field, [...rounds]]));
+  const snapshot = JSON.stringify(data);
+  localStorage.setItem(progressKey, snapshot);
+  progressSnapshot = snapshot;
+  pendingProgress.clear();
+  progressWarning.hidden = true;
+  progressMessage.textContent = "";
+ } catch { showProgressFailure(); }
+}
+function saveRoundProgress() {
+ if (progressWriteScheduled) return;
+ try {
+  if (typeof navigator !== "undefined" && navigator.locks) {
+   progressWriteScheduled = true;
+   navigator.locks.request(progressKey, () => {
+    progressWriteScheduled = false;
+    flushRoundProgress();
+   }).catch(() => {
+    progressWriteScheduled = false;
+    flushRoundProgress();
+   });
+   return;
+  }
+ } catch { progressWriteScheduled = false; }
+ flushRoundProgress();
+}
+function changeRoundProgress(key, fields) {
+ pendingProgress.set(key, {...pendingProgress.get(key), ...fields});
+ applyRoundChanges(key, fields);
  saveRoundProgress();
 }
+document.querySelector("#retry-progress").addEventListener("click", saveRoundProgress);
 restoreRoundProgress(progressSnapshot);
 if (progressSnapshot === null && Object.values(roundProgress).some(rounds => rounds.size)) {
  saveRoundProgress();
@@ -698,8 +740,9 @@ function inlineReview(round,state) {
 function showGuidePage(page) {
  const section=guidePages[page];
  if(!section||!guideSelection.includes(page))return;
- guideTopics.innerHTML=guideSelection.length>1?guideSelection.map(number=>
-  '<button class="button ghost" type="button" data-guide-page="'+number+'" aria-pressed="'+(number===page)+'">'+esc(guidePages[number].title)+'</button>').join(""):"";
+ for (const button of guideTopics.querySelectorAll("[data-guide-page]")) {
+  button.setAttribute("aria-pressed", String(Number(button.dataset.guidePage) === page));
+ }
  guideContent.innerHTML='<p class="guide-page-number">'+(page>=41?'Full unit guide':'Page '+page)+'</p><h3>'+esc(section.title)+'</h3>'+
   (guideConcepts[page]?'<p>'+esc(guideConcepts[page])+'</p>':"")+
   '<details class="guide-reference" '+(guideReview.hidden?'open':'')+'><summary>Read the full study guide section</summary>'+formatGuideSection(page,section)+'</details>';
@@ -713,6 +756,8 @@ function openGuide(target) {
  const round=current?session.queue[session.position]:null;
  guideReview.hidden=!current||(!session.state.mistakes&&!session.state.done);
  guideReview.innerHTML=guideReview.hidden?"":'<h3>'+esc(round.data.title)+'</h3>'+roundExplanation(round,session.state);
+ guideTopics.innerHTML=guideSelection.length>1?guideSelection.map(number=>
+  '<button class="button ghost" type="button" data-guide-page="'+number+'">'+esc(guidePages[number].title)+'</button>').join(""):"";
  showGuidePage(guideSelection[0]);
  guideDialog.showModal();
  guideDialog.scrollTop=0;
@@ -812,12 +857,9 @@ function focusAreasMarkup() {
  return '<section class="focus-areas" aria-labelledby="focus-title"><h2 id="focus-title" tabindex="-1">My Focus Areas</h2>'+content+'</section>';
 }
 
-function toggleRoundFlag(key) {
+function setRoundFlag(key, flagged) {
  if (!byKey.has(key)) return;
- changeRoundProgress(() => {
-  if (flaggedRounds.has(key)) flaggedRounds.delete(key);
-  else flaggedRounds.add(key);
- });
+ changeRoundProgress(key, {"flagged-rounds": flagged});
  if (screen === "play") play({key:"flag-round"});
  if (screen === "home") {
   home(false);
@@ -999,7 +1041,7 @@ function markIncorrect(state,text,attempt=null) {
  state.mistakes++;
  state.lastMiss=attempt;
  const round=session.queue[session.position];
- changeRoundProgress(() => missed.add(round.key));
+ changeRoundProgress(round.key, {missed:true});
  state.status=text;
  state.tone="bad";
 }
@@ -1007,14 +1049,9 @@ function markProgress(state,text){state.status=text;state.tone="good";}
 function clearRound(state,round,fromReveal=false) {
  state.done=true;
  session.completed++;
- changeRoundProgress(() => {
-  practiced.add(round.key);
-  if (state.mistakes) mastered.delete(round.key);
-  else {
-   mastered.add(round.key);
-   missed.delete(round.key);
-  }
- });
+ const fields = {practiced:true, mastered:!state.mistakes};
+ if (!state.mistakes) fields.missed = false;
+ changeRoundProgress(round.key, fields);
  if (!state.mistakes) session.clean++;
  const data=round.data;
  const summary=round.mode.id==="recall"?(fromReveal?"Added to Replay missed.":"Recall checked."):
@@ -1222,7 +1259,7 @@ document.addEventListener("click",event=>{
  if(target===projector){toggleProjection(true);return;}
  if(target.hasAttribute("data-home")){home();return;}
  if(target.hasAttribute("data-essential-games")){essentialGames();return;}
- if(target.hasAttribute("data-flag-round")){toggleRoundFlag(target.dataset.flagRound);return;}
+ if(target.hasAttribute("data-flag-round")){setRoundFlag(target.dataset.flagRound, target.getAttribute("aria-pressed") === "false");return;}
  if(target.hasAttribute("data-guide-open")){openGuide(target);return;}
  if(target.hasAttribute("data-guide-close")){guideDialog.close();return;}
  if(target.dataset.guidePage){showGuidePage(Number(target.dataset.guidePage));return;}

@@ -48,6 +48,8 @@ The patient missed a blister because a warning signal was lost. In the eyes and 
 
 Why order both kidney tests? Imagine a filter that still moves plenty of fluid but lets protein slip through. A patient can have an elevated UACR while the eGFR is still in the expected range.
 
+For adults with type 2 diabetes, begin checking both measures at diagnosis and repeat at least annually. For adults with type 1 diabetes, begin annual checks once they’ve had diabetes for five years. Patients with established kidney disease may need more frequent monitoring. [ADA kidney screening standards](https://pmc.ncbi.nlm.nih.gov/articles/PMC12690176/)
+
 **Macrovascular** disease involves larger arteries. The location helps explain the complication. A blocked artery can cause a heart attack if it supplies the heart or a stroke if it supplies the brain. In the legs, reduced arterial flow can slow wound healing. That’s why blood pressure, cholesterol, and support for quitting smoking belong in the same conversation as glucose management.
 
 ## Worked example — when lunch arrives late
@@ -139,7 +141,6 @@ First check glucose promptly and follow the hypoglycemia plan for a low. Once th
 - Group review — Diabetes and Clinical Nutrition Masterclass pages 11–12 and 19, November 18 memory notes, nutrition and diabetes rationales and final review.
 - [CDC on foot protection](https://www.cdc.gov/diabetes/diabetes-complications/diabetes-and-your-feet.html).
 - [CDC on nerve damage](https://www.cdc.gov/diabetes/diabetes-complications/diabetes-and-nerve-damage.html).
-
 - [NIDDK on urine albumin and filtration](https://www.niddk.nih.gov/health-information/professionals/advanced-search/quick-reference-uacr-gfr).
 - [NIDDK on diabetes and gastroparesis](https://www.niddk.nih.gov/health-information/professionals/diabetes-discoveries-practice/how-gastroparesis-affect-people-with-diabetes).
 - [NIDDK on activity and glucose management](https://www.niddk.nih.gov/health-information/diabetes/overview/healthy-living-with-diabetes).

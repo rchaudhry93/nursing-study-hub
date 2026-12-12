@@ -137,7 +137,7 @@ The scan helps show where the stone is and its size. Lab analysis can tell whatâ
 - [ACR imaging criteria for acute flank pain and suspected stones](https://pubmed.ncbi.nlm.nih.gov/38040458/).
 - [EAU urolithiasis guidelines](https://uroweb.org/guidelines/urolithiasis/chapter/guidelines).
 - [NIDDK kidney stone treatment](https://www.niddk.nih.gov/health-information/urologic-diseases/kidney-stones/treatment).
-- [NIDDK prevention by stone type](https://www.niddk.nih.gov/health-information/urologic-diseases/kidney-stones/eating-diet-nutrition/).
+- [NIDDK prevention by stone type](https://www.niddk.nih.gov/health-information/urologic-diseases/kidney-stones/eating-diet-nutrition).
 
 ## Related lessons
 

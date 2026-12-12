@@ -22,7 +22,7 @@ During turning, the patient grimaces. Ask what provokes or eases pain, what it f
 
 ## What if attention is intact but behavior has changed?
 
-A patient who can no longer work says, “I’m useless.” Ask which roles, relationships or changes in body image matter most. Assess mood, function and self-harm risk directly. Urgent safety concerns need immediate support.
+A patient who can no longer work says, “I’m useless.” Ask which roles, relationships or changes in body image matter most. Ask directly about suicidal thoughts and follow the safety assessment protocol. If the patient reports current suicidal thoughts, stay with them and arrange an immediate mental health evaluation. [NIMH adult inpatient suicide safety assessment](https://www.nimh.nih.gov/research/research-conducted-at-nimh/asq-toolkit-materials/adult-inpatient/adult-inpatient-brief-suicide-safety-assessment-guide)
 
 A healthy personality can accommodate change without giving up every valued role. If a parent can no longer drive a child to school, ask what that routine meant to them. Planning breakfast together may preserve a valued connection even when transport must change. The patient decides whether that alternative fits.
 

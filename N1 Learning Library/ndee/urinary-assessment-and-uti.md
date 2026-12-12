@@ -29,7 +29,7 @@ Inez’s scan just after voiding shows a large residual. She still feels pressur
 
 ## What if the repeated trips burn?
 
-**Dysuria**, frequency, and suprapubic discomfort fit cystitis. Add fever, chills, flank tenderness, or nausea and assess promptly for a kidney infection (**pyelonephritis**). In an older patient with new confusion, assess for other causes as well. Urine odor alone gives you limited information.
+**Dysuria**, frequency, and suprapubic discomfort fit cystitis. Add fever, chills, flank tenderness, or nausea and assess promptly for a kidney infection (**pyelonephritis**). If an older patient develops new confusion, assess promptly for delirium and its possible causes. Bacteria in urine can be incidental when urinary symptoms and systemic signs are absent. Escalate fever with unstable vital signs for possible sepsis. Urine odor alone gives you limited information. [IDSA guidance on asymptomatic bacteriuria](https://www.idsociety.org/practice-guideline/asymptomatic-bacteriuria/)
 
 | Test or observation | What it can add |
 | --- | --- |

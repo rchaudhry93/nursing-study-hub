@@ -40,7 +40,7 @@ Ask what the patient enjoys, can afford, and can prepare or swallow safely. [Nut
 
 ## If eating stays unsafe, where will the nutrition go?
 
-If the gut can be used, **enteral nutrition** can reach it through a nasogastric (NG) tube or a gastrostomy such as a PEG. Reflux, saliva, or a tube that moves can still put the airway at risk. Confirm initial placement of a blindly inserted feeding tube by the required method before use, including radiographic confirmation per facility protocol. A sound after pushing air through a tube is an unreliable position check. Follow orders for positioning, markings, flushes, medicines, and ongoing placement checks. Assess breathing, abdominal distention, the tube site, and the volume delivered. Interpret any gastric residual measurement in context and per policy. [ASPEN safe practices for enteral nutrition](https://aspenjournals.onlinelibrary.wiley.com/doi/10.1177/0148607116673053)
+If the gut can be used, **enteral nutrition** can reach it through a nasogastric (NG) tube or a gastrostomy such as a PEG. Reflux, saliva, or a tube that moves can still put the airway at risk. For an adult with a blindly inserted short-term feeding tube, verify documented X-ray confirmation of placement before first using the tube for feeds, fluids, or medicines. A sound after pushing air through a tube is an unreliable position check. Follow orders for positioning, markings, flushes, medicines, and ongoing placement checks. Assess breathing, abdominal distention, the tube site, and the volume delivered. Interpret any gastric residual measurement in context and per policy. [ASPEN safe practices for enteral nutrition](https://aspenjournals.onlinelibrary.wiley.com/doi/10.1177/0148607116673053)
 
 When the gut can’t meet the patient’s needs, **parenteral nutrition** delivers nutrients through a vein. Follow the plan for line safety, glucose, and electrolytes. In someone who has had prolonged undernutrition, restarting carbohydrate can increase insulin and shift phosphate, potassium, and magnesium into cells. Severe decreases can affect the heart and respiratory muscles. The team plans a supervised start and monitoring for **refeeding syndrome**, whichever route is used. [ASPEN recommendations on refeeding syndrome](https://aspenjournals.onlinelibrary.wiley.com/doi/10.1002/ncp.10474)
 
@@ -84,7 +84,7 @@ A patient receiving tube feeding develops coughing and breathing difficulty. Wha
 
 ### Show the reasoning
 
-Pause the feeding, assess airway and breathing, and obtain urgent help for distress. Tube feeding may reflux, and a tube can move. Follow the aspiration and placement protocol before resuming.
+Stop the feeding, assess airway and breathing, and activate urgent help for the breathing difficulty. Tube feeding may reflux, and a tube can move. Follow the aspiration and placement protocol before resuming.
 
 ### 3. Which number on the label changes the insulin question?
 

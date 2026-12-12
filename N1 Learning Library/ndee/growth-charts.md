@@ -145,5 +145,6 @@ Jo repeatedly coughs with liquids. Before increasing the amount she drinks, the 
 ## Related lessons
 
 - [Nutrition assessment and nutrients](nutrition-assessment-and-nutrients.md)
+- [Therapeutic diets, dysphagia, and nutrition support](therapeutic-diets-and-feeding.md)
 - [From pounds to a dose and an IV rate](../ron-bio/dose-and-infusion-math.md)
 - [Head-to-toe and focused assessment](../ron-bio/head-to-toe.md)

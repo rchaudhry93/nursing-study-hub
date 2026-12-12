@@ -20,7 +20,7 @@ Ask whose tissue the examiner is seeing. It is the patient’s cervix and vagina
 
 Now return to the urine test. After implantation, trophoblastic tissue makes hCG. This signal keeps the corpus luteum producing progesterone so the uterine lining is maintained. Even a pregnancy implanted outside the uterus can produce hCG. That is why a positive strip counts as probable evidence and why pain or bleeding with a positive test needs prompt evaluation.
 
-![Signs of pregnancy](pregnancy-signs.png)
+![Signs of pregnancy](pregnancy-signs.svg)
 
 **Text description:** The three categories move from reported symptoms to indirect findings to direct fetal evidence. Missed period and first movement felt by the patient are presumptive. A positive hCG test and Chadwick, Goodell, and Hegar signs are probable. A fetus visualized on ultrasound or an identified fetal heartbeat is positive clinical evidence.
 

@@ -1,0 +1,68 @@
+{
+  "previewToday": "2026-12-11",
+  "timeZone": "America/Chicago",
+  "assignments": [
+    {
+      "id": "elder-project-test",
+      "title": "Elder Project Test",
+      "dueDate": "2026-12-13",
+      "course": "RNSG 1361 Clinical",
+      "kind": "Project",
+      "summary": "Conduct a reminiscence interview with an adult aged 65 or older. Choose two goals together and practice three to five therapeutic communication techniques. Prepare an APA 7 experience paper and a process recording that captures dialogue, nonverbal cues, and your interpretation.",
+      "materials": [
+        {
+          "label": "Interview instructions",
+          "path": "resources/clinicals/N1 Elder Interview Assignment 09.12.26.docx"
+        },
+        {
+          "label": "Blank process recording template",
+          "path": "resources/clinicals/Elder Project Template (1).docx"
+        },
+        {
+          "label": "Therapeutic communication rubric",
+          "path": "resources/clinicals/N1 Elder Therapeutic Communication Rubric 08.21.26.docx"
+        },
+        {
+          "label": "Developmental-stage guide",
+          "path": "resources/clinicals/To determine if Ericksons developmental task have been met1.docx"
+        }
+      ]
+    },
+    {
+      "id": "culture-project-test",
+      "title": "Culture Project Test",
+      "dueDate": "2026-12-15",
+      "course": "RNSG 1361 Clinical",
+      "kind": "Project",
+      "summary": "Prepare a clinical-group presentation of up to 20 minutes on the selected culture. Cover health beliefs, religious practices, communication, family roles, diet, and nursing considerations. The team lead submits the 3–5-page APA 7 paper and presentation. Each student completes a peer evaluation.",
+      "materials": [
+        {
+          "label": "Culture Day instructions",
+          "path": "resources/clinicals/N1 Culture Day Instructions 09.01.26 (1).docx"
+        },
+        {
+          "label": "Presentation and paper rubric",
+          "path": "resources/clinicals/N1 Culture Day Rubric (1).docx"
+        },
+        {
+          "label": "Blank peer evaluation",
+          "path": "resources/clinicals/N1 Culture Day Peer Evaluation (1).docx"
+        }
+      ]
+    },
+    {
+      "id": "d2l-lab-quiz",
+      "title": "D2L lab quiz",
+      "dueDate": "2026-12-17",
+      "course": "RNSG 1219 Lab",
+      "kind": "Online quiz",
+      "summary": "Sample online lab quiz.",
+      "materials": [],
+      "sampleQuizDestination": {
+        "href": "#d2l-lab-quiz-preview",
+        "label": "Open quiz in D2L",
+        "note": "(This link would take you to the quiz page in D2L.)"
+      }
+    }
+  ]
+}

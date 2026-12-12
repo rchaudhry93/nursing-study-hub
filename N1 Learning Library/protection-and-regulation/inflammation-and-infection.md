@@ -45,7 +45,7 @@ An ordered culture and susceptibility result can help guide therapy. Follow coll
 
 An NSAID reduces prostaglandin formation through cyclooxygenase inhibition. Pain and fever may ease even while the underlying illness continues. Check bleeding and kidney risks. Corticosteroids can suppress inflammatory signals, increase glucose and change the white count. Ask about these drugs when visible inflammation seems mild for the degree of illness.
 
-Bacteremia means bacteria are present in blood. Sepsis involves life-threatening organ dysfunction from a dysregulated response to infection. A rising lactate in a patient with falling pressure and new confusion adds concern for physiologic stress and impaired perfusion. Other conditions also raise lactate. Escalate the whole pattern, obtain ordered cultures promptly before antibiotics when feasible without delaying urgent therapy, and follow circulation, output, mentation and repeat results.
+Bacteremia means bacteria are present in blood. Sepsis involves life-threatening organ dysfunction from a dysregulated response to infection. A rising lactate in a patient with falling pressure and new confusion adds concern for physiologic stress and impaired perfusion. Other conditions also raise lactate. For an adult with probable or definite sepsis, or possible septic shock, current guidance calls for immediate antibiotics, ideally within one hour of recognition. Obtain ordered blood cultures first when feasible without delaying urgent therapy. Follow circulation, urine output, mentation, and repeat results. [Surviving Sepsis Campaign adult guidelines](https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-management-of-sepsis-and-septic-shock-2026)
 
 ## Back to Victor
 
@@ -61,7 +61,7 @@ A surgical incision has a small pink rim on the first evening. The next day, red
 
 ### Show the reasoning
 
-Reassess the wound, pain pattern, drainage, and vital signs. A change after initial improvement raises concern and warrants evaluation in context.
+Reassess the wound, pain pattern, drainage, and vital signs. Report the spreading redness and worsening pain as a change from the earlier exam. Escalate immediately if there are signs of instability or new organ dysfunction.
 
 ### 2. Why can a lower fever coexist with worsening illness?
 

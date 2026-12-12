@@ -12,7 +12,7 @@ You help Ren with toileting and then reach for the supplies to care for their IV
 
 In this example, organisms normally present in the bowel have a reservoir. Stool carries them out. A gloved hand could move them to an access site. The break in the skin could provide entry into a person whose defenses are already stressed by illness. No part of that trip requires visible dirt.
 
-![The chain of infection](infection-chain.png)
+![The chain of infection](infection-chain.svg)
 
 **Text description:** An infectious agent starts in a reservoir, leaves through a portal of exit, travels by a transmission route, enters through a portal of entry, and reaches a susceptible host. Nursing actions can interrupt any link.
 

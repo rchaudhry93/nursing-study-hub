@@ -18,6 +18,8 @@ A **contraindication** means the product should be avoided in that situation. A 
 | Throat swelling or a suddenly hoarse voice | Seek emergency airway help. Include [ACE inhibitors](oxygen-circulation/pressure-and-diuretics.md) and recent antibiotics in the handoff. |
 | Hard to wake, shallow breathing, good saturation on oxygen | Assess and support ventilation immediately. Report [opioids and other sedatives](protection-and-regulation/pain-and-reversal.md). |
 | Sweating or confusion after a missed meal | Check [glucose and swallowing safety](ndee/hypoglycemia-dka-and-hhs.md) immediately. Find the last insulin or sulfonylurea dose. |
+| Barely detectable reflexes and slow breathing after magnesium | Support breathing and escalate immediately. Stop magnesium exposure and prepare ordered IV [calcium gluconate](ndee/sodium-calcium-and-magnesium.md). |
+| Peaked T waves, widening QRS, or new weakness with renal decline | Escalate for [hyperkalemia](ndee/potassium-low-and-high.md). Check potassium-sparing medicines, supplements, and current ECG and kidney trends. |
 
 In [Essential Games](../assets/arcade.html#essential-games), open **Patient Cases** for a full chart. To practice recognition first, complete **Symptom Match** and select **Practice this patient case next**. Try explaining which finding changes the priority before reading the choices.
 
@@ -28,6 +30,12 @@ In [Essential Games](../assets/arcade.html#essential-games), open **Patient Case
 [Beta blockers, digoxin and the PR interval](oxygen-circulation/rate-and-conduction.md) — Metoprolol, propranolol, timolol, digoxin, diltiazem and verapamil. Compare pulse, PR and perfusion.
 
 [Blood pressure medicines, diuretics and potassium](oxygen-circulation/pressure-and-diuretics.md) — Lisinopril, captopril, losartan, furosemide, HCTZ, spironolactone, potassium chloride, nitroglycerin, clonidine and atorvastatin.
+
+[RAAS, blood pressure, and potassium](ndee/raas.md) — Follow where captopril, losartan, spironolactone, loop diuretics, and thiazides intervene in the hormone cascade.
+
+[Hypokalemia versus hyperkalemia](ndee/potassium-low-and-high.md) — Safe potassium replacement, insulin with dextrose shifts, and cardiac protection during severe potassium changes.
+
+[Sodium, calcium, and magnesium imbalances](ndee/sodium-calcium-and-magnesium.md) — Magnesium toxicity and emergency IV calcium gluconate reversal.
 
 [Warfarin, heparin and aspirin at the bedside](protection-and-regulation/bleeding-and-anticoagulants.md) — Warfarin, heparin, enoxaparin and aspirin. Choose INR, aPTT, anti-Xa or a platelet trend.
 
@@ -46,6 +54,12 @@ In [Essential Games](../assets/arcade.html#essential-games), open **Patient Case
 [Contraception, genetic risk, and preconception care](maternal-newborn-reproduction/contraception-and-preconception.md) — Hormonal methods, eligibility and warning signs.
 
 [Labor cues and the newborn’s first assessment](maternal-newborn-reproduction/labor-and-newborn-transition.md) — Newborn vitamin K and erythromycin eye prophylaxis.
+
+[Bleeding and severe symptoms around birth](maternal-newborn-reproduction/obstetric-emergencies.md) — Magnesium sulfate for preeclampsia seizure prevention and oxytocin for postpartum uterine tone.
+
+[Prenatal screening, diagnostic tests, and fetal surveillance](maternal-newborn-reproduction/prenatal-tests-and-fetal-surveillance.md) — Rh immunoglobulin (RhIG / RhoGAM) timing and maternal-fetal compatibility checks.
+
+[Immobility, contractures, and fragile bone](neuromuscular-skeletal-sensory/immobility-contractures-bone.md) — Alendronate and bisphosphonate safety alongside upright administration rules.
 
 [Retention, stones, BPH, and post-TURP care](ndee/urinary-obstruction-and-turp.md) — Tamsulosin and finasteride during treatment of BPH.
 

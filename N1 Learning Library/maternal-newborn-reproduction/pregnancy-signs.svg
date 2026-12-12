@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="406" viewBox="0 0 560 406" role="img" aria-labelledby="t d">
+  <title id="t">Signs of pregnancy</title>
+  <desc id="d">Three categories moving from presumptive symptoms to probable findings to positive fetal evidence.</desc>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#0a5d60"/>
+    </marker>
+    <marker id="arr-muted" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#4f6d75"/>
+    </marker>
+    <marker id="arr-warn" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#a84a2a"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="560" height="406" rx="14" fill="#eef6f6"/>
+  <text x="24" y="36" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="750" fill="#102a36">Signs of pregnancy</text>
+  <text x="24" y="57" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#46606a">Strength of evidence increases from top to bottom</text>
+  <rect x="24" y="74" width="512" height="84" rx="12" fill="#ffffff" stroke="#bdd4d4" stroke-width="1.5"/>
+  <text x="42" y="101" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#0a5d60">Presumptive</text>
+  <text x="42" y="122" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" fill="#1c3540">What the patient notices (subjective cues)</text>
+  <text x="42" y="142" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" fill="#1c3540">Examples: missed period, nausea, fatigue, quickening</text>
+  <line x1="280" y1="161" x2="280" y2="181" stroke="#0a5d60" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="24" y="186" width="512" height="84" rx="12" fill="#ffffff" stroke="#bdd4d4" stroke-width="1.5"/>
+  <text x="42" y="213" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#0a5d60">Probable</text>
+  <text x="42" y="234" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" fill="#1c3540">Indirect exam or laboratory finding (other causes possible)</text>
+  <text x="42" y="254" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" fill="#1c3540">Examples: Chadwick, Goodell, and Hegar signs; positive hCG test</text>
+  <line x1="280" y1="273" x2="280" y2="293" stroke="#0a5d60" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="24" y="298" width="512" height="84" rx="12" fill="#faf0d8" stroke="#d4b572" stroke-width="1.5"/>
+  <text x="42" y="325" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#0a5d60">Positive</text>
+  <text x="42" y="346" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" fill="#1c3540">Direct clinical evidence of a fetus</text>
+  <text x="42" y="366" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" fill="#1c3540">Examples: fetus seen on ultrasound or identified fetal heartbeat</text>
+</svg>

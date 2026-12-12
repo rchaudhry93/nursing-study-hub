@@ -20,7 +20,7 @@ The question is not simply who comes first. Which risks can you reduce at the sa
 
 Suppose the care plan says “breathing will improve.” How will the next nurse judge that? Try “At the five-minute reassessment, saturation will be within the prescribed range with less accessory muscle use and improved ability to speak.” This makes the goal specific, measurable, achievable in context, relevant and time-bound (SMART). Monitor continuously as indicated and act sooner for deterioration.
 
-![Clinical judgment cycle](judgment-cycle.png)
+![Clinical judgment cycle](judgment-cycle.svg)
 
 **Text description:** Assess and validate cues, identify a priority, plan a measurable outcome, act safely, then reassess the same cues and revise the plan if needed.
 

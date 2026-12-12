@@ -26,7 +26,7 @@ Remember Leon’s swelling in the RAAS lesson. A sodium result measures **concen
 
 When calcium is high, weakness and constipation can fit reduced neuromuscular activity. Frequent urination can worsen dehydration, which may contribute to confusion. [Merck Manual on hypercalcemia](https://www.msdmanuals.com/professional/nephrology/electrolyte-disorders/hypercalcemia)
 
-### Worked example — total calcium is low. What about the active fraction?
+## Worked example — total calcium is low. What about the active fraction?
 
 Some calcium travels bound to albumin. **Ionized calcium** measures the free, active fraction. A patient with low albumin can have a low total calcium result while ionized calcium stays in range. This can explain a low total with no tingling or spasms. A common adult total calcium range is about **8.5–10.5 mg/dL**. Check which form was measured and compare with that lab’s interval. [Nutrition, growth, and bedside assessment](nutrition-assessment-and-nutrients.md)
 

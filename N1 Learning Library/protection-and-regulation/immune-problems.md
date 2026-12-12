@@ -12,7 +12,9 @@ Isaac has a transplanted kidney. Today he’s tired, has a low fever, and is pas
 
 Immune cells can recognize differences between Isaac’s tissue and the donor kidney. Selected immunosuppression reduces rejection risk, and it can make infection harder to control. Reduced output can reflect infection, impaired perfusion, drug effects, or graft dysfunction. Seek prompt transplant-team evaluation. Ask about onset, medication timing, missed doses, intake, and symptoms. Check the plan with the team before changes to immunosuppression.
 
-Someone receiving chemotherapy may have few neutrophils to mount an early inflammatory response. A small temperature change can matter, and pus may be scant. Follow the oncology team’s urgent fever instructions. HIV affects CD4 helper cells, which coordinate other immune responses. When these defenses are weakened, infections usually controlled by the body can cause illness. These are called opportunistic infections. Effective antiretroviral therapy limits viral replication and supports immune recovery.
+Someone receiving chemotherapy may have few neutrophils to mount an early inflammatory response. Pus and redness may be scant. Teach patients receiving chemotherapy to contact their oncology team immediately for a temperature of **38 °C (100.4 °F) or higher**, and review their team’s fever instructions. [CDC fever guidance for patients receiving chemotherapy](https://www.cdc.gov/cancer-preventing-infections/patients/fever.html)
+
+HIV affects CD4 helper cells, which coordinate other immune responses. When these defenses are weakened, infections usually controlled by the body can cause illness. These are called opportunistic infections. Effective antiretroviral therapy limits viral replication and supports immune recovery.
 
 ## What if the immune system targets the wrong thing?
 
@@ -52,7 +54,7 @@ One patient has soreness at the injection site. Another rapidly develops wheezin
 
 ### Show the reasoning
 
-Local soreness can accompany the expected inflammatory response. Rapid airway symptoms raise concern for systemic anaphylaxis. Begin emergency management as soon as it is suspected. Record the sequence, product and response after immediate care is underway.
+The patient with wheezing and throat tightness needs immediate help for suspected anaphylaxis. Activate the emergency response, give intramuscular epinephrine in the outer thigh per protocol, and support breathing and circulation. Record the sequence, product and response after immediate care is underway. [CDC vaccine adverse reaction guidance](https://www.cdc.gov/vaccines/hcp/imz-best-practices/preventing-managing-adverse-reactions.html)
 
 ## Key terms at a glance
 

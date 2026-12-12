@@ -12,7 +12,7 @@ At 7:15 a.m., Elena, a patient with type 2 diabetes, tells you she’s been vomi
 
 Her bedside glucose is **62 mg/dL**. The morning labs show **potassium 3.0 mmol/L** and **creatinine 1.6 mg/dL**, up from **0.8 mg/dL** yesterday.
 
-Which finding do you act on now? After you address it, which medication decisions are still open?
+Which finding do you act on now? After you address it, which medication decisions are still open? (If you want a class-by-class overview of insulin and noninsulin diabetes drugs first, start with [Insulin and noninsulin medication safety](insulin-and-diabetes-medicines.md).)
 
 ## Treat the low, then look back at what’s still working
 
@@ -45,9 +45,9 @@ Elena asks for ondansetron. Her ECG report describes a **prolonged QTc** and a *
 
 **Ondansetron** blocks a serotonin signal involved in vomiting. It can also prolong the QT interval, which raises concern for **torsades de pointes**, a dangerous ventricular rhythm. Low potassium or magnesium, a slow heart rhythm, heart failure, and other QT-prolonging drugs can add to the risk. Elena has low potassium and an already prolonged QTc. Her normal PR describes a different part of the heartbeat. [ECG intervals, Merck Manual](https://www.msdmanuals.com/professional/cardiovascular-disorders/cardiovascular-tests-and-procedures/electrocardiography) · [Ondansetron prescribing information](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c29ca6df-621d-44b6-98fc-b48666573366)
 
-Before giving the IV dose, report the rhythm and electrolyte findings. Review magnesium and the medication list, and clarify the plan for electrolyte correction, ECG monitoring, and nausea relief. Avoid ondansetron in congenital long-QT syndrome. Concurrent **apomorphine** is contraindicated because the combination can cause profound hypotension and loss of consciousness. [Ondansetron prescribing information](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c29ca6df-621d-44b6-98fc-b48666573366)
+Pause the IV dose and report the QTc and potassium. Review magnesium and the medication list. Correct low potassium or magnesium before IV ondansetron, and clarify ECG monitoring and how to relieve nausea safely in the meantime. Avoid ondansetron in congenital long-QT syndrome. Concurrent **apomorphine** is contraindicated because the combination can cause profound hypotension and loss of consciousness. [Ondansetron prescribing information](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c29ca6df-621d-44b6-98fc-b48666573366) · [FDA ondansetron safety communication](https://downloads.regulations.gov/FDA-2016-N-2462-0014/content.pdf#page=2)
 
-## Creatinine doubled. Which drug depends on clearance?
+## Worked example — creatinine doubled overnight
 
 Back at the medication cart, you see Elena’s usual metformin dose. Yesterday her creatinine was 0.8 mg/dL. Today it’s 1.6 mg/dL after a night of vomiting.
 
@@ -97,7 +97,7 @@ A patient who needs nausea relief has low magnesium and takes another medication
 
 ### Show the reasoning
 
-Review the QTc, rhythm, electrolytes, and medication list. The PR interval measures the time from atrial activation to the start of ventricular activation. QTc includes ventricular recovery, which is relevant here. Report the combined risk factors and clarify the nausea medication, electrolyte correction, and monitoring plan.
+Pause the IV dose and review the QTc, rhythm, electrolytes, and medication list. QTc includes ventricular recovery, which is where this risk arises. Report the combined risk factors and confirm how magnesium will be corrected before IV ondansetron, along with the plan for ECG monitoring and nausea relief.
 
 ### 3. When can metformin restart after contrast?
 
@@ -105,7 +105,7 @@ Metformin was held for an iodinated contrast study. Forty-eight hours later, the
 
 ### Show the reasoning
 
-Review the latest kidney results and clarify the restart order. The 48-hour point is when kidney function is reassessed. A rising creatinine suggests clearance may still be changing, so the team needs to evaluate that trend before resuming metformin.
+Keep metformin on hold and report the rising creatinine. The 48-hour point is when kidney function is reassessed. Confirm that kidney function is stable and the restart is ordered before giving the dose.
 
 ## Key terms at a glance
 

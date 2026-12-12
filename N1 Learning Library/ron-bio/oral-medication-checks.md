@@ -87,6 +87,7 @@ PR measures atrial-to-ventricular conduction. QT includes ventricular activation
 - DailyMed product labeling — [amoxicillin](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=63b395ca-f0ea-4429-b8aa-18f495596e4d) · [Augmentin](https://dailymed.nlm.nih.gov/dailymed/downloadpdffile.cfm?setId=f55f61af-10f1-0e17-e053-2995a90adc43#page=1) · [erythromycin](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=99eb7dbc-6ba9-4122-ad1e-5cae73186932).
 
 ## Related lessons
+
 - [From pounds to a dose and an IV rate](dose-and-infusion-math.md)
 - [When immunity is weak, misdirected or excessive](../protection-and-regulation/immune-problems.md)
 - [Therapeutic communication, SBAR, and charting](communication-and-documentation.md)

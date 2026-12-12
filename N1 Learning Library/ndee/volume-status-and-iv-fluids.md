@@ -38,7 +38,7 @@ A drop in plasma water can concentrate red cells and raise hematocrit. BUN may r
 
 Water moves across a membrane toward the side with more effective dissolved particles. A more concentrated fluid outside the cell draws water out. A more dilute fluid permits water to move in.
 
-![IV fluids and cell water](iv-fluid-tonicity.png)
+![IV fluids and cell water](iv-fluid-tonicity.svg)
 
 **Text description:** Isotonic fluid has little immediate effect on cell size. Hypotonic fluid moves water into cells. Hypertonic fluid moves water out of cells.
 

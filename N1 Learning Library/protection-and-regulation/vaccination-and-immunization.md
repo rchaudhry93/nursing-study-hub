@@ -40,7 +40,7 @@ Before leaving, ask the patient what they would do for mild soreness versus new 
 
 Compare a live attenuated MMR or varicella vaccine with a recombinant hepatitis B surface antigen vaccine. The hepatitis B product shows the immune system a selected protein. A tetanus toxoid targets the harm caused by a toxin. Acellular pertussis products present selected components. The injected inactivated polio vaccine and current US rabies vaccines use inactivated virus. Verify the exact formulation because different products for the same disease can use different approaches.
 
-After a significant exposure, a clinician may recommend both a vaccine and specific immune globulin for an eligible person. The antibody provides immediate protection while the vaccine response develops. Explain the different timelines and confirm the individual schedule and sites using current guidance.
+After a significant exposure, a clinician may recommend both a vaccine and specific immune globulin for an eligible person. The antibody provides immediate protection while the vaccine response develops. Some antibody products can interfere with certain live vaccines, including measles and varicella. Verify the specific products, schedule, and administration sites. [CDC guidance on timing and spacing of vaccines and antibody products](https://www.cdc.gov/vaccines/hcp/imz-best-practices/timing-spacing-immunobiologics.html)
 
 ## Back to Lee
 

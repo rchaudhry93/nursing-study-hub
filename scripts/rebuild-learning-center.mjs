@@ -48,6 +48,49 @@ function updateSection(source, id, update) {
   return source.slice(0, start) + update(source.slice(start, end)) + source.slice(end);
 }
 
+function lintPage(relative, content, unit, aliases) {
+  if (unit) {
+    const terms = aliases.split(',').map((t) => t.trim()).filter(Boolean);
+    const seen = new Set();
+    for (const term of terms) {
+      const normalized = term.toLowerCase();
+      if (seen.has(normalized)) {
+        throw new Error('Duplicate search term "' + term + '" in ' + relative);
+      }
+      seen.add(normalized);
+    }
+    if (!/^## Self-check$/m.test(content)) {
+      throw new Error('Missing "## Self-check" section in ' + relative);
+    }
+    if (!/^### Show the reasoning$/m.test(content)) {
+      throw new Error('Missing "### Show the reasoning" disclosure in ' + relative);
+    }
+    if (!/^#{2,3} Worked example\b/im.test(content)) {
+      console.warn('Learning Center lint: missing "Worked example" heading in ' + relative);
+    }
+  }
+  for (const match of content.matchAll(/\]\((https?:\/\/[^)\n]+)\)/g)) {
+    const url = match[1];
+    if (/\.(?:asp|php)\.html\b/i.test(url) || /\s/.test(url)) {
+      throw new Error('Malformed external URL "' + url + '" in ' + relative);
+    }
+  }
+  const sourcesMatch = content.match(/(?:^|\n)## Course sources and references\n([\s\S]*?)(?=\n## |$)/);
+  if (sourcesMatch) {
+    const sources = sourcesMatch[1].trim();
+    if (/^- .+\n\n- /m.test(sources)) {
+      throw new Error('Split bullet list inside "Course sources and references" in ' + relative);
+    }
+    const urls = new Set();
+    for (const match of sources.matchAll(/https?:\/\/[^\s)\]>"]+/g)) {
+      if (urls.has(match[0])) {
+        throw new Error('Duplicate external URL "' + match[0] + '" in Course sources of ' + relative);
+      }
+      urls.add(match[0]);
+    }
+  }
+}
+
 function readPages() {
   const pages = new Map();
   const files = readdirSync(library, { recursive: true }).filter((file) => file.endsWith('.md'));
@@ -64,6 +107,7 @@ function readPages() {
     if (!title || (unit && !aliases)) {
       throw new Error('Missing title or lesson search terms: ' + relative);
     }
+    lintPage(relative, content, unit, aliases);
     const target = relative === 'README.md' ? 'index.html' : relative.replace(/\.md$/, '.html');
     pages.set(relative, { content, from, to: path.join(output, target), title, aliases, unit });
   }
@@ -132,12 +176,9 @@ function renderPage(page, pages, hubHeader) {
       + '<a href="' + home + '#' + page.unit + '">Unit files</a><a href="' + topicMap + '">Topic map</a>';
     markup = markup
       .replace('<p><a href="' + index + '">Library index</a> · <a href="' + topicMap + '">Topic map</a></p>', '')
-      .replace(/<p><strong>Search terms:<\/strong> (.*?)<\/p>/, '<details><summary>Key terms</summary><p>$1</p></details>')
+      // Search terms index Hub search and README; the curated "Key terms at a glance" table serves readers.
+      .replace(/<p><strong>Search terms:<\/strong> [\s\S]*?<\/p>\n?/, '')
       .replaceAll('<p><strong>Text description:', '<p class="description"><strong>Text description:')
-      .replaceAll('<p><strong>Self-check:', '<p class="check"><strong>Self-check:')
-      // Each choice opens its own explanation. Native disclosures also work offline.
-      .replace(/<h3>Choose (A|B) — ([^\n]+?)<\/h3>([\s\S]*?)(?=<h[123]>|<p class="check">|$)/g,
-        '<details class="choice"><summary>$1 · $2</summary>$3</details>')
       .replace(/<h2>Course sources and references<\/h2>([\s\S]*?)(?=<h2>|$)/,
         '<details><summary>Course sources and references</summary>$1</details>');
     footer = '<nav class="jump"><a href="#top">Back to top ↑</a></nav>';
@@ -161,21 +202,43 @@ function indexedLesson(index, url, pages) {
 
 function indexGroups(pages) {
   const indexed = new Set();
+  const cross = new Map([...units].map(([id]) => [id, []]));
   const index = pages.get('README.md');
   // A cross-link in an earlier unit must not move a lesson ahead of its prerequisites.
-  const primaryRows = index.content.split(/^## /m)
-    .map((section) => section.split('**Also used here**')[0])
-    .join('\n');
-  for (const match of primaryRows.matchAll(indexRow)) {
-    const lesson = indexedLesson(index, match[2], pages);
-    if (lesson) indexed.add(lesson);
+  for (const section of index.content.split(/^## /m).slice(1)) {
+    const [primaryPart, alsoPart = ''] = section.split('**Also used here**');
+    let sectionUnit;
+    for (const match of primaryPart.matchAll(indexRow)) {
+      const lesson = indexedLesson(index, match[2], pages);
+      if (lesson) {
+        indexed.add(lesson);
+        sectionUnit ??= lesson.unit;
+      }
+    }
+    if (sectionUnit && alsoPart) {
+      const seenCross = new Set();
+      for (const match of alsoPart.matchAll(indexRow)) {
+        const lesson = indexedLesson(index, match[2], pages);
+        if (!lesson) {
+          throw new Error('Invalid "Also used here" link "' + match[2] + '" in README.md');
+        }
+        if (lesson.unit === sectionUnit) {
+          throw new Error('Redundant same-unit "Also used here" link "' + match[2] + '" in ' + sectionUnit);
+        }
+        if (!seenCross.has(lesson)) {
+          seenCross.add(lesson);
+          cross.get(sectionUnit).push(lesson);
+        }
+      }
+    }
   }
 
   const missing = [...pages.values()].filter((page) => page.unit && !indexed.has(page));
   if (missing.length) {
     throw new Error('Add these lessons to the master index: ' + missing.map(({ from }) => path.relative(library, from)).join(', '));
   }
-  return new Map([...units].map(([id]) => [id, [...indexed].filter((page) => page.unit === id)]));
+  const primary = new Map([...units].map(([id]) => [id, [...indexed].filter((page) => page.unit === id)]));
+  return { primary, cross };
 }
 
 function lessonList(pages, unit, isUnitSection) {
@@ -193,7 +256,19 @@ function lessonList(pages, unit, isUnitSection) {
     + '        <ul class="rows">\n' + rows.join('\n') + '\n        </ul>\n      </details>';
 }
 
-function updateHub(original, groups) {
+function crossUnitList(pages) {
+  if (!pages.length) return '';
+  const rows = pages.map((page) => {
+    const title = escape(page.title);
+    const homeLabel = escape(units.get(page.unit));
+    return '          <li><a class="resource-link" href="' + href(root, page.to)
+      + '">' + title + '</a><span class="file-context">From ' + homeLabel + '</span></li>';
+  });
+  return '\n      <details class="cross-unit-lessons"><summary>Also used in this unit (' + pages.length + ')</summary>\n'
+    + '        <ul class="rows">\n' + rows.join('\n') + '\n        </ul>\n      </details>';
+}
+
+function updateHub(original, groups, crossGroups) {
   const count = [...groups.values()].reduce((total, pages) => total + pages.length, 0);
   let hubHtml = replaceOnce(original,
     /(<a\b[^>]* href="#learning-center"[^>]*>[^\n]*?<small>Explore )\d+( lessons<\/small>)/g,
@@ -212,9 +287,10 @@ function updateHub(original, groups) {
   });
 
   for (const [unit, pages] of groups) {
+    const crossPages = crossGroups.get(unit) ?? [];
     hubHtml = updateSection(hubHtml, unit, (section) => replaceOnce(section,
-      /(<div class="panel unit-lessons">)<details><summary>Lessons \(\d+\)<\/summary>[\s\S]*?<\/details>(<\/div>)/g,
-      (_match, before, after) => before + lessonList(pages, unit, true) + after,
+      /(<div class="panel unit-lessons">)<details><summary>Lessons \(\d+\)<\/summary>[\s\S]*?<\/details>(?:\s*<details class="cross-unit-lessons">[\s\S]*?<\/details>)?(<\/div>)/g,
+      (_match, before, after) => before + lessonList(pages, unit, true) + crossUnitList(crossPages) + after,
       unit + ' lesson list'));
   }
   return hubHtml;
@@ -244,9 +320,9 @@ function main(args) {
   }
 
   const pages = readPages();
-  const groups = indexGroups(pages);
+  const { primary: groups, cross: crossGroups } = indexGroups(pages);
   const files = [...pages.values()].map((page) => [page.to, renderPage(page, pages, header)]);
-  files.push([hub, updateHub(original, groups)]); // Publish the Hub links after the lesson pages exist.
+  files.push([hub, updateHub(original, groups, crossGroups)]); // Publish the Hub links after the lesson pages exist.
   const changed = files.filter(([file, contents]) => !existsSync(file) || read(file) !== contents);
   const lessonCount = [...groups.values()].reduce((total, unit) => total + unit.length, 0);
   const generated = new Set(files.map(([file]) => file));

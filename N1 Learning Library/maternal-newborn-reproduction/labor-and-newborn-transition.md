@@ -18,7 +18,7 @@ Ask how far along the pregnancy is, how long each contraction lasts and the inte
 
 Before birth the placenta handles gas exchange. The lungs are fluid-filled and relatively little blood flows through them. As the newborn takes effective breaths, air enters the sacs, lung vessels relax and more blood flows through to collect oxygen. Breathing and circulation change together.
 
-Observe breathing or crying and muscle tone immediately. Poor tone, apnea, or gasping needs prompt neonatal team evaluation and support. For a stable newborn, dry and keep warm with monitored skin-to-skin contact and a visible, unobstructed airway. Evaporation removes heat. Replacing that heat consumes glucose and oxygen during transition. Clear secretions when they obstruct ventilation and follow the neonatal protocol. [AHA neonatal resuscitation guidance](https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/neonatal-resuscitation/)
+Observe breathing or crying and muscle tone immediately. Poor tone, apnea, or gasping needs prompt neonatal team evaluation and support. After initial steps, the trained neonatal team starts assisted ventilation within the first minute of birth for a newborn who is apneic, gasping, or whose heart rate stays below 100/min. For a stable newborn, dry and keep warm with monitored skin-to-skin contact and a visible, unobstructed airway. Evaporation removes heat. Replacing that heat consumes glucose and oxygen during transition. Clear secretions when they obstruct ventilation and follow the neonatal protocol. [AHA/AAP neonatal resuscitation guidance](https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/neonatal-resuscitation)
 
 ## Why can a premature newborn struggle even when the airway is open?
 
@@ -32,7 +32,9 @@ One newborn cries strongly, flexes arms and legs and starts rooting. Another is 
 
 The first infant’s breathing and tone support continued observation and feeding help. The second needs immediate resuscitation assessment. Occasional gasps cannot reliably inflate the lungs.
 
-Once stable, verify identity, observe latch or coordinated bottle feeding, and track urine and stool. Explain that vitamin K helps prevent bleeding and eye prophylaxis helps prevent certain serious infections. Check maternal hepatitis B results and the current newborn prevention plan. When the caregiver becomes sleepy, place the baby on their back on a separate, firm, flat sleep surface free of loose bedding and objects.
+Once stable, verify identity, observe latch or coordinated bottle feeding, and track urine and stool. Explain that vitamin K helps prevent bleeding and eye prophylaxis helps prevent certain serious infections. When the caregiver becomes sleepy, place the baby on their back on a separate, firm, flat sleep surface free of loose bedding and objects.
+
+Check the birth parent’s hepatitis B surface antigen (HBsAg) result. A positive result means the newborn needs single-antigen hepatitis B vaccine and hepatitis B immune globulin (HBIG) in separate limbs within **12 hours**. If the result is unknown, notify the team promptly and verify the vaccine is given within the same 12-hour window. An infant under **2,000 g** also needs HBIG within 12 hours when the result is unknown. For an infant weighing 2,000 g or more, verify the urgent maternal test and HBIG follow-up plan. [CDC hepatitis B vaccination schedule notes](https://www.cdc.gov/vaccines/hcp/imz-schedules/child-adolescent-notes.html)
 
 ## Why does a healthy newborn receive two different preventive medicines?
 
@@ -62,7 +64,7 @@ At term, a patient calls about irregular contractions and says the baby is movin
 
 ### Show the reasoning
 
-Direct the patient to prompt obstetric triage according to the local plan. Report the movement change and any leaking fluid, bleeding, or other symptoms. The contraction interval doesn’t settle the concern about reduced movement.
+Direct the patient to obstetric triage now according to the local plan. Report the movement change and any leaking fluid, bleeding, or other symptoms. The contraction interval doesn’t settle the concern about reduced movement.
 
 ### 2. Why are vitamin K and eye ointment given for different reasons?
 

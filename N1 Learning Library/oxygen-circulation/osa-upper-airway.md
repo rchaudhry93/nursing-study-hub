@@ -70,7 +70,7 @@ A child with a sore throat begins drooling, struggles to swallow, and develops a
 
 ### Show the reasoning
 
-Seek immediate airway help. These findings raise concern for upper-airway obstruction. Keep the child calm and follow the emergency assessment plan.
+Seek immediate airway help. These findings raise concern for upper-airway obstruction. Keep the child calm in their preferred position and avoid a throat exam that could agitate them while the airway team responds. [Pediatric acute upper-airway obstruction guideline](https://www.rch.org.au/clinicalguide/guideline_index/acute_upper_airway_obstruction/)
 
 ## Key terms at a glance
 

@@ -37,7 +37,7 @@ The course’s **six Ps** are pain, pallor, paresthesia, paralysis, poikilotherm
 
 ## Describe the movement another nurse needs to reproduce
 
-“Poor mobility” hides which part failed. If the heel stays down while the patient lifts the toes, that is active dorsiflexion. Pointing down is plantar flexion. If only the examiner can move the joint, passive range is present but active movement is impaired. Compare pain and strength before concluding why.
+“Poor mobility” hides which part failed. When the patient bends at the ankle to bring the forefoot toward the shin, that is active dorsiflexion. Pointing the foot down at the ankle is plantar flexion. If only the examiner can move the joint, passive range is present but active movement is impaired. Compare pain and strength before concluding why.
 
 Think of dressing. Bending the elbow is flexion, straightening it is extension and going beyond neutral is hyperextension. Raising the arm sideways away from the midline is abduction, returning it is adduction. Turning the palm up to hold soap is supination, turning it down is pronation. Shoulder rotation turns the arm inward or outward, while tracing a cone is circumduction.
 

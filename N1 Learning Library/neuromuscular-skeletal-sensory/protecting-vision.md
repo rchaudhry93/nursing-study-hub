@@ -70,7 +70,7 @@ The eye team can see early changes in the retinal blood vessels before the patie
 
 ## Course sources and references
 
-- Course background — Slides 11–13, childhood glaucoma and the different eye assessments. Slides 7–13, 29–57 and 64–71. [Boehm 1 Eyes N1 FA STUDENT.pptx](../../resources/neuromuscular-skeletal-sensory/Boehm%201%20Eyes%20N1%20FA%20STUDENT.pptx).
+- Course background — Slides 31–43 (cataracts and postoperative care), slide 48 (vitrectomy), slides 51–63 (macular degeneration and diabetic retinopathy), and slide 73 (conjunctivitis). [Boehm 1 Eyes N1 FA STUDENT.pptx](../../resources/neuromuscular-skeletal-sensory/Boehm%201%20Eyes%20N1%20FA%20STUDENT.pptx).
 - Group review — Neuro remediation page 1, semester notes pages 12–17 and Neuro practice sets 1–3.
 - [National Eye Institute on cataract surgery](https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/cataracts/cataract-surgery).
 - [National Eye Institute on diabetic retinopathy](https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/diabetic-retinopathy).

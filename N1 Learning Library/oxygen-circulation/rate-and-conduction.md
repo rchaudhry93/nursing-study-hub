@@ -2,7 +2,7 @@
 
 [Library index](../README.md) · [Topic map](../topic-map.md)
 
-**Search terms:** medications, pharmacology, metoprolol, Lopressor, Toprol XL, atenolol, carvedilol, propranolol, timolol, beta blocker, digoxin, Lanoxin, diltiazem, verapamil, amlodipine, nifedipine, AV block, PR prolongation, chronotropy, dromotropy, inotropy, toxicity
+**Search terms:** medications, pharmacology, metoprolol, Lopressor, Toprol XL, atenolol, carvedilol, propranolol, timolol, beta blocker, digoxin, Lanoxin, diltiazem, verapamil, amlodipine, nifedipine, AV block, PR prolongation, QRS, chronotropy, dromotropy, inotropy, toxicity
 
 [Medication section](../medications.md)
 

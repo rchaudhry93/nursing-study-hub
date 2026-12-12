@@ -51,7 +51,7 @@ A shared meal, recent travel, sick contacts, and medicines can all change the ne
 
 ## What can symptom relief hide?
 
-Ondansetron can help with nausea. In a patient losing potassium or magnesium, review QT risk before giving it. Promethazine can cause sedation, so check alertness and fall risk. [Medication decisions when meals, ECGs or kidney function change](medication-lab-trends.md)
+Ondansetron can help with nausea. In a patient losing potassium or magnesium, review QT risk and correct low levels before an IV dose. Promethazine can cause sedation, so check alertness and fall risk. Injectable promethazine can also severely injure tissue. FDA prefers deep intramuscular administration. If IV administration is necessary, verify the specific dilution, line, and infusion instructions in the current label. [Medication decisions when meals, ECGs or kidney function change](medication-lab-trends.md) · [FDA injectable promethazine safety update](https://www.fda.gov/drugs/drug-alerts-and-statements/fda-requires-updates-labeling-promethazine-hydrochloride-injection-products)
 
 **Loperamide** slows transit. A lower stool count could reflect that effect while distention and pain worsen. Seek assessment if distention increases and follow the hold instructions. Avoid use in acute dysentery with bloody stool and high fever or suspected C. difficile colitis. Excess doses can cause dangerous arrhythmias. [Loperamide prescribing information](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=580e6cd4-3f05-4996-9dc3-c50d757ae210)
 

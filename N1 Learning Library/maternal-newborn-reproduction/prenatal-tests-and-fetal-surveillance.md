@@ -58,7 +58,7 @@ At the first visit, blood type and antibody testing help identify sensitization 
 
 Placental hormones increase insulin resistance as pregnancy progresses. That helps explain routine gestational diabetes screening around 24–28 weeks for many patients. In a two-step approach an abnormal initial glucose challenge leads to a diagnostic tolerance test. Follow pregnancy-specific cutoffs.
 
-An eligible unsensitized Rh-negative patient commonly receives Rh immune globulin around 28 weeks and within 72 hours after birth if the newborn is Rh-positive, plus assessment after possible sensitizing events. The antibodies help clear fetal red cells before the parent develops lasting immune memory. A group B streptococcus swab near term guides antibiotic planning during labor to reduce newborn exposure. Check current obstetric orders and results. [Rh immune globulin prescribing information](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d87e4d0b-2442-4135-b3f9-5c4f74845b87)
+An eligible unsensitized Rh-negative patient commonly receives Rh immune globulin around 28 weeks and within 72 hours after birth if the newborn is Rh-positive, plus assessment after possible sensitizing events. The antibodies help clear fetal red cells before the parent develops lasting immune memory. ACOG recommends vaginal–rectal group B streptococcus screening at **36 weeks through 37 weeks and 6 days** for patients who need screening. Results help guide antibiotic planning during labor to reduce newborn exposure. Check current obstetric orders and results. [Rh immune globulin prescribing information](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d87e4d0b-2442-4135-b3f9-5c4f74845b87) · [ACOG guidance on group B streptococcus](https://pubmed.ncbi.nlm.nih.gov/31977793/)
 
 ## Back to Jada
 
@@ -90,7 +90,7 @@ A patient reports that fetal movement is clearly less than usual but remembers a
 
 ### Show the reasoning
 
-The earlier screen estimated the chance of selected conditions. Today’s change in movement concerns current well-being. Contact obstetric care promptly for evaluation. A test designed to answer a chromosome question cannot clear a new change in fetal activity.
+Contact obstetric care now for the clear decrease in movement. The earlier screen estimated the chance of particular chromosome conditions. The new movement change calls for an assessment of current well-being.
 
 ## Key terms at a glance
 

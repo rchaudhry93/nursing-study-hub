@@ -54,7 +54,7 @@ An adult with no symptoms has a high reading at a health fair. What’s the goal
 
 ### Show the reasoning
 
-It helps identify possible disease early. Check that the measurement was taken correctly and arrange follow-up for confirmation. Compare this with primary prevention, which aims to reduce the chance of disease developing.
+It helps identify possible disease early. Check the technique, repeat as appropriate, and arrange follow-up to confirm the result. In routine screening, home or ambulatory measurements can help confirm hypertension before treatment is started. New symptoms such as chest pain, breathlessness, or a focal neurologic deficit call for emergency assessment. [USPSTF adult hypertension screening](https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/hypertension-in-adults-screening/)
 
 ### 2. What can the team learn from a slip that didn’t become a fall?
 

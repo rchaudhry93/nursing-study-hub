@@ -2,7 +2,7 @@
 
 [Library index](../README.md) · [Topic map](../topic-map.md)
 
-**Search terms:** pica, prenatal vitamin, iron, folate, Tylenol, Motrin, Pepcid, Tums, Pyridium, PLLR, lactation, formula, food safety, folic acid, weight gain, lower mercury fish
+**Search terms:** pica, prenatal vitamin, iron, folate, Tylenol, Motrin, Pepcid, Tums, Pyridium, PLLR, lactation, formula, food safety, folic acid, weight gain, BMI, lower mercury fish
 
 ## One symptom, five medicine labels
 
@@ -66,7 +66,7 @@ A patient at 24 weeks has taken a cold product and Tylenol. They ask about switc
 
 ### Show the reasoning
 
-Check whether both current products contain acetaminophen and total the doses. Motrin contains ibuprofen, and the gestational age changes its safety. Clarify the treatment plan with the prenatal clinician.
+Check whether both current products contain acetaminophen and total the doses. Motrin contains ibuprofen. At 24 weeks, advise against starting it unless the prenatal clinician specifically directs it because of fetal kidney and amniotic fluid risks. Clarify the plan for symptom relief.
 
 ### 3. What does an expected weight trend leave unanswered?
 

@@ -25,12 +25,12 @@ Persistent deep red, maroon, or purple color or a blood-filled blister over a pr
 | Localized, nonblanchable redness in intact skin | **Stage 1.** Redness can appear differently in dark skin. Also assess temperature, firmness, and sensation. A deep maroon or purple color calls for assessment for deeper injury. |
 | Partial-thickness loss with exposed dermis or an intact or ruptured serum-filled blister | **Stage 2.** Look for a viable, moist surface. Visible fat, slough, eschar, or granulation indicates a different assessment. |
 | Full-thickness skin loss, often with visible fat | **Stage 3** if deeper structures aren’t exposed or directly palpable. |
-| Exposed or directly palpable fascia, muscle, tendon, cartilage, or bone | **Stage 4.** |
+| Full-thickness skin and tissue loss with exposed or directly palpable fascia, muscle, tendon, ligament, cartilage, or bone | **Stage 4.** |
 | Slough or eschar obscures the extent of full-thickness loss | **Unstageable.** The covering hides the depth you’d need to see. |
 
 Stable heel eschar is dry and adherent, without surrounding redness or fluctuance. Protect it and obtain specialist assessment. Removing it just to see underneath can harm tissue. [NPIAP pressure injury staging definitions](https://npiap.com/resource/resmgr/online_store/npiap_pressure_injury_stages.pdf)
 
-![Pressure injury staging](pressure-staging.png)
+![Pressure injury staging](pressure-staging.svg)
 
 **Text description:** Intact nonblanchable skin can indicate stage 1. Exposed dermis can indicate stage 2. Visible fat indicates stage 3 when deep structures are covered. Exposed or palpable deep structures indicate stage 4. Obscured depth or a deep maroon or purple pattern calls for the separate unstageable or deep tissue categories.
 

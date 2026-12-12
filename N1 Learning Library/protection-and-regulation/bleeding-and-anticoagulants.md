@@ -64,7 +64,7 @@ A classmate pairs vitamin K with every “blood thinner.” How would you explai
 
 ### Show the reasoning
 
-Vitamin K helps restore production of functional factors affected by warfarin. Severe warfarin bleeding may also require rapid factor replacement. Protamine can reverse unfractionated heparin and only partly reverses enoxaparin. Neither approach directly restores aspirin-inhibited platelets. Identify the actual drug, last dose, bleeding severity and ordered emergency plan first.
+Vitamin K helps restore production of functional factors affected by warfarin. In life-threatening warfarin bleeding, the emergency regimen typically pairs IV vitamin K with four-factor prothrombin complex concentrate to replace clotting factors quickly. Protamine reverses unfractionated heparin and only partly reverses enoxaparin. Managing aspirin-related bleeding requires a separate plan. Identify the actual drug, last dose, bleeding severity and ordered emergency plan first. [ACC anticoagulant bleeding pathway](https://www.jacc.org/guidelines/doi/10.1016/j.jacc.2020.04.053)
 
 ## Key terms at a glance
 

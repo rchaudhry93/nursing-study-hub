@@ -82,7 +82,7 @@ A person with low bone density wants to stay in bed to avoid fractures. Which tw
 
 ### Show the reasoning
 
-Less weight-bearing reduces the stimulus that helps maintain bone. Less muscle use also reduces strength and balance, making later transfers harder. Ask the care team which supervised activity fits the current fracture and restrictions.
+Less weight-bearing reduces the stimulus that helps maintain bone. Less muscle use also reduces strength and balance, making later transfers harder. Ask the care team what activity is safe given the patient’s bone health, mobility, and any restrictions.
 
 ## Key terms at a glance
 

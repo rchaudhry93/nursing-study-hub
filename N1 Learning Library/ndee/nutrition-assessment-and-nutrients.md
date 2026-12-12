@@ -136,4 +136,5 @@ Lentils supply plant iron. An orange supplies vitamin C, which helps the body ab
 - [Therapeutic diets, dysphagia, and nutrition support](therapeutic-diets-and-feeding.md)
 - [Iron-deficiency and macrocytic anemia](../oxygen-circulation/anemia-and-oxygen-carrying.md)
 - [Reading a child’s growth chart](growth-charts.md)
+- [Immobility, contractures, and fragile bone](../neuromuscular-skeletal-sensory/immobility-contractures-bone.md)
 - [Warfarin, heparin and aspirin at the bedside](../protection-and-regulation/bleeding-and-anticoagulants.md)

@@ -20,6 +20,10 @@ The hypothalamus releases CRH. The anterior pituitary responds with ACTH, which 
 
 Think about the two parts of the adrenal gland. The medulla helps meet the immediate demand. The cortex helps sustain it. Both aim to preserve internal function as circumstances change, a dynamic balance called homeostasis.
 
+![Two stress pathways: SAM and the HPA axis](stress-pathways.svg)
+
+**Text description:** The fast SAM response works within seconds: sympathetic nerves signal the adrenal medulla to release epinephrine and norepinephrine, raising heart rate, blood pressure, liver glucose release, and airway diameter. The sustained HPA axis works over minutes to hours: the hypothalamus releases CRH, the anterior pituitary releases ACTH, and the adrenal cortex releases cortisol to sustain glucose availability and vascular tone. Rising cortisol feeds back negatively to limit CRH and ACTH release.
+
 ## Can someone be coping well and still be frightened?
 
 In the lecture case, a person recovering from a heart attack is afraid of dying, arranges rehabilitation with family and later minimizes what happened. Those responses can coexist. The patient can feel danger, take a constructive step and still find the diagnosis too painful to take in all at once.
@@ -88,4 +92,6 @@ Fear can raise the pulse, but a physical threat can cause both a fast pulse and 
 ## Related lessons
 
 - [Mental health, coping, and changes in older adults](../ron-bio/mental-health-coping-aging.md)
+- [Innate, adaptive, active, and passive immunity](immune-defenses.md)
+- [The cardiac pump, blood pressure, and tissue perfusion](../oxygen-circulation/pump-and-pressure.md)
 - [Hearing loss, ear assessment, and procedures](../neuromuscular-skeletal-sensory/hearing-and-vestibular.md)

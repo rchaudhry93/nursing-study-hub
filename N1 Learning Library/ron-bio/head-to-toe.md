@@ -60,7 +60,7 @@ Halfway through the assessment the patient develops slurred speech and cannot li
 
 ### Show the reasoning
 
-Activate the emergency stroke response immediately. Establish when the patient was last known well and assess airway, breathing, circulation, and glucose per protocol. Communicate the new deficit and timing. [American Stroke Association stroke symptoms](https://www.stroke.org/en/about-stroke/stroke-symptoms)
+Activate the emergency stroke response immediately. Establish when the patient was last known well and assess airway, breathing, circulation, and glucose per protocol. Communicate the new deficit and timing. Keep food, fluids, and oral medicines on hold until swallowing safety is confirmed under the stroke protocol. [AHA/ASA acute ischemic stroke guideline](https://www.ahajournals.org/doi/10.1161/STR.0000000000000513)
 
 ## Key terms at a glance
 

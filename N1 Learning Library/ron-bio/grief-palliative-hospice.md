@@ -92,3 +92,5 @@ The family asks you to promise the patient will live until a relative arrives to
 ## Related lessons
 
 - [Nursing roles, theories, and care settings](nursing-roles-and-settings.md)
+- [Scope, ethics, and delegation](scope-ethics-delegation.md)
+- [Therapeutic communication, SBAR, and charting](communication-and-documentation.md)

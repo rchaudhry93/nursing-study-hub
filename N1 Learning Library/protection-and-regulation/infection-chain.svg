@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="536" viewBox="0 0 580 536" role="img" aria-labelledby="t d">
+  <title id="t">The chain of infection</title>
+  <desc id="d">Six links from infectious agent to susceptible host; nursing actions can interrupt any link.</desc>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#0a5d60"/>
+    </marker>
+    <marker id="arr-muted" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#4f6d75"/>
+    </marker>
+    <marker id="arr-warn" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#a84a2a"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="580" height="536" rx="14" fill="#eef6f6"/>
+  <text x="24" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="750" fill="#102a36">The chain of infection</text>
+  <text x="24" y="55" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#46606a">Breaking any single link interrupts transmission</text>
+  <rect x="24" y="68" width="532" height="58" rx="12" fill="#ffffff" stroke="#bdd4d4" stroke-width="1.5"/>
+  <text x="42" y="95" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#0a5d60">1 · Infectious agent</text>
+  <text x="42" y="116" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" fill="#1c3540">An organism that can cause infection</text>
+  <line x1="290" y1="128" x2="290" y2="142" stroke="#0a5d60" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="24" y="146" width="532" height="58" rx="12" fill="#ffffff" stroke="#bdd4d4" stroke-width="1.5"/>
+  <text x="42" y="173" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#0a5d60">2 · Reservoir</text>
+  <text x="42" y="194" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" fill="#1c3540">Where the organism lives and multiplies</text>
+  <line x1="290" y1="206" x2="290" y2="220" stroke="#0a5d60" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="24" y="224" width="532" height="58" rx="12" fill="#ffffff" stroke="#bdd4d4" stroke-width="1.5"/>
+  <text x="42" y="251" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#0a5d60">3 · Portal of exit</text>
+  <text x="42" y="272" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" fill="#1c3540">How it leaves the reservoir</text>
+  <line x1="290" y1="284" x2="290" y2="298" stroke="#0a5d60" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="24" y="302" width="532" height="58" rx="12" fill="#ffffff" stroke="#bdd4d4" stroke-width="1.5"/>
+  <text x="42" y="329" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#0a5d60">4 · Mode of transmission</text>
+  <text x="42" y="350" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" fill="#1c3540">Contact, droplet, airborne, or vehicle route</text>
+  <line x1="290" y1="362" x2="290" y2="376" stroke="#0a5d60" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="24" y="380" width="532" height="58" rx="12" fill="#ffffff" stroke="#bdd4d4" stroke-width="1.5"/>
+  <text x="42" y="407" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#0a5d60">5 · Portal of entry</text>
+  <text x="42" y="428" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" fill="#1c3540">How it enters another host</text>
+  <line x1="290" y1="440" x2="290" y2="454" stroke="#0a5d60" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="24" y="458" width="532" height="58" rx="12" fill="#faf0d8" stroke="#d4b572" stroke-width="1.5"/>
+  <text x="42" y="485" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#0a5d60">6 · Susceptible host</text>
+  <text x="42" y="506" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" fill="#1c3540">A person vulnerable to infection</text>
+</svg>

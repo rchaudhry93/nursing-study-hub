@@ -12,7 +12,7 @@ At 8 a.m., Dana walks with one trained helper and a walker. At 9 a.m., Dana repo
 
 At 8 a.m., assume the setting permits delegation and today’s assessment supports it. “Please help Dana walk the agreed distance with the prescribed walker. Stop, help Dana sit safely, and call me for dizziness, chest discomfort, or breathlessness. When you return, tell me how far Dana went and how they tolerated it.”
 
-Check the **right task, right circumstance, right person, right direction and communication, and right supervision and evaluation**. The RN checks the response and revises the plan. Nursing assessment and evaluation remain nursing responsibilities. [NCSBN nursing delegation guidelines](https://www.ncsbn.org/public-files/NCSBN_Delegation_Guidelines.pdf) · [Texas Board of Nursing delegation FAQ](https://bon.texas.gov/faq_delegation.asp)
+Check the **right task, right circumstance, right person, right direction and communication, and right supervision and evaluation**. The RN checks the response and revises the plan. Nursing assessment and evaluation remain nursing responsibilities. [NCSBN nursing delegation guidelines](https://www.ncsbn.org/public-files/NCSBN_Delegation_Guidelines.pdf) · [Texas Board of Nursing delegation FAQ](https://www.bon.texas.gov/faq_delegation.asp)
 
 ## What if the patient refuses?
 
@@ -85,14 +85,12 @@ Stop the walk and assess and escalate the symptoms promptly in keeping with the 
 
 - Group review — Group RON modules 3 and 5, BIO final review and comprehensive review pages 1–3.
 - Slides 10–13, employee safety and patient safety responsibilities. Slides 2–12. [TJC & OSHA Student Version.pptx](../../resources/ron-bio/TJC%20%26%20OSHA%20Student%20Version.pptx).
-- [Texas Board of Nursing, peer review and timing of safe harbor requests](https://www.bon.texas.gov/faq_peer_review.asp.html).
-
 - Slides 4–12 and 15. [Nursing Theory and Regulations Student Version.pptx](../../resources/ron-bio/Nursing%20Theory%20and%20Regulations%20Student%20Version.pptx).
 - Slides 3–10. [Differentiated Essential Competences (DEC) Student Version.pptx](../../resources/ron-bio/Differentiated%20Essential%20Competences%20%28DEC%29%20Student%20Version.pptx).
 - Delegation criteria. [Five_Rights_Table.docx](../../resources/ron-bio/Five_Rights_Table.docx).
 - Regulation and scope. [Texas Nurse Practice Act.docx](../../resources/ron-bio/Texas%20Nurse%20Practice%20Act.docx).
 - [Texas BON delegation FAQ](https://www.bon.texas.gov/faq_delegation.asp).
-- [Texas BON nursing peer review FAQ](https://www.bon.texas.gov/faq_peer_review.asp.html).
+- [Texas BON nursing peer review and safe harbor FAQ](https://www.bon.texas.gov/faq_peer_review.asp).
 
 ## Related lessons
 

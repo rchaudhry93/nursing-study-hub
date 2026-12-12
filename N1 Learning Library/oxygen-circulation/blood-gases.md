@@ -2,7 +2,7 @@
 
 [Library index](../README.md) · [Topic map](../topic-map.md)
 
-**Search terms:** ABG, PaCO2, HCO3, acidosis, alkalosis, COPD, respiratory failure, Kussmaul, compensation
+**Search terms:** ABG, PaCO2, HCO3, acidosis, alkalosis, COPD, DKA, respiratory failure, Kussmaul, compensation
 
 ## Both patients have a low pH. Watch how they breathe.
 
@@ -19,6 +19,10 @@ Cells constantly make carbon dioxide. In water, carbon dioxide participates in a
 | Bicarbonate (HCO₃⁻), usually **22–26 mEq/L** | A buffer. A fall tends to lower pH. |
 
 Use the reporting lab’s intervals. PaO₂ is the pressure of oxygen dissolved in arterial blood. A pulse oximeter estimates oxygen saturation. Use the blood gas and bedside breathing assessment for the acid–base and ventilation questions. [Merck Manual acid–base patterns](https://www.merckmanuals.com/professional/multimedia/table/primary-changes-and-compensations-in-simple-acid-base-disorders)
+
+![Reading blood gases: pH, PaCO2, and HCO3](blood-gases.svg)
+
+**Text description:** Reference intervals are pH 7.35–7.45, PaCO₂ 35–45 mm Hg (lungs, fast), and bicarbonate 22–26 mEq/L (kidneys, slower). In respiratory disorders, pH and PaCO₂ move in opposite directions (low pH with high PaCO₂ in respiratory acidosis; high pH with low PaCO₂ in respiratory alkalosis). In metabolic disorders, pH and bicarbonate move in the same direction (both low in metabolic acidosis; both high in metabolic alkalosis). If acidosis persists in DKA, rising PaCO₂ with shallow breaths and new drowsiness may signal loss of respiratory compensation. Get emergency help and support ventilation.
 
 ## Worked example
 
@@ -54,7 +58,7 @@ A patient with COPD and pneumonia becomes hard to wake. The saturation looks sim
 
 ### Show the reasoning
 
-Call for urgent assessment of deteriorating ventilation. Give the change in responsiveness, rate and depth, oxygen support, gas trend and previous baseline. The patient is retaining carbon dioxide faster than the body can compensate. Waiting for saturation to fall could delay breathing support.
+Activate emergency help and support ventilation per protocol. Lead with the change in responsiveness, rate and depth, oxygen support, gas trend and previous baseline. Rising PaCO₂ with a falling pH and reduced alertness signals deterioration even when the saturation is unchanged.
 
 ### 3. Which value explains a low pH after several days of diarrhea?
 

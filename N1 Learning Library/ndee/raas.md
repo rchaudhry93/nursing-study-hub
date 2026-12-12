@@ -30,9 +30,9 @@ Pause there. If you give a medicine that inhibits ACE, where does the sequence c
 
 Angiotensin II also promotes thirst and the release of **antidiuretic hormone (ADH)**. Thirst brings in water. ADH helps the collecting duct take more water back into the body. Together, the responses support circulating volume. To interpret serum sodium, think about the relative amounts of sodium and water. Retaining both can leave the concentration about the same. [Physiology of the renin–angiotensin system](https://www.ncbi.nlm.nih.gov/books/NBK470410/)
 
-![RAAS from signal to response](raas.png)
+![RAAS from signal to response](raas.svg)
 
-**Text description:** Lower kidney perfusion stimulates renin release. Renin cleaves liver-made angiotensinogen in circulation into angiotensin I. ACE makes angiotensin II. Angiotensin II constricts vessels and stimulates adrenal aldosterone. Aldosterone increases sodium reabsorption and potassium secretion in the distal nephron. Water retention with sodium supports circulating volume.
+**Text description:** Lower kidney perfusion stimulates renin release. Renin cleaves liver-made angiotensinogen in circulation into angiotensin I. ACE makes angiotensin II (the step targeted by ACE inhibitors such as captopril and lisinopril). Angiotensin II constricts vessels and stimulates adrenal aldosterone (the signaling step targeted by ARBs such as losartan). Aldosterone increases sodium reabsorption and potassium secretion in the distal nephron (blocked by spironolactone). Water retention with sodium supports circulating volume.
 
 ## When should the signal quiet down?
 
