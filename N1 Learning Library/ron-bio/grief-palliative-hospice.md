@@ -12,7 +12,7 @@ Diane wants to continue treatment for an advanced illness. She also wants to sit
 
 Perhaps walking to the table causes breathlessness. Perhaps nausea peaks just before the meal, or an exhausting appointment takes the whole afternoon. Ask which symptom is most disruptive, when it occurs and what the patient is willing to trade for relief. Coordinate positioning, rest, symptom treatment and scheduling with the team. Ask afterward whether the patient could join the family and remain comfortably alert.
 
-Palliative care can address these symptoms alongside illness treatment. Hospice provides comfort-focused care near the end of life under applicable eligibility and enrollment rules. Ask what Diane understands and involve the appropriate team. Confirm preferences, the decision-maker, and current resuscitation orders as separate parts of the discussion. [NIA on care and comfort](https://www.nia.nih.gov/health/end-life/providing-care-and-comfort-end-life) · [Medicare hospice coverage](https://www.medicare.gov/coverage/hospice-care)
+Palliative care can address these symptoms alongside illness treatment. Hospice focuses on comfort near the end of life. The lecture’s **six months or less** refers to expected survival if the illness follows its usual course. Under Medicare, an eligible patient elects comfort care in place of treatment intended to cure the terminal illness. Care can continue beyond six months with recertification. Ask what Diane understands and involve the appropriate team. Confirm preferences, the decision-maker, and current resuscitation orders as separate parts of the discussion. [NIA on care and comfort](https://www.nia.nih.gov/health/end-life/providing-care-and-comfort-end-life) · [Medicare hospice coverage](https://www.medicare.gov/coverage/hospice-care)
 
 ## How do you help when the patient and family want different things?
 
@@ -20,7 +20,7 @@ The patient wants quiet and a short visit. A relative asks you to wake them ever
 
 With permission, tell the family what the patient chose and offer concrete ways to help. One person can coordinate visitors. Someone else might bring familiar music or sit quietly. Ask what would help the caregiver rest too. Respite and bereavement support address needs that may continue after bedside care ends.
 
-Return after the change. If the patient wanted enough energy for dinner, ask whether a quieter afternoon made that possible. The benefit of a comfort measure is defined by the person receiving it.
+If a change lowers Diane’s pain score but leaves her asleep through dinner, which goal did the team miss? Discuss how to balance comfort and alertness with her and the treating team.
 
 ## Worked example — listen for what the family is losing
 

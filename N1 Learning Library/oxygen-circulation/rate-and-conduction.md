@@ -8,7 +8,7 @@
 
 ## Yesterday the pulse was 76. Today it’s 44.
 
-At 08:00, Priya feels faint just before the next metoprolol dose. Her pulse is **44 beats/min**, blood pressure **84/48**, and PR interval **0.24 second**. Yesterday it was **0.16 second**. Assess and get emergency help for poor perfusion. Then ask what each value tells you about the rate, conduction, and the blood being pushed forward.
+At 08:00, Priya feels faint just before the next metoprolol dose. Her pulse is **44 beats/min**, blood pressure **84/48**, and PR interval **0.24 second**. Yesterday it was **0.16 second**. Assess and get emergency help for poor perfusion. Defer the dose pending urgent review. Which value tells you how often the heart beats, and which tells you how long a signal takes to reach the ventricles?
 
 ## Trace one beat before you interpret the numbers
 
@@ -24,7 +24,9 @@ The sinus node starts a beat. The atria activate, producing the **P wave**. The 
 
 ## Which medications can lengthen the PR?
 
-**Metoprolol** reduces the effect of sympathetic stimulation on the heart. The sinus node can fire less often and the AV node can conduct more slowly. A longer PR is possible. Compare rate, rhythm, BP, symptoms and previous strips. Severe bradycardia, cardiogenic shock and higher-degree block without a functioning pacemaker are major reasons to stop and clarify before administration. Check the formulation and order. Abrupt withdrawal of chronic therapy can worsen ischemia.
+**Metoprolol** reduces the effect of sympathetic stimulation on the heart. The sinus node can fire less often and the AV node can conduct more slowly. A longer PR is possible. Try tracing those effects separately. A longer gap from one P wave to the next means the sinus rate has slowed. A longer gap from P to QRS means the signal is taking more time to reach the ventricles. Priya’s findings suggest both processes may be occurring.
+
+Compare rate, rhythm, BP, symptoms and previous strips. Severe bradycardia, cardiogenic shock and higher-degree block without a functioning pacemaker are major reasons to stop and clarify before administration. Check the formulation and order. Abrupt withdrawal of chronic therapy can worsen ischemia.
 
 Atenolol also favors cardiac beta-1 receptors. Propranolol blocks beta-2 receptors in the airways as well and is contraindicated in bronchial asthma. Carvedilol also relaxes vessels through alpha-1 blockade, so ask about dizziness when standing. Even **timolol eye drops** can reach the circulation. Include them when investigating wheezing, bradycardia or heart block. Beta blockade can mute the racing pulse of hypoglycemia. Sweating or confusion still warrants a glucose check.
 
@@ -42,7 +44,7 @@ Digoxin inhibits the sodium-potassium pump. Changes in sodium handling allow mor
 
 The kidneys clear much of the drug. Falling kidney function can raise exposure. Low potassium makes the pump more susceptible to digoxin and low magnesium increases rhythm risk. A loop diuretic can contribute to both losses. Ask about new loss of appetite, nausea, confusion, visual changes or an irregular pulse. Severe acute poisoning can instead cause high potassium. Never infer the potassium level from the drug name.
 
-Check the apical rate and rhythm for a full minute, recent doses, renal trend, potassium, magnesium and ECG. If toxicity is suspected, defer the dose and obtain urgent clinical review. Report when the last dose was given. A level drawn during early distribution can mislead. Routine interpretation generally uses a pre-dose sample or one at least six hours after dosing. Instability needs immediate support regardless of the level. Ventricular fibrillation is a labeled contraindication.
+Count the apical pulse for a full minute and assess rhythm. Review recent doses, kidney function, potassium, magnesium and the ECG. If toxicity is suspected, defer the dose and obtain urgent clinical review. Report when the last dose was given. A level drawn during early distribution can mislead. Routine interpretation generally uses a pre-dose sample or one at least six hours after dosing. Instability needs immediate support regardless of the level. Ventricular fibrillation is a labeled contraindication.
 
 ## Back to Priya
 

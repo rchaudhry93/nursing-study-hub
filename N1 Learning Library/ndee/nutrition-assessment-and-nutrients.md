@@ -47,6 +47,8 @@ Suppose Nora likes rice, soft beans, and roasted peppers. What does each part of
 - **Peppers** add vitamin C. It helps the body absorb iron from the beans and supports collagen formation.
 - **Oil** adds energy in a small amount and helps with absorption of fat-soluble vitamins A, D, E, and K. Vitamin C and the B vitamins are water-soluble.
 
+Try the lecture’s **4–4–9** calculation on a snack label. Carbohydrate and protein supply about 4 kcal per gram each. Fat supplies about 9. A serving with 20 g carbohydrate, 8 g protein and 5 g fat provides about **157 kcal** (80 + 32 + 45). Another snack can supply the same energy with much less protein. For Nora’s incision, compare the protein grams too.
+
 Think about **nutrient density** when a patient can manage only a small amount of food. Which foods give them more of the nutrients they need in the portion they can eat? [NIH dietary iron fact sheet](https://ods.od.nih.gov/factsheets/Iron-HealthProfessional/)
 
 **Change one goal.** If the priority is plant iron, lentils with an orange make sense together. If the patient avoids dairy and needs more calcium, compare the calcium and vitamin D on the labels of two fortified drinks. If the patient has kidney impairment and high potassium, check the prescribed limits with the dietitian before recommending more beans or potatoes. The assessment tells you which food choice fits. [Iron-deficiency and macrocytic anemia](../oxygen-circulation/anemia-and-oxygen-carrying.md) · [Hypokalemia versus hyperkalemia](potassium-low-and-high.md)

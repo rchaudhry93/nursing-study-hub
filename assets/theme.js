@@ -47,3 +47,23 @@ if (document.querySelector('.reader main nav[aria-label="Lesson navigation"]')) 
     try { localStorage.setItem('hub-lesson', lessonPath); } catch {}
   });
 }
+
+
+// Preserve explicit return-to-results navigation when a local lesson page is opened from Diagnostic Assessment.
+try {
+  const params = new URLSearchParams(location.search);
+  const returnId = params.get('returnResult') || '';
+  if (/^[A-Za-z0-9_-]{1,80}$/.test(returnId)) {
+    const readerMain = document.querySelector('.reader main');
+    const nav = readerMain && readerMain.querySelector('nav');
+    const hubLink = document.querySelector('header .brand[href*="Nursing_Study_Hub_Layout_Revised.html"]');
+    if (nav && hubLink) {
+      const baseHubHref = hubLink.getAttribute('href').split('#')[0];
+      const back = document.createElement('a');
+      back.href = baseHubHref + '#diagnostic-assessment?result=' + encodeURIComponent(returnId);
+      back.textContent = '← Return to diagnostic results';
+      back.style.fontWeight = '700';
+      nav.prepend(back);
+    }
+  }
+} catch {}

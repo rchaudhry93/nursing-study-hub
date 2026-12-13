@@ -10,9 +10,11 @@ Isaac has a transplanted kidney. Today he’s tired, has a low fever, and is pas
 
 ## Worked example — protect the graft while you look for the cause
 
-Immune cells can recognize differences between Isaac’s tissue and the donor kidney. Selected immunosuppression reduces rejection risk, and it can make infection harder to control. Reduced output can reflect infection, impaired perfusion, drug effects, or graft dysfunction. Seek prompt transplant-team evaluation. Ask about onset, medication timing, missed doses, intake, and symptoms. Check the plan with the team before changes to immunosuppression.
+Immune cells can recognize differences between Isaac’s tissue and the donor kidney. Selected immunosuppression reduces rejection risk, and it can make infection harder to control. Reduced output can reflect infection, impaired perfusion, drug effects, or graft dysfunction. Contact the transplant team now. Skipping a dose on his own could increase rejection risk, while assuming the fever means rejection could delay recognition of infection. Ask about onset, medication timing, missed doses, intake, and symptoms. Check the plan with the team before changes to immunosuppression.
 
-Someone receiving chemotherapy may have few neutrophils to mount an early inflammatory response. Pus and redness may be scant. Teach patients receiving chemotherapy to contact their oncology team immediately for a temperature of **38 °C (100.4 °F) or higher**, and review their team’s fever instructions. [CDC fever guidance for patients receiving chemotherapy](https://www.cdc.gov/cancer-preventing-infections/patients/fever.html)
+## Which defense is missing?
+
+Recall the scraped knee. Neutrophils moved into the wound early. Someone receiving chemotherapy may have too few neutrophils to mount that response. Pus and redness may be scant. Teach patients receiving chemotherapy to contact their oncology team immediately for a temperature of **38 °C (100.4 °F) or higher**, and review their team’s fever instructions. [CDC fever guidance for patients receiving chemotherapy](https://www.cdc.gov/cancer-preventing-infections/patients/fever.html)
 
 HIV affects CD4 helper cells, which coordinate other immune responses. When these defenses are weakened, infections usually controlled by the body can cause illness. These are called opportunistic infections. Effective antiretroviral therapy limits viral replication and supports immune recovery.
 
@@ -22,7 +24,7 @@ In an autoimmune condition such as lupus, immune activity can injure the person�
 
 ## Why is a changing voice after an injection urgent?
 
-A patient develops generalized hives, hoarseness, and dizziness. Swelling can narrow the airway while dilation and fluid leakage reduce circulating pressure. Trouble breathing or circulatory collapse can occur without obvious hives. Activate the emergency response immediately. **Intramuscular epinephrine** is first-line treatment for anaphylaxis under emergency protocols. Support airway and circulation and continue reassessment. Antihistamines may reduce itching. Epinephrine addresses the immediate threats to breathing and circulation. [AAAAI anaphylaxis practice parameter](https://www.aaaai.org/Aaaai/media/MediaLibrary/PDF%20Documents/Practice%20and%20Parameters/Anaphylaxis-2020-grade-document.pdf)
+A patient develops generalized hives, hoarseness, and dizziness. Swelling can narrow the airway while dilation and fluid leakage reduce circulating pressure. Trouble breathing or circulatory collapse can occur without obvious hives. Activate the emergency response immediately. **Intramuscular epinephrine** is first-line treatment for anaphylaxis under emergency protocols. Support airway and circulation and continue reassessment. Antihistamines may reduce itching, but waiting to see whether hives improve delays epinephrine. Reassess the voice, airflow and pressure even if the rash fades. [AAAAI anaphylaxis practice parameter](https://www.aaaai.org/Aaaai/media/MediaLibrary/PDF%20Documents/Practice%20and%20Parameters/Anaphylaxis-2020-grade-document.pdf)
 
 ## Back to Isaac
 

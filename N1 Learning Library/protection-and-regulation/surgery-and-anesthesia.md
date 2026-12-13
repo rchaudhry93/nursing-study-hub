@@ -30,13 +30,13 @@ Local anesthesia numbs a small area. Regional techniques block sensation across 
 
 During anesthesia, exhaled carbon dioxide climbs unexpectedly, the heart rate rises and muscles become rigid. Temperature has barely changed. Why raise the alarm now?
 
-In malignant hyperthermia, susceptible skeletal muscle can become intensely metabolically active after a triggering anesthetic. Carbon dioxide production may rise before a large temperature change. Alert anesthesia immediately and activate the emergency protocol. The team stops triggers, supports oxygenation and ventilation, and administers dantrolene per protocol. Report the anesthetic timing, changes observed, and monitoring needs directly at handoff. [MHAUS crisis guidance](https://www.mhaus.org/healthcare-professionals/managing-a-crisis/)
+In malignant hyperthermia, a triggering anesthetic can cause excessive calcium release inside susceptible skeletal muscle. The muscles stay contracted, use more oxygen and produce more CO₂ and heat. The exhaled CO₂ can rise before a large temperature change. Alert anesthesia immediately and activate the emergency protocol. The team stops triggers, supports oxygenation and ventilation, and administers dantrolene per protocol. Report the anesthetic timing, changes observed, and monitoring needs directly at handoff. [MHAUS crisis guidance](https://www.mhaus.org/healthcare-professionals/managing-a-crisis/)
 
 ## How do the anesthetic names change the question?
 
 Volatile anesthetics such as sevoflurane and isoflurane and the depolarizing muscle relaxant succinylcholine can trigger malignant hyperthermia in susceptible people. Propofol, local anesthetics, and rocuronium are examples of agents that do not trigger this particular condition. They have their own monitoring needs. A patient given rocuronium still needs adequate anesthesia and ventilation. [MHAUS anesthetic agents](https://www.mhaus.org/healthcare-professionals/be-prepared/safe-and-unsafe-anesthetics/)
 
-A spinal anesthetic can block sympathetic signals that maintain vascular tone. Vessels relax, blood pools and pressure may fall. Compare that timing with new blood loss or a rising end-tidal carbon dioxide level and rigidity. Report hypotension promptly and support circulation per orders. Dantrolene treats the abnormal skeletal muscle calcium release in malignant hyperthermia. It serves a different purpose from supporting pressure after a spinal block.
+Recall the stress response. Sympathetic signals help vessels maintain tone. A spinal anesthetic can block those signals. Vessels relax, blood pools and pressure may fall. Compare that timing with new blood loss or a rising end-tidal carbon dioxide level and rigidity. Report hypotension promptly and support circulation per orders. Dantrolene treats the abnormal skeletal muscle calcium release in malignant hyperthermia. It serves a different purpose from supporting pressure after a spinal block.
 
 ## Back to Devon
 
@@ -68,7 +68,7 @@ A patient says, “My mother almost died under anesthesia, but I had my wisdom t
 
 ### Show the reasoning
 
-The two procedures may have involved different anesthetic agents, and an earlier uneventful exposure does not rule out susceptibility. The anesthesia team needs that history to assess risk and plan safely. Document both facts rather than letting the reassuring one erase the concerning one.
+The two procedures may have involved different anesthetic agents, and an earlier uneventful exposure does not rule out susceptibility. The anesthesia team needs that history to assess risk and plan safely. Document both the family history and the previous procedure, including the agents used if known.
 
 ## Key terms at a glance
 

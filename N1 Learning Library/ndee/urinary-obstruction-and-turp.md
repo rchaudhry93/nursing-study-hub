@@ -20,7 +20,7 @@ You document **2,600 mL** infused but only **2,200 mL** returned. Mr. Alvarez ha
 
 Assess him and the drainage path right away. Pause irrigant inflow per the blocked-irrigation protocol and look for kinks, dependent loops, and bag position. A clot can block the return while irrigation keeps filling the bladder. Leakage may also occur with spasms. Report the change in return, pain, and bleeding. Reconcile the timing and volumes while the team evaluates the blockage. [Bladder irrigation guidance](https://aci.health.nsw.gov.au/networks/urology/resources/bladder-irrigation/overview)
 
-Fluid leaking outside the collection system also makes the estimated urine output unreliable. Document what you measured and what you observed.
+Subtract again. **2,200 − 2,600 = −400 mL** means the bag returned 400 mL less than the irrigant that went in. The kidneys cannot make negative urine. Fluid could remain in the bladder or leak around the catheter. Document the separate volumes and leakage, report the discrepancy and reassess pressure and drainage after the team restores flow.
 
 ## Why was the bladder having trouble emptying before surgery?
 
@@ -38,7 +38,7 @@ Severe painful fullness needs prompt evaluation for retention and drainage. If a
 
 In Marisol’s kidney stone lesson, one ureter was blocked while the opposite kidney could still fill the bladder. The shared outlet in BPH sits below the bladder. Trace the level of each blockage before interpreting a void or drainage-bag total.
 
-A ureteral stone can cause waves of flank pain toward the groin or blood in the urine. Pressure can widen the kidney’s collecting system (**hydronephrosis**). Fever or chills with suspected obstruction warrants emergency evaluation. Review urine output, kidney function, imaging, and the plan to strain urine when ordered. [Kidney stones, imaging and prevention](kidney-stones.md)
+A ureteral stone can cause waves of flank pain toward the groin or blood in the urine. Pressure can widen the kidney’s collecting system (**hydronephrosis**). Fever or chills with suspected obstruction require emergency evaluation. Review urine output, kidney function, imaging, and the plan to strain urine when ordered. [Kidney stones, imaging and prevention](kidney-stones.md)
 
 ## Back to Mr. Alvarez
 

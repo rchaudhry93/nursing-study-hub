@@ -1,0 +1,143 @@
+{
+  "description": "Synthetic answer patterns and edge-case fixtures for NSH-DIAGNOSTIC-01 automated tests (includes all 5 reference/scoring-cases.json scenarios plus tie, deduplication, and two-student comparison fixtures).",
+  "scoringCases": [
+    {
+      "name": "Safety miss, confirmed weak skills, and incomplete evidence",
+      "default": "correct",
+      "overrides": {
+        "glucose-management-02": "safety-distractor",
+        "oxygenation-01": "incorrect",
+        "oxygenation-02": "incorrect",
+        "pressure-injury-01": "incorrect",
+        "sensory-changes-02": "skipped"
+      },
+      "expected": {
+        "score": 35,
+        "maxScore": 40,
+        "incorrect": 4,
+        "skipped": 1,
+        "prioritySkills": ["glucose-management", "oxygenation", "pressure-injury"],
+        "moreEvidenceNeeded": ["sensory-changes"],
+        "firstLessonId": "ndee/insulin-and-diabetes-medicines",
+        "firstRoundKey": "cases-an-interrupted-feeding"
+      }
+    },
+    {
+      "name": "Different student with equal review scores",
+      "default": "correct",
+      "overrides": {
+        "immune-mechanisms-02": "incorrect",
+        "elimination-02": "incorrect"
+      },
+      "expected": {
+        "score": 38,
+        "maxScore": 40,
+        "incorrect": 2,
+        "skipped": 0,
+        "prioritySkills": ["immune-mechanisms", "elimination"],
+        "moreEvidenceNeeded": [],
+        "firstLessonId": "protection-and-regulation/immune-defenses",
+        "firstRoundKey": "clusters-how-the-body-defends-itself"
+      }
+    },
+    {
+      "name": "All correct",
+      "default": "correct",
+      "overrides": {},
+      "expected": {
+        "score": 40,
+        "maxScore": 40,
+        "incorrect": 0,
+        "skipped": 0,
+        "prioritySkills": [],
+        "moreEvidenceNeeded": [],
+        "maintenancePractice": true
+      }
+    },
+    {
+      "name": "One response",
+      "default": "skipped",
+      "overrides": {
+        "glucose-management-01": "correct"
+      },
+      "expected": {
+        "score": 1,
+        "maxScore": 40,
+        "incorrect": 0,
+        "skipped": 39,
+        "prioritySkills": [],
+        "moreEvidenceNeededCount": 20,
+        "partialSubmissionConfirmation": true,
+        "leadWithMissingEvidence": true
+      }
+    },
+    {
+      "name": "No responses",
+      "default": "skipped",
+      "overrides": {},
+      "expected": {
+        "submissionBlocked": true
+      }
+    },
+    {
+      "name": "Safety tie-breaker: 2 safety misses outrank 1 safety miss, deduplicated target pair",
+      "default": "correct",
+      "overrides": {
+        "medication-verification-01": "safety-distractor",
+        "medication-verification-02": "safety-distractor",
+        "clinical-judgment-01": "safety-distractor"
+      },
+      "expected": {
+        "score": 37,
+        "maxScore": 40,
+        "incorrect": 3,
+        "skipped": 0,
+        "prioritySkills": ["medication-verification", "clinical-judgment"],
+        "moreEvidenceNeeded": [],
+        "firstLessonId": "ron-bio/oral-medication-checks",
+        "firstRoundKey": "cases-the-allergy-field",
+        "firstSkillDeduplicatedSteps": 1
+      }
+    },
+    {
+      "name": "Skip cannot trigger safety rule even on safety-critical item",
+      "default": "correct",
+      "overrides": {
+        "glucose-management-02": "skipped",
+        "postoperative-care-01": "skipped"
+      },
+      "expected": {
+        "score": 38,
+        "maxScore": 40,
+        "incorrect": 0,
+        "skipped": 2,
+        "safetyMisses": 0,
+        "prioritySkills": [],
+        "moreEvidenceNeeded": ["postoperative-care", "glucose-management"],
+        "leadWithMissingEvidence": true
+      }
+    }
+  ],
+  "twoStudentComparison": {
+    "studentA": {
+      "label": "Student A — Oxygenation & insulin safety gaps",
+      "default": "correct",
+      "overrides": {
+        "glucose-management-02": "safety-distractor",
+        "oxygenation-01": "incorrect",
+        "oxygenation-02": "incorrect",
+        "perfusion-02": "incorrect"
+      }
+    },
+    "studentB": {
+      "label": "Student B — Maternal preeclampsia safety & neurovascular gaps",
+      "default": "correct",
+      "overrides": {
+        "pregnancy-warning-signs-02": "safety-distractor",
+        "mobility-neurovascular-01": "incorrect",
+        "mobility-neurovascular-02": "incorrect",
+        "elimination-01": "incorrect"
+      }
+    }
+  }
+}

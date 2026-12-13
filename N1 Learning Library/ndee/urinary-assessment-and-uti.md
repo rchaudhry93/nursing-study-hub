@@ -8,7 +8,7 @@
 
 Inez has tried to urinate six times since surgery. She feels pressure just above her pubic bone and passes only a little each time. Luis has had diarrhea all night and feels no urge to urinate. Both have passed **40 mL** over the same four hours.
 
-Put the measuring container aside for a moment. How much urine might still be inside each bladder?
+That averages **10 mL/hr** for each patient. Both need prompt assessment. The container measures what came out, so ask the next question. How much urine might still be inside each bladder?
 
 ## Separate urine production from bladder emptying
 
@@ -90,7 +90,7 @@ A patient has an indwelling catheter with a closed drainage system. Where would 
 
 ### Show the reasoning
 
-Collect it from the disinfected sampling port using aseptic technique and the facility procedure. This lets you sample fresh urine while keeping the drainage system closed.
+Collect it from the disinfected sampling port using aseptic technique and the facility procedure. This lets you sample fresh urine while keeping the drainage system closed. Never collect a culture from the bag. Urine sitting there can contain bacteria that would mislead the team about what is happening in the bladder.
 
 ## Key terms at a glance
 

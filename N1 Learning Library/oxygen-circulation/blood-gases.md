@@ -10,7 +10,7 @@ After surgery, Mo is hard to wake and breathing slowly. In another room, an aler
 
 ## What each number contributes
 
-Cells constantly make carbon dioxide. In water, carbon dioxide participates in a reaction that releases hydrogen ions. More hydrogen ions means a lower pH. Breathing removes carbon dioxide, so effective ventilation can change acidity quickly. Bicarbonate buffers acid, and the kidneys help regulate bicarbonate over a longer period.
+Cells constantly make carbon dioxide. In water, carbon dioxide participates in a reaction that releases hydrogen ions. A higher hydrogen ion concentration means a lower pH. Breathing removes carbon dioxide, so effective ventilation can change acidity quickly. Bicarbonate buffers acid, and the kidneys help regulate bicarbonate over a longer period.
 
 | Value | What to look for |
 | --- | --- |
@@ -32,13 +32,15 @@ The patient with diabetes has pH **7.27**, PaCO₂ **25**, and bicarbonate **11*
 
 ## Reverse the direction
 
-Rapid ventilation can lower carbon dioxide and raise pH, producing respiratory alkalosis. Look for pain, low oxygen or systemic illness before attributing rapid breathing to anxiety. Prolonged loss of stomach acid can raise bicarbonate relative to acid and produce metabolic alkalosis. Diarrhea can lose bicarbonate and move pH the other way.
+Moving more air through the alveoli than needed to clear the CO₂ the body produces can lower arterial CO₂ and raise pH, producing respiratory alkalosis. Look for pain, low oxygen or systemic illness before attributing rapid breathing to anxiety. Prolonged loss of stomach acid can raise bicarbonate relative to acid and produce metabolic alkalosis. In diarrhea, the body can lose bicarbonate in stool and pH can fall.
+
+Now reconsider the patient with diabetes. Vomiting alone might lead you to predict alkalosis, yet the pH and bicarbonate are both low. That mismatch is a reason to investigate an additional source of acid, such as ketones. Use the history to make a prediction and the gas to check it.
 
 In chronic carbon dioxide retention, the kidneys can retain more bicarbonate. Compare the current gas with previous results and alertness. A near-normal pH can reflect compensation or more than one disturbance. Assessment determines urgency while the team evaluates the full gas.
 
 ## Back to the bedside
 
-For Mo, lead the handoff with the change in alertness, slow shallow breaths, and rising CO₂. For the patient with DKA, report whether the deep breathing is still maintaining the lower CO₂ as the team treats the cause. Include the oxygen support and the timing of the gas so the numbers have context.
+For Mo, lead the handoff with the change in alertness, slow shallow breaths and elevated CO₂. For the patient with suspected DKA, report whether the deep breathing is still maintaining the lower CO₂ as the team treats the cause. Include the oxygen support and the timing of the gas so the numbers have context.
 
 ## Self-check
 

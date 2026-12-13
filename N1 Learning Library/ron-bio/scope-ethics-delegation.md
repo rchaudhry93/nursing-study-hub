@@ -12,7 +12,7 @@ At 8 a.m., Dana walks with one trained helper and a walker. At 9 a.m., Dana repo
 
 At 8 a.m., assume the setting permits delegation and today’s assessment supports it. “Please help Dana walk the agreed distance with the prescribed walker. Stop, help Dana sit safely, and call me for dizziness, chest discomfort, or breathlessness. When you return, tell me how far Dana went and how they tolerated it.”
 
-Check the **right task, right circumstance, right person, right direction and communication, and right supervision and evaluation**. The RN checks the response and revises the plan. Nursing assessment and evaluation remain nursing responsibilities. [NCSBN nursing delegation guidelines](https://www.ncsbn.org/public-files/NCSBN_Delegation_Guidelines.pdf) · [Texas Board of Nursing delegation FAQ](https://www.bon.texas.gov/faq_delegation.asp)
+Check the **right task, right circumstance, right person, right direction and communication, and right supervision and evaluation**. At 9 a.m. the helper still knows how to use the walker. Which right changed? **Right circumstance.** Chest pressure and dizziness make the earlier plan unsafe. The RN reassesses Dana and revises the plan. Nursing assessment and evaluation remain nursing responsibilities. [NCSBN nursing delegation guidelines](https://www.ncsbn.org/public-files/NCSBN_Delegation_Guidelines.pdf) · [Texas Board of Nursing delegation FAQ](https://www.bon.texas.gov/faq_delegation.asp)
 
 ## What if the patient refuses?
 
@@ -24,7 +24,7 @@ Threatening unwanted contact can constitute assault. Proceeding without authoriz
 
 In Texas, start with the Nurse Practice Act and Board of Nursing rules. Check the setting, your training and competence, supervision, and policy. Students also follow faculty and site requirements. Raise unsafe assignments promptly. Texas safe harbor nursing peer review has specific timing and documentation requirements. Consult the current Board process before engaging in the assignment or conduct at issue, including when an assignment changes during the shift. [Texas Board of Nursing peer review FAQ](https://www.bon.texas.gov/faq_peer_review.asp)
 
-The Texas DECs connect four roles here. A professional recognizes limits, a patient-centered provider hears the refusal, a safety advocate stops the risky walk and a team member communicates the change. The ANA provides ethical guidance, The Joint Commission accredits organizations and OSHA addresses worker safety.
+The Texas Differentiated Essential Competencies (DECs) connect four roles here. A professional recognizes limits, a patient-centered provider hears the refusal, a safety advocate stops the risky walk and a team member communicates the change. The ANA provides ethical guidance. The Joint Commission accredits organizations, and OSHA addresses worker safety.
 
 Finally, suppose the chart includes a DNR. That order addresses resuscitation after arrest. Check advance directives and treatment orders separately. New chest pressure still deserves attention in keeping with the patient’s goals, current evidence and clinical judgment.
 
@@ -87,7 +87,7 @@ Stop the walk and assess and escalate the symptoms promptly in keeping with the 
 - Slides 10–13, employee safety and patient safety responsibilities. Slides 2–12. [TJC & OSHA Student Version.pptx](../../resources/ron-bio/TJC%20%26%20OSHA%20Student%20Version.pptx).
 - Slides 4–12 and 15. [Nursing Theory and Regulations Student Version.pptx](../../resources/ron-bio/Nursing%20Theory%20and%20Regulations%20Student%20Version.pptx).
 - Slides 3–10. [Differentiated Essential Competences (DEC) Student Version.pptx](../../resources/ron-bio/Differentiated%20Essential%20Competences%20%28DEC%29%20Student%20Version.pptx).
-- Delegation criteria. [Five_Rights_Table.docx](../../resources/ron-bio/Five_Rights_Table.docx).
+- The five rights in this lesson concern delegation. For the separate medication checklist, see [Oral medication lab](oral-medication-checks.md).
 - Regulation and scope. [Texas Nurse Practice Act.docx](../../resources/ron-bio/Texas%20Nurse%20Practice%20Act.docx).
 - [Texas BON delegation FAQ](https://www.bon.texas.gov/faq_delegation.asp).
 - [Texas BON nursing peer review and safe harbor FAQ](https://www.bon.texas.gov/faq_peer_review.asp).

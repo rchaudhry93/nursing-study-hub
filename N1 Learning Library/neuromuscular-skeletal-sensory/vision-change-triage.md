@@ -24,7 +24,9 @@ Imagine tracing a circle around a single letter you are staring at. An acuity ch
 
 Tonometry measures pressure inside the eye. An optic nerve examination looks for structural damage. Examining the drainage angle helps the clinician determine how fluid can leave the eye. These results answer separate questions. One normal pressure reading cannot establish that the nerve and visual field are intact.
 
-## Worked example
+An infant cannot tell you about missing side vision. Ask what the caregiver sees during feeding or in bright light. Light sensitivity, a cloudy cornea or an unusually large eye can signal childhood glaucoma and warrant urgent eye assessment. [National Eye Institute on glaucoma](https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/glaucoma/types-glaucoma)
+
+## Worked example — missing a face or missing a doorway?
 
 One person cannot see a friend’s face clearly but notices someone approaching from the side. Another reads the center of the chart well but bumps into doorframes. Would the same acuity score describe their safety?
 
@@ -70,7 +72,7 @@ A fragment struck the eye and an object appears embedded. What do you do before 
 
 ### Show the reasoning
 
-Protect the eye from pressure with a rigid shield and obtain emergency care. Leave the fragment in place and avoid pressure or manipulation.
+Protect the eye from pressure with a rigid shield and obtain emergency care. Leave the fragment in place. Irrigation can wash away a chemical, but a stream directed at a penetrating injury could disturb the wound. Avoid irrigation, manipulation and pressure patches.
 
 ### 3. Which findings matter in an infant who can’t describe vision?
 

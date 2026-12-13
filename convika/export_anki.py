@@ -115,7 +115,7 @@ def main():
         return card["deck"], card["question"], card["answer"]
 
     reviews = {
-        identity(card): {key: card[key] for key in ("reviewQuestion", "reviewAnswer", "explanation") if key in card}
+        identity(card): {key: card[key] for key in ("reviewQuestion", "reviewAnswer", "reviewSource", "explanation") if key in card}
         for card in prior
     }
     for card in cards:

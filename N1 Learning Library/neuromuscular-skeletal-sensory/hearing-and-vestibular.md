@@ -47,7 +47,9 @@ Ask which ear is clearer. Face the patient in good light, reduce background nois
 | Tympanoplasty | Repairs the eardrum or related middle-ear structures. |
 | Mastoidectomy | Removes diseased tissue from the mastoid bone. |
 
-Reinforce the specific postoperative water and pressure restrictions. If a patient also has balance difficulty, ask what happens in dim light. In a guarded Romberg assessment, closing the eyes removes visual input. Increasing sway suggests the patient was using vision to compensate. Interpret it with the rest of the exam because both vestibular and position-sense problems can contribute. [Ear pain, Ménière disease, and vertigo safety](ear-infection-and-vertigo.md)
+After stapes surgery, compare facial movement on both sides, ask about spinning or nausea, and assist the patient before they stand. Report new facial asymmetry, sudden hearing loss, severe pain or worsening vertigo immediately. Review the surgeon’s water and pressure precautions. Ask who can help with lifting while those restrictions apply.
+
+If a patient also has balance difficulty, ask what happens in dim light. In a guarded Romberg assessment, closing the eyes removes visual input. Increasing sway suggests the patient was using vision to compensate. Interpret it with the rest of the exam because both vestibular and position-sense problems can contribute. [Ear pain, Ménière disease, and vertigo safety](ear-infection-and-vertigo.md)
 
 ## Back to Mr. Chen
 
@@ -71,7 +73,7 @@ A patient wakes up unable to hear a call on the right side. Air lasts longer tha
 
 ### Show the reasoning
 
-Arrange urgent evaluation for sudden hearing loss. Both pathways can be impaired in the right inner ear while air still has its usual advantage over bone. Weber toward the better left side supports concern for right sensorineural loss.
+Arrange immediate medical evaluation for sudden hearing loss. Waiting for a routine audiology appointment could delay time-sensitive treatment. Both pathways can be impaired in the right inner ear while air still has its usual advantage over bone. Weber toward the better left side supports concern for right sensorineural loss.
 
 ### 3. Which change helps when the patient hears your voice but misses the words?
 

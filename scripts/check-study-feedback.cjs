@@ -7,7 +7,16 @@ const cards=JSON.parse(hub.match(/id="flashcard-data">([\s\S]*?)<\/script>/)[1])
 const recall=JSON.parse(html.match(/const games=(.*);/)[1]).recall
 const deck=cards.filter(c=>c.deck==="N1 Comprehensive Final")
 assert.equal(deck.length,recall.length)
-for(const c of cards)assert(c.question.trim()&&c.answer.trim())
+const prompts = new Set(), identities = new Set()
+for (const c of cards) {
+ const q = (c.reviewQuestion ?? c.question).trim().toLowerCase().replace(/\s+/g, " ")
+ assert(q && (c.reviewAnswer ?? c.answer).trim())
+ assert(!prompts.has(q), "Repeated visible question: " + q)
+ prompts.add(q)
+ const id = [c.deck,c.question,c.answer].join("|")
+ assert(!identities.has(id), "Duplicate saved card key: " + q)
+ identities.add(id)
+}
 for(const r of recall){
  const card=deck.find(c=>(c.reviewQuestion??c.question)===r.title)
  assert(card?.explanation,r.title)
@@ -104,6 +113,19 @@ for(const h of [false,true]){
   all++;startRound(r.key);
   const st=session.state,d=r.data,m=r.mode.id;
   assert(d.guide.every(p=>guidePages[p]),r.key);
+  if (m==="cases" || m==="priority") {
+    assert.equal(new Set(d.choices).size,d.choices.length,r.key)
+    assert.equal(d.reasons.length,d.choices.length-1,r.key)
+    assert([d.why,...d.reasons].every(reason=>reason.trim().length>10),r.key)
+  }
+  if (m==="symptoms") {
+    const reasons = itemNotes[r.key.replace(/^hard-/,"")]
+    for (const variant of d.variants) {
+      for (const [label,group] of variant) {
+        assert(group>=-1 && group<d.groups.length && reasons[label]?.trim(),r.key+" "+label)
+      }
+    }
+  }
   const check=()=>{const review=roundExplanation(r,st);assert(review.length>80&&!/undefined|\[object Object\]/.test(review+app.innerHTML),r.key)};
   check();
   switch(m){

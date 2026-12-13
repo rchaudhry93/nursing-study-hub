@@ -85,7 +85,7 @@ Use these laboratory ranges for nonpregnant adults. For a fasting plasma glucose
 | A1c | Prediabetes 5.7–6.4%. Diabetes ≥6.5%. |
 | Two-hour OGTT | Prediabetes 140–199 mg/dL. Diabetes ≥200 mg/dL. |
 
-Both results fall in the **prediabetes** range. The fasting result describes one morning. The A1c suggests that glucose exposure has also been elevated over time.
+Both results fall in the **prediabetes** range. Now move the 118 mg/dL reading to just before lunch, four hours after breakfast. It is still **AC**, but it no longer meets the eight-hour fast. That reading alone cannot establish prediabetes. The A1c still describes glucose exposure over recent months.
 
 An oral glucose tolerance test (OGTT) asks a third question. How well does the body handle a measured glucose load? The patient drinks a solution containing 75 g of glucose. An ordinary lunch varies in carbohydrate, fat, and protein, so you can’t apply the two-hour OGTT cutoff to a reading after lunch.
 

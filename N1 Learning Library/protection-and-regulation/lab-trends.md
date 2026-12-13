@@ -24,14 +24,16 @@ These are teaching examples for adults. Use the reporting lab’s units and refe
 | --- | --- | --- |
 | Platelet count | 150,000–400,000/µL | Number of platelets available to form a plug |
 | White blood cell count (WBC) | 4,500–11,000/µL | Total number of circulating white cells |
-| PT and INR | PT about 11–13.5 seconds. INR around 1 without anticoagulation. | Clotting time and, with INR, the effect of warfarin |
+| PT and INR | PT about 11–13.5 seconds. INR 0.8–1.2 without anticoagulation. | Clotting time and, with INR, the effect of warfarin |
 | aPTT | About 25–35 seconds | Clotting time through another part of the system |
+
+The lab worksheet uses 400,000/µL as the upper platelet reference limit. The CBC study guide uses 450,000/µL. If the result is 425,000/µL, which interval belongs to that report? Check the lab’s range and compare the trend before you label the result.
 
 ## What the rest of the CBC adds
 
 **Hemoglobin** measures the concentration of the oxygen-carrying protein in red cells. Compare it with the patient’s baseline when assessing possible blood loss. Check for signs of bleeding and review the heart rate and blood pressure trend alongside the lab result.
 
-A **WBC** of 7.0 × 10³/µL means 7,000 cells/µL. The **differential** tells you which types of white cells make up that total. Neutrophils help mount an early response to infection. Their absolute count can be low even when the total WBC is in range. [Innate, adaptive, active, and passive immunity](immune-defenses.md)
+A **WBC** of 7.0 × 10³/µL means 7,000 cells/µL. The **differential** tells you which types of white cells make up that total. If only 10% are neutrophils, including bands, that gives 700 neutrophils/µL. The total count can look ordinary while one line of defense against infection is depleted. [Innate, adaptive, active, and passive immunity](immune-defenses.md)
 
 ## What to clarify before surgery
 
@@ -109,6 +111,7 @@ Use the anti-Xa result and the therapeutic target in the ordered protocol. Check
 
 ## Course sources and references
 
+- Compare the [Lab Values Worksheet](../../resources/protection-and-regulation/Lab_Values_Worksheet.docx) with the [CBC norms study guide](../../resources/protection-and-regulation/CBC%20norms%20student%20study%20guide.docx).
 - Course background — Slides 5–9, renal labs, UA and culture. [FA25 DEEE Laboratory Testing.pptx](../../resources/ndee/FA25%20DEEE%20Laboratory%20Testing.pptx).
 - Group review — October 25 lab board, November 28 lab slide, semester notes pages 20–22 and 33–35, preoperative review.
 - MedlinePlus on [complete blood count](https://medlineplus.gov/lab-tests/complete-blood-count-cbc/), [PT and INR](https://medlineplus.gov/lab-tests/prothrombin-time-test-and-inr-ptinr/), and [PTT](https://medlineplus.gov/lab-tests/partial-thromboplastin-time-ptt-test/).

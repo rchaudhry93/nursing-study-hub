@@ -10,7 +10,7 @@ Yesterday Dale needed reminders about the date but followed a conversation and f
 
 ## Separate memory from attention
 
-Slower recall with preserved everyday function can accompany aging. Dementia usually causes a persistent decline that interferes with familiar tasks over time. Delirium often changes attention and awareness over hours and fluctuates. A person can have both dementia and delirium. A quiet, sleepy change can be as significant as agitation.
+Slower recall with preserved everyday function can accompany aging. Dementia usually causes a persistent decline that interferes with familiar tasks over time. Delirium often changes attention and awareness over hours and fluctuates. A person can have both dementia and delirium. A quiet, sleepy change can be as significant as agitation. Ask the family, “Yesterday, could Dale follow a question long enough to answer it?” Missing the date again tells you little about what changed. Losing the thread of every question since breakfast tells you much more.
 
 Assess immediate safety, oxygenation, vital signs, and glucose when indicated, and escalate the acute change. Investigate medications, acute illness, pain, retention, constipation, and disrupted sleep with the team. Restore glasses and hearing aids, reduce background noise, and provide simple orientation while urgent causes are evaluated. [Clinical review of recent-onset altered mental status](https://www.aafp.org/afp/2021/1100/p461) · [Hearing loss, ear assessment, and procedures](../neuromuscular-skeletal-sensory/hearing-and-vestibular.md)
 
@@ -26,7 +26,7 @@ A patient who can no longer work says, “I’m useless.” Ask which roles, rel
 
 A healthy personality can accommodate change without giving up every valued role. If a parent can no longer drive a child to school, ask what that routine meant to them. Planning breakfast together may preserve a valued connection even when transport must change. The patient decides whether that alternative fits.
 
-Deliberately asking for help is coping. Defenses can occur outside awareness. Someone may deny a loss, redirect anger toward a safer person (displacement) or attribute their own feelings to another person (projection). These are possible interpretations, never conclusions from one remark. Ask what happened and what the person needs before assigning meaning.
+Deliberately asking for help is coping. Defenses can occur outside awareness. Someone may deny a loss, redirect anger toward a safer person (displacement) or attribute their own feelings to another person (projection). Channeling angry impulses into a constructive activity such as training for a race can illustrate sublimation. These are possible interpretations, never conclusions from one remark. Ask what happened and what the person needs before assigning meaning.
 
 ## How can looking for information be helpful one day and harmful the next?
 
@@ -43,8 +43,6 @@ A patient who believes a real television program is sending secret messages may 
 ## Why might a preschooler want to put a bandage on a doll?
 
 In Erikson’s model, reliable comfort supports infant trust. Giving a toddler a small choice supports autonomy. A preschooler starting a pretend care activity practices initiative. A school-age child mastering a skill builds industry. Adolescents explore identity, young adults intimacy, and many middle-aged adults generativity through caring or mentoring. Reviewing a meaningful life can express integrity in older adulthood. Use the person’s interests to choose support.
-
-Redirecting anger toward a safer person is displacement. Channeling that energy into a constructive activity such as training for a race can illustrate sublimation. Ask what the activity accomplishes and whether daily functioning improves.
 
 ## What does “I can’t do this anymore” mean to this patient?
 

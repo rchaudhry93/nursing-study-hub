@@ -16,7 +16,11 @@ The quad screen combines AFP, hCG, unconjugated estriol and inhibin A to estimat
 
 ## What changes with diagnostic sampling?
 
-Chorionic villus sampling obtains placental tissue earlier in pregnancy. Amniocentesis samples amniotic fluid later and can address some additional questions, including open neural tube defects. Match the test to the suspected condition. Explain risks, timing, consent and alternatives, including declining. Review preparation for the ordered ultrasound approach and aftercare instructions for bleeding, leaking fluid, pain or fever.
+Chorionic villus sampling (CVS) obtains placental tissue, usually at **10–13 weeks**. Amniocentesis samples amniotic fluid, commonly at **15–20 weeks** for genetic testing. A family concerned about an open neural tube defect needs a different discussion. CVS cannot answer that question. Ultrasound and, when indicated, amniotic fluid testing can help. [CVS timing and limits](https://medlineplus.gov/lab-tests/chorionic-villus-sampling-cvs/)
+
+Ask which procedure the patient is preparing for. An early **abdominal ultrasound** may require a full bladder to help visualize the uterus. For a **transvaginal ultrasound**, the probe sits closer to the uterus and the patient usually empties the bladder first. Confirm the imaging instructions, explain what the patient may feel and protect privacy.
+
+For invasive sampling, verify informed consent, including discussion of risks and alternatives and the option to decline. Ask the patient to explain how to get help immediately for bleeding, leaking fluid, pain or fever afterward.
 
 ## Why would a high-risk screen be followed by a normal diagnostic result?
 
@@ -24,7 +28,7 @@ Use a made-up group to see how a screen behaves. Imagine 1,000 pregnancies. Ten 
 
 Notice the two questions. “How many affected pregnancies did the screen find?” uses ten as the denominator. “Of everyone who received a positive result, how many are affected?” uses twenty-nine. Those fractions differ because the group without the condition was much larger. These numbers illustrate probability and do not describe the accuracy of any specific prenatal test.
 
-That distinction is why the professor repeatedly asks what a positive screen means. A positive result changes the estimated chance. Review the actual report and offer counseling about appropriate follow-up, timing, limitations and the patient’s right to decide.
+In this example, telling all 29 families that the condition is confirmed would give 20 families the wrong answer. Review the actual report and offer counseling about appropriate follow-up, timing, limitations and the patient’s right to decide.
 
 ## Worked example — a low-risk screen, a new fetal monitoring question
 
@@ -108,7 +112,7 @@ Contact obstetric care now for the clear decrease in movement. The earlier scree
 - The instructor revisits the two-acceleration rule at lines 934–964 and 1058–1068 and compares profiles at 978–1006 in the Day 4 transcript below. The practice values are illustrative. [Antenatal fetal surveillance](https://www.ncbi.nlm.nih.gov/books/NBK537123/).
 - Group review — Semester notes pages 31–32, November 4 screening notes and final practice cases.
 - Pages 3–11, interpretation of prenatal screens. PDF pages 3–27. [N1_day4-september.pptx.pdf](../../resources/maternal-newborn-reproduction/N1_day4-september.pptx.pdf).
-- Lines 368–400 and 482–494, the difference between risk and confirmation. Lines 524, 738–740 and 888–1006, screening and surveillance. [Maternity Day 4.txt](../../resources/maternal-newborn-reproduction/transcripts/Maternity%20Day%204.txt).
+- Lines 368–400 and 482–494, the difference between risk and confirmation. Lines 524, 734–774 and 888–1006, screening and surveillance. [Maternity Day 4.txt](../../resources/maternal-newborn-reproduction/transcripts/Maternity%20Day%204.txt).
 - Pages 23–27. [Comprehensive Maternity study guide.pdf](../../resources/maternal-newborn-reproduction/study-guides/Comprehensive%20Maternity%20study%20guide.pdf).
 
 ## Related lessons

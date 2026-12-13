@@ -18,7 +18,9 @@ Sam’s repeated attacks with fluctuating hearing, ringing, and fullness support
 
 ### Change one clue. The dizziness happens only when Sam stands.
 
-A prescribed diuretic may be part of longer-term Ménière treatment. If Sam now feels faint when standing, check blood pressure, recent losses, and the specific drug’s electrolyte effects. Familiar spinning and new lightheadedness with standing may need different assessments. [Blood pressure medicines, diuretics and potassium](../oxygen-circulation/pressure-and-diuretics.md)
+Between attacks, the team may recommend lower sodium intake and a diuretic to help control symptoms. Ask Sam to describe a day of meals and drinks. The class plan spreads food and fluids through the day and maintains prescribed hydration. Reducing sodium does not mean skipping drinks.
+
+If Sam now feels faint on standing, help them sit safely. Ask about vomiting and intake, check blood pressure and review the diuretic’s electrolyte effects. A fluid loss can reduce venous return on standing even when the spinning has stopped. [Blood pressure medicines, diuretics and potassium](../oxygen-circulation/pressure-and-diuretics.md)
 
 ## Worked example — where is the pain coming from?
 

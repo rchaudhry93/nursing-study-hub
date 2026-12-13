@@ -6,7 +6,7 @@
 
 ## Two patients are bleeding. Where could the blood be coming from?
 
-One patient at 34 weeks has new bleeding and abdominal pain. Another has blood pooling on the bed just after birth. Start the appropriate obstetric response while you assess. Before birth, placental bleeding can threaten oxygen delivery to the fetus. After birth, one question is whether the uterus is compressing the vessels at the placental site.
+One patient at 34 weeks has new bleeding and abdominal pain. Another has blood pooling on the bed just after birth. Start the appropriate obstetric response while you assess. The prenatal warning signs are the course foundation. The birth and postpartum examples extend that recognition to a new setting. Before birth, placental bleeding can threaten oxygen delivery to the fetus. After birth, one question is whether the uterus is compressing the vessels at the placental site.
 
 ## Before birth, ask where the placenta is
 
@@ -40,7 +40,7 @@ Heavy bleeding continues after birth. The fundus is firm. What do you communicat
 
 ### Show the reasoning
 
-Continue the hemorrhage response and quantify loss. Report the firm fundus and ongoing bleeding so the team can evaluate trauma, retained tissue, and clotting problems alongside uterine tone.
+Continue the hemorrhage response and quantify loss. A firm uterus can compress vessels at the placental site while a tear elsewhere keeps bleeding. Report the ongoing loss, current pulse and pressure, and firm fundus so the team can check for trauma, retained tissue and clotting problems. Waiting for the uterus to soften would delay care.
 
 ### 2. Which finding makes a small visible loss less reassuring?
 

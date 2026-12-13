@@ -10,7 +10,7 @@ Lina works rotating shifts, wants a baby in a few years, and sometimes sees flas
 
 ## Move the decision into an ordinary week
 
-Ask when the patient wants to think about contraception. At each sexual encounter, external or internal condoms can reduce STI transmission as well as pregnancy risk. A diaphragm or cervical cap covers the cervix but does not offer equivalent STI protection. A condom can accompany another contraceptive method.
+Ask which tasks fit the patient’s routine. At each sexual encounter, external or internal condoms can reduce STI transmission as well as pregnancy risk. A diaphragm or cervical cap covers the cervix but does not offer equivalent STI protection. For example, a patient can choose an implant for ongoing pregnancy prevention and an external **or** internal condom for STI risk reduction. Using an external and internal condom together can cause tearing. [CDC condom guidance](https://www.cdc.gov/condom-use/resources/internal.html)
 
 If the patient prefers a daily method, discuss the particular progestin-only pill’s timing and missed-dose instructions. Depot medroxyprogesterone (DMPA) replaces a daily task with repeat injections. Ask about access to appointments and how soon pregnancy might be desired after stopping.
 

@@ -24,7 +24,7 @@ At the delivery bedside you’re preparing to assess the newborn’s breathing. 
 
 A classmate draws an arrow from the pulmonary artery to the left atrium and calls it the foramen ovale. How can you fix the drawing without memorizing a finished picture?
 
-Start with the endpoints. The opening between atria has an atrium on each side. A vessel connecting the pulmonary artery and aorta has an artery on each side. The remaining shortcut lies near the liver on the venous return trip. Now explain which region each route bypasses.
+Start with the endpoints. The opening between atria has an atrium on each side. A vessel connecting the pulmonary artery and aorta has an artery on each side. Trace the longer path after birth. Blood flows from the pulmonary artery through lung capillaries, then through pulmonary veins to the left atrium. The classmate’s arrow skipped the very place where oxygen now enters the blood.
 
 ## Why do the connections close?
 

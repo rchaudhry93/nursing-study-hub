@@ -180,17 +180,29 @@ class PublishBuild:
         return markup + boundary + after
 
 
+def inline_script_safe(code):
+    return re.sub(r"</(script)", r"<\/\1", code, flags=re.I)
+
+
 def edit_javascript(script):
     script = replace_once(
         script,
         'function showView(moveFocus) {',
         """const arcadeFrame = document.getElementById("arcade-frame");
+const SAFE_ARCADE_ROUND = /^[A-Za-z0-9_-]{1,120}$/;
+const SAFE_DIAG_RETURN = /^[A-Za-z0-9_-]{1,80}$/;
 let arcadeView;
+let arcadeRoundKey = "";
 function sendArcadeRoute() {
-  if (arcadeView) {
-    arcadeFrame.contentWindow.postMessage({ type: "n1-arcade-route", view: arcadeView },
-      window.origin === "null" ? "*" : window.origin);
+  if (!arcadeView || !arcadeFrame.contentWindow) return;
+  const payload = { type: "n1-arcade-route", view: arcadeView };
+  if (arcadeRoundKey) {
+    payload.roundKey = arcadeRoundKey;
   }
+  arcadeFrame.contentWindow.postMessage(
+    payload,
+    window.origin === "null" ? "*" : window.origin
+  );
 }
 arcadeFrame.addEventListener("load", sendArcadeRoute);
 
@@ -221,7 +233,12 @@ arcadeLink.href = "assets/arcade.html";
         script,
         """  headerBack.textContent = activePage?.querySelector('a[href="#upcoming-assignments"]') ? "← Assignment resources" : "← Dashboard";
   headerBack.href = headerBack.textContent.includes("Assignment") ? "#upcoming-assignments" : "#dashboard";""",
-        """  if (activePage?.classList.contains("library-page")) {
+        """  const rawReturnResult = routeParams.get("returnResult") || "";
+  const returnResultId = SAFE_DIAG_RETURN.test(rawReturnResult) ? rawReturnResult : "";
+  if (returnResultId && (activePage?.classList.contains("library-page") || activePage?.id === "arcade")) {
+    headerBack.textContent = "← Diagnostic results";
+    headerBack.href = "#diagnostic-assessment?result=" + encodeURIComponent(returnResultId);
+  } else if (activePage?.classList.contains("library-page")) {
     headerBack.textContent = "Learning Center";
     headerBack.href = "#learning-center";
   } else if (activePage?.querySelector('a[href="#upcoming-assignments"]')) {
@@ -233,8 +250,11 @@ arcadeLink.href = "assets/arcade.html";
   }
   if (activePage?.id === "arcade") {
     const nextArcadeView = route === "#essential-games" ? "essential-games" : "arcade";
-    const changed = nextArcadeView !== arcadeView || arcadeView === "essential-games";
+    const rawRound = route === "#essential-games" ? "" : (routeParams.get("round") || "");
+    const nextRoundKey = SAFE_ARCADE_ROUND.test(rawRound) ? rawRound : "";
+    const changed = nextArcadeView !== arcadeView || nextRoundKey !== arcadeRoundKey || arcadeView === "essential-games" || Boolean(nextRoundKey);
     arcadeView = nextArcadeView;
+    arcadeRoundKey = nextRoundKey;
     activePage.querySelector("h1").textContent =
       arcadeView === "essential-games" ? "Essential Games" : "N1 Finals Arcade";
     if (!arcadeFrame.hasAttribute("srcdoc")) {
@@ -296,8 +316,19 @@ window.addEventListener("hashchange", () => showView(true));""",
     )
     calendar = (ROOT / "assets/calendar.js").read_text()
     script = replace_once(script, '<script src="assets/calendar.js"></script>', f"<script>\n{calendar}</script>")
-    theme = (ROOT / "assets/theme.js").read_text()
-    return replace_once(script, '<script src="assets/theme.js"></script>', f"<script>\n{theme}</script>")
+    for asset_rel in (
+        "assets/diagnostic-bank.js",
+        "assets/diagnostic-engine.js",
+        "assets/diagnostic-ui.js",
+        "assets/theme.js",
+    ):
+        asset_code = inline_script_safe((ROOT / asset_rel).read_text())
+        script = replace_once(
+            script,
+            f'<script src="{asset_rel}"></script>',
+            f"<script>\n{asset_code}\n</script>",
+        )
+    return script
 
 
 class VerifyHTML(HTMLParser):
@@ -319,9 +350,37 @@ class VerifyHTML(HTMLParser):
                 continue
             uri = urlsplit(value)
             if value.startswith("#"):
-                self.fragments.add(uri.fragment)
+                self.fragments.add(uri.fragment.split("?", 1)[0])
             elif uri.scheme not in ("https", "http", "data", "mailto"):
                 raise ValueError(f"Unexpected relative or unsafe URL {value!r}")
+
+
+def verify_diagnostic_targets(built_ids):
+    bank_path = ROOT / "assets/diagnostic-bank.js"
+    if not bank_path.is_file():
+        return
+    raw = bank_path.read_text()
+    match = re.search(r"\"use strict\";\s*return\s+(\{[\s\S]*\});\s*\}\);\s*$", raw)
+    if not match:
+        raise ValueError("Could not parse diagnostic bank object in assets/diagnostic-bank.js")
+    bank = json.loads(match.group(1).replace("\\/", "/"))
+    lessons = bank.get("lessonCatalog", {})
+    rounds = bank.get("roundCatalog", {})
+    targets = [(it["id"], it["lessonId"], it["roundKey"], it.get("sourceLessonPath")) for it in bank.get("items", [])]
+    for idx, mp in enumerate(bank.get("maintenancePractice", [])):
+        targets.append((f"maintenance-{idx}", mp["lessonId"], mp["roundKey"], None))
+    for label, lesson_id, round_key, source_path in targets:
+        if lesson_id not in lessons:
+            raise ValueError(f"Dangling diagnostic lessonId {lesson_id!r} in {label}")
+        lesson = lessons[lesson_id]
+        if not (ROOT / lesson["localHref"]).is_file():
+            raise ValueError(f"Missing local lesson file {lesson['localHref']!r} for {label}")
+        if lesson["hostedHref"][1:] not in built_ids:
+            raise ValueError(f"Missing hosted lesson section {lesson['hostedHref']!r} for {label}")
+        if source_path and not (ROOT / source_path).is_file():
+            raise ValueError(f"Missing source lesson markdown {source_path!r} for {label}")
+        if round_key not in rounds:
+            raise ValueError(f"Dangling diagnostic roundKey {round_key!r} in {label}")
 
 
 def main():
@@ -345,6 +404,7 @@ def main():
     unmatched = checker.fragments - checker.ids
     if unmatched:
         raise ValueError(f"Links pointing to missing sections: {sorted(unmatched)}")
+    verify_diagnostic_targets(checker.ids)
     byte_count = len(page.encode("utf-8"))
     if byte_count >= 4_000_000:
         raise ValueError(f"Convika page exceeds its 4 MB limit: {byte_count:,} bytes")

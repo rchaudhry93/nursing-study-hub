@@ -28,11 +28,11 @@ Ask when the patient last passed urine, how much, what it looked like and whethe
 
 ## Close the loop
 
-In this case, a fast pulse, dizziness, low urine and recent vomiting raise concern about circulation. Protect against falls, report the change, follow the treatment plan and reassess the same cues. Restore comfort, leave the call device in reach and document measurements, patient statements, actions and response. Use the linked rubric for the exact evaluation criteria.
+Mira’s pulse is faster than usual, she feels dizzy sitting up and urine output has fallen. Connect these findings to the vomiting. Less circulating volume can mean less blood returning to the heart with each beat. A faster pulse may help maintain cardiac output while the kidneys conserve water. A single acceptable pressure could hide that change. Protect against falls, report the change, follow the treatment plan and reassess the same cues. Restore comfort, leave the call device in reach and document measurements, patient statements, actions and response. Use the linked rubric for the exact evaluation criteria.
 
 ## Back to Mira
 
-Report the recent vomiting, fast pulse, and measured low output alongside the dizziness. Check what changed after treatment and what she can do safely. [The cardiac pump, blood pressure, and tissue perfusion](../oxygen-circulation/pump-and-pressure.md)
+For a focused recheck, compare pulse and pressure in a safe position with earlier readings. Ask about dizziness and measure urine output over a stated interval. If dizziness persists even as the pulse slows, revisit the transfer plan before Mira gets up. [The cardiac pump, blood pressure, and tissue perfusion](../oxygen-circulation/pump-and-pressure.md)
 
 ## Self-check
 

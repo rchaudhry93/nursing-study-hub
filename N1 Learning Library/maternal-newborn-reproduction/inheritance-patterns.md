@@ -23,7 +23,7 @@ Now suppose a child is known to be unaffected. Cover the aa box. Two of the thre
 
 ## What changes with dominant inheritance?
 
-For a fully penetrant autosomal dominant condition, one disease-associated copy is enough. A parent with one altered copy and a partner with two usual copies give each child a one-in-two chance of inheriting the variant. Draw the two parental contributions again before applying that percentage to a different family.
+For a fully penetrant autosomal dominant condition, one disease-associated copy is enough. A parent with one altered copy and a partner with two usual copies give each child a one-in-two chance of inheriting the variant. In the diagram below, **A** labels the dominant variant and **a** the usual copy in this new family. Compare the two **Aa** children. In the first family one altered copy makes a child a carrier. In this family one altered copy produces the condition. Read the inheritance pattern before assigning meaning to a letter.
 
 ## Follow the X chromosome
 

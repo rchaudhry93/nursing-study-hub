@@ -32,7 +32,7 @@ An ultrasound that shows an embryo provides direct evidence. So does an identifi
 
 A patient reports a missed period and fluttering. The examiner sees a violet cervix. A Doppler picks up a rhythm that matches the patient’s radial pulse exactly. How many positive clinical signs have you established?
 
-None yet. The history is presumptive, the color change is probable and the sound may be maternal. Verify the source. If ultrasound then shows a fetus in the uterus, you have direct evidence and information about location.
+None yet. The history is presumptive, the color change is probable and the sound may be maternal. Compare the Doppler rhythm with the maternal pulse at the same time. Recording a number makes it objective, but calling it a fetal heart rate requires identifying its source. If ultrasound then shows a fetus in the uterus, you have direct evidence and information about location.
 
 ## Follow the developing pregnancy one step further
 
@@ -56,7 +56,7 @@ As the embryo develops, ectoderm contributes to the outer skin and nervous syste
 
 ## Back to Nia
 
-Explain what hCG measures and what ultrasound can help clarify. Ask about current pain, bleeding, or faintness and seek prompt evaluation if those symptoms occur. For dating or exposure questions, record the actual dates and refer to the established clinical dating plan. [Estimated due dates and GTPAL](dating-and-gtpal.md)
+Explain what hCG measures and what ultrasound can help clarify. Arrange prompt assessment for pain or bleeding. Faintness, severe pain or heavy bleeding requires emergency care. For dating or exposure questions, record the actual dates and refer to the established clinical dating plan. [Estimated due dates and GTPAL](dating-and-gtpal.md)
 
 ## Self-check
 

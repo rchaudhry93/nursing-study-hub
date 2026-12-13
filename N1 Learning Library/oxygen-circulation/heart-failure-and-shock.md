@@ -35,7 +35,9 @@ Leon sits upright and says breathing is easier. You notice his hands are cool. H
 | Vascular tone or distribution | Sepsis or anaphylaxis can dilate vessels and cause fluid leakage in **distributive shock**. Skin may be warm early. |
 | Physical passage of blood | A large pulmonary embolus, cardiac tamponade, or tension pneumothorax can impede flow in **obstructive shock**. |
 
-The same low pressure can accompany all four. Increasing volume may help a patient with losses and worsen lung congestion in a patient with severe pump failure. Communicate lung findings, recent events and changes in mentation alongside pressure.
+Think back to Ari and Leon in the RAAS lesson. In both patients, the kidneys can respond to low flow by conserving sodium and water. In Ari, diarrhea depleted circulating volume. In Leon, retaining more fluid can raise pressure behind the struggling pump and worsen breathing.
+
+The same low pressure can accompany all four types of shock. Increasing volume may help a patient with losses and worsen lung congestion in a patient with severe pump failure. Communicate lung findings, recent events and changes in mentation alongside pressure.
 
 ## Back to Leon — what goes first in the report?
 
@@ -67,7 +69,7 @@ A patient’s legs are still swollen after treatment. Breathing has improved, bu
 
 ### Show the reasoning
 
-Escalate the change in organ function immediately. Reassess circulation, oxygenation, rhythm and current treatments. Congestion can improve while forward flow remains inadequate. Both halves of the story belong in the report.
+Escalate the change in organ function immediately. Reassess circulation, oxygenation, rhythm and current treatments. Congestion can improve while forward flow remains inadequate. Report the amount of urine over a stated interval and the change from usual alertness alongside the breathing response. Waiting for another weight would delay assessment of the brain and kidneys.
 
 ## Key terms at a glance
 

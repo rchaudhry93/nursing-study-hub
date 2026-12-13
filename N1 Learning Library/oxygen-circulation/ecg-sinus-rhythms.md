@@ -20,7 +20,9 @@ The **QRS** records ventricular activation. A rapid trip through the usual condu
 
 ## Worked example — read the pattern, then calculate the rate
 
-At standard speed (25 mm/s), each small box lasts 0.04 seconds. A PR of four small boxes lasts 0.16 seconds, within the usual adult 0.12–0.20. A QRS two small boxes wide lasts 0.08 seconds, comfortably under 0.12.
+At standard speed (25 mm/s), each small box lasts 0.04 seconds. A PR of four small boxes lasts 0.16 seconds, within the usual adult 0.12–0.20. A QRS two small boxes wide lasts 0.08 seconds. This fits both the lecture’s normal example (up to 0.10 seconds on slide 29) and the broader narrow-complex cutoff (under 0.12 seconds).
+
+Follow the lecture sequence. Compare P-to-P spacing for atrial regularity and R-to-R spacing for ventricular regularity. Count both rates. If the rates agree, check whether each P actually leads to a QRS and whether the PR stays consistent. A rate of 75 alone cannot tell you where the beat started.
 
 Suppose there are six large boxes from one R peak to the next. Five large boxes make a second, so 300 fit in a minute. Divide 300 by six and you get 50 beats per minute. Check several intervals before relying on that shortcut. On a confirmed six-second strip, five QRS complexes also give an estimate of 50 because ten such strips make a minute.
 
@@ -42,7 +44,7 @@ On a six-second strip you count nine QRS complexes, suggesting about 90 beats/mi
 
 Lay the edge of a piece of paper along the strip and mark two successive R peaks. Slide those marks over the next pairs. If the distances keep changing, one short interval describes only that brief moment. Counting an entire timed window gives a better estimate of the average. You still need to report the irregularity. A plausible average cannot establish normal sinus rhythm.
 
-## Where does the signal go after the AV node?
+## Extra practice — when the tracing falls outside the three sinus patterns
 
 From the bundle of His the impulse travels down right and left bundle branches and out through Purkinje fibers. Rapid distribution activates the ventricles together. Delayed spread can widen the QRS. The ST segment follows that activation and precedes the T wave. With new chest pressure and concerning ST elevation, activate the chest-pain pathway and obtain a 12-lead ECG promptly. For suspected acute coronary syndrome, the goal is an ECG within 10 minutes of first medical contact. Escalate concerning symptoms and ECG changes while troponin testing is underway. [ACC/AHA acute coronary syndrome guideline](https://www.jacc.org/doi/10.1016/j.jacc.2024.11.009)
 
@@ -66,7 +68,7 @@ A six-second strip has eight QRS complexes. Two R peaks sit two large boxes apar
 
 ### Show the reasoning
 
-Eight complexes in six seconds give an average estimate of **80 beats/min**. The two-box interval only tells you about that pair of beats. Report the irregularity and the measured method.
+Eight complexes in six seconds give an average estimate of **80 beats/min**. The two-box interval only tells you about that pair of beats. Report the irregularity and explain that you counted QRS complexes over six seconds.
 
 ### 3. What else matters at 120 beats a minute?
 

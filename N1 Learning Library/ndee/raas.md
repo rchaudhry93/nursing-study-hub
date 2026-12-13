@@ -44,7 +44,9 @@ In Ari’s case, fluid has left the body. In Leon’s case, fluid is accumulatin
 
 Follow what happens if the signal continues. More fluid increases filling pressures, which can drive fluid into tissues. Arteriole narrowing also raises the resistance the heart pumps against. A response that helps support pressure during a brief fluid loss can add to congestion when it persists in heart failure. [Heart failure congestion and kidney function](https://pmc.ncbi.nlm.nih.gov/articles/PMC11499970/) · [Heart failure, pulmonary edema and shock](../oxygen-circulation/heart-failure-and-shock.md)
 
-At the bedside, compare the breathing, lung findings, edema, blood pressure, and weight trend. Ask about intake and losses, and check urine output and renal labs. Leon’s new trouble breathing when flat deserves prompt assessment. The cause of the low output helps determine the next action.
+At the bedside, compare the breathing, lung findings, edema, blood pressure, and weight trend. Ask about intake and losses, and check urine output and renal labs. Assess Leon’s breathing and oxygenation immediately and escalate respiratory distress. Giving fluid based on urine volume alone could worsen congestion.
+
+Recall **preload** and **afterload** from the pump lesson. Ari’s fluid loss can reduce filling and stretch before contraction. Leon may already have high filling pressures. When angiotensin II narrows his arterioles, it also increases the resistance his ventricle must overcome to eject blood. That extra afterload helps explain why the same response can make his symptoms worse.
 
 ## Worked example — follow each medication to its step
 
@@ -116,7 +118,7 @@ Furosemide can increase potassium loss in urine as more sodium reaches the later
 
 - Group review — Semester notes pages 33–35 and group urinary pharmacology questions.
 - Slides 22–23, pathway and volume response. [Fluids & Electrolytes - Fall 2026.pptx](../../resources/ndee/Fluids%20%26%20Electrolytes%20-%20Fall%202026.pptx).
-- Slides 2 and 5–9, pathway and medicine classes. [BOEHM Cardiac Meds RAAS.pptx](../../resources/ndee/BOEHM%20Cardiac%20Meds%20RAAS.pptx).
+- Slides 2, 5–9 and 18, pathway, medicine classes, preload and afterload. [BOEHM Cardiac Meds RAAS.pptx](../../resources/ndee/BOEHM%20Cardiac%20Meds%20RAAS.pptx).
 - Lines 143–145, pathway phrasing. [NDEE Day 3.txt](../../resources/ndee/transcripts/NDEE%20Day%203.txt).
 - Lines 368–390, trigger and conversions. [NDEE Day 4.txt](../../resources/ndee/transcripts/NDEE%20Day%204.txt).
 - [StatPearls physiology of the renin–angiotensin system](https://www.ncbi.nlm.nih.gov/books/NBK470410/).

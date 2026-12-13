@@ -77,7 +77,7 @@ For a patient who can take the standard tablet safely, give it after rising with
 
 “Glucose was 62 and is now 104 after treatment. She’s still vomiting and hasn’t eaten, so we need repeat checks and a plan for her next insulin doses. Potassium is 3.0 and the QTc is prolonged, so I’m clarifying the nausea and electrolyte orders. Her creatinine doubled overnight, and I’m checking the plan for metformin.”
 
-That handoff connects each finding to a decision the next nurse needs to make.
+Finish the handoff with the last insulin dose and time, the next glucose check and who will follow the ECG, potassium and kidney results. The 104 mg/dL reading shows the rescue worked at that moment. It cannot tell you when the insulin will wear off.
 
 ## Self-check
 
@@ -89,7 +89,7 @@ At lunchtime, a patient’s glucose is 104 mg/dL after treatment for a low. They
 
 ### Show the reasoning
 
-Report the low and its treatment, the glucose trend, the NPH dose and time, and how much the patient ate and kept down. NPH can be near its strongest effect five hours after a dose. With continued poor intake, the patient needs repeat glucose checks and a plan for recurrent hypoglycemia and the upcoming insulin doses.
+Report the low and its treatment, the glucose trend, the NPH dose and time, and how much the patient ate and kept down. At five hours, the dose is still active. The lecture places the usual NPH peak around six to eight hours after injection. That puts the next few hours at particular risk when breakfast was small and lunch will not stay down. With continued poor intake, the patient needs repeat glucose checks and a plan for recurrent hypoglycemia and the upcoming insulin doses.
 
 ### 2. Which ECG measurement answers the ondansetron question?
 

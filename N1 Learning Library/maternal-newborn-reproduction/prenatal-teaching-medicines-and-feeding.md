@@ -26,7 +26,7 @@ Use the Pregnancy and Lactation Labeling Rule (PLLR) narrative to look at timing
 
 ## Make the nutrition plan fit the day
 
-Iron supports expanding red cell mass but can darken stool and worsen constipation. Discuss fiber, fluids and appropriate activity. Ask privately about cravings for ice or nonfood items (pica), possible exposures and iron deficiency. Folic acid matters especially early because the neural tube closes early. Tailor protein, safe food preparation and weight goals to starting BMI, pregnancy type and access.
+Iron supports expanding red cell mass but can darken stool and worsen constipation. Discuss fiber, fluids and appropriate activity. For an uncomplicated pregnancy with clearance for activity, discuss an achievable way to reach 150 minutes of moderate activity per week, such as a 30-minute walk on five days. Stop and seek urgent assessment for bleeding, leaking fluid, chest pain or dizziness. Folic acid matters especially early because the neural tube closes early. Tailor protein, safe food preparation and weight goals to starting BMI, pregnancy type and access.
 
 Review alcohol, nicotine and cannabis without judgment. Offer support and discuss vaccines, dental care, work exposures and safe movement during travel with the team.
 
@@ -40,7 +40,16 @@ Ask about birth preferences, movement, breathing support and analgesia options. 
 
 The neural tube closes early. For people who could become pregnant, the usual public health recommendation is **400 micrograms of folic acid daily** in addition to food folate. Prior neural tube defects or specific medicines warrant individualized advice. During pregnancy, review the supplement label with the team and ask how the patient meets iron and protein needs. [CDC on folic acid](https://www.cdc.gov/folic-acid/about/)
 
-For a singleton pregnancy beginning at a BMI of 18.5–24.9, the usual US total weight-gain range is 25–35 lb. The starting BMI and number of fetuses change the target. A sudden jump with headache requires assessment even if total gain falls inside that range.
+Use **prepregnancy BMI** to choose the course range for total gain with one fetus.
+
+| Starting BMI | Usual total gain |
+| --- | --- |
+| Below 18.5 | 28–40 lb |
+| 18.5–24.9 | 25–35 lb |
+| 25–29.9 | 15–25 lb |
+| 30 or higher | 11–20 lb |
+
+A gain of 20 lb at term falls within the range for a starting BMI of 27 and below the range for a starting BMI of 22. Ask how quickly the weight changed. A sudden jump with severe headache needs immediate assessment even when the total fits the table. Multiple gestations have different targets.
 
 Build a meal from cooked protein, washed produce, and pasteurized foods. Lower-mercury fish can supply protein and fatty acids. The usual U.S. advice is **8–12 ounces each week** from the FDA/EPA “Best Choices” category. Ask about raw foods, unpasteurized milk, and how leftovers are refrigerated. Help the patient choose a shopping or cooking change that fits their routine. [FDA/EPA fish advice](https://www.fda.gov/food/consumers/advice-about-eating-fish)
 

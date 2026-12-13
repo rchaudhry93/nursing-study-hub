@@ -12,7 +12,9 @@ When you first assessed Victor’s incision, a narrow pink rim hugged the edges.
 
 Cutting tissue injures cells even when no infection is present. Chemical signals including histamine widen nearby vessels. More warm blood arrives, producing redness and heat (rubor and calor). Vessel walls also let more fluid and proteins enter tissue. Swelling (tumor) brings defensive proteins close to the injury but stretches the area.
 
-Bradykinin stimulates pain endings and prostaglandins make them more sensitive. Now a light touch hurts (dolor), and guarding limits movement. Neutrophils and other cells arrive to clear damaged material. As the stimulus resolves, repair should begin to dominate. Infection can drive this same response, which is why redness alone cannot distinguish the cause.
+Bradykinin stimulates pain endings and prostaglandins make them more sensitive. Now a light touch hurts (dolor), and guarding limits movement. This **loss of function** is the fifth cardinal sign.
+
+Connect the three stages to Victor’s incision. During **initiation**, nearby vessels widen and become more permeable. During **amplification**, cytokines help recruit and activate white cells, including neutrophils that clear damaged material. During **resolution**, swelling and tenderness should ease as repair progresses. If Victor could cough comfortably yesterday but now guards the wound, what does the change suggest? Worsening function points away from steady healing. Infection can drive this same response, which is why redness alone cannot distinguish the cause.
 
 ## Read yesterday’s and today’s findings together
 
@@ -39,7 +41,7 @@ Look beyond the incision. Altered thinking and falling urine suggest that organs
 
 A CBC differential shows which white cells are circulating. Increased immature neutrophils, a left shift, can reflect rapid marrow release. A normal or low total white count cannot rule out serious infection. CRP and ESR can rise with many inflammatory conditions, including surgery. A trend may support the story but cannot identify the cause.
 
-An ordered culture and susceptibility result can help guide therapy. Follow collection orders without delaying urgent treatment. Reassess alertness, respiratory rate, pressure, urine and the wound after interventions. A falling temperature with worsening confusion is not recovery.
+A culture identifies what grows from an ordered specimen. Susceptibility testing helps identify which antibiotics are likely to work. Check the patient, site, container, technique, label and transport instructions. A contaminated sample can point treatment toward the wrong organism. Follow collection orders without delaying urgent treatment. Reassess alertness, respiratory rate, pressure, urine and the wound after interventions. A falling temperature with worsening confusion is not recovery.
 
 ## Why could the temperature fall while the patient gets worse?
 
@@ -49,7 +51,7 @@ Bacteremia means bacteria are present in blood. Sepsis involves life-threatening
 
 ## Back to Victor
 
-Report the wound change and the new signs of poor organ function together. After treatment begins, reassess the same cues: alertness, pressure, breathing, urine output, and the incision. That gives the next nurse a baseline for deciding whether Victor is improving.
+Report the wound change and the new signs of poor organ function together. After treatment begins, recheck alertness, pressure, breathing, urine output and the incision. That gives the next nurse a baseline for deciding whether Victor is improving.
 
 ## Self-check
 

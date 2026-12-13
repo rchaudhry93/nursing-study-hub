@@ -16,7 +16,7 @@ Both families are worried about blood sugar. What do you need to know before any
 
 Stay with the patient. Assess responsiveness, airway, breathing, and circulation. Call for urgent help for new confusion or reduced alertness and obtain a bedside glucose immediately. If the patient isn’t fully alert or can’t swallow safely, **give nothing by mouth**.
 
-Two questions guide the next decision. Is glucose low? Can this person safely take treatment by mouth? The meter can answer only the first one.
+Two questions guide the next decision. Is glucose low? Is oral treatment allowed, and can this person swallow safely? The meter can answer only the first one.
 
 ## What can happen while lunch is late?
 
@@ -35,6 +35,8 @@ Use the usual adult **15–15 rule** according to protocol.
 1. Give **15 grams of fast-acting carbohydrate**, such as glucose tablets totaling 15 grams or about 4 ounces of regular fruit juice.
 2. Recheck glucose in **15 minutes**.
 3. If it’s still below **70 mg/dL**, repeat treatment and recheck according to protocol.
+
+Suppose the recheck is **67 mg/dL**. Glucose rose by 9, but it is still below 70. Reassess alertness and swallowing before repeating oral treatment. If the patient is becoming drowsy, switch to the emergency pathway below.
 
 Why choose juice over chocolate? The fat in chocolate can slow absorption. Right now, the goal is to get glucose into the bloodstream quickly.
 
@@ -85,6 +87,8 @@ Ask about missed insulin, pump problems, illness, and medicines. SGLT2 inhibitor
 Both DKA and HHS can cause dehydration and altered alertness. Some patients have features of both. Use the bedside findings to recognize danger and the laboratory results to clarify what’s happening.
 
 ## At the bedside — follow more than glucose
+
+The course priority is recognizing a crisis and getting emergency help. The adult protocol examples below explain why the team follows several lab values together. Use the actual orders for treatment.
 
 Both DKA and HHS require emergency care. The team starts protocol-directed IV fluids, checks electrolytes and kidney function, and gives insulin when safe. Monitor vital signs, mental status, urine output, fluid balance, and repeat labs.
 

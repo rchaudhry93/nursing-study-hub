@@ -6,7 +6,7 @@
 
 ## At breakfast, does the order describe one dose or the whole day?
 
-A practice order reads “24 mg/kg/day in three equal doses.” The order ends in **per day**, so multiplying by weight gives a total for the whole day. With “8 mg/kg/dose three times daily,” multiplication gives the amount for **one dose**. Which unit tells you whether you still have a division step?
+A practice order reads “24 mg/kg/day in three equal doses.” The weight-based amount is expressed **per day**, so multiplying by weight gives a total for the whole day. With “8 mg/kg/dose three times daily,” multiplication gives the amount for **one dose**. Which unit tells you whether you still have a division step?
 
 ## Worked example — from the recorded weight to the measuring device
 
@@ -30,7 +30,9 @@ Daily, BID, TID and QID specify one, two, three and four times daily. Every 12, 
 
 A separate exercise supplies a total volume of 120 mL to run over 90 minutes. The pump asks for mL per hour. Convert 90 minutes to 1.5 hours, then divide 120 by 1.5 to get **80 mL/hr**. Running for an hour delivers 80 mL. The remaining half hour delivers 40 mL. Together they account for the whole bag.
 
-For gravity tubing marked 15 drops/mL, multiply 120 mL by 15 drops/mL and divide by 90 minutes. The result is **20 drops/min**. Use the drop factor printed on the tubing package. Keep the precision through intermediate steps and apply the required final rounding rule.
+For gravity tubing marked 15 drops/mL, multiply 120 mL by 15 drops/mL and divide by 90 minutes. The result is **20 drops/min**. Use the drop factor printed on the tubing package. Keep full precision through intermediate steps. A gravity drip requires whole drops.
+
+For decimal dose answers, the **N1 math packet** asks you to round to tenths, or hundredths for pediatric problems, unless the question specifies otherwise. Try 0.486 mL. The usual class answer is 0.5 mL and the pediatric answer is 0.49 mL. Include the zero before the decimal and omit a trailing zero. At the bedside, verify the prescribed dose and the measuring device’s precision.
 
 ## Check the result before it reaches the patient
 

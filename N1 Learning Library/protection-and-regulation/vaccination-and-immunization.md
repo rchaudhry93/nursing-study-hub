@@ -14,13 +14,13 @@ After a first encounter, the relatively few immune cells that recognize the targ
 
 ## Seven vaccine labels, three questions
 
-The professor’s comparison starts with what reaches the body. Is it a whole organism, a selected target or instructions that let cells briefly make a target? That question gives the seven labels a structure.
+Start with what reaches the body. Is it a whole organism, a selected target or instructions that let cells briefly make a target? Then use the lecture’s three nursing questions. Is the product live? Does the patient have a contraindication or precaution? What will you observe, teach and document after the dose?
 
 **Whole organism.** Live attenuated products use a weakened form that can still reproduce to a limited extent. Inactivated products cannot replicate. That difference is why immune status can change the decision even when two products protect against the same illness.
 
 **Selected target.** A subunit product presents a piece. Recombinant describes how an antigen was made, so a recombinant protein vaccine can also be a subunit vaccine. A toxoid focuses recognition on an inactivated toxin. If toxin causes much of the illness, recognizing the toxin itself is useful.
 
-**Instructions.** A viral vector carries genetic instructions in a modified virus. An mRNA product supplies a temporary message that cells can read. In either case, the immune system learns to recognize the resulting antigen. The classroom categories can overlap, so explain the feature each label describes.
+**Instructions.** A viral vector carries genetic instructions in a modified virus. An mRNA product supplies a temporary message that cells can read without changing the patient’s DNA. In either case, the immune system learns to recognize the resulting antigen. The classroom categories can overlap, so explain the feature each label describes.
 
 ## Worked example — the last vaccine was nonlive
 
@@ -44,7 +44,7 @@ After a significant exposure, a clinician may recommend both a vaccine and speci
 
 ## Back to Lee
 
-Explain the expected timeline for the product Lee received and confirm when another dose is due if the schedule calls for it. Ask Lee to describe what to watch for after the dose and how they’ll check their record.
+Try answering Lee directly. “Today’s dose gives your immune system a target to learn. I wouldn’t count on new protection by tonight. Let’s check which dose you received and when protection usually develops.” Confirm the schedule together. Ask Lee to describe what to watch for after the dose and how they’ll check their record.
 
 ## Self-check
 

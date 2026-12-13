@@ -77,7 +77,7 @@ A newborn has maternal IgG that crossed the placenta. These antibodies can bind 
 
 Babies can make their own antibodies. Receiving maternal IgG alone, though, doesn’t teach the baby’s immune system to make those same antibodies or create memory cells for that target. That’s why this protection fades.
 
-An immune globulin injection works on the same principle. Vaccination gives the recipient’s immune system a chance to practice, so memory cells can respond faster at the next encounter.
+Compare the newborn’s placental IgG with an immune globulin injection. Both supply antibodies someone else made. The placenta makes the first route natural, and the injection makes the second artificial. Now imagine a vaccine given by injection. The route is still artificial, but the baby makes the response, so the protection is active. This is why “it was a shot” answers only one of the two questions.
 
 ## At the bedside
 

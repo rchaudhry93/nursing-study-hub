@@ -6,7 +6,7 @@
 
 ## The headlights look clearer. The words still bend.
 
-Marta has diabetes and recently had a cataract removed from her right eye. The glare from headlights has improved, but this morning the center of each printed word looks bent. Ask when the distortion started, which eye sees it, and whether there are flashes, floaters, or missing vision. Arrange prompt eye evaluation for the new change.
+Marta has diabetes and recently had a cataract removed from her right eye. The glare from headlights has improved, but this morning the center of each printed word looks bent. Ask when the distortion started, which eye sees it, and whether there are flashes, floaters, or missing vision. Contact the eye team immediately for this new postoperative change.
 
 ## Follow light from the lens to the macula
 
@@ -28,7 +28,7 @@ Severe or increasing pain, decreasing vision, increasing redness or new flashes 
 
 ## Back to Marta — check which eye is seeing the distortion
 
-Marta reads with both eyes open, then notices distortion as soon as she covers her left eye. The right eye is the one looking at the page at that moment. Report the change and its onset. At home, follow the eye team’s instructions for checking each eye and when to call. [Vision changes and eye emergencies](vision-change-triage.md)
+Marta reads with both eyes open, then notices distortion as soon as she covers her left eye. The uncovered right eye is seeing the distortion. Try the phone report aloud. “My right eye had surgery. The glare improved, but this morning letters began to bend when I looked through that eye.” The surgeon now knows the side, the change from baseline and when it began. A clearer lens cannot correct swelling in the retina. The eye exam can help determine the cause before treatment is chosen. At home, follow the eye team’s instructions for checking each eye and when to call. [Vision changes and eye emergencies](vision-change-triage.md)
 
 ## Self-check
 

@@ -22,9 +22,11 @@ Making hemoglobin takes iron. With repeated blood loss the body draws on stored 
 
 Andre’s MCV and ferritin are low. Ask about blood loss, including gastrointestinal blood loss, as well as intake and absorption. Replacing iron while blood loss continues may give only temporary improvement. Explain why prescribed iron may darken stool or cause constipation. Black tarry stool with new dizziness still deserves urgent assessment. [NHLBI on iron-deficiency anemia](https://www.nhlbi.nih.gov/health/anemia/iron-deficiency-anemia)
 
+With less iron available for hemoglobin, red cells may be small (**microcytic**) and relatively pale (**hypochromic**). Pair beans with a vitamin C source such as bell peppers to help absorb the plant iron. Ask the pharmacist how to space a prescribed supplement from calcium or antacids. Address constipation and follow both the treatment response and investigation of possible blood loss. [Nutrition, growth, and bedside assessment](../ndee/nutrition-assessment-and-nutrients.md)
+
 ## Why can anemia cause chest pain even when the lungs work normally?
 
-Follow the heart’s side of the bargain. Each milliliter of blood now brings less oxygen to the heart muscle itself. To maintain delivery elsewhere, the heart may beat faster. Faster work costs oxygen. It can also shorten diastole, when much of the left ventricular muscle receives its coronary blood flow.
+Each milliliter of blood now brings less oxygen to the heart muscle itself. To maintain delivery elsewhere, the heart may beat faster. Faster work costs oxygen. It can also shorten diastole, when much of the left ventricular muscle receives its coronary blood flow.
 
 A person with limited coronary reserve may tolerate that trade while resting and develop chest pressure on the walk back from the bathroom. The oxygen saturation can stay nearly unchanged. For new chest pressure, breathlessness at rest, fainting or unstable vital signs, stop the activity and obtain urgent evaluation. Attributing the symptom to a known low hemoglobin could delay recognition of cardiac injury.
 
@@ -38,9 +40,7 @@ Folate alone may improve the count while B12-related nerve injury continues. A h
 
 ## Why can someone eat plenty of B12 and still be deficient?
 
-The stomach normally supplies intrinsic factor, which helps vitamin B12 reach its absorption site in the terminal ileum. In pernicious anemia, autoimmune injury interferes with that system. Stomach surgery or disease affecting the ileum can also change absorption. Ask about procedures and neurologic symptoms alongside intake. A diet history rich in eggs, meat or dairy leaves the absorption question open.
-
-With less iron available for hemoglobin, red cells may be small (**microcytic**) and relatively pale (**hypochromic**). Pair a plant source of iron with vitamin C to improve absorption. Ask the pharmacist how to space a prescribed supplement from calcium or antacids. Address constipation and follow both the treatment response and investigation of possible blood loss. [Nutrition, growth, and bedside assessment](../ndee/nutrition-assessment-and-nutrients.md)
+The stomach normally supplies intrinsic factor, which helps vitamin B12 reach its absorption site in the terminal ileum. In pernicious anemia, autoimmune injury interferes with that system. Stomach surgery or disease affecting the ileum can also change absorption. Ask about procedures and neurologic symptoms alongside intake. A diet rich in eggs, meat or dairy can supply B12, yet the patient may absorb too little. Leafy greens supply folate. Could eating more greens alone correct the nerve symptoms? Return to the patient with numb toes and check whether B12 deficiency has been evaluated.
 
 ## Back to Andre
 

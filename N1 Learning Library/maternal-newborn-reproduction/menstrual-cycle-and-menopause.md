@@ -24,7 +24,7 @@ For a rough illustration, count back 14 days from the expected end of a 32-day c
 
 ## Worked example — locate the symptom in the cycle
 
-Arielle’s irritability and breast tenderness easing with menses supports a premenstrual pattern. The new cramping fits increased prostaglandin activity and uterine contractions. Heat can improve comfort. An appropriate NSAID can reduce prostaglandin production when safe. Ask about pregnancy possibility, medicine risks, and how much the pain affects daily life.
+Arielle’s irritability and breast tenderness ease as bleeding starts. That timing fits a premenstrual pattern. The new cramping fits increased prostaglandin activity and uterine contractions. Heat can improve comfort. An appropriate NSAID can reduce prostaglandin production when safe. Ask about pregnancy possibility, medicine risks, and how much the pain affects daily life.
 
 Change the history to progressively worse pain between periods or with intercourse. That deserves evaluation for a secondary cause such as endometriosis. Ask about heavy bleeding, discharge and products used. Gentle external hygiene will not correct pelvic disease.
 
@@ -32,7 +32,7 @@ Change the history to progressively worse pain between periods or with intercour
 
 In perimenopause, inconsistent follicle activity means less predictable estrogen and progesterone patterns. Irregular periods, hot flashes, broken sleep and vaginal dryness can follow. After 12 months without menstruation when other causes are excluded, menopause is identified retrospectively. Bleeding after that point needs evaluation.
 
-Discuss activity, bone and cardiovascular health, and the patient’s symptom goals. Remember what estrogen did to the lining. That growth effect explains why someone with a uterus usually needs endometrial protection when taking systemic estrogen. Review risks and treatment options individually.
+Discuss activity, bone and cardiovascular health, and the patient’s symptom goals. Think back to the proliferative phase. Estrogen stimulates growth of the uterine lining. After menopause there is no monthly corpus luteum to supply progesterone. Someone with a uterus who takes systemic estrogen usually needs a progestogen to limit excessive growth of that lining. Review risks and treatment options individually.
 
 ## Which tissue is the phase name describing?
 

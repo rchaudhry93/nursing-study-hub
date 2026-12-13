@@ -2,7 +2,7 @@
 
 [Library index](../README.md) · [Topic map](../topic-map.md)
 
-**Search terms:** ADPIE, CJMM, Tanner, Maslow, ABCs, SMART goals, actual versus risk, cue clustering, SMART outcome
+**Search terms:** AAPIE, ADPIE, CJMM, Tanner, Maslow, ABCs, SMART goals, actual versus risk, cue clustering, SMART outcome
 
 ## Three patients need help in the next ten seconds
 
@@ -28,7 +28,9 @@ Suppose the care plan says “breathing will improve.” How will the next nurse
 
 You return to the original cues. The saturation has risen, but the patient is harder to wake and breaths are shallow. The goal has not been met. Escalate immediately. Fewer visible struggles can mean exhaustion.
 
-That comparison closes the **ADPIE** loop. You assessed, identified a nursing diagnosis or problem, planned, implemented, and evaluated. The clinical judgment model breaks the thinking into steps. Recognize cues, analyze cues, prioritize hypotheses, generate solutions, take action, and evaluate outcomes. In Tanner’s model, reflecting follows noticing, interpreting, and responding. Which early change would you recognize faster next time? [NCSBN clinical judgment model](https://www.ncsbn.org/public-files/presentations/2022NCLEX_epetersen.pdf#page=5)
+The workshop calls this **AAPIE**. You assessed the patient, analyzed the cues, planned, implemented and evaluated. The second A is where you put shallow breaths and declining alertness together and recognize inadequate ventilation. In **ADPIE**, the D names the nursing diagnosis that comes from that analysis. Both versions bring you back to the bedside to see what changed.
+
+Think back to those first ten seconds. The clinical judgment model breaks the thinking into steps. Recognize cues, analyze cues, prioritize hypotheses, generate solutions, take action, and evaluate outcomes. In Tanner’s model, reflecting follows noticing, interpreting, and responding. Which early change would you recognize faster next time? [NCSBN clinical judgment model](https://www.ncsbn.org/public-files/presentations/2022NCLEX_epetersen.pdf#page=5)
 
 ## When is gathering more information the safest first move?
 
@@ -90,6 +92,7 @@ Agree on something you can observe now. For example, “Before discharge, Jacob 
 
 | Term | Meaning |
 | --- | --- |
+| AAPIE | Assessment, analysis, planning, implementation and evaluation in the course workshop |
 | ADPIE | Assessment, diagnosis, planning, implementation, and evaluation |
 | Subjective cue | What the patient or another person reports |
 | Objective cue | What you can observe or measure |

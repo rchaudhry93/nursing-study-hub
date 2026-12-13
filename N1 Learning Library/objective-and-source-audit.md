@@ -6,6 +6,12 @@
 
 The baseline is the Fall 2026 RNSG 1523 lecture archive and the Nursing Study Hub’s unit resources. The lecture-topic listing and primary decks establish scope. The objective handouts establish expected outcomes where available. Transcripts clarify teaching emphasis, and the unit and final study guides help corroborate it. Each lesson identifies the relevant local files and locators. Clinical references are linked where they resolve wording or support safety-sensitive explanations. [D2L course content index](../D2L-course-content-index.txt).
 
+## When two course sources differ
+
+- In [clinical judgment](ron-bio/clinical-judgment.md), AAPIE uses analysis. ADPIE names the nursing diagnosis that follows from that analysis. Both require interpreting the cues before choosing a plan.
+- In [lab trends](protection-and-regulation/lab-trends.md), the CBC guide and worksheet have different platelet upper limits. In [electrolytes](ndee/sodium-calcium-and-magnesium.md), check units before comparing magnesium values. Use the source named in the question and the interval on an actual report.
+- In [insulin timing](ndee/insulin-and-diabetes-medicines.md), use the named product and the lecture table for course examples. The wider clinical ranges explain why you check the patient when symptoms appear.
+
 ## How to read the teaching cases
 
 The practice cases and self-checks are teaching examples. Their numbers and dialogue are illustrative unless the lesson explicitly identifies a classroom example. Slide and transcript locators point to the underlying course concepts. Recorded emphasis is attributed only where a transcript supports it. Classroom examples and remediation discussions do not predict future exam questions.

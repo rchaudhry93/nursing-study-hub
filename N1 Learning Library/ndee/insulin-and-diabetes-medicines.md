@@ -44,18 +44,25 @@ Three timing words help you predict when those lines might pull apart.
 - **Peak** asks when the effect is strongest.
 - **Duration** asks how long the dose can still affect glucose.
 
-| Subcutaneous insulin | Approximate onset, peak, and duration |
+Start with the **lecture estimates** from BOEHM DM slides 51–54. These are approximate patterns for subcutaneous doses. Use the actual product label and order for administration.
+
+| Insulin | Onset → peak → duration |
 | --- | --- |
-| Rapid-acting, such as lispro | 15 minutes → around 1 hour → 2–4 hours |
-| Short-acting regular insulin | 30 minutes → 2–3 hours → 3–6 hours |
-| Intermediate-acting NPH | 2–4 hours → 4–12 hours → 12–18 hours |
-| Long-acting glargine U-100 | About 2 hours → no pronounced peak → about 24 hours |
+| Rapid-acting lispro (Humalog) | 5–15 minutes → 1–2 hours → about 4–6 hours |
+| Rapid-acting aspart (NovoLog) | About 15 minutes → 40–50 minutes → 3–5 hours |
+| Short-acting regular (Novolin R) | 30–60 minutes → 2–3 hours → 4–6 hours |
+| Intermediate-acting NPH | 1–4 hours → 6–8 hours → 12–16 hours |
+| Long-acting glargine U-100 | Gradual background effect → no pronounced peak → about 24 hours |
+
+At 8 a.m., a patient receives regular insulin and NPH. Add the peak intervals to the injection time. The class estimates put the strongest effect of regular insulin around **10–11 a.m.** and NPH around **2–4 p.m.** If lunch is missed, the morning NPH is still working when the expected carbohydrate fails to arrive.
+
+**Reading the diagram.** The curves below use CDC class estimates. Their NPH peak window of 4–12 hours includes the lecture’s 6–8 hours. The diagram also shows a shorter rapid-acting duration. When comparing the slides and the curves, focus on the sequence. Check glucose whenever symptoms appear, even outside a predicted peak.
 
 ![Subcutaneous insulin action timelines](insulin-timing.svg)
 
 **Text description:** Timeline curves across 24 hours compare four subcutaneous insulin classes. Rapid-acting lispro starts in about 15 minutes, peaks sharply near 1 hour, and lasts 2–4 hours. Short-acting regular insulin starts in about 30 minutes, peaks at 2–3 hours, and lasts 3–6 hours. Intermediate-acting NPH starts in 2–4 hours, peaks broadly at 4–12 hours, and lasts 12–18 hours. Long-acting glargine U-100 starts near 2 hours and maintains a flat background profile for about 24 hours.
 
-Use these teaching estimates to look back at which doses might still be active. For an 8 a.m. NPH dose, the usual peak window starts around noon. A low at 2 p.m. could fit that timing. Ask about lunch, physical activity, and any insulin given since breakfast. Dose, product, injection site, and individual response can all change the timing. [CDC insulin action profiles](https://www.cdc.gov/diabetes/about/how-to-use-insulin.html)
+Ask about recent meals, physical activity and all insulin given since breakfast. Dose, product, injection site, and individual response can all change the timing. [CDC insulin action profiles](https://www.cdc.gov/diabetes/about/how-to-use-insulin.html)
 
 **When giving a dose with food**, check the exact product label and order. For a subcutaneous meal dose, Humalog is given in the 15 minutes before eating or right after the meal. Novolin R is generally given about 30 minutes before eating. IV regular insulin follows a separate monitored protocol. [Humalog prescribing information](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c8ecbd7a-0e22-4fc7-a503-faa58c1b6f3f) · [Novolin R prescribing information](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=aee7f1f3-612c-4027-8ce9-4fd1f41eed71)
 

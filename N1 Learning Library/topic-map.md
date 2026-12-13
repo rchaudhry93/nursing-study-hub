@@ -77,11 +77,19 @@ An older adult is restless and has passed only a few drops. Begin with [postoper
 
 Now imagine the scan shows very little urine, the pulse has risen and the dressing is increasingly bloody. Trace the effect of loss on [cardiac filling and output](oxygen-circulation/pump-and-pressure.md), then on [RAAS](ndee/raas.md). Practice an [SBAR call](ron-bio/communication-and-documentation.md) that makes the urgency clear. Change the scan to a painfully full bladder with stable circulation. Which part of your explanation no longer fits?
 
+### Show the reasoning
+
+A full bladder means urine has reached the bladder but is not emptying. Assess retention and follow the drainage plan. A nearly empty bladder with worsening bleeding points toward falling kidney perfusion and demands emergency help.
+
 ### Why is the patient too tired to climb stairs?
 
 A pregnant patient reports fatigue and a craving for ice. Saturation is 98%. Start with [plasma expansion in pregnancy](maternal-newborn-reproduction/prenatal-assessment-and-warning-signs.md). Then explain why [hemoglobin and saturation](oxygen-circulation/anemia-and-oxygen-carrying.md) can tell different stories. If small red cells and depleted iron stores are found, use [nutrition assessment](ndee/nutrition-assessment-and-nutrients.md) to suggest an iron source and a food that improves its absorption.
 
 Change one detail. The patient now has sudden breathlessness at rest. Explain why the earlier nutrition concern must give way to urgent evaluation.
+
+### Show the reasoning
+
+Saturation estimates how much of the available hemoglobin carries oxygen. With less hemoglobin, a normal saturation can coexist with reduced oxygen delivery. Beans with peppers pair iron with vitamin C. Sudden breathlessness at rest changes the priority to immediate breathing assessment and help.
 
 ### Why did a safe walk become unsafe after breakfast?
 
@@ -89,11 +97,19 @@ A patient received [mealtime insulin](ndee/insulin-and-diabetes-medicines.md) bu
 
 After immediate care, connect the [swallowing plan](ndee/therapeutic-diets-and-feeding.md) to the next insulin dose. Use [delegation and reassessment](ron-bio/scope-ethics-delegation.md) to explain what an assistant can report and what the nurse must reevaluate before the next walk.
 
+### Show the reasoning
+
+Stop the walk, support the patient and check airway, breathing and glucose promptly. If swallowing is unsafe, give nothing by mouth and follow the nonoral rescue protocol for a confirmed low. An assistant can report intake. The nurse reassesses glucose, alertness and balance before deciding whether the patient can walk.
+
 ### Why would a slower breathing rate worry you?
 
 A patient with DKA has been taking deep, fast breaths. An hour later the respiratory rate falls, breaths are shallow and the patient is harder to wake. A classmate thinks the patient is finally resting. What would you want to know before agreeing?
 
 Activate emergency help and assess and support [ventilation](oxygen-circulation/oxygen-pathway.md) as soon as breathing becomes shallow and alertness falls. Trace how [ketone production](ndee/hypoglycemia-dka-and-hhs.md) adds acid and how [breathing off carbon dioxide](oxygen-circulation/blood-gases.md) helps limit the fall in pH. Persistently low bicarbonate with rising carbon dioxide supports concern for loss of compensation. Act on the breathing and alertness changes while the team checks the blood gas.
+
+### Show the reasoning
+
+Compare depth and alertness as well as rate. Slower breathing with better alertness and improving acid–base results tells a different story from shallow breathing with increasing drowsiness.
 
 ### How can swollen ankles and low urine output occur together?
 
@@ -101,8 +117,16 @@ A patient needs extra pillows to breathe, has gained weight and is passing less 
 
 Follow [renin through aldosterone](ndee/raas.md). The kidneys conserve salt and water when they sense poor perfusion. The added volume can increase pressure behind the struggling pump and worsen congestion. Now compare [kidney results](protection-and-regulation/lab-trends.md) with weight, breathing and urine trends. What would you report urgently if breathlessness worsens? Include the change from baseline and current respiratory effort in your [handoff](ron-bio/communication-and-documentation.md).
 
+### Show the reasoning
+
+Lead with the urgent change. “Breathing is worse at rest, and the patient now needs three pillows. Urine output has fallen while weight has risen. I need immediate bedside review.” Include measured values and the help already activated.
+
 ### Why does the first breath change the route of blood?
 
 Before birth, imagine following blood from the placenta. Use the [fetal circulation map](maternal-newborn-reproduction/fetal-circulation.md) to name two ways blood can bypass the lungs. Predict what happens to lung blood flow as the newborn’s lungs expand and resistance falls.
 
 More blood now returns from the lungs to the left atrium. The rising pressure there helps press the flap between the atria shut. Connect this change to [newborn transition](maternal-newborn-reproduction/labor-and-newborn-transition.md). If the tongue remains blue and breathing is labored, seek immediate neonatal assessment and support. Explain why waiting for the hands and feet to turn pink would miss the more urgent clues.
+
+### Show the reasoning
+
+The foramen ovale connects the atria. The ductus arteriosus connects the pulmonary artery to the aorta. After lung expansion, more blood goes through the lungs for oxygen. A blue tongue with labored breathing is an emergency even if the hands and feet look unchanged.

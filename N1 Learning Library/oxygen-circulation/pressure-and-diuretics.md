@@ -16,7 +16,9 @@ Remember what aldosterone does in the distal nephron. It helps retain sodium and
 
 **Lisinopril, captopril and enalapril** inhibit ACE. Less angiotensin II means less vasoconstriction and usually less aldosterone. **Losartan and valsartan** block angiotensin II at its receptor. With either group, compare BP, potassium, kidney function and volume status. Pregnancy requires prompt prescriber action because these drugs can injure the fetus. Prior ACE-inhibitor angioedema rules out another ACE inhibitor. Avoid routine ACE plus ARB combinations.
 
-A tickling cough on lisinopril deserves review. New tongue swelling or hoarseness demands an emergency airway response even after years on the same prescription. ACE inhibition also reduces bradykinin breakdown. That explains how a blood pressure drug can contribute to swelling far from the kidneys.
+A persistent dry cough on lisinopril deserves review. An ARB is less likely to cause that cough because it does not inhibit ACE. If the prescriber switches to an ARB, keep checking potassium and renal function because the aldosterone effect remains.
+
+New tongue swelling or hoarseness demands an emergency airway response even after years on the same prescription. ACE inhibition also reduces bradykinin breakdown. That explains how a blood pressure drug can contribute to swelling far from the kidneys.
 
 | Medicine | What leaves or stays | Finding to investigate |
 | --- | --- | --- |
@@ -30,11 +32,13 @@ A tickling cough on lisinopril deserves review. New tongue swelling or hoarsenes
 
 Leon’s potassium has risen from **4.2 to 5.9 mmol/L**, and urine output has dropped. He feels fine. Before giving his usual supplement, account for what the new plan does to potassium.
 
-Both prescriptions reduce potassium loss. Reduced urine output raises concern about clearance and the supplement adds potassium. Promptly assess the patient and rhythm, escalate the result, verify the specimen and obtain urgent review of the supplement and potassium-raising drugs before administration. New ECG changes or instability demand emergency action. A repeat specimen must never delay support for an unstable patient.
+Lisinopril lowers the aldosterone signal. Spironolactone blocks the response to that signal. Both changes can reduce urinary potassium loss, even if a loop diuretic is still prescribed. Reduced urine output raises concern about clearance and the supplement adds potassium.
+
+Promptly assess the patient and rhythm, escalate the result, verify the specimen and obtain urgent review of the supplement and potassium-raising drugs before administration. New ECG changes or instability demand emergency action. A repeat specimen must never delay support for an unstable patient.
 
 Reverse the case. A patient on a loop has K 2.9 and ventricular ectopy. Urgently escalate, monitor rhythm and review magnesium, renal function and ordered replacement. Concentrated IV potassium chloride must be properly diluted and infused under controlled conditions. **Never give IV potassium by push.** Check the actual formulation, access, prescribed rate, pump and monitoring requirements.
 
-## When the pressure falls through another route
+## Extra practice — other medication safety checks
 
 **Nitroglycerin** relaxes veins, so less blood returns to fill the heart. That can lower myocardial oxygen demand and also drop pressure. For new or changing chest pain, activate the appropriate urgent assessment pathway. Check BP and recent sildenafil, tadalafil or similar drug use, including prescriptions for pulmonary hypertension. Nitrates are contraindicated with PDE-5 inhibitors or riociguat because profound hypotension can result. Verify the agent and timing before use.
 

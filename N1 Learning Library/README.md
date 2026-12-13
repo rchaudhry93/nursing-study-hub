@@ -1,12 +1,12 @@
 # N1 Learning Library
 
-[Medication section](medications.md) · [Patient cases and Symptom Match](../assets/arcade.html#essential-games)
+[Medication section](medications.md) · [Patient cases and Symptom Match](../assets/arcade.html#essential-games) · [Diagnostic Assessment](../Nursing_Study_Hub_Layout_Revised.html#diagnostic-assessment)
 
 RNSG 1523 Nursing I · Fall 2026 course reference
 
 Choose a lesson by segment or search for a term below. Use the [topic map](topic-map.md) to decide what to study first and the [objective and source audit](objective-and-source-audit.md) to trace coverage. Each lesson starts with a student question and works through a nursing decision. At the self-check, say what you would do and why before opening **Show the reasoning**. The [topic map](topic-map.md) ends with six cases that connect multiple units.
 
-Studying with a partner? Take turns answering each lesson’s three **Self-check** cases out loud before opening **Show the reasoning**, or work through the six cross-unit cases at the end of the [topic map](topic-map.md). Find the offline study-group alignment by file set in the [source audit](objective-and-source-audit.md).
+For a second pass, change one detail. If a patient with low glucose can no longer swallow safely, which part of the plan changes? Which findings still need to be rechecked? Try the same exercise with a partner, then compare your reasoning with the lesson.
 
 The **Also used here** links open the same lesson from another segment. Slide numbers refer to the linked PowerPoints. Maternal deck citations use PDF page numbers. Transcript references identify passages by page, line, or topic. Course files are linked from the Hub’s resources folder.
 
@@ -14,7 +14,7 @@ The **Also used here** links open the same lesson from another segment. Slide nu
 
 Fall course objectives. [RNSG 1523 RON & BIO Content Objectives.docx](../resources/ron-bio/RNSG%201523%20RON%20%26%20BIO%20Content%20Objectives.docx).
 
-- [Nursing process, clinical judgment, and priorities](ron-bio/clinical-judgment.md). Turn assessment cues into a safe action and measure its effect. **Search:** ADPIE, CJMM, Tanner, Maslow, ABCs, SMART goals, actual versus risk, cue clustering, SMART outcome
+- [Nursing process, clinical judgment, and priorities](ron-bio/clinical-judgment.md). Turn assessment cues into a safe action and measure its effect. **Search:** AAPIE, ADPIE, CJMM, Tanner, Maslow, ABCs, SMART goals, actual versus risk, cue clustering, SMART outcome
 - [Scope, ethics, and delegation](ron-bio/scope-ethics-delegation.md). Explain who regulates nursing and how to make a safe, accountable assignment. **Search:** NPA, BON, TBON, DEC, HIPAA, safe harbor, DNR, five rights, UAP, TJC, OSHA, NLC, Nurse Licensure Compact, delegation, refusal, incident report
 - [Nursing roles, theories, and care settings](ron-bio/nursing-roles-and-settings.md). Match the patient’s needs to the team, care setting, and nursing framework. **Search:** Nightingale, grand theory, middle-range, practice-specific, Erikson, LVN, RN, ADN, BSN, LTACH, SNF, cost containment, Benner, Orem, history, NSNA, NAM, ANA, DNP, PhD
 - [Therapeutic communication, SBAR, and charting](ron-bio/communication-and-documentation.md). Listen with purpose, report a change clearly, and document the response. **Search:** handoff, telephone order, read-back, MAR, EHR, nursing informatics, teach-back, assertive, ISBARR, closed loop, consult, referral, incivility, lateral violence

@@ -6,7 +6,7 @@
 
 ## The pressure barely changed. The urine output did.
 
-After losing fluid, Amina becomes cool and restless. Her pulse climbs from **76 to 112 beats/min** and urine output falls. The blood pressure has barely changed. Which signs tell you the tissues may be getting less flow? The body can tighten arterioles to support pressure while some organs receive less blood. [Heart failure, pulmonary edema and shock](heart-failure-and-shock.md)
+After losing fluid, Amina becomes cool and restless. Her pulse climbs from **76 to 112 beats/min** and urine output falls. The blood pressure has barely changed. Which signs tell you the tissues may be getting less flow? Tightening arterioles can support pressure while some organs receive less blood. Amina’s new restlessness, cool skin and reduced urine output warrant urgent assessment and escalation now. [Heart failure, pulmonary edema and shock](heart-failure-and-shock.md)
 
 ## Where did the blood go on the last beat?
 
@@ -28,7 +28,9 @@ Now change the story. There is plenty of filling, but the muscle contracts weakl
 
 ## How do you tell whether compensation is failing?
 
-Compare mentation, pulse strength, capillary refill, urine, and breathing with earlier findings. Check cuff size and technique. At 84/50, estimated mean arterial pressure is **(84 + 2 × 50) ÷ 3**, about **61 mm Hg**. With dizziness and cool skin, get urgent help and keep the patient in a safe position. When safe to assess standing, a fall of at least 20 mm Hg systolic or 10 mm Hg diastolic within three minutes supports orthostatic hypotension. [CDC fall assessment resources](https://www.cdc.gov/steadi/hcp/clinical-resources/)
+Compare mentation, pulse strength, capillary refill, urine, and breathing with earlier findings. Check cuff size and technique. The lecture estimates **MAP** by counting diastolic pressure twice because the heart normally spends more time in diastole at rest. At 84/50, estimated mean arterial pressure is **(84 + 2 × 50) ÷ 3**, about **61 mm Hg**. With dizziness and cool skin, get urgent help and keep the patient in a safe position.
+
+When safe to assess standing, a fall of at least 20 mm Hg systolic or 10 mm Hg diastolic within three minutes supports orthostatic hypotension. [CDC fall assessment resources](https://www.cdc.gov/steadi/hcp/clinical-resources/)
 
 Choose tests by the question. Troponin helps investigate myocardial injury. BNP can rise with ventricular stretch. Electrolytes help explain an irregular rhythm. None tells you alone how well the patient is perfusing right now.
 
@@ -58,7 +60,7 @@ One patient has a pressure of 120/60. Another has 90/75. How do their estimated 
 
 ### Show the reasoning
 
-Both examples yield an estimated MAP of 80 mm Hg. Pulse pressure is systolic minus diastolic, so the differences are 60 and 15 mm Hg. A newly narrow gap with cool skin and a rising pulse can accompany reduced stroke volume. Recheck the measurement and assess perfusion urgently if the patient is deteriorating. A single calculated mean hides the shape of the pressure change.
+Both examples yield an estimated MAP of 80 mm Hg. Pulse pressure is systolic minus diastolic, so the differences are 60 and 15 mm Hg. A newly narrow gap with cool skin and a rising pulse can accompany reduced stroke volume. Recheck the measurement and assess perfusion urgently if the patient is deteriorating. The narrower gap is easy to miss if you report only MAP. Include both cuff numbers and the patient’s response.
 
 ### 2. How much blood moves each minute?
 

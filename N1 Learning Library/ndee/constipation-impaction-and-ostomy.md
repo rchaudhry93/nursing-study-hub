@@ -12,7 +12,7 @@ Three days after hip surgery, Ellis has several small watery smears in the brief
 
 Opioids slow forward movement through the gut. Pain makes walking and sitting on a toilet harder. Ellis drinks less to avoid asking for help. While stool sits in the colon, more water is absorbed. The stool hardens, so it becomes even harder to pass. [Pain medicines, sedation and reversal](../protection-and-regulation/pain-and-reversal.md) · [Mobility, neurovascular checks, and fall prevention](../neuromuscular-skeletal-sensory/mobility-neuro-and-falls.md)
 
-Eventually a firm mass can lodge in the rectum. New liquid stool finds a narrow route around it. The brief shows what squeezed past, hiding what stayed behind. This is **overflow** around a possible impaction.
+Eventually a firm mass can lodge in the rectum. New liquid stool finds a narrow route around it. The brief shows what squeezed past, hiding what stayed behind. The GI slides call this **spurious diarrhea**, or overflow around a possible impaction.
 
 ## Worked example — look at the pattern before treating diarrhea
 
@@ -22,7 +22,7 @@ If ordered manual removal is appropriate, rectal stimulation can trigger a vagal
 
 ## How do you know whether the bowel plan worked?
 
-Imagine charting “bowel movement × 3.” It could describe three small leaks or three substantial stools. The next nurse cannot tell whether the patient got relief. Compare the actual output with what the patient felt afterward. Did the urge settle? Is there less fullness? Can the patient pass gas and tolerate food?
+Compare “bowel movement × 3” with “Three small watery smears since the start of shift. Ellis still reports rectal pressure and strains without passing formed stool.” Only the second entry tells the next nurse why an antidiarrheal could make this worse. Compare the actual output with what the patient felt afterward. Did the urge settle? Is there less fullness? Can the patient pass gas and tolerate food?
 
 If the patient still strains and feels blocked, ask them to describe the last satisfying bowel movement. That question may move the start of the problem back several days. It also gives you a better outcome to follow than the number of times a brief was changed.
 

@@ -16,7 +16,7 @@ Relieve the pressure immediately. Compare warmth, firmness, color and tenderness
 
 June’s heel remains maroon after offloading. The buttocks have diffuse, shallow irritation where loose stool contacted skin. For each area, ask where pressure was applied, what touched the skin, and how the findings are distributed.
 
-Persistent deep red, maroon, or purple color or a blood-filled blister over a pressure point can signal **deep tissue pressure injury**. Document and escalate for evaluation. The distribution of the second area suggests moisture damage. Assess both for any overlap of pressure, shear, and moisture, and address those causes in the care plan. [NPIAP pressure injury staging definitions](https://npiap.com/resource/resmgr/online_store/npiap_pressure_injury_stages.pdf)
+Persistent deep red, maroon, or purple color or a blood-filled blister over a pressure point can signal **deep tissue pressure injury**. Document and escalate for evaluation. The distribution of the second area suggests moisture damage. A shallow area from stool exposure alone should not receive a pressure injury stage. Assess both for any overlap of pressure, shear, and moisture, and address those causes in the care plan. [NPIAP pressure injury staging definitions](https://npiap.com/resource/resmgr/online_store/npiap_pressure_injury_stages.pdf)
 
 ## Once pressure is established, what can you actually see?
 
@@ -24,11 +24,13 @@ Persistent deep red, maroon, or purple color or a blood-filled blister over a pr
 | --- | --- |
 | Localized, nonblanchable redness in intact skin | **Stage 1.** Redness can appear differently in dark skin. Also assess temperature, firmness, and sensation. A deep maroon or purple color calls for assessment for deeper injury. |
 | Partial-thickness loss with exposed dermis or an intact or ruptured serum-filled blister | **Stage 2.** Look for a viable, moist surface. Visible fat, slough, eschar, or granulation indicates a different assessment. |
-| Full-thickness skin loss, often with visible fat | **Stage 3** if deeper structures aren’t exposed or directly palpable. |
+| Full-thickness skin loss, often with visible fat | **Stage 3** when the extent is visible and deeper structures are neither exposed nor directly palpable. |
 | Full-thickness skin and tissue loss with exposed or directly palpable fascia, muscle, tendon, ligament, cartilage, or bone | **Stage 4.** |
 | Slough or eschar obscures the extent of full-thickness loss | **Unstageable.** The covering hides the depth you’d need to see. |
 
-Stable heel eschar is dry and adherent, without surrounding redness or fluctuance. Protect it and obtain specialist assessment. Removing it just to see underneath can harm tissue. [NPIAP pressure injury staging definitions](https://npiap.com/resource/resmgr/online_store/npiap_pressure_injury_stages.pdf)
+Why does a patch of slough matter differently in two wounds? Slough excludes stage 2. In a full-thickness wound, ask whether you can still determine the deepest tissue involved. Slough that hides the extent of the injury makes it unstageable.
+
+Stable heel eschar is dry, intact and adherent, without surrounding redness or fluctuance. Protect it and obtain specialist assessment. Removing it just to see underneath can harm tissue. [NPIAP pressure injury staging definitions](https://npiap.com/resource/resmgr/online_store/npiap_pressure_injury_stages.pdf)
 
 ![Pressure injury staging](pressure-staging.svg)
 

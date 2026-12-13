@@ -24,13 +24,13 @@ Significant respiratory depression, unmonitored acute severe asthma and known or
 
 Suppose the record shows three 650 mg doses plus two combination tablets containing 325 mg each in the past 24 hours. That is 1,950 + 650 = 2,600 mg. A proposed 650 mg would bring the total to 3,250 mg. If this patient’s written maximum is 3,000 mg in 24 hours, defer and clarify. The maximum in this example belongs to this particular order.
 
-**Ibuprofen** inhibits prostaglandin production. This helps inflammatory pain but reduces protection of the stomach and can impair kidney perfusion when circulating volume is low. Check dehydration, creatinine, ulcer or bleeding history, anticoagulants, and pregnancy. Prior serious NSAID reactions and use around coronary bypass surgery are major contraindications. Avoid ibuprofen at or after 20 weeks of pregnancy unless specifically directed by the obstetric clinician. Black tarry stool, reduced urine, or new wheezing changes the plan. [FDA on NSAIDs during pregnancy](https://www.fda.gov/drugs/drug-safety-and-availability/fda-recommends-avoiding-use-nsaids-pregnancy-20-weeks-or-later-because-they-can-result-low-amniotic)
+**Ibuprofen** inhibits prostaglandin production. This helps inflammatory pain but reduces protection of the stomach and can impair kidney perfusion when circulating volume is low. Check dehydration, creatinine, ulcer or bleeding history, anticoagulants, and pregnancy. Prior serious NSAID reactions and use around coronary bypass surgery are major contraindications. From 20 weeks of pregnancy, avoid ibuprofen unless the obstetric clinician specifically directs its use. At 30 weeks and later, avoid it because of additional fetal heart risks. Black tarry stool, reduced urine, or new wheezing changes the plan. [FDA on NSAIDs during pregnancy](https://www.fda.gov/drugs/drug-safety-and-availability/fda-recommends-avoiding-use-nsaids-pregnancy-20-weeks-or-later-because-they-can-result-low-amniotic)
 
 **Prednisone** suppresses inflammatory signaling by another route. Infection can be less obvious and blood glucose can rise. Review infection concerns, glucose trends and duration of therapy. Long-term therapy may suppress normal cortisol production. Clarify a missed or abruptly discontinued chronic dose with the team, especially around surgery.
 
 ## Back to Robin
 
-Report the opioid, time given, ventilation findings, reversal, and response. Once breathing is supported, assess pain and function again and clarify a plan for relief and monitoring with the team.
+Report the opioid, time given, ventilation findings, reversal, and response. Tell the family, “I believe Robin is still hurting. Their breaths are too small right now. We’re helping them breathe while the team reviews how to treat the pain safely.” Reassess alertness, breathing and the ability to cough or take a deep breath as the pain plan changes.
 
 ## Self-check
 

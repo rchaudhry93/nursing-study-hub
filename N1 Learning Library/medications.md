@@ -75,6 +75,14 @@ In [Essential Games](../assets/arcade.html#essential-games), open **Patient Case
 
 [Cold and cough medicines](oxygen-circulation/osa-upper-airway.md) — Pseudoephedrine, oxymetazoline, guaifenesin and dextromethorphan. Match relief to the symptom and check combination products for duplicate ingredients.
 
+## When the same symptom points to different medicines
+
+A patient feels faint after breakfast. Before you look at the medication list, assess immediate safety, breathing, alertness, pulse and pressure. Check glucose promptly when a low is possible. What else would you ask?
+
+- **Lispro and an untouched tray.** Compare injection time with actual intake. A low reading calls for prompt treatment. Alertness, swallowing and permission for oral intake determine the route. Recheck glucose and symptoms.
+- **Metoprolol and a new eye drop.** A slow pulse with low pressure changes the priority. Check whether the drops contain timolol. Report both medicines and their timing while getting urgent help for poor perfusion.
+- **Furosemide and a first walk.** Dizziness that starts on standing calls for a safe supported position. Compare pressure, intake, output and recent weights. Reassess before another transfer.
+
 ## Try a medication handoff
 
 A patient taking warfarin, metoprolol and furosemide feels faint. BP is 86/50, pulse 62, respirations 24, SpO₂ 97% on room air and temperature 36.8°C. Hemoglobin fell from 12 to 8 g/dL. Potassium is 3.3 mmol/L. The patient reports black sticky stools. Which finding drives the first call?

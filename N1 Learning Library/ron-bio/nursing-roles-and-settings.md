@@ -6,13 +6,15 @@
 
 ## Who will help with the first trip to the bathroom?
 
-Return to Grace after her stroke. The family can visit after work, but she needs help from two people to transfer in the morning. Another patient with a stroke needs extensive breathing support. The same diagnosis leads to different discharge questions. Ask what help must be available before breakfast, in the middle of the night, and on arrival at the next setting. [Who pays for care and who checks its quality?](coverage-and-quality.md)
+Grace is recovering from a stroke. The family can visit after work, but she needs help from two people to transfer in the morning. Another patient with a stroke needs extensive breathing support. The same diagnosis leads to different discharge questions. Ask what help must be available before breakfast, in the middle of the night, and on arrival at the next setting. [Who pays for care and who checks its quality?](coverage-and-quality.md)
 
 ## What does nursing theory add to that decision?
 
 Florence Nightingale connected ventilation, sanitation and observation with recovery and used records to make patterns visible. Apply that environmental perspective today. Can the patient reach a toilet at night? Is the path lit? Can equipment fit through the doorway? Formal education, standards and evidence developed around the profession’s responsibility to notice and act on such conditions.
 
-A grand theory offers a broad way to understand person, health, environment and nursing. Narrow the question with a middle-range theory of comfort. Is pain, embarrassment or fear keeping this person from practicing transfers? A practice-specific theory narrows it again to a defined group and situation, such as how confidence develops during supervised transfer practice after stroke.
+The lecture uses **Orem’s self-care deficit theory** as its grand theory example. It asks a broad question across settings. Which needs can Grace meet herself and where does she need nursing help?
+
+The course’s **middle-range** example is Benner’s novice-to-expert model. Now the question is about the nurse. How might experience change what a nurse notices during a transfer? A **practice-specific** theory narrows the focus to a particular population and situation, such as how patients gain confidence during supervised transfers after stroke.
 
 Erikson adds a developmental question. An adolescent losing privacy may worry about identity. An older adult may be making sense of a life’s work. Family development asks how responsibilities change when an adult child becomes a caregiver. Ask what matters to this family instead of assuming who can help.
 
