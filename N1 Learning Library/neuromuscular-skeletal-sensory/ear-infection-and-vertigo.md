@@ -18,7 +18,9 @@ Sam’s repeated attacks with fluctuating hearing, ringing, and fullness support
 
 ### Change one clue. The dizziness happens only when Sam stands.
 
-A prescribed diuretic may be part of longer-term Ménière treatment. If Sam now feels faint when standing, check blood pressure, recent losses, and the specific drug’s electrolyte effects. Familiar spinning and new lightheadedness with standing may need different assessments. [Blood pressure medicines, diuretics and potassium](../oxygen-circulation/pressure-and-diuretics.md)
+Between attacks, the team may recommend lower sodium intake and a diuretic to help control symptoms. Ask Sam to describe a day of meals and drinks. The class plan spreads food and fluids through the day and maintains prescribed hydration. Reducing sodium does not mean skipping drinks.
+
+If Sam now feels faint on standing, help them sit safely. Ask about vomiting and intake, check blood pressure and review the diuretic’s electrolyte effects. A fluid loss can reduce venous return on standing even when the spinning has stopped. [Blood pressure medicines, diuretics and potassium](../oxygen-circulation/pressure-and-diuretics.md)
 
 ## Worked example — where is the pain coming from?
 
@@ -32,7 +34,7 @@ A myringotomy creates a small opening in the eardrum. A tube can keep that openi
 
 ## Which route will the ear drop take?
 
-With an intact eardrum, a drop placed in the ear bathes the canal. A perforation or a functioning tube lets it reach the middle ear. Verify the prescribed product and eardrum status first. An appropriate drop may be ordered to reach the middle ear through a tube. Have the family show you the bottle and check which ear it’s for. Warm the container in the hand, keep the tip clean, and follow positioning, age-specific technique, and water precautions.
+With an intact eardrum, a drop placed in the ear bathes the canal. A perforation or a functioning tube lets it reach the middle ear. Verify the prescribed product and eardrum status first. If there’s a tube or a known or suspected perforation, verify that any ordered drop is safe for the middle ear. An ototoxic drop can harm hearing through that opening. Have the family show you the bottle and check which ear it’s for. Warm the container in the hand, keep the tip clean, and follow positioning, age-specific technique, and water precautions. [AAO-HNSF acute otitis externa guideline](https://doi.org/10.1177/0194599813517083)
 
 If bleeding or clear drainage follows injury, avoid probing, irrigation, and unverified drops. Obtain prompt assessment of the eardrum, hearing, and dizziness. Keep a suspected perforation dry until cleared. A suspected button battery in the ear requires emergency evaluation and removal by qualified staff.
 
@@ -52,7 +54,7 @@ A patient with previous Ménière attacks now has sudden spinning, double vision
 
 ### Show the reasoning
 
-Protect the patient from falling and activate emergency neurologic evaluation. The new double vision and inability to walk point to a possible central cause and change the priority.
+Protect the patient from falling and activate the emergency stroke pathway. New double vision and inability to walk with vertigo can be signs of a posterior circulation stroke. Report when symptoms began or when the patient was last known well. [Emergency medicine guidance on acute dizziness and vertigo](https://www.saem.org/publications/grace/grace-3)
 
 ### 2. Why pause before rinsing the ear?
 
@@ -90,3 +92,5 @@ Assess alertness, transfer safety, and possible urinary retention. Review the la
 ## Related lessons
 
 - [Hearing loss, ear assessment, and procedures](hearing-and-vestibular.md)
+- [Mobility, neurovascular checks, and fall prevention](mobility-neuro-and-falls.md)
+- [Health promotion, prevention, and patient safety](../ron-bio/health-promotion-and-safety.md)

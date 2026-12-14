@@ -23,13 +23,17 @@ Now suppose a child is known to be unaffected. Cover the aa box. Two of the thre
 
 ## What changes with dominant inheritance?
 
-For a fully penetrant autosomal dominant condition, one disease-associated copy is enough. A parent with one altered copy and a partner with two usual copies give each child a one-in-two chance of inheriting the variant. Draw the two parental contributions again before applying that percentage to a different family.
+For a fully penetrant autosomal dominant condition, one disease-associated copy is enough. A parent with one altered copy and a partner with two usual copies give each child a one-in-two chance of inheriting the variant. In the diagram below, **A** labels the dominant variant and **a** the usual copy in this new family. Compare the two **Aa** children. In the first family one altered copy makes a child a carrier. In this family one altered copy produces the condition. Read the inheritance pattern before assigning meaning to a letter.
 
 ## Follow the X chromosome
 
 In the usual XX/XY classroom model, a father contributes his X to daughters and his Y to sons. A mother with one altered X passes that X to about half her children. For an X-linked recessive condition with an unaffected father, half the sons are expected to be affected and half the daughters inherit the variant. Some carriers have symptoms. For an X-linked dominant condition, one altered X can produce the condition. An affected father and unaffected mother pass his altered X to every daughter and to none of their sons.
 
 Trisomy 21 involves extra chromosome 21 material. Its risk assessment follows the chromosome finding and family history. Use the actual report and offer genetic counseling, including the choice to decline testing.
+
+![Three classroom inheritance models](inheritance-punnett.svg)
+
+**Text description:** Three side-by-side Punnett squares compare classroom models. In autosomal recessive inheritance between two carriers (Aa by Aa), each pregnancy has a 25% chance of an affected child (aa), 50% carrier (Aa), and 25% noncarrier (AA); among unaffected children, 2 of 3 are carriers. In autosomal dominant inheritance (Aa by aa), 50% inherit the variant. In X-linked recessive inheritance with a carrier mother and unaffected father, 50% of sons are affected (XᵃY) and 50% of daughters are carriers (XᵃX), which is a 25% chance of an affected son across all pregnancies.
 
 ## Back to the family
 

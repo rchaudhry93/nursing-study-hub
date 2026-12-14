@@ -14,7 +14,7 @@ Before hypertension develops, a neighborhood program makes low-sodium meals and 
 
 At the community center, an adult who feels well volunteers for a blood pressure screen. The reading is unexpectedly high. You check technique, repeat appropriately and arrange follow-up. Finding possible disease before symptoms develop is **secondary prevention**. A screening reading gives a reason for confirmation.
 
-Years later, after a stroke, the patient practices transferring safely and monitors pressure as part of a plan to reduce further disability and complications. That plan is **tertiary prevention**. The person can receive all three levels in the same week for different health problems. Always name the outcome you are trying to prevent.
+Years later, after a stroke, the patient practices transferring safely and monitors pressure as part of a plan to reduce further disability and complications. That plan is **tertiary prevention**. In the same week, Ben might receive a vaccination, have a screening test for an unrelated disease and continue stroke rehabilitation. Those are primary, secondary and tertiary prevention, respectively. Always name the outcome you are trying to prevent.
 
 ## Worked example — the follow-up visit needs a ride
 
@@ -30,7 +30,7 @@ How would you evaluate the change? Ask whether help arrived when needed and look
 
 ## What if the patient refuses the bed alarm?
 
-In the safety slides, an older patient is recovering from hip surgery, receiving an opioid and trying to get up alone at night. The patient dislikes the proposed precautions. Start by asking what they are trying to accomplish and what bothers them about the alarm or footwear. Then assess the new confusion, pain, medication effects and ability to transfer safely.
+In the safety slides, an older patient is recovering from hip surgery, receiving an opioid and trying to get up alone at night. The patient dislikes the proposed precautions. Stay with the patient and prevent an unsafe transfer. New confusion after an opioid calls for prompt assessment of alertness, breathing and circulation. Escalate immediately if the patient is hard to wake or breathing is slow and shallow. Once immediate safety is addressed, ask what they need and what bothers them about the alarm or footwear.
 
 The lecture’s three Ps give each round a purpose. **Pain** can make staying in one position intolerable. **Potty**, or the need to toilet, can turn a slow wait into a risky attempt to stand. **Positioning** may explain why the person keeps reaching or sliding. Ask about these needs before leaving, offer acceptable alternatives, agree on a return time and communicate the plan to the next caregiver.
 
@@ -54,7 +54,7 @@ An adult with no symptoms has a high reading at a health fair. What’s the goal
 
 ### Show the reasoning
 
-It helps identify possible disease early. Check that the measurement was taken correctly and arrange follow-up for confirmation. Compare this with primary prevention, which aims to reduce the chance of disease developing.
+It helps identify possible disease early. Check the technique, repeat as appropriate, and arrange follow-up to confirm the result. In routine screening, home or ambulatory measurements can help confirm hypertension before treatment is started. New symptoms such as chest pain, breathlessness, or a focal neurologic deficit call for emergency assessment. [USPSTF adult hypertension screening](https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/hypertension-in-adults-screening/)
 
 ### 2. What can the team learn from a slip that didn’t become a fall?
 

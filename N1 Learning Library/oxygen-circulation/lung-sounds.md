@@ -24,7 +24,7 @@ For a stable patient, listen on skin through a full breath at each site. Compare
 | Near the main bronchi | Intermediate bronchovesicular sound |
 | Over most outer lung fields | Soft vesicular sound, easier to hear on inspiration |
 
-**Read the pattern.** Follow a breath from a large central airway toward the chest wall. The normal sound becomes softer. A new difference between matching sites deserves a closer look.
+Try describing Nadia’s finding to the next nurse. “Tubular breath sounds at the right posterior base, soft sounds at the left base” gives the listener two exact places to recheck. “Bronchial sounds present” leaves out the clue that made the sound unexpected.
 
 ## Worked example — listen again after the cough
 
@@ -58,13 +58,13 @@ A patient’s coarse rattle clears after coughing, and their breathing remains c
 
 The cough may have moved secretions in a larger airway. Recheck both sides, airflow, and the patient’s ability to clear more mucus.
 
-### 2. Which finding helps explain dull percussion with a weak voice vibration?
+### 2. What if the pops remain after the cough?
 
-A patient has a dull lung base and quieter breath sounds and tactile fremitus on that side. How could fluid outside the lung produce that combination?
+A patient has short popping sounds at both bases during inspiration. Coughing clears a coarse rattle but leaves the pops. Which sounds would you report and what would you check next?
 
 ### Show the reasoning
 
-Pleural fluid can make percussion dull and dampen transmission of breath sounds and voice vibration through the chest wall. Report the pattern with the clinical findings so the team can distinguish causes.
+The coarse sound that moved with coughing fits rhonchi. Persistent inspiratory pops fit crackles. Compare breathing effort, oxygen needs and recent events. Pain with shallow breaths after surgery suggests poor expansion. New orthopnea and weight gain raise concern for congestion. Report the change and escalate promptly for distress.
 
 ### 3. What makes quieter breathing an emergency?
 

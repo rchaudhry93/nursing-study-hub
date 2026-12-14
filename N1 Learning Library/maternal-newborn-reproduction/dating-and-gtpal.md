@@ -52,7 +52,7 @@ The history includes twins delivered at 36 weeks and 6 days, a singleton deliver
 
 ### Show the reasoning
 
-The twins contribute one preterm event, the singleton contributes one term event, and the loss contributes one to A. With the current pregnancy that gives **G4 T1 P1 A1 L3**. Had the twins been delivered one day later, the history would read **G4 T2 P0 A1 L3**. Only the timing category of that birth changes.
+The twins contribute one preterm event, the singleton contributes one term event, and the loss contributes one to A. With the current pregnancy that gives **G4 T1 P1 A1 L3**. Had the twins been delivered one day later, the history would read **G4 T2 P0 A1 L3**. Check your answer another way. Both histories would read **G4 P2** in the shorter gravida/para format because T + P still equals two. Counting each twin in the parity total would give three and create a delivery that never occurred.
 
 ### 2. What due date does the calendar shortcut give?
 

@@ -23,7 +23,8 @@ A large shift of fluid into tissues or spaces such as the abdomen is often calle
 Mae weighed **68.0 kg** yesterday and **69.2 kg** today. A 1.2 kg increase can represent roughly **1.2 L of fluid** if the weights are comparable and most of the change is water. Her intake and output record shows **+300 mL**. Where might the difference come from?
 
 - Check the time, scale, bedding or clothing, and whether the patient voided first.
-- Look for unrecorded drinks, IV medicines or flushes, and missed outputs. Skin and breathing losses are also hard to measure.
+- If 1.2 kg reflects about 1,200 mL of fluid, that is roughly **900 mL more** than the recorded +300 mL. Look for intake missing from the record, including drinks, IV medicines and flushes.
+- Check the direction of the error. A missed void makes the chart look more positive. It could not by itself explain why the recorded gain is smaller than the scale suggests.
 - Compare lung sounds, breathing, blood pressure, neck veins, edema, mentation, and urine output. Escalate new breathlessness or crackles promptly while the team reconciles the measurements.
 
 Assistive staff can obtain assigned weights and intake or output measurements. The nurse interprets the trends and evaluates the response. [NICE hospital IV fluid recommendations](https://www.nice.org.uk/guidance/cg174/chapter/Recommendations)
@@ -38,7 +39,7 @@ A drop in plasma water can concentrate red cells and raise hematocrit. BUN may r
 
 Water moves across a membrane toward the side with more effective dissolved particles. A more concentrated fluid outside the cell draws water out. A more dilute fluid permits water to move in.
 
-![IV fluids and cell water](iv-fluid-tonicity.png)
+![IV fluids and cell water](iv-fluid-tonicity.svg)
 
 **Text description:** Isotonic fluid has little immediate effect on cell size. Hypotonic fluid moves water into cells. Hypertonic fluid moves water out of cells.
 

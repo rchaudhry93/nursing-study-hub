@@ -21,16 +21,16 @@ Timolol lowers pressure by reducing production of **aqueous humor**, the fluid i
 
 ## Worked example — “Now I can’t read my phone”
 
-A patient has blurry near vision and light sensitivity right after an eye exam. Which bottle was used, and what would you expect it to do?
+A patient has blurry near vision and light sensitivity right after an eye exam. Which effect helps explain the trouble focusing? How would you confirm which drop was used?
 
 | Drop | What changes in the eye |
 | --- | --- |
 | **Atropine** | Dilates the pupil and temporarily reduces the ability to focus up close, called cycloplegia. |
 | **Phenylephrine** | Stimulates the muscle that dilates the pupil. A larger pupil lets in more light. |
-| **Pilocarpine** | Constricts the pupil. A drop that does this is called a miotic. |
+| **Pilocarpine** | Constricts the pupil. This miotic lets in less light. Check whether the patient can see steps in a dim hallway. |
 | **Lubricant** | Supports the tear film. |
 
-Ask when the symptoms began and what was given. Severe pain or sudden loss of vision requires urgent review. In a patient with narrow angles, dilation can crowd the eye’s drainage angle and raise pressure abruptly. Clarify the plan before dilation if the patient reports prior angle closure. New severe pain, halos, and nausea need emergency assessment. [Vision changes and eye emergencies](vision-change-triage.md)
+Difficulty focusing up close suggests reduced accommodation. In this table, atropine can cause both that effect and glare. Glare alone could also follow phenylephrine. Verify the medication record and onset before attributing symptoms to the drop. Severe pain or sudden loss of vision requires urgent review. In a patient with narrow angles, dilation can crowd the eye’s drainage angle and raise pressure abruptly. Clarify the plan before dilation if the patient reports prior angle closure. New severe pain, halos, and nausea need emergency assessment. [Vision changes and eye emergencies](vision-change-triage.md)
 
 ### Change the time course
 

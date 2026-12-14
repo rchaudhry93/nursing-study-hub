@@ -6,7 +6,7 @@
 
 ## Kira’s saturation reads 96%. Count the breaths.
 
-Return to Kira after surgery. She received an opioid and is wearing a nasal cannula. When you say her name, she opens her eyes briefly. You count eight shallow breaths in a minute. A classmate points to the 96% reading and asks whether to wait.
+Kira is recovering from surgery. She received an opioid and is wearing a nasal cannula. When you say her name, she opens her eyes briefly. You count eight shallow breaths in a minute. A classmate points to the 96% reading and asks whether to wait.
 
 **Get emergency help now.** Assess the airway and breathing and support ventilation within your training and protocol. Pulse oximetry estimates the percentage of available hemoglobin binding sites occupied by oxygen in pulsating arterial blood. Chest rise, alertness, and a ventilation assessment answer other urgent questions. [Oxygen delivery and airway support](oxygen-devices.md)
 
@@ -18,7 +18,7 @@ Imagine two breaths. One brings in 500 mL and the other 200 mL. Suppose 150 mL o
 
 Now slow the rate, too. The body keeps making carbon dioxide, but fewer effective breaths carry it out. Rising carbon dioxide can deepen drowsiness. Supplemental oxygen can keep saturation up for a time while this happens. That is why you watched chest excursion and checked responsiveness as well as counting breaths. Together they tell you about **ventilation**.
 
-![The oxygen pathway](oxygen-pathway.png)
+![The oxygen pathway](oxygen-pathway.svg)
 
 **Text description:** Air moves into the alveoli by ventilation. Oxygen crosses into pulmonary capillary blood by diffusion. Hemoglobin carries oxygen in the bloodstream. Blood flow delivers oxygen to the tissues by perfusion. Pulmonary perfusion brings blood to the alveoli before systemic perfusion delivers it to the tissues.
 
@@ -74,7 +74,11 @@ Early restlessness, faster breathing or a rising pulse can reflect compensation.
 
 Listen over several cycles. Cheyne–Stokes breathing waxes and wanes with pauses. Kussmaul breathing is sustained deep ventilation in response to metabolic acidosis. Low-pitched snoring or stertor suggests obstruction above the larynx. New harsh stridor warrants immediate airway assessment. Barrel-shaped chest, a sunken sternum (pectus excavatum) and clubbing describe different observations. Compare baseline and the work of breathing today.
 
-Try one final change. A mucus plug only partly blocks the airway. Blood still arrives, and some fresh air gets through. Call that low V/Q. If the plug clears, ventilation can rise toward the available blood flow. The patient may need less oxygen support as the match improves.
+## How could smoking affect more than one step?
+
+Smoke can damage the cilia that normally move secretions upward and increase mucus production. Retained secretions can block airways. Damage to alveolar walls can also reduce the surface available for diffusion. Ask about changes in sputum and how far the patient can walk compared with their usual distance. These questions check two different consequences of the same exposure.
+
+Now imagine a mucus plug only partly blocks the airway. Blood still arrives, and some fresh air gets through. Call that low V/Q. If the plug clears, ventilation can rise toward the available blood flow. The patient may need less oxygen support as the match improves.
 
 ## Self-check
 
@@ -110,6 +114,7 @@ The second patient is deteriorating despite greater support. Assess and escalate
 | --- | --- |
 | Ventilation | Movement of air into and out of the lungs |
 | Diffusion | Movement of oxygen or carbon dioxide across the exchange surface |
+| Oxygen transport | Oxygen carried in blood, mostly bound to hemoglobin |
 | Perfusion | Flow of blood through an organ or tissue |
 | Shunt | Blood flow through a lung region without ventilation |
 | Dead space | Air reaching regions that don’t participate in gas exchange |

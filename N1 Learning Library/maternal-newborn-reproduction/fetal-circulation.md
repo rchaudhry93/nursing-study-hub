@@ -2,7 +2,7 @@
 
 [Library index](../README.md) · [Topic map](../topic-map.md)
 
-**Search terms:** fetal shunts, foramen ovale, ductus venosus, ductus arteriosus, fossa ovalis, ligamentum venosum, ligamentum arteriosum
+**Search terms:** fetal shunts, foramen ovale, ductus venosus, ductus arteriosus, fossa ovalis, ligamentum venosum, ligamentum arteriosum, PDA, PFO, newborn transition
 
 ## Where does oxygen enter the blood before the first breath?
 
@@ -16,11 +16,15 @@ At the delivery bedside you’re preparing to assess the newborn’s breathing. 
 
 **Right ventricle → pulmonary artery → ductus arteriosus → descending aorta.** Blood entering the right ventricle is pumped toward the lungs. Some reaches them. High resistance makes the ductus arteriosus an easier route for much of that flow into the descending aorta. Blood returns to the placenta through two umbilical arteries.
 
+![Three fetal shunts and the first breath](fetal-circulation.svg)
+
+**Text description:** Three fetal shunts bypass the liver and fluid-filled high-resistance lungs before birth: the ductus venosus connects the umbilical vein to the inferior vena cava (later ligamentum venosum), the foramen ovale connects the right atrium to the left atrium (later fossa ovalis), and the ductus arteriosus connects the pulmonary artery to the descending aorta (later ligamentum arteriosum). With the first effective breaths, pulmonary resistance drops, left atrial pressure rises to press the foramen ovale shut, and rising oxygen with prostaglandin changes constricts the ductus arteriosus.
+
 ## Worked example — name the endpoints before the shunt
 
 A classmate draws an arrow from the pulmonary artery to the left atrium and calls it the foramen ovale. How can you fix the drawing without memorizing a finished picture?
 
-Start with the endpoints. The opening between atria has an atrium on each side. A vessel connecting the pulmonary artery and aorta has an artery on each side. The remaining shortcut lies near the liver on the venous return trip. Now explain which region each route bypasses.
+Start with the endpoints. The opening between atria has an atrium on each side. A vessel connecting the pulmonary artery and aorta has an artery on each side. Trace the longer path after birth. Blood flows from the pulmonary artery through lung capillaries, then through pulmonary veins to the left atrium. The classmate’s arrow skipped the very place where oxygen now enters the blood.
 
 ## Why do the connections close?
 

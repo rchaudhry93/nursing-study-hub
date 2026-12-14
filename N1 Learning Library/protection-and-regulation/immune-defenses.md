@@ -77,7 +77,7 @@ A newborn has maternal IgG that crossed the placenta. These antibodies can bind 
 
 Babies can make their own antibodies. Receiving maternal IgG alone, though, doesn’t teach the baby’s immune system to make those same antibodies or create memory cells for that target. That’s why this protection fades.
 
-An immune globulin injection works on the same principle. Vaccination gives the recipient’s immune system a chance to practice, so memory cells can respond faster at the next encounter.
+Compare the newborn’s placental IgG with an immune globulin injection. Both supply antibodies someone else made. The placenta makes the first route natural, and the injection makes the second artificial. Now imagine a vaccine given by injection. The route is still artificial, but the baby makes the response, so the protection is active. This is why “it was a shot” answers only one of the two questions.
 
 ## At the bedside
 
@@ -101,11 +101,11 @@ Blood cells develop from precursors in active red marrow. A lymph node can enlar
 
 ### 2. Can one patient receive both kinds of protection?
 
-A patient receives immune globulin and a vaccine at the same visit. Which provides immediate antibodies? Which can help the patient respond faster months later?
+A newborn exposed to hepatitis B receives hepatitis B immune globulin and the hepatitis B vaccine shortly after birth. Which provides immediate antibodies? Which begins building immune memory?
 
 ### Show the reasoning
 
-Immune globulin supplies ready-made antibodies for immediate, temporary protection. That’s artificial passive immunity. The vaccine stimulates the patient’s own response, which can produce memory cells. That’s artificial active immunity. Both came through medical care, so the route alone can’t tell you which is active.
+Hepatitis B immune globulin supplies ready-made antibodies for immediate, temporary protection. That’s artificial passive immunity. The vaccine starts the newborn’s own response, which can produce memory cells. That’s artificial active immunity. The baby still needs the follow-up doses and testing in the prevention plan. [Labor cues and the newborn’s first assessment](../maternal-newborn-reproduction/labor-and-newborn-transition.md)
 
 ### 3. What changes when a virus enters a cell?
 

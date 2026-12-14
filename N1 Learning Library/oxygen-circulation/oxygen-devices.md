@@ -24,7 +24,9 @@ The adapter pulls a predictable amount of room air into the oxygen stream. Block
 
 A nonrebreather stores oxygen in a reservoir between breaths. Watch the bag as the patient inhales. If it collapses completely, the reserve is being exhausted. Check supply, flow and equipment immediately while help is coming. The patient still has to draw the breath.
 
-Heated high-flow nasal therapy supplies a larger continuous flow with a set oxygen fraction. Heat and moisture make that flow more tolerable. For infants using an oxygen hood, the enclosure itself must have adequate fresh flow and monitored concentration. With any device, protect pressure points and keep flames and smoking away.
+Heated high-flow nasal therapy supplies a larger continuous flow with a set oxygen fraction. Heat and moisture make that flow more tolerable.
+
+An oxygen hood surrounds a spontaneously breathing infant’s head with oxygen-enriched gas. It needs adequate fresh flow and a monitored concentration. If the infant stops breathing, higher oxygen concentration inside the hood cannot deliver a breath. Activate emergency help and support ventilation per protocol. With any device, protect pressure points and keep flames and smoking away.
 
 ## Why hand someone an incentive spirometer afterward?
 
@@ -41,11 +43,13 @@ For a patient cleared to use it, support an upright position and have them breat
 | Device | What the flow needs to do |
 | --- | --- |
 | Standard low-flow cannula, commonly 1–6 L/min | Supplies oxygen that mixes with room air. The mixture can change with the patient’s breathing. |
-| Simple mask, commonly 5–10 L/min | Maintains enough fresh flow to clear exhaled gas from the mask. |
+| Simple mask, 5–8 L/min in the lecture example | Maintains enough fresh flow to clear exhaled gas from the mask. |
 | Nonrebreather with reservoir, commonly 10–15 L/min | Refills the reservoir between breaths so the bag doesn’t fully collapse on inspiration. |
 | Venturi mask | Uses a specific driving flow and unobstructed ports to mix oxygen with room air at the selected concentration. |
 
-These are adult teaching examples. Verify the setup, ordered oxygen target, and the actual device’s instructions. Reassess the effort, chest rise, mental status, probe signal, and saturation after a change. [AARC adult oxygen guideline](https://www.aarc.org/wp-content/uploads/2022/10/cpg-clinical-mangement-adult-o2-acute-settings.pdf)
+The Part 2 slides use approximate adult examples. Room air contains about 21% oxygen. The lecture pairs a standard cannula with about 24–44%, a simple mask with 40–60%, and a nonrebreather with 80–95% under favorable conditions. A Venturi adapter selects a specific concentration.
+
+Patient effort, mask fit and equipment affect delivery. Follow the actual device’s required flow and the prescribed oxygen target. Reassess the effort, chest rise, mental status, probe signal, and saturation after a change. [AARC adult oxygen guideline](https://www.aarc.org/wp-content/uploads/2022/10/cpg-clinical-mangement-adult-o2-acute-settings.pdf)
 
 Oxygen supports combustion. Keep ignition sources away, secure cylinders and use approved water-based skin products. Ask the patient to show how tubing will run around furniture. A safe oxygen setup also needs a clear walking path.
 

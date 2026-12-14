@@ -16,9 +16,13 @@ Remember the fasting liver from glucose regulation. Stress signals can increase 
 
 ## What keeps the response going?
 
-The hypothalamus releases CRH. The anterior pituitary responds with ACTH, which tells the adrenal cortex to release cortisol. This is the **hypothalamic–pituitary–adrenal (HPA) axis**. Cortisol supports glucose availability and blood vessel responsiveness over a longer period. Rising cortisol normally feeds back to limit CRH and ACTH release. [Stress physiology, Endotext](https://www.ncbi.nlm.nih.gov/books/NBK278995/)
+The hypothalamus releases corticotropin-releasing hormone (CRH). The anterior pituitary responds with adrenocorticotropic hormone (ACTH), which tells the adrenal cortex to release cortisol. This is the **hypothalamic–pituitary–adrenal (HPA) axis**. Cortisol supports glucose availability and blood vessel responsiveness over a longer period. Rising cortisol normally feeds back to limit CRH and ACTH release. [Stress physiology, Endotext](https://www.ncbi.nlm.nih.gov/books/NBK278995/)
 
 Think about the two parts of the adrenal gland. The medulla helps meet the immediate demand. The cortex helps sustain it. Both aim to preserve internal function as circumstances change, a dynamic balance called homeostasis.
+
+![Two stress pathways: SAM and the HPA axis](stress-pathways.svg)
+
+**Text description:** The fast SAM response works within seconds: sympathetic nerves signal the adrenal medulla to release epinephrine and norepinephrine, raising heart rate, blood pressure, liver glucose release, and airway diameter. The sustained HPA axis works over minutes to hours: the hypothalamus releases CRH, the anterior pituitary releases ACTH, and the adrenal cortex releases cortisol to sustain glucose availability and vascular tone. Rising cortisol feeds back negatively to limit CRH and ACTH release.
 
 ## Can someone be coping well and still be frightened?
 
@@ -40,7 +44,7 @@ During immediate sympathetic activation, a faster pulse, wider airways and slowe
 
 ## Back to Joel
 
-Assess what might be raising glucose and pulse. Once immediate needs are addressed, ask which instruction feels most important to Joel right now. Explain it briefly and have him show or tell you what he’ll do next.
+Suppose Joel’s pulse slows once his pain eases, yet glucose remains elevated. The fast response can settle while cortisol still supports glucose availability. Check the glucose trend and medication plan even if Joel looks calmer. Once immediate needs are addressed, ask which instruction feels most important to him. Explain it briefly and have him show or tell you what he’ll do next.
 
 ## Self-check
 
@@ -88,4 +92,6 @@ Fear can raise the pulse, but a physical threat can cause both a fast pulse and 
 ## Related lessons
 
 - [Mental health, coping, and changes in older adults](../ron-bio/mental-health-coping-aging.md)
+- [Innate, adaptive, active, and passive immunity](immune-defenses.md)
+- [The cardiac pump, blood pressure, and tissue perfusion](../oxygen-circulation/pump-and-pressure.md)
 - [Hearing loss, ear assessment, and procedures](../neuromuscular-skeletal-sensory/hearing-and-vestibular.md)

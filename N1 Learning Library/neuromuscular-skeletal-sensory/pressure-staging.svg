@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="544" viewBox="0 0 640 544" role="img" aria-labelledby="t d">
+  <title id="t">Pressure injury staging</title>
+  <desc id="d">Stage 1 through Stage 4 plus Unstageable and Deep tissue pressure injury definitions.</desc>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#0a5d60"/>
+    </marker>
+    <marker id="arr-muted" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#4f6d75"/>
+    </marker>
+    <marker id="arr-warn" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#a84a2a"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="640" height="544" rx="14" fill="#eef6f6"/>
+  <text x="24" y="38" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="750" fill="#102a36">Pressure injury staging</text>
+  <text x="24" y="59" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#46606a">Match the category to the deepest visible or palpable tissue</text>
+  <rect x="24" y="76" width="592" height="64" rx="12" fill="#ffffff" stroke="#bdd4d4" stroke-width="1.5"/>
+  <rect x="24" y="76" width="8" height="64" rx="4" fill="#e5a9a9"/>
+  <rect x="28" y="76" width="4" height="64" fill="#e5a9a9"/>
+  <text x="46" y="103" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#0a5d60">Stage 1</text>
+  <text x="46" y="124" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" fill="#1c3540">Intact, nonblanching skin (compare tone &amp; warmth in darker skin)</text>
+  <rect x="24" y="152" width="592" height="64" rx="12" fill="#ffffff" stroke="#bdd4d4" stroke-width="1.5"/>
+  <rect x="24" y="152" width="8" height="64" rx="4" fill="#d67a7a"/>
+  <rect x="28" y="152" width="4" height="64" fill="#d67a7a"/>
+  <text x="46" y="179" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#0a5d60">Stage 2</text>
+  <text x="46" y="200" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" fill="#1c3540">Partial-thickness loss with exposed dermis (pink/red bed or intact blister)</text>
+  <rect x="24" y="228" width="592" height="64" rx="12" fill="#ffffff" stroke="#bdd4d4" stroke-width="1.5"/>
+  <rect x="24" y="228" width="8" height="64" rx="4" fill="#b84f4f"/>
+  <rect x="28" y="228" width="4" height="64" fill="#b84f4f"/>
+  <text x="46" y="255" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#0a5d60">Stage 3</text>
+  <text x="46" y="276" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" fill="#1c3540">Full-thickness skin loss with visible fat in the wound bed</text>
+  <rect x="24" y="304" width="592" height="64" rx="12" fill="#ffffff" stroke="#bdd4d4" stroke-width="1.5"/>
+  <rect x="24" y="304" width="8" height="64" rx="4" fill="#8c2b2b"/>
+  <rect x="28" y="304" width="4" height="64" fill="#8c2b2b"/>
+  <text x="46" y="331" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#0a5d60">Stage 4</text>
+  <text x="46" y="352" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" fill="#1c3540">Exposed or palpable deep tissue such as muscle, tendon, or bone</text>
+  <rect x="24" y="380" width="592" height="64" rx="12" fill="#ffffff" stroke="#bdd4d4" stroke-width="1.5"/>
+  <rect x="24" y="380" width="8" height="64" rx="4" fill="#7d6b52"/>
+  <rect x="28" y="380" width="4" height="64" fill="#7d6b52"/>
+  <text x="46" y="407" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#0a5d60">Unstageable</text>
+  <text x="46" y="428" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" fill="#1c3540">Obscured full-thickness loss — slough or eschar hides true depth</text>
+  <rect x="24" y="456" width="592" height="64" rx="12" fill="#ffffff" stroke="#bdd4d4" stroke-width="1.5"/>
+  <rect x="24" y="456" width="8" height="64" rx="4" fill="#5f3b6e"/>
+  <rect x="28" y="456" width="4" height="64" fill="#5f3b6e"/>
+  <text x="46" y="483" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#0a5d60">Deep tissue pressure injury (DTPI)</text>
+  <text x="46" y="504" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" fill="#1c3540">Persistent deep red, maroon, or purple discoloration over intact or blood-filled skin</text>
+</svg>

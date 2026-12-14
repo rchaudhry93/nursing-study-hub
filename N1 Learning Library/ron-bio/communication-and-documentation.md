@@ -28,7 +28,7 @@ You find new dizziness, pallor, and a pressure of 86/52 after surgery. Activate 
 
 ## What belongs in the chart?
 
-“Patient anxious” discards the most useful evidence. Chart the patient’s words, times, measurements, safety actions, notifications and response. For an authorized telephone order, enter it and read it back for confirmation per policy. Resolve ambiguity before acting. Record medication administration or relevant omissions in the MAR.
+“Patient anxious” discards the most useful evidence. Chart the patient’s words, times, measurements, safety actions, notifications and response. For an authorized verbal order, whether in person or by telephone, record it and read it back for confirmation per policy. Resolve ambiguity before acting. Record medication administration or relevant omissions in the MAR.
 
 An EHR trend can expose the pressure drop and barcode checks can catch a mismatch. This is informatics at work. Verify the data against the person, use authorized channels and hand off pending tasks with clear instructions for another change. Tell the patient what will happen next.
 
@@ -64,11 +64,11 @@ Identify yourself and the patient using approved identifiers. Lead with the new 
 
 ### 2. Which sentence belongs in an objective note?
 
-After the patient says, “I’m going to pass out,” their BP is 86/52. What would you chart besides the reading?
+At 14:10 the seated patient says, “I’m going to pass out.” You measure BP 86/52 and pulse 118. The skin is pale and cool. How would you document those findings?
 
 ### Show the reasoning
 
-Record the patient’s words, the time and position, associated findings, safety actions, notification, response, and any reassessment. Those details make the change and the follow-up visible.
+Start with a timed observation. “At 14:10 while sitting, patient stated, ‘I’m going to pass out.’ BP 86/52, pulse 118, skin pale and cool.” The quote records a subjective symptom accurately. The pulse and skin findings are objective data. Add what you did for safety, whom you notified, their response and your reassessment. “Patient anxious” would hide the change in perfusion.
 
 ### 3. How do you confirm that help is underway?
 

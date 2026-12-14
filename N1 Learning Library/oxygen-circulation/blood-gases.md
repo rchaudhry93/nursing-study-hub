@@ -2,7 +2,7 @@
 
 [Library index](../README.md) · [Topic map](../topic-map.md)
 
-**Search terms:** ABG, PaCO2, HCO3, acidosis, alkalosis, COPD, respiratory failure, Kussmaul, compensation
+**Search terms:** ABG, PaCO2, HCO3, acidosis, alkalosis, COPD, DKA, respiratory failure, Kussmaul, compensation
 
 ## Both patients have a low pH. Watch how they breathe.
 
@@ -10,7 +10,7 @@ After surgery, Mo is hard to wake and breathing slowly. In another room, an aler
 
 ## What each number contributes
 
-Cells constantly make carbon dioxide. In water, carbon dioxide participates in a reaction that releases hydrogen ions. More hydrogen ions means a lower pH. Breathing removes carbon dioxide, so effective ventilation can change acidity quickly. Bicarbonate buffers acid, and the kidneys help regulate bicarbonate over a longer period.
+Cells constantly make carbon dioxide. In water, carbon dioxide participates in a reaction that releases hydrogen ions. A higher hydrogen ion concentration means a lower pH. Breathing removes carbon dioxide, so effective ventilation can change acidity quickly. Bicarbonate buffers acid, and the kidneys help regulate bicarbonate over a longer period.
 
 | Value | What to look for |
 | --- | --- |
@@ -20,6 +20,10 @@ Cells constantly make carbon dioxide. In water, carbon dioxide participates in a
 
 Use the reporting lab’s intervals. PaO₂ is the pressure of oxygen dissolved in arterial blood. A pulse oximeter estimates oxygen saturation. Use the blood gas and bedside breathing assessment for the acid–base and ventilation questions. [Merck Manual acid–base patterns](https://www.merckmanuals.com/professional/multimedia/table/primary-changes-and-compensations-in-simple-acid-base-disorders)
 
+![Reading blood gases: pH, PaCO2, and HCO3](blood-gases.svg)
+
+**Text description:** Reference intervals are pH 7.35–7.45, PaCO₂ 35–45 mm Hg (lungs, fast), and bicarbonate 22–26 mEq/L (kidneys, slower). In respiratory disorders, pH and PaCO₂ move in opposite directions (low pH with high PaCO₂ in respiratory acidosis; high pH with low PaCO₂ in respiratory alkalosis). In metabolic disorders, pH and bicarbonate move in the same direction (both low in metabolic acidosis; both high in metabolic alkalosis). If acidosis persists in DKA, rising PaCO₂ with shallow breaths and new drowsiness may signal loss of respiratory compensation. Get emergency help and support ventilation.
+
 ## Worked example
 
 Mo has pH **7.28**, PaCO₂ **55**, and bicarbonate **25**. Start with the low pH. The high PaCO₂ explains the direction. Shallow breaths and declining alertness fit **respiratory acidosis** from inadequate ventilation. Continue emergency assessment and support. An acceptable saturation on supplemental oxygen can coexist with this gas. [PACU assessment and postoperative complications](../protection-and-regulation/postoperative-priorities.md)
@@ -28,13 +32,15 @@ The patient with diabetes has pH **7.27**, PaCO₂ **25**, and bicarbonate **11*
 
 ## Reverse the direction
 
-Rapid ventilation can lower carbon dioxide and raise pH, producing respiratory alkalosis. Look for pain, low oxygen or systemic illness before attributing rapid breathing to anxiety. Prolonged loss of stomach acid can raise bicarbonate relative to acid and produce metabolic alkalosis. Diarrhea can lose bicarbonate and move pH the other way.
+Moving more air through the alveoli than needed to clear the CO₂ the body produces can lower arterial CO₂ and raise pH, producing respiratory alkalosis. Look for pain, low oxygen or systemic illness before attributing rapid breathing to anxiety. Prolonged loss of stomach acid can raise bicarbonate relative to acid and produce metabolic alkalosis. In diarrhea, the body can lose bicarbonate in stool and pH can fall.
+
+Now reconsider the patient with diabetes. Vomiting alone might lead you to predict alkalosis, yet the pH and bicarbonate are both low. That mismatch is a reason to investigate an additional source of acid, such as ketones. Use the history to make a prediction and the gas to check it.
 
 In chronic carbon dioxide retention, the kidneys can retain more bicarbonate. Compare the current gas with previous results and alertness. A near-normal pH can reflect compensation or more than one disturbance. Assessment determines urgency while the team evaluates the full gas.
 
 ## Back to the bedside
 
-For Mo, lead the handoff with the change in alertness, slow shallow breaths, and rising CO₂. For the patient with DKA, report whether the deep breathing is still maintaining the lower CO₂ as the team treats the cause. Include the oxygen support and the timing of the gas so the numbers have context.
+For Mo, lead the handoff with the change in alertness, slow shallow breaths and elevated CO₂. For the patient with suspected DKA, report whether the deep breathing is still maintaining the lower CO₂ as the team treats the cause. Include the oxygen support and the timing of the gas so the numbers have context.
 
 ## Self-check
 
@@ -54,7 +60,7 @@ A patient with COPD and pneumonia becomes hard to wake. The saturation looks sim
 
 ### Show the reasoning
 
-Call for urgent assessment of deteriorating ventilation. Give the change in responsiveness, rate and depth, oxygen support, gas trend and previous baseline. The patient is retaining carbon dioxide faster than the body can compensate. Waiting for saturation to fall could delay breathing support.
+Activate emergency help and support ventilation per protocol. Lead with the change in responsiveness, rate and depth, oxygen support, gas trend and previous baseline. Rising PaCO₂ with a falling pH and reduced alertness signals deterioration even when the saturation is unchanged.
 
 ### 3. Which value explains a low pH after several days of diarrhea?
 

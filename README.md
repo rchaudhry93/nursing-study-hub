@@ -5,7 +5,7 @@ An offline N1 nursing dashboard for six lecture units. Open `index.html` in a br
 ## Study
 
 - Search lessons and file titles from the dashboard. Press `/` to focus search.
-- Browse 69 lessons with nine diagrams, or open a unit and choose **Practice this unit**.
+- Browse 69 lessons with 15 diagrams, or open a unit and choose **Practice this unit**.
 - Review 1,901 flashcards or launch the bundled N1 Arcade. Browser progress is local to the browser and location.
 - Use the light or dark theme. Assignment dates are examples from the Fall 2026 prototype.
 
@@ -35,3 +35,11 @@ The six units include a medication reference, patient charts and linked symptom 
 Run `node scripts/check-study-feedback.cjs` to check the 535 Arcade rounds and compare the 242 core recall answers against the final review deck. Automated checks cover behavior and consistency. Clinical review is still important.
 
 With the local course resources restored, run `node scripts/rebuild-learning-center.mjs` after editing lessons, then `node scripts/rebuild-learning-center.mjs --check`. The public copy excludes student rosters, the client tracker, the course archive, private link mappings and local backups.
+
+## Course review and diagnostic practice · December 13, 2026
+
+Start with the [topic map](N1%20Learning%20Library/topic-map.md) to work through six cases across units. Each lesson includes a worked example and self-checks. The [source audit](N1%20Learning%20Library/objective-and-source-audit.md) explains differences between lecture tables and examples.
+
+The Hub has 1,901 distinct flashcard prompts. The original import fields preserve saved study progress. Review fields supply the edited text. The 40-question diagnostic (bank 1.2.0) links each result to a lesson and practice round. Each answer option has a rationale. Scores guide study and cannot predict an exam grade. These materials have no faculty endorsement.
+
+Run `node scripts/check-study-feedback.cjs`, `python3 scripts/check-diagnostic.py` and `node scripts/check-answer-length.cjs` from the repository root. The public repository excludes local course files, the Drive mapping and the generated Convika edition. Building the hosted edition and running browser tests for it require the local workspace.

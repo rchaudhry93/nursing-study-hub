@@ -79,7 +79,7 @@ Picture what happens when calcium and oxalate meet in the gut during a meal. The
 | Struvite | Ask about repeated urinary infections. Certain bacteria make urine more alkaline, so treating infection and clearing the stone go together. |
 | Cystine | Ask about a history of recurrent stones or relatives with **cystinuria**, an inherited condition that lets too much cystine enter the urine. Prevention needs an individualized plan. |
 
-For most patients, enough fluid keeps urine dilute and makes it harder for crystals to form. Help the patient connect their prevention plan to a typical day. “When are you able to get water at work? What makes it hard?” If they have a fluid restriction because of heart or kidney disease, confirm their target with the care team. [NIDDK prevention guidance](https://www.niddk.nih.gov/health-information/urologic-diseases/kidney-stones/treatment) · [EAU urolithiasis guidelines](https://uroweb.org/guidelines/urolithiasis/chapter/guidelines)
+Once drainage is restored, more dilute urine makes it harder for crystals to form. The GU lecture gives **2–3 liters of fluid per day** as a prevention example for adults without restrictions. Trying to force fluids through an infected obstruction would delay emergency care. Help the patient connect their prevention plan to a typical day. “When are you able to get water at work? What makes it hard?” If they have a fluid restriction because of heart or kidney disease, confirm their target with the care team. [NIDDK prevention guidance](https://www.niddk.nih.gov/health-information/urologic-diseases/kidney-stones/treatment) · [EAU urolithiasis guidelines](https://uroweb.org/guidelines/urolithiasis/chapter/guidelines)
 
 ## Back to Marisol
 
@@ -99,7 +99,7 @@ A patient with a known left ureteral stone just voided 300 mL. They’re now con
 
 ### Show the reasoning
 
-Activate emergency help for possible sepsis and assess airway, breathing, and circulation. Lead with the new confusion and low blood pressure along with the known obstruction. The right kidney can keep filling the bladder while the left side is blocked. Report the output and timing as part of the assessment.
+Activate emergency help for possible sepsis and assess airway, breathing, and circulation. Lead with the new confusion and low blood pressure along with the known obstruction. The right kidney can keep filling the bladder while the left side is blocked. Report the output and timing. Include the creatinine trend and urinalysis if available, but never delay the call to collect those results.
 
 ### 2. What would change if the patient were pregnant?
 
@@ -137,7 +137,7 @@ The scan helps show where the stone is and its size. Lab analysis can tell what�
 - [ACR imaging criteria for acute flank pain and suspected stones](https://pubmed.ncbi.nlm.nih.gov/38040458/).
 - [EAU urolithiasis guidelines](https://uroweb.org/guidelines/urolithiasis/chapter/guidelines).
 - [NIDDK kidney stone treatment](https://www.niddk.nih.gov/health-information/urologic-diseases/kidney-stones/treatment).
-- [NIDDK prevention by stone type](https://www.niddk.nih.gov/health-information/urologic-diseases/kidney-stones/eating-diet-nutrition/).
+- [NIDDK prevention by stone type](https://www.niddk.nih.gov/health-information/urologic-diseases/kidney-stones/eating-diet-nutrition).
 
 ## Related lessons
 

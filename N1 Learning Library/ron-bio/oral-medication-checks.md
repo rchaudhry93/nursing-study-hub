@@ -26,7 +26,7 @@ The prescribed 250 mg is exactly one labeled portion, so measure **5 mL**. Now t
 
 ## Rehearse the eight lab medicines
 
-Use the actual order and patient identifiers. Read each row aloud and explain how the answer changes your plan. Follow the linked lessons for mechanism, contraindications and adverse effects.
+Rehearse the five medication rights. Check the **right patient** with two identifiers, then compare the **medication, dose, route and time** against the order and MAR. Even when all five match, the allergy history can still make a dose unsafe. Read each row aloud and explain how the answer changes your plan. Follow the linked lessons for mechanism, contraindications and adverse effects.
 
 | Lab medicine | Ask before giving |
 | --- | --- |
@@ -53,7 +53,7 @@ The allergy record says amoxicillin and the patient describes wheezing after a d
 
 ### Show the reasoning
 
-Pause administration and promptly clarify the order and reaction. Augmentin contains amoxicillin. If a serious reaction is happening now, activate emergency care.
+Withhold this dose and promptly clarify the order and reaction with the prescriber and pharmacist. Augmentin contains amoxicillin. Clavulanate protects the drug from certain bacterial enzymes and provides no protection against a patient’s allergic reaction. If a serious reaction is happening now, activate emergency care.
 
 ### 2. How many milliliters go in the oral syringe?
 
@@ -83,10 +83,12 @@ PR measures atrial-to-ventricular conduction. QT includes ventricular activation
 ## Course sources and references
 
 - [N1 LPE medication list, September 24](../../resources/lab/LPE%20Medication%20List%20N1%20STUDENT%2009.24.26%20%281%29.docx) specifies the eight drugs, card topics and original suspension concentration. The second bottle is a practice variation.
+- [Five rights of medication administration](../../resources/ron-bio/Five_Rights_Table.docx).
 - [Oral medication rubric](../../resources/lab/LPE%20Oral%20Medications%20Rubric%2008.21.25%20%281%29.docx). Interaction and contraindication details use the labels below.
 - DailyMed product labeling — [amoxicillin](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=63b395ca-f0ea-4429-b8aa-18f495596e4d) · [Augmentin](https://dailymed.nlm.nih.gov/dailymed/downloadpdffile.cfm?setId=f55f61af-10f1-0e17-e053-2995a90adc43#page=1) · [erythromycin](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=99eb7dbc-6ba9-4122-ad1e-5cae73186932).
 
 ## Related lessons
+
 - [From pounds to a dose and an IV rate](dose-and-infusion-math.md)
 - [When immunity is weak, misdirected or excessive](../protection-and-regulation/immune-problems.md)
 - [Therapeutic communication, SBAR, and charting](communication-and-documentation.md)

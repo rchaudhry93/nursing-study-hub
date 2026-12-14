@@ -16,13 +16,17 @@ Now imagine the image reaches the back of the eye perfectly focused but part of 
 
 Why might someone with a tear receive laser treatment before vision is lost? In photocoagulation, the ophthalmologist creates small areas of scarring around a suitable tear. The resulting adhesion helps keep fluid from getting under the retina and separating it further.
 
+Sudden painless loss of vision in one eye can also happen when blood stops reaching the retina. A suspected retinal artery occlusion needs emergency stroke evaluation. Report when the person last saw normally and arrange emergency transport. [American Heart Association guidance on retinal artery occlusion](https://www.ahajournals.org/doi/10.1161/STR.0000000000000366)
+
 ## What does the eye exam measure that the reading chart misses?
 
 Imagine tracing a circle around a single letter you are staring at. An acuity chart asks how sharply you see that letter. A visual field test asks where you can still detect signals around it while your eyes remain fixed. A person can perform well on the first and miss much of the second.
 
 Tonometry measures pressure inside the eye. An optic nerve examination looks for structural damage. Examining the drainage angle helps the clinician determine how fluid can leave the eye. These results answer separate questions. One normal pressure reading cannot establish that the nerve and visual field are intact.
 
-## Worked example
+An infant cannot tell you about missing side vision. Ask what the caregiver sees during feeding or in bright light. Light sensitivity, a cloudy cornea or an unusually large eye can signal childhood glaucoma and warrant urgent eye assessment. [National Eye Institute on glaucoma](https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/glaucoma/types-glaucoma)
+
+## Worked example — missing a face or missing a doorway?
 
 One person cannot see a friend’s face clearly but notices someone approaching from the side. Another reads the center of the chart well but bumps into doorframes. Would the same acuity score describe their safety?
 
@@ -68,7 +72,7 @@ A fragment struck the eye and an object appears embedded. What do you do before 
 
 ### Show the reasoning
 
-Protect the eye from pressure with a rigid shield and obtain emergency care. Leave the fragment in place and avoid pressure or manipulation.
+Protect the eye from pressure with a rigid shield and obtain emergency care. Leave the fragment in place. Irrigation can wash away a chemical, but a stream directed at a penetrating injury could disturb the wound. Avoid irrigation, manipulation and pressure patches.
 
 ### 3. Which findings matter in an infant who can’t describe vision?
 
@@ -94,7 +98,6 @@ Infants cannot describe halos or missing vision. The combination of light sensit
 - Slides 11–13, childhood glaucoma and the different eye assessments. Slides 7–13, 29–57 and 64–71. [Boehm 1 Eyes N1 FA STUDENT.pptx](../../resources/neuromuscular-skeletal-sensory/Boehm%201%20Eyes%20N1%20FA%20STUDENT.pptx).
 - Acute presentation and clinical response. [Acute_Angle_Closure_Glaucoma_Tested.pptx](../../resources/neuromuscular-skeletal-sensory/Acute_Angle_Closure_Glaucoma_Tested.pptx).
 - Pages 2–6. [Consolidated Neuro, Sensory, Mobility and Skin study guide.pdf](../../resources/neuromuscular-skeletal-sensory/study-guides/Consolidated%20Neuro%2C%20Sensory%2C%20Mobility%20and%20Skin%20study%20guide.pdf).
-
 - [National Eye Institute, retinal detachment symptoms and urgency](https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/retinal-detachment).
 - [National Eye Institute, how laser treatment seals retinal tears](https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/retinal-detachment/laser-surgery-and-freeze-treatment-retinal-tears).
 

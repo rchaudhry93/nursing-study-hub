@@ -6,6 +6,12 @@
 
 The baseline is the Fall 2026 RNSG 1523 lecture archive and the Nursing Study Hub’s unit resources. The lecture-topic listing and primary decks establish scope. The objective handouts establish expected outcomes where available. Transcripts clarify teaching emphasis, and the unit and final study guides help corroborate it. Each lesson identifies the relevant local files and locators. Clinical references are linked where they resolve wording or support safety-sensitive explanations. [D2L course content index](../D2L-course-content-index.txt).
 
+## When two course sources differ
+
+- In [clinical judgment](ron-bio/clinical-judgment.md), AAPIE uses analysis. ADPIE names the nursing diagnosis that follows from that analysis. Both require interpreting the cues before choosing a plan.
+- In [lab trends](protection-and-regulation/lab-trends.md), the CBC guide and worksheet have different platelet upper limits. In [electrolytes](ndee/sodium-calcium-and-magnesium.md), check units before comparing magnesium values. Use the source named in the question and the interval on an actual report.
+- In [insulin timing](ndee/insulin-and-diabetes-medicines.md), use the named product and the lecture table for course examples. The wider clinical ranges explain why you check the patient when symptoms appear.
+
 ## How to read the teaching cases
 
 The practice cases and self-checks are teaching examples. Their numbers and dialogue are illustrative unless the lesson explicitly identifies a classroom example. Slide and transcript locators point to the underlying course concepts. Recorded emphasis is attributed only where a transcript supports it. Classroom examples and remediation discussions do not predict future exam questions.
@@ -21,11 +27,10 @@ The practice cases and self-checks are teaching examples. Their numbers and dial
 - Mental health and illness, pain, sensory and perceptual changes, coping and defenses, self-concept, expected aging, dementia, and delirium. [Mental health, coping, and changes in older adults](ron-bio/mental-health-coping-aging.md).
 - Kübler-Ross, grief and trauma-related loss, death and dying, postmortem care, palliative care and hospice. [Grief, comfort care, and care after death](ron-bio/grief-palliative-hospice.md).
 - Fall lecture emphasis on prevention, health promotion, teaching and bedside safety. [Health promotion, prevention, and patient safety](ron-bio/health-promotion-and-safety.md).
-- Use units to decide when to divide a daily dose and how to check an infusion rate. [From pounds to a dose and an IV rate](ron-bio/dose-and-infusion-math.md)
-- Follow a discharge decision from clinical need to coverage and quality review. [Who pays for care and who checks its quality?](ron-bio/coverage-and-quality.md)
-- Practice a complete assessment and decide when a new finding changes the sequence. [Head-to-toe and focused assessment](ron-bio/head-to-toe.md)
-
-[Oral medication lab and antibiotic safety](ron-bio/oral-medication-checks.md). Rehearse the eight lab medications and catch allergy, product and interaction errors before the dose.
+- Dosage calculations, weight conversions, divided daily doses, and IV infusion rates (skills lab and cross-unit math scope). [From pounds to a dose and an IV rate](ron-bio/dose-and-infusion-math.md).
+- Healthcare financing, Medicare/Medicaid, DRGs, quality oversight, and QSEN competencies (RON/BIO systems scope). [Who pays for care and who checks its quality?](ron-bio/coverage-and-quality.md).
+- Complete head-to-toe and focused physical assessment sequence and vital-sign priorities (N1 skills lab checkoff scope). [Head-to-toe and focused assessment](ron-bio/head-to-toe.md).
+- N1 LPE oral medication pass, eight lab medications, allergy/product checks, and antibiotic safety (September 24 LPE medication list and rubric). [Oral medication lab and antibiotic safety](ron-bio/oral-medication-checks.md).
 
 ### 2. Oxygenation and Circulation
 
@@ -35,13 +40,11 @@ The practice cases and self-checks are teaching examples. Their numbers and dial
 - Cardiovascular assessment, vital signs, common cardiac tests, pressure, hemodynamics, cardiac output, preload, afterload and antihypertensives. [The cardiac pump, blood pressure, and tissue perfusion](oxygen-circulation/pump-and-pressure.md).
 - ECG basics and interpreting normal sinus rhythm, sinus bradycardia, and sinus tachycardia in context. [Reading the three sinus rhythms](oxygen-circulation/ecg-sinus-rhythms.md).
 - Iron deficiency and macrocytic anemia, assessment and laboratory distinctions. [Iron-deficiency and macrocytic anemia](oxygen-circulation/anemia-and-oxygen-carrying.md).
-- Trace congestion backward and oxygen delivery forward to recognize a failing circulation. [Heart failure, pulmonary edema and shock](oxygen-circulation/heart-failure-and-shock.md)
-- Use pH, carbon dioxide and bicarbonate to explain opposite breathing patterns. [Why breathing changes blood pH](oxygen-circulation/blood-gases.md)
-- Compare matching lung fields and decide when quieter breathing is dangerous. [Lung sounds and the story behind them](oxygen-circulation/lung-sounds.md)
-
-[Beta blockers, digoxin and the PR interval](oxygen-circulation/rate-and-conduction.md). Trace a slower pulse to the sinus node, the AV node or both, then decide what makes it dangerous.
-
-[Blood pressure medicines, diuretics and potassium](oxygen-circulation/pressure-and-diuretics.md). Predict which medicines change circulating volume, vascular resistance and potassium.
+- Left- and right-sided heart failure, pulmonary edema, ejection fraction, and shock mechanisms (Part 4 hemodynamic scope and final review). [Heart failure, pulmonary edema and shock](oxygen-circulation/heart-failure-and-shock.md).
+- Arterial blood gas interpretation, pH, PaCO₂, bicarbonate, and compensation patterns (respiratory/acid–base synthesis scope). [Why breathing changes blood pH](oxygen-circulation/blood-gases.md).
+- Breath-sound comparison, auscultation, consolidation, effusion, and atelectasis cues (respiratory assessment and skills lab scope). [Lung sounds and the story behind them](oxygen-circulation/lung-sounds.md).
+- Rate- and conduction-slowing cardiovascular medicines (beta blockers, digoxin, non-DHP calcium channel blockers) and PR-interval checks (cardiovascular pharmacology scope). [Beta blockers, digoxin and the PR interval](oxygen-circulation/rate-and-conduction.md).
+- Antihypertensives, diuretics, RAAS blockers, potassium shifts, and vasodilator safety (cardiovascular pharmacology scope). [Blood pressure medicines, diuretics and potassium](oxygen-circulation/pressure-and-diuretics.md).
 
 ### 3. Neuromuscular, Skeletal, and Sensory
 
@@ -52,7 +55,7 @@ The practice cases and self-checks are teaching examples. Their numbers and dial
 - Functional and fall-risk assessments including Katz, Banner, Morse, Hendrich II and Johns Hopkins, movement and positioning vocabulary, protective and assistive devices. [Mobility, neurovascular checks, and fall prevention](neuromuscular-skeletal-sensory/mobility-neuro-and-falls.md).
 - Consequences of immobility, osteoporosis, contractures including Dupuytren, and fall lecture examples across the lifespan. [Immobility, contractures, and fragile bone](neuromuscular-skeletal-sensory/immobility-contractures-bone.md).
 - Braden and Norton, skin risk, wound assessment, pressure injury staging, healing, offloading, and dressings. [Pressure injury, wound staging, and healing](neuromuscular-skeletal-sensory/pressure-injury-and-wound-healing.md).
-- Use symptom timing and the affected structure to decide which eye changes need urgent help. [Protecting vision after surgery and with diabetes](neuromuscular-skeletal-sensory/protecting-vision.md)
+- Postoperative cataract care, Amsler monitoring, macular degeneration, diabetic retinopathy, and conjunctivitis red flags (Eyes deck slides 31–63 and 73). [Protecting vision after surgery and with diabetes](neuromuscular-skeletal-sensory/protecting-vision.md).
 
 ### 4. Protection and Regulation
 
@@ -63,12 +66,10 @@ The practice cases and self-checks are teaching examples. Their numbers and dial
 - Chain of infection, hand hygiene, medical and surgical asepsis, standard and transmission-based precautions and PPE. [Asepsis, the chain of infection, and PPE](protection-and-regulation/asepsis-isolation-and-ppe.md).
 - Preoperative risk, intraoperative safety, anesthesia and complications, postoperative assessment, intervention, evaluation and handoff. [Perioperative care and anesthesia risks](protection-and-regulation/surgery-and-anesthesia.md) · [PACU assessment and postoperative complications](protection-and-regulation/postoperative-priorities.md).
 - Nursing process and clinical judgment are applied in each worked example. See the cross-unit [Nursing process, clinical judgment, and priorities](ron-bio/clinical-judgment.md) and [Therapeutic communication, SBAR, and charting](ron-bio/communication-and-documentation.md) lessons for the underlying frameworks.
-- Compare infection susceptibility with immune injury and recognize an emergency reaction. [When immunity is weak, misdirected or excessive](protection-and-regulation/immune-problems.md)
-- Identify which result answers the clinical question and recognize a dangerous trend. [Reading CBC, clotting and kidney results together](protection-and-regulation/lab-trends.md)
-
-[Warfarin, heparin and aspirin at the bedside](protection-and-regulation/bleeding-and-anticoagulants.md). Distinguish a clotting-factor problem from a platelet problem and recognize bleeding despite a reassuring number.
-
-[Pain medicines, sedation and reversal](protection-and-regulation/pain-and-reversal.md). Use breathing, alertness, kidney function and total exposure to choose the next safety check.
+- Immunodeficiency, opportunistic infection, transplant rejection, autoimmune injury, and anaphylaxis emergencies (immunity clinical synthesis scope). [When immunity is weak, misdirected or excessive](protection-and-regulation/immune-problems.md).
+- Integrated interpretation of CBC, differential, PT/INR, aPTT, platelets, BUN, and creatinine trends (cross-unit lab synthesis scope). [Reading CBC, clotting and kidney results together](protection-and-regulation/lab-trends.md).
+- Anticoagulant and antiplatelet bedside safety, coagulation lab selection, HIT, and reversal (warfarin, heparin, enoxaparin, aspirin). [Warfarin, heparin and aspirin at the bedside](protection-and-regulation/bleeding-and-anticoagulants.md).
+- Analgesic cumulative-dose safety, opioid ventilatory depression, naloxone reversal, NSAIDs, and corticosteroid risks. [Pain medicines, sedation and reversal](protection-and-regulation/pain-and-reversal.md).
 
 ### 5. Maternal, Newborn, and Reproduction
 
@@ -80,9 +81,9 @@ The practice cases and self-checks are teaching examples. Their numbers and dial
 - Objective 6, substances, acetaminophen, ibuprofen, iron, folic acid and prenatal vitamins, calcium carbonate, famotidine, phenazopyridine and menopausal hormone treatment. [Pregnancy nutrition, medications, and preparation for birth](maternal-newborn-reproduction/prenatal-teaching-medicines-and-feeding.md) · [Menstrual physiology, dysmenorrhea, and menopause](maternal-newborn-reproduction/menstrual-cycle-and-menopause.md).
 - Objectives 7 and 8, baseline labs, types of ultrasound, AFP and quad screening, CVS and amniocentesis, NST, care priorities, informed choice and consent. [Prenatal screening, diagnostic tests, and fetal surveillance](maternal-newborn-reproduction/prenatal-tests-and-fetal-surveillance.md).
 - Additional brief birth and newborn teaching in the fall materials. [Labor cues and the newborn’s first assessment](maternal-newborn-reproduction/labor-and-newborn-transition.md).
-- Trace the three fetal shortcuts and predict what changes when the lungs expand. [Fetal circulation and the first breath](maternal-newborn-reproduction/fetal-circulation.md)
-- Build a family probability from the copies each parent can pass on. [Inheritance patterns and pregnancy probabilities](maternal-newborn-reproduction/inheritance-patterns.md)
-- Distinguish urgent clues before and after birth and explain why a firm uterus matters. [Bleeding and severe symptoms around birth](maternal-newborn-reproduction/obstetric-emergencies.md)
+- Fetal shunts, adult anatomical landmarks, and cardiopulmonary transition at birth (Day 2 developmental scope and final review). [Fetal circulation and the first breath](maternal-newborn-reproduction/fetal-circulation.md).
+- Autosomal recessive/dominant, X-linked inheritance probabilities, and trisomy counseling (Day 1 genetics scope). [Inheritance patterns and pregnancy probabilities](maternal-newborn-reproduction/inheritance-patterns.md).
+- Late-pregnancy bleeding, placenta previa vs. abruption, severe preeclampsia/eclampsia, and postpartum hemorrhage priorities (supplemental perinatal emergency review). [Bleeding and severe symptoms around birth](maternal-newborn-reproduction/obstetric-emergencies.md).
 
 ### 6. NDEE
 
@@ -95,11 +96,10 @@ The practice cases and self-checks are teaching examples. Their numbers and dial
 - Fall F&E deck scope, RAAS and sodium, potassium, calcium and magnesium findings and priorities. [RAAS, blood pressure, and potassium](ndee/raas.md) · [Hypokalemia versus hyperkalemia](ndee/potassium-low-and-high.md) · [Sodium, calcium, and magnesium imbalances](ndee/sodium-calcium-and-magnesium.md).
 - Fall GU deck scope, urinary physiology, nursing assessment, UA and culture, UTI, obstruction, stones, BPH and TURP. [Urine production, bladder emptying, and UTI](ndee/urinary-assessment-and-uti.md) · [Retention, stones, BPH, and post-TURP care](ndee/urinary-obstruction-and-turp.md).
 - Fall GI deck scope, GI function and assessment, vomiting, gastroenteritis, diarrhea, constipation, impaction and bowel elimination. [GI assessment, vomiting, and diarrheal illness](ndee/upper-gi-nausea-and-diarrhea.md) · [Constipation, fecal impaction, and ostomy output](ndee/constipation-impaction-and-ostomy.md).
-- Use stone location, drainage and composition to choose the next question. [Kidney stones, imaging and prevention](ndee/kidney-stones.md)
-- Connect changes in nerves and circulation with meals, movement and foot protection. [Diabetes, daily routines and long-term complications](ndee/diabetes-over-time.md)
-- Follow two children to the same percentile and decide whose change needs investigation. [Reading a child’s growth chart](ndee/growth-charts.md)
-
-[Medication decisions when meals, ECGs or kidney function change](ndee/medication-lab-trends.md). Use the last meal, kidney trend, ECG and swallowing history to catch mismatches between a prescription and the patient today.
+- Renal calculi composition, imaging selection, drainage urgency, and dietary prevention (GU deck and clinical synthesis scope). [Kidney stones, imaging and prevention](ndee/kidney-stones.md).
+- Microvascular/macrovascular complications, foot care, gastroparesis, activity, and sick-day planning (Diabetes chronic-care objectives). [Diabetes, daily routines and long-term complications](ndee/diabetes-over-time.md).
+- Serial pediatric growth-chart trajectory interpretation using WHO and CDC standards (Nutrition objective scenario scope). [Reading a child’s growth chart](ndee/growth-charts.md).
+- Bedside medication reconciliation when meals, QTc intervals, renal function, or swallowing safety change (insulin, metformin, ondansetron, phenazopyridine, alendronate). [Medication decisions when meals, ECGs or kidney function change](ndee/medication-lab-trends.md).
 
 ## Practice tied to lecture objectives
 
@@ -146,7 +146,7 @@ The practice cases and self-checks are teaching examples. Their numbers and dial
 
 ## Study-group coverage by file set
 
-The Desktop collection contains an index, 12 PDFs, five Word documents, one slide deck and 66 images. Use the file sets below to find the concepts behind the questions. Repeated pages and duplicate photos share a teaching destination. Each entry points to starting lessons, with related lessons at the end of each page. Peer rationales provide practice prompts. Course attribution comes from the linked lecture materials.
+The offline study-group review collection (archived locally outside the Hub; not hosted as linked course files) contains an index, 12 PDFs, five Word documents, one slide deck and 66 images. Use the file sets below to find the concepts behind those group review questions. Repeated pages and duplicate photos share a teaching destination. Each entry points to starting lessons, with related lessons at the end of each page. Peer rationales provide practice prompts. Course attribution comes from the linked lecture materials.
 
 ### Index and shared memory aids
 

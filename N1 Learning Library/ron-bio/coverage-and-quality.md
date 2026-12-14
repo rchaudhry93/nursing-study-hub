@@ -6,7 +6,7 @@
 
 ## The plan approved a bed. Can the facility meet the need?
 
-After a stroke, Grace needs two people to help transfer her and a prescribed swallowing plan. The family heard that insurance approved a rehabilitation stay. The receiving facility tells the nurse it usually has one person available for transfers. What must be clarified before Grace goes?
+After a stroke, Grace needs two people to help transfer her and a prescribed swallowing plan. The family heard that insurance approved a rehabilitation stay. The receiving facility usually has only one helper available for transfers. What must be clarified before Grace goes?
 
 ## Worked example — match the service to the benefit
 
@@ -35,7 +35,7 @@ Apply the six QSEN competencies to one change. Ask the patient which instruction
 
 ## Back to Grace
 
-Before transfer, reconcile the current assistance needs and swallowing orders with the receiving team. Ask who will help with the first transfer and whether the equipment and qualified staff will be available. Case management can help arrange a plan or a setting that can meet those needs. [Nursing roles, theories, and care settings](nursing-roles-and-settings.md)
+Before transfer, reconcile the current assistance needs and swallowing orders with the receiving team. Ask the receiving nurse who will help Grace move from bed to chair, which equipment will be ready and how staff will follow her swallowing plan at breakfast. A bed solves neither problem on its own. **Cost containment** means using resources wisely while meeting care needs. Preventing a fall and a return hospital visit is one reason to resolve the staffing gap now. [Nursing roles, theories, and care settings](nursing-roles-and-settings.md)
 
 ## Self-check
 

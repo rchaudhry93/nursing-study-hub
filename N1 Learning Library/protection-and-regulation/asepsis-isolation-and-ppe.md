@@ -12,7 +12,7 @@ You help Ren with toileting and then reach for the supplies to care for their IV
 
 In this example, organisms normally present in the bowel have a reservoir. Stool carries them out. A gloved hand could move them to an access site. The break in the skin could provide entry into a person whose defenses are already stressed by illness. No part of that trip requires visible dirt.
 
-![The chain of infection](infection-chain.png)
+![The chain of infection](infection-chain.svg)
 
 **Text description:** An infectious agent starts in a reservoir, leaves through a portal of exit, travels by a transmission route, enters through a portal of entry, and reaches a susceptible host. Nursing actions can interrupt any link.
 
@@ -24,7 +24,7 @@ Standard precautions apply to every patient. Anticipate what the task could expo
 
 For contact precautions, consider how your clothing and hands touch bedding and equipment. Use gown and gloves as directed. For droplets, protect the nose and mouth with the specified medical mask and use indicated eye protection. Airborne precautions require appropriate room controls and a fit-tested respirator with a seal check. A protective environment has a different aim, reducing environmental exposure for selected highly immunocompromised patients.
 
-The class sequence after hand hygiene is gown, mask or respirator, eye protection, then gloves over cuffs. During removal, think about which outward surfaces were exposed. Follow the posted order and location, clean hands as directed and use organism-specific washing and cleaning procedures.
+The class sequence after hand hygiene is gown, mask or respirator, eye protection, then gloves over cuffs. For removal, the class example is **gloves → eye protection → gown → mask**, then immediate hand hygiene. The gloves touched the patient and nearby surfaces. Once they are off, handle eye protection by the sides or strap and the mask by its ties or loops. Clean your hands immediately if contaminated at any step. For airborne precautions, remove the respirator after leaving the room and closing the door. Follow the posted removal sequence and location.
 
 ## Would you wear the same protection for both visits?
 
@@ -42,7 +42,7 @@ Clean technique reduces spread during ordinary care. Sterile technique protects 
 
 For pulmonary tuberculosis, think airborne protection. Measles also calls for airborne precautions. Varicella adds contact precautions to airborne protection. Influenza and pertussis commonly call for droplet precautions, with task-specific additions. Verify the posted plan for the patient and procedure. A mnemonic that gives only one route can miss another required barrier.
 
-With suspected C. difficile, follow contact precautions, use dedicated equipment and appropriate sporicidal environmental cleaning. Gloves and careful removal matter because spores can remain on hands. Alcohol rub has limited activity against spores. Follow site soap-and-water guidance, especially with soiled hands and during outbreaks.
+With suspected C. difficile, follow contact precautions, use dedicated equipment and appropriate sporicidal environmental cleaning. Gloves and careful removal matter because spores can remain on hands. Alcohol rub has limited activity against spores. Wash with soap and water when hands are visibly soiled and follow the site’s C. difficile hand hygiene instructions, including during outbreaks.
 
 Now imagine saline soaking through a sterile drape onto a nonsterile surface underneath. Moisture can carry contamination across a permeable barrier. Treat the affected area as contaminated, just as you would a sterile item that fell outside your view. Pause and replace compromised supplies before continuing.
 

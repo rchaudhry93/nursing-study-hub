@@ -38,7 +38,7 @@ A shorter child and a taller child can weigh exactly the same. They’ll share a
 Let’s plot Maya’s weight at her visit six months ago. She was 3 years and 6 months old.
 
 1. Choose the girls’ weight-for-age chart that covers her age. Check that the scale on the chart matches the units you recorded.
-2. Find **3½ years** along the bottom. Trace straight up from there.
+2. At 3 years 6 months, find **42 months** (3 × 12 + 6) or **3.5 years** along the bottom. Writing 3.6 years treats six months as six tenths of a year. Trace straight up from the correct age.
 3. Find her measured weight on the side. Trace across until the two paths meet. Place a dot.
 4. Look at the curves on either side of the dot. If it falls between the 10th and 25th lines, you can report that range. You don’t have to guess an exact percentile.
 
@@ -145,5 +145,6 @@ Jo repeatedly coughs with liquids. Before increasing the amount she drinks, the 
 ## Related lessons
 
 - [Nutrition assessment and nutrients](nutrition-assessment-and-nutrients.md)
+- [Therapeutic diets, dysphagia, and nutrition support](therapeutic-diets-and-feeding.md)
 - [From pounds to a dose and an IV rate](../ron-bio/dose-and-infusion-math.md)
 - [Head-to-toe and focused assessment](../ron-bio/head-to-toe.md)

@@ -2,7 +2,7 @@
 
 [Library index](../README.md) · [Topic map](../topic-map.md)
 
-**Search terms:** PACU, ABCs, postoperative hemorrhage, atelectasis, aspiration, urinary retention, surgical site infection, PACU report, anticoagulants, pulmonary disease, anemia, atelectasis, splinting, shallow breathing, postoperative lung expansion
+**Search terms:** PACU, ABCs, postoperative hemorrhage, atelectasis, aspiration, urinary retention, surgical site infection, PACU report, anticoagulants, pulmonary disease, anemia, splinting, shallow breathing, postoperative lung expansion
 
 ## The patient drifts off before finishing the pain report
 
@@ -18,11 +18,13 @@ Get immediate help for obstruction or inadequate ventilation and intervene withi
 
 After Robin’s breathing is supported, the pulse rises from **88 to 122 beats/min** and blood pressure falls. Skin is cool. The dressing looks dry. Where could blood have collected?
 
-Blood can collect inside a cavity, under the patient or in a drain. Compare operative blood loss, fluids and baseline pressure with the new trend. Check visible sites, drains, abdomen as appropriate, mentation and urine output. Escalate possible hemorrhage urgently. A dry square of gauze samples only one location.
+Get urgent help for possible hemorrhage now. Blood can collect inside a cavity, under the patient or in a drain. Compare operative blood loss, fluids and baseline pressure with the new trend. Check visible sites, drains, abdomen as appropriate, mentation and urine output.
+
+Compare Robin with Mrs. Flores on slide 26. Her pulse is 118, pressure is 88/54 and bloody drainage is increasing. Robin’s dressing is dry. Both patterns suggest worsening circulation. The drainage helps locate a possible loss, while the pulse and pressure tell you how urgently to act.
 
 ## What can go wrong after the immediate danger passes?
 
-Nausea with weak airway reflexes creates aspiration risk. Assess alertness and swallowing readiness before intake. Check temperature and the return of movement and sensation after regional anesthesia. A painfully full bladder with little urine may reflect retention. Once safe, analgesia, coached deep breaths and mobility help prevent shallow-breathing collapse of alveoli. Ordered clot prevention addresses venous stasis. Report unilateral leg swelling promptly and sudden dyspnea immediately.
+Nausea with weak airway reflexes creates aspiration risk. Assess alertness and swallowing readiness before intake. Check temperature and the return of movement and sensation after regional anesthesia. A painfully full bladder with little urine may reflect retention. Once safe, analgesia, coached deep breaths and mobility help prevent shallow-breathing collapse of alveoli. Ordered clot prevention addresses venous stasis. Report unilateral leg swelling promptly. Activate emergency assessment for sudden dyspnea.
 
 At transfer, tell the receiving nurse which procedure and anesthetic were used, the last analgesic and response, blood loss, drains, current support and what must be rechecked next. Include the earlier breathing problem even if the current saturation looks normal. That history changes how closely the next dose needs to be watched.
 

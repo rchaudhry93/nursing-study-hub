@@ -34,7 +34,9 @@ Apply the same reasoning to nausea. Mild nausea with preserved intake is very di
 
 Compare pressure, weight, labs and symptoms across visits. Hormonal slowing of the gut helps explain constipation and reflux. Pelvic pressure can contribute to hemorrhoids, backache and frequent urination. Burning with fever or flank pain adds evidence for infection. Bleeding, leaking fluid or severe pain needs immediate attention.
 
-Serial fundal height helps screen growth in mid to later pregnancy. A usual fetal heart baseline is 110–160/min in the appropriate context. Neither a previous measurement nor one reassuring sound cancels a clear reduction in usual movement. Contact obstetric care immediately for decreased movement and follow the individualized counting plan.
+Measure fundal height from the pubic symphysis to the top of the uterus. In midpregnancy with one fetus, centimeters often approximate weeks. For example, 26 cm at 26 weeks fits the expected pattern. If the measurement is still 26 cm at 30 weeks, recheck technique and dates and report the trend for growth assessment. Ultrasound can help assess size and fluid. [Fundal height](https://my.clevelandclinic.org/health/articles/22294-fundal-height)
+
+A usual fetal heart baseline is 110–160/min in the appropriate context. Neither a previous measurement nor one reassuring sound cancels a clear reduction in usual movement. Contact obstetric care immediately for decreased movement and follow the individualized counting plan.
 
 Ask privately about anxiety, sleep, safety and support. Difficulty functioning deserves follow-up. Thoughts of self-harm require immediate safety support.
 

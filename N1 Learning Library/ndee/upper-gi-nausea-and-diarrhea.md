@@ -22,7 +22,9 @@ Losing stomach acid can contribute to metabolic alkalosis. Losing bicarbonate in
 
 Over six hours, Luis drinks **500 mL**. He vomits **300 mL**, passes **450 mL** of liquid stool, and produces **150 mL** of urine. What’s his measured balance?
 
-The outputs add to **900 mL**. Intake minus output is **500 − 900 = −400 mL**. Keep track of when the count started. His illness began before this shift, and the record doesn’t capture water lost through breathing and skin or any missed stool or voids. Compare the number with his pulse, blood pressure, alertness, weight, and urine trend.
+The outputs add to **900 mL**. Intake minus output is **500 − 900 = −400 mL**. Now isolate the urine. **150 mL ÷ 6 hours = 25 mL/hr** on average. The other 750 mL of output came from the stomach and bowel. Large total losses can coexist with very little urine. Report this trend with his dizziness and assess perfusion promptly.
+
+Keep track of when the count started. His illness began before this shift, and the record doesn’t capture water lost through breathing and skin or any missed stool or voids. Compare the number with his pulse, blood pressure, alertness, weight, and urine trend.
 
 If he can swallow safely and oral intake is appropriate, assess whether small amounts of oral rehydration solution stay down. The intestine absorbs sodium and glucose together, helping it absorb water. If he can’t retain intake or circulation is compromised, escalate for assessment and ordered replacement. Follow the pulse, alertness, intake, stool, and urine after treatment. [IDSA infectious diarrhea guidance](https://www.idsociety.org/practice-guideline/infectious-diarrhea/)
 
@@ -51,9 +53,9 @@ A shared meal, recent travel, sick contacts, and medicines can all change the ne
 
 ## What can symptom relief hide?
 
-Ondansetron can help with nausea. In a patient losing potassium or magnesium, review QT risk before giving it. Promethazine can cause sedation, so check alertness and fall risk. [Medication decisions when meals, ECGs or kidney function change](medication-lab-trends.md)
+Ondansetron can help with nausea. In a patient losing potassium or magnesium, review QT risk and correct low levels before an IV dose. Promethazine can cause sedation, so check alertness and fall risk. Injectable promethazine can also severely injure tissue. FDA prefers deep intramuscular administration. If IV administration is necessary, verify the specific dilution, line, and infusion instructions in the current label. [Medication decisions when meals, ECGs or kidney function change](medication-lab-trends.md) · [FDA injectable promethazine safety update](https://www.fda.gov/drugs/drug-alerts-and-statements/fda-requires-updates-labeling-promethazine-hydrochloride-injection-products)
 
-**Loperamide** slows transit. A lower stool count could reflect that effect while distention and pain worsen. Seek assessment if distention increases and follow the hold instructions. Avoid use in acute dysentery with bloody stool and high fever or suspected C. difficile colitis. Excess doses can cause dangerous arrhythmias. [Loperamide prescribing information](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=580e6cd4-3f05-4996-9dc3-c50d757ae210)
+**Loperamide** slows transit. A lower stool count could reflect that effect while distention and pain worsen. Seek assessment if distention increases and follow the hold instructions. If infection is suspected, pause and clarify the treatment plan first. Avoid use in acute dysentery with bloody stool and high fever or suspected C. difficile colitis. Excess doses can cause dangerous arrhythmias. [Loperamide prescribing information](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=580e6cd4-3f05-4996-9dc3-c50d757ae210)
 
 ## Back to Luis
 

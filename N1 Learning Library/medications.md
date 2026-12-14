@@ -18,6 +18,8 @@ A **contraindication** means the product should be avoided in that situation. A 
 | Throat swelling or a suddenly hoarse voice | Seek emergency airway help. Include [ACE inhibitors](oxygen-circulation/pressure-and-diuretics.md) and recent antibiotics in the handoff. |
 | Hard to wake, shallow breathing, good saturation on oxygen | Assess and support ventilation immediately. Report [opioids and other sedatives](protection-and-regulation/pain-and-reversal.md). |
 | Sweating or confusion after a missed meal | Check [glucose and swallowing safety](ndee/hypoglycemia-dka-and-hhs.md) immediately. Find the last insulin or sulfonylurea dose. |
+| Barely detectable reflexes and slow breathing after magnesium | Support breathing and escalate immediately. Stop magnesium exposure and prepare ordered IV [calcium gluconate](ndee/sodium-calcium-and-magnesium.md). |
+| Peaked T waves, widening QRS, or new weakness with renal decline | Escalate for [hyperkalemia](ndee/potassium-low-and-high.md). Check potassium-sparing medicines, supplements, and current ECG and kidney trends. |
 
 In [Essential Games](../assets/arcade.html#essential-games), open **Patient Cases** for a full chart. To practice recognition first, complete **Symptom Match** and select **Practice this patient case next**. Try explaining which finding changes the priority before reading the choices.
 
@@ -28,6 +30,12 @@ In [Essential Games](../assets/arcade.html#essential-games), open **Patient Case
 [Beta blockers, digoxin and the PR interval](oxygen-circulation/rate-and-conduction.md) — Metoprolol, propranolol, timolol, digoxin, diltiazem and verapamil. Compare pulse, PR and perfusion.
 
 [Blood pressure medicines, diuretics and potassium](oxygen-circulation/pressure-and-diuretics.md) — Lisinopril, captopril, losartan, furosemide, HCTZ, spironolactone, potassium chloride, nitroglycerin, clonidine and atorvastatin.
+
+[RAAS, blood pressure, and potassium](ndee/raas.md) — Follow where captopril, losartan, spironolactone, loop diuretics, and thiazides intervene in the hormone cascade.
+
+[Hypokalemia versus hyperkalemia](ndee/potassium-low-and-high.md) — Safe potassium replacement, insulin with dextrose shifts, and cardiac protection during severe potassium changes.
+
+[Sodium, calcium, and magnesium imbalances](ndee/sodium-calcium-and-magnesium.md) — Magnesium toxicity and emergency IV calcium gluconate reversal.
 
 [Warfarin, heparin and aspirin at the bedside](protection-and-regulation/bleeding-and-anticoagulants.md) — Warfarin, heparin, enoxaparin and aspirin. Choose INR, aPTT, anti-Xa or a platelet trend.
 
@@ -47,6 +55,12 @@ In [Essential Games](../assets/arcade.html#essential-games), open **Patient Case
 
 [Labor cues and the newborn’s first assessment](maternal-newborn-reproduction/labor-and-newborn-transition.md) — Newborn vitamin K and erythromycin eye prophylaxis.
 
+[Bleeding and severe symptoms around birth](maternal-newborn-reproduction/obstetric-emergencies.md) — Magnesium sulfate for preeclampsia seizure prevention and oxytocin for postpartum uterine tone.
+
+[Prenatal screening, diagnostic tests, and fetal surveillance](maternal-newborn-reproduction/prenatal-tests-and-fetal-surveillance.md) — Rh immunoglobulin (RhIG / RhoGAM) timing and maternal-fetal compatibility checks.
+
+[Immobility, contractures, and fragile bone](neuromuscular-skeletal-sensory/immobility-contractures-bone.md) — Alendronate and bisphosphonate safety alongside upright administration rules.
+
 [Retention, stones, BPH, and post-TURP care](ndee/urinary-obstruction-and-turp.md) — Tamsulosin and finasteride during treatment of BPH.
 
 [Constipation, fecal impaction, and ostomy output](ndee/constipation-impaction-and-ostomy.md) — Stool softeners and stimulants. Consider impaction and obstruction first.
@@ -60,6 +74,14 @@ In [Essential Games](../assets/arcade.html#essential-games), open **Patient Case
 [GI symptoms and medicines](ndee/upper-gi-nausea-and-diarrhea.md) — Loperamide, bowel obstruction and antiemetic safety.
 
 [Cold and cough medicines](oxygen-circulation/osa-upper-airway.md) — Pseudoephedrine, oxymetazoline, guaifenesin and dextromethorphan. Match relief to the symptom and check combination products for duplicate ingredients.
+
+## When the same symptom points to different medicines
+
+A patient feels faint after breakfast. Before you look at the medication list, assess immediate safety, breathing, alertness, pulse and pressure. Check glucose promptly when a low is possible. What else would you ask?
+
+- **Lispro and an untouched tray.** Compare injection time with actual intake. A low reading calls for prompt treatment. Alertness, swallowing and permission for oral intake determine the route. Recheck glucose and symptoms.
+- **Metoprolol and a new eye drop.** A slow pulse with low pressure changes the priority. Check whether the drops contain timolol. Report both medicines and their timing while getting urgent help for poor perfusion.
+- **Furosemide and a first walk.** Dizziness that starts on standing calls for a safe supported position. Compare pressure, intake, output and recent weights. Reassess before another transfer.
 
 ## Try a medication handoff
 

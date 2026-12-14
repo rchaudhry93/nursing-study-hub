@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="478" viewBox="0 0 680 478" role="img" aria-labelledby="t d">
+  <title id="t">Three fetal shunts and the first breath</title>
+  <desc id="d">Ductus venosus, foramen ovale, and ductus arteriosus before birth, their adult landmarks, and how the first breaths trigger closure.</desc>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#0a5d60"/>
+    </marker>
+    <marker id="arr-muted" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#4f6d75"/>
+    </marker>
+    <marker id="arr-warn" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#a84a2a"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="680" height="478" rx="14" fill="#eef6f6"/>
+  <text x="24" y="36" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="750" fill="#102a36">Three fetal shunts and the first breath</text>
+  <text x="24" y="57" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#46606a">Shortcuts before birth bypass the liver and fluid-filled high-resistance lungs</text>
+  <rect x="24" y="74" width="632" height="68" rx="12" fill="#ffffff" stroke="#bdd4d4" stroke-width="1.5"/>
+  <rect x="24" y="74" width="8" height="68" rx="4" fill="#0a5d60"/>
+  <rect x="28" y="74" width="4" height="68" fill="#0a5d60"/>
+  <text x="46" y="101" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#0a5d60">1 · Ductus venosus  (Umbilical vein → Inferior vena cava)</text>
+  <text x="46" y="122" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" fill="#1c3540">Bypasses much of the liver · Later landmark: ligamentum venosum</text>
+  <line x1="340" y1="144" x2="340" y2="164" stroke="#0a5d60" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="24" y="168" width="632" height="68" rx="12" fill="#ffffff" stroke="#bdd4d4" stroke-width="1.5"/>
+  <rect x="24" y="168" width="8" height="68" rx="4" fill="#1b5e91"/>
+  <rect x="28" y="168" width="4" height="68" fill="#1b5e91"/>
+  <text x="46" y="195" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#1b5e91">2 · Foramen ovale  (Right atrium → Left atrium)</text>
+  <text x="46" y="216" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" fill="#1c3540">Directs relatively O₂-rich blood to heart &amp; brain, bypassing lungs · Later: fossa ovalis</text>
+  <line x1="340" y1="238" x2="340" y2="258" stroke="#0a5d60" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="24" y="262" width="632" height="68" rx="12" fill="#ffffff" stroke="#bdd4d4" stroke-width="1.5"/>
+  <rect x="24" y="262" width="8" height="68" rx="4" fill="#a84a2a"/>
+  <rect x="28" y="262" width="4" height="68" fill="#a84a2a"/>
+  <text x="46" y="289" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#a84a2a">3 · Ductus arteriosus  (Pulmonary artery → Descending aorta)</text>
+  <text x="46" y="310" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" fill="#1c3540">Diverts right-ventricular output around high-resistance lungs · Later: ligamentum arteriosum</text>
+  <line x1="340" y1="332" x2="340" y2="352" stroke="#0a5d60" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="24" y="356" width="632" height="102" rx="12" fill="#faf0d8" stroke="#d4b572" stroke-width="1.5"/>
+  <text x="42" y="383" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#0a5d60">At the first effective breaths</text>
+  <text x="42" y="404" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" fill="#1c3540">Lungs expand → pulmonary resistance drops → more blood returns to the left atrium</text>
+  <text x="42" y="424" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" fill="#1c3540">Higher left atrial pressure presses the foramen ovale shut</text>
+  <text x="42" y="444" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" fill="#1c3540">Rising oxygen and changing prostaglandin signals constrict the ductus arteriosus</text>
+</svg>

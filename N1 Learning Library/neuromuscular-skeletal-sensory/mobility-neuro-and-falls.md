@@ -33,11 +33,11 @@ During your assessment, Morgan says the cast feels tighter. Pain is increasing d
 
 Stop the mobility attempt and obtain emergency assessment for possible **compartment syndrome**. Pressure within the compartment can compromise small vessels and nerves while a pulse is still detectable. Compare both limbs for pain, skin color and temperature, sensation, movement, pulses, and capillary refill. Report the increasing pain and pain with passive stretch promptly. [AAOS on compartment syndrome](https://orthoinfo.aaos.org/en/diseases--conditions/compartment-syndrome/)
 
-The course’s **six Ps** are pain, pallor, paresthesia, paralysis, poikilothermia (coolness), and pulselessness. Pain with passive stretch can appear early, while loss of movement or pulse can occur late.
+The **six Ps on Mobility slide 12** are pulse, pain, paresthesia, paralysis, pallor and pressure. The slide groups edema and temperature with pressure. If you see “pulselessness” and “poikilothermia” in another list, connect those words to an absent pulse and an unusually cool limb. Pain with passive stretch can appear early, while loss of movement or pulse can occur late.
 
 ## Describe the movement another nurse needs to reproduce
 
-“Poor mobility” hides which part failed. If the heel stays down while the patient lifts the toes, that is active dorsiflexion. Pointing down is plantar flexion. If only the examiner can move the joint, passive range is present but active movement is impaired. Compare pain and strength before concluding why.
+“Poor mobility” hides which part failed. When the patient bends at the ankle to bring the forefoot toward the shin, that is active dorsiflexion. Pointing the foot down at the ankle is plantar flexion. If only the examiner can move the joint, passive range is present but active movement is impaired. Compare pain and strength before concluding why.
 
 Think of dressing. Bending the elbow is flexion, straightening it is extension and going beyond neutral is hyperextension. Raising the arm sideways away from the midline is abduction, returning it is adduction. Turning the palm up to hold soap is supination, turning it down is pronation. Shoulder rotation turns the arm inward or outward, while tracing a cone is circumduction.
 
@@ -47,11 +47,11 @@ Document the final position too. Recumbent means lying down. Supine is face up, 
 
 A patient rushes because the bathroom feels too far away. A catheter introduces infection and injury risk. Urgency alone calls for a closer toileting option, reliable response to the call device, lighting and an assessed transfer plan. Recheck whether the patient actually reaches the toilet safely.
 
-If the question asks who might fall, use the site’s Morse, Hendrich II or Johns Hopkins fall tool. If the patient spends hours sitting in wet bedding, the skin question calls for Braden or Norton assessment too. A falling Braden or Norton score signals increasing risk. Read the individual items to find what changed.
+If the question asks who might fall, use the site’s Morse, Hendrich II or Johns Hopkins fall tool. If the patient spends hours sitting in wet bedding, the skin question calls for Braden or Norton assessment too. A falling Braden or Norton score signals increasing risk. On the course slides a score of 12 is moderate risk on Norton and high risk on Braden. Name the scale and identify the affected items before planning care.
 
 ## Back to Morgan
 
-Before the next transfer, have Morgan show how to call for assistance. Agree on toileting that fits the current restrictions and symptoms. Tell the assistant exactly what help and equipment are ordered and which changes to report right away.
+Morgan’s worsening pain takes priority over the walk to the bathroom. Keep the transfer on hold during emergency evaluation and arrange safe bedside toileting. Once the team clears movement, reassess function and have Morgan show how to call for assistance. Agree on toileting that fits the current restrictions and symptoms. Tell the assistant exactly what help and equipment are ordered and which changes to report right away.
 
 ## Self-check
 
@@ -92,6 +92,7 @@ Use the skin exam and a pressure injury risk tool such as Braden or Norton. Addr
 
 ## Course sources and references
 
+- Slides 10–11 compare Norton and Braden scoring. [Boehm 4 Skin & Pressure N1 FA STUDENT.pptx](../../resources/neuromuscular-skeletal-sensory/Boehm%204%20Skin%20%26%20Pressure%20N1%20FA%20STUDENT.pptx).
 - Group review — Neuro remediation sheet page 2 and group RON patient safety review.
 - Slides 20–27, medication effects, gait and assistive devices. Slides 20–31. [Boehm 5 Complications Mobility N1 FA STUDENT.pptx](../../resources/neuromuscular-skeletal-sensory/Boehm%205%20Complications%20Mobility%20N1%20FA%20STUDENT.pptx).
 - Slides 4–20. [Boehm 3 Mobility N1 FA STUDENT.pptx](../../resources/neuromuscular-skeletal-sensory/Boehm%203%20Mobility%20N1%20FA%20STUDENT.pptx).

@@ -16,6 +16,10 @@ Lying down shifts blood from dependent areas toward the chest. A heart with litt
 
 Right-sided congestion backs up into systemic veins. Look for neck vein distention, dependent pitting edema, abdominal fluid, and a rising weight. Both sides can be involved. Acute distress, pink frothy sputum, or rapidly increasing oxygen needs warrant emergency assistance. Support breathing and position upright if tolerated while following the emergency plan. [AHA heart failure signs and symptoms](https://www.heart.org/en/health-topics/heart-failure/warning-signs-of-heart-failure)
 
+![Heart failure, congestion and low cardiac output](heart-failure-flow.svg)
+
+**Text description:** Left-sided heart failure backs pressure into the lungs, producing orthopnea, paroxysmal nocturnal dyspnea, crackles, falling oxygen saturation, and in emergencies pink frothy sputum. Right-sided heart failure backs pressure into systemic veins, producing jugular vein distention, dependent pitting edema, rapid weight gain, and abdominal fluid. If cardiac output falls enough to impair oxygen delivery to tissues, cardiogenic shock can develop. Watch for new confusion, cool clammy hands, and falling urine output even before a striking drop in cuff blood pressure.
+
 ## Worked example — same ejection fraction, different volume
 
 A ventricle fills with 120 mL and ejects 72 mL. Its **ejection fraction (EF)** is **72 ÷ 120 = 60%**. A stiff ventricle fills with 70 mL and ejects 42 mL. Its EF is also **60%**. With an equal heart rate, the second heart would move less blood each minute in this example. EF is a percentage of the filled volume. Heart failure can occur with preserved EF when filling pressures are high. BNP or NT-proBNP can support assessment for heart failure, and echocardiography helps evaluate heart structure, filling, valves, and pumping. [AHA on ejection fraction](https://www.heart.org/en/health-topics/heart-failure/diagnosing-heart-failure/ejection-fraction-heart-failure-measurement)
@@ -31,7 +35,9 @@ Leon sits upright and says breathing is easier. You notice his hands are cool. H
 | Vascular tone or distribution | Sepsis or anaphylaxis can dilate vessels and cause fluid leakage in **distributive shock**. Skin may be warm early. |
 | Physical passage of blood | A large pulmonary embolus, cardiac tamponade, or tension pneumothorax can impede flow in **obstructive shock**. |
 
-The same low pressure can accompany all four. Increasing volume may help a patient with losses and worsen lung congestion in a patient with severe pump failure. Communicate lung findings, recent events and changes in mentation alongside pressure.
+Think back to Ari and Leon in the RAAS lesson. In both patients, the kidneys can respond to low flow by conserving sodium and water. In Ari, diarrhea depleted circulating volume. In Leon, retaining more fluid can raise pressure behind the struggling pump and worsen breathing.
+
+The same low pressure can accompany all four types of shock. Increasing volume may help a patient with losses and worsen lung congestion in a patient with severe pump failure. Communicate lung findings, recent events and changes in mentation alongside pressure.
 
 ## Back to Leon — what goes first in the report?
 
@@ -63,7 +69,7 @@ A patient’s legs are still swollen after treatment. Breathing has improved, bu
 
 ### Show the reasoning
 
-Escalate the change in organ function immediately. Reassess circulation, oxygenation, rhythm and current treatments. Congestion can improve while forward flow remains inadequate. Both halves of the story belong in the report.
+Escalate the change in organ function immediately. Reassess circulation, oxygenation, rhythm and current treatments. Congestion can improve while forward flow remains inadequate. Report the amount of urine over a stated interval and the change from usual alertness alongside the breathing response. Waiting for another weight would delay assessment of the brain and kidneys.
 
 ## Key terms at a glance
 

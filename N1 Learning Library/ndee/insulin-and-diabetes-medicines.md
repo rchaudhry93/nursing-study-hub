@@ -2,7 +2,7 @@
 
 [Library index](../README.md) · [Topic map](../topic-map.md)
 
-**Search terms:** rapid short intermediate long acting, lispro, regular, NPH, glargine, metformin, glipizide, SGLT2, GLP-1, CGM, insulin peaks, clear before cloudy, gliptin, glinide, glitazone, flozin, acarbose, colesevelam, contrast, empagliflozin, Jardiance, euglycemic DKA, pioglitazone, semaglutide, Humalog, Novolin R, Lantus
+**Search terms:** rapid short intermediate long acting, lispro, regular, NPH, glargine, metformin, glipizide, SGLT2, GLP-1, CGM, NPO, insulin peaks, clear before cloudy, gliptin, glinide, glitazone, flozin, acarbose, colesevelam, contrast, empagliflozin, Jardiance, euglycemic DKA, pioglitazone, semaglutide, Humalog, Novolin R, Lantus
 
 ## The lunch tray comes back untouched
 
@@ -12,7 +12,7 @@ A student asks, “Their glucose was already high. Why are we worried about a lo
 
 The reading tells you where Alex started. To predict what happens next, follow the dose and the meal. The lispro is already under the skin and will take effect. The carbohydrate it was meant to cover is still on the tray.
 
-**Check a current bedside glucose and alert the care and procedure teams now.** Report the insulin given, including the dose and time, and confirm Alex ate nothing. Arrange repeat checks and glucose support per protocol. If Alex develops hypoglycemia, treat it promptly by a route appropriate for the procedure plan and Alex’s ability to swallow. [ADA hospital diabetes standards](https://pmc.ncbi.nlm.nih.gov/articles/PMC12690180/)
+**Check a current bedside glucose and alert the care and procedure teams now.** Report the insulin given, including the dose and time, and confirm Alex ate nothing. Arrange repeat checks and glucose support per protocol. If Alex develops hypoglycemia while still NPO, treat it promptly per the nonoral rescue protocol and tell the procedure team. [ADA hospital diabetes standards](https://pmc.ncbi.nlm.nih.gov/articles/PMC12690180/)
 
 ## Rewind five minutes. Which order would change?
 
@@ -44,14 +44,25 @@ Three timing words help you predict when those lines might pull apart.
 - **Peak** asks when the effect is strongest.
 - **Duration** asks how long the dose can still affect glucose.
 
-| Subcutaneous insulin | Approximate onset, peak, and duration |
-| --- | --- |
-| Rapid-acting, such as lispro | 15 minutes → around 1 hour → 2–4 hours |
-| Short-acting regular insulin | 30 minutes → 2–3 hours → 3–6 hours |
-| Intermediate-acting NPH | 2–4 hours → 4–12 hours → 12–18 hours |
-| Long-acting glargine U-100 | About 2 hours → no pronounced peak → about 24 hours |
+Start with the **lecture estimates** from BOEHM DM slides 51–54. These are approximate patterns for subcutaneous doses. Use the actual product label and order for administration.
 
-Use these teaching estimates to look back at which doses might still be active. For an 8 a.m. NPH dose, the usual peak window starts around noon. A low at 2 p.m. could fit that timing. Ask about lunch, physical activity, and any insulin given since breakfast. Dose, product, injection site, and individual response can all change the timing. [CDC insulin action profiles](https://www.cdc.gov/diabetes/about/how-to-use-insulin.html)
+| Insulin | Onset → peak → duration |
+| --- | --- |
+| Rapid-acting lispro (Humalog) | 5–15 minutes → 1–2 hours → about 4–6 hours |
+| Rapid-acting aspart (NovoLog) | About 15 minutes → 40–50 minutes → 3–5 hours |
+| Short-acting regular (Novolin R) | 30–60 minutes → 2–3 hours → 4–6 hours |
+| Intermediate-acting NPH | 1–4 hours → 6–8 hours → 12–16 hours |
+| Long-acting glargine U-100 | Gradual background effect → no pronounced peak → about 24 hours |
+
+At 8 a.m., a patient receives regular insulin and NPH. Add the peak intervals to the injection time. The class estimates put the strongest effect of regular insulin around **10–11 a.m.** and NPH around **2–4 p.m.** If lunch is missed, the morning NPH is still working when the expected carbohydrate fails to arrive.
+
+**Reading the diagram.** The curves below use CDC class estimates. Their NPH peak window of 4–12 hours includes the lecture’s 6–8 hours. The diagram also shows a shorter rapid-acting duration. When comparing the slides and the curves, focus on the sequence. Check glucose whenever symptoms appear, even outside a predicted peak.
+
+![Subcutaneous insulin action timelines](insulin-timing.svg)
+
+**Text description:** Timeline curves across 24 hours compare four subcutaneous insulin classes. Rapid-acting lispro starts in about 15 minutes, peaks sharply near 1 hour, and lasts 2–4 hours. Short-acting regular insulin starts in about 30 minutes, peaks at 2–3 hours, and lasts 3–6 hours. Intermediate-acting NPH starts in 2–4 hours, peaks broadly at 4–12 hours, and lasts 12–18 hours. Long-acting glargine U-100 starts near 2 hours and maintains a flat background profile for about 24 hours.
+
+Ask about recent meals, physical activity and all insulin given since breakfast. Dose, product, injection site, and individual response can all change the timing. [CDC insulin action profiles](https://www.cdc.gov/diabetes/about/how-to-use-insulin.html)
 
 **When giving a dose with food**, check the exact product label and order. For a subcutaneous meal dose, Humalog is given in the 15 minutes before eating or right after the meal. Novolin R is generally given about 30 minutes before eating. IV regular insulin follows a separate monitored protocol. [Humalog prescribing information](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c8ecbd7a-0e22-4fc7-a503-faa58c1b6f3f) · [Novolin R prescribing information](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=aee7f1f3-612c-4027-8ce9-4fd1f41eed71)
 
@@ -61,13 +72,13 @@ Use these teaching estimates to look back at which doses might still be active. 
 - **Check the pen, site, and storage date.** Use one pen per patient, even when changing needles. Rotate injection sites and avoid thickened or lumpy areas where absorption can be unpredictable. Protect insulin from freezing and excessive heat, and mark the product’s in-use discard date. [Lantus prescribing information](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6328c99d-d75f-43ef-b19e-7e71f91e57f6)
 - **Check the blood when symptoms and the sensor disagree.** A continuous glucose monitor (CGM) measures glucose in fluid between cells. During a rapid change, that reading can lag behind blood glucose. If a patient feels shaky despite a reassuring sensor reading, obtain a bedside blood glucose promptly per protocol. [ADA diabetes technology standards](https://pmc.ncbi.nlm.nih.gov/articles/PMC12690173/)
 
-## Why does “clear before cloudy” matter?
+## Worked example — mixing regular and NPH (“clear before cloudy”)
 
 In a skills lab, the order calls for **6 units of regular insulin and 12 units of NPH**. You’ve verified that the exact U-100 vials, syringe, and local policy permit mixing. You draw up the regular insulin first. Where should the plunger finish after adding the NPH?
 
 At **18 units**. The first 6 units are already in the syringe. If you stop at 12, you’ve added only 6 units of NPH.
 
-Drawing the clear regular insulin first keeps cloudy NPH out of the regular vial, where it could change the action of future doses. Verify compatibility before using “clear before cloudy.” **Glargine stays separate**, even though it’s clear. [Novolin R prescribing information](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=aee7f1f3-612c-4027-8ce9-4fd1f41eed71) · [Lantus prescribing information](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6328c99d-d75f-43ef-b19e-7e71f91e57f6)
+Drawing the clear regular insulin first keeps cloudy NPH out of the regular vial, where it could change the action of future doses. Verify compatibility before using “clear before cloudy.” For example, Novolin R can be mixed with Novolin N and the mixture is injected immediately. **Glargine stays separate**, even though it’s clear. [Novolin R prescribing information](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=aee7f1f3-612c-4027-8ce9-4fd1f41eed71) · [Lantus prescribing information](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6328c99d-d75f-43ef-b19e-7e71f91e57f6)
 
 ## Now skip lunch again. This time, the patient took a pill.
 
@@ -79,7 +90,7 @@ Picture two patients who both miss lunch. One took glipizide. The other takes me
 
 ### What if the procedure involves contrast?
 
-For iodinated contrast, check the estimated glomerular filtration rate (eGFR), whether there’s acute kidney injury, how the contrast will be given, and the imaging protocol. If kidney function declines, metformin can accumulate. If the plan calls for holding it, verify when to recheck kidney function and what result the team needs before restarting. U.S. labeling calls for a recheck 48 hours after imaging when metformin is held for contrast and a restart once kidney function is stable. [Metformin prescribing information](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ed6e6f87-ddd7-4c9d-a263-47154d3a9478)
+For iodinated contrast, check the estimated glomerular filtration rate (eGFR), whether there’s acute kidney injury, how the contrast will be given, and the imaging protocol. If kidney function declines, metformin can accumulate. If the plan calls for holding it, verify when to recheck kidney function and what result the team needs before restarting. U.S. labeling calls for a recheck 48 hours after imaging when metformin is held for contrast and a restart once kidney function is stable. See [Medication decisions when meals, ECGs or kidney function change](medication-lab-trends.md) for eGFR thresholds and an acute kidney-trend walkthrough. [Metformin prescribing information](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ed6e6f87-ddd7-4c9d-a263-47154d3a9478)
 
 ## Follow the medicine to the organ
 
@@ -142,7 +153,7 @@ An alert patient who can swallow safely takes acarbose and glipizide, then misse
 
 ### Show the reasoning
 
-Glipizide stimulates insulin release. Acarbose slows the breakdown of table sugar. Give oral glucose (dextrose) according to the hypoglycemia protocol and recheck in 15 minutes. The intestine can absorb glucose directly. [Acarbose prescribing information](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d1b627e1-d78d-47dd-93f5-2bf4998466ba)
+Glipizide stimulates insulin release. Acarbose slows the breakdown of table sugar. Give oral glucose (dextrose) according to the hypoglycemia protocol and recheck in 15 minutes. The intestine can absorb glucose directly. Continue monitoring after recovery because glipizide can contribute to another low. [Acarbose prescribing information](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d1b627e1-d78d-47dd-93f5-2bf4998466ba)
 
 ## Key terms at a glance
 

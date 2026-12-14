@@ -7,7 +7,16 @@ const cards=JSON.parse(hub.match(/id="flashcard-data">([\s\S]*?)<\/script>/)[1])
 const recall=JSON.parse(html.match(/const games=(.*);/)[1]).recall
 const deck=cards.filter(c=>c.deck==="N1 Comprehensive Final")
 assert.equal(deck.length,recall.length)
-for(const c of cards)assert(c.question.trim()&&c.answer.trim())
+const prompts = new Set(), identities = new Set()
+for (const c of cards) {
+ const q = (c.reviewQuestion ?? c.question).trim().toLowerCase().replace(/\s+/g, " ")
+ assert(q && (c.reviewAnswer ?? c.answer).trim())
+ assert(!prompts.has(q), "Repeated visible question: " + q)
+ prompts.add(q)
+ const id = [c.deck,c.question,c.answer].join("|")
+ assert(!identities.has(id), "Duplicate saved card key: " + q)
+ identities.add(id)
+}
 for(const r of recall){
  const card=deck.find(c=>(c.reviewQuestion??c.question)===r.title)
  assert(card?.explanation,r.title)
@@ -23,6 +32,12 @@ const memory=new Map([
   [legacyPrefix + "mastered", JSON.stringify(["hard-match-0"])],
   [legacyPrefix + "flagged-rounds", JSON.stringify(["cases-0","hard-cases-0"])],
 ])
+const topicOptions = hub.match(/<select id="flashcard-topic">([\s\S]*?)<\/select>/)[1]
+const reversedTopics = [...topicOptions.matchAll(/<option>([^<]+)<\/option>/g)].map(match => match[1]).reverse()
+const shortcuts = [...hub.matchAll(/data-practice-topic="([^"]+)"/g)].map(match => match[1])
+assert.equal(shortcuts.length, 6)
+assert.deepEqual(new Set(shortcuts), new Set(reversedTopics))
+assert(hub.includes("cardTopic.value = link.dataset.practiceTopic;"))
 function runArcade(source, checks, storage = memory) {
  let click
  const document={querySelector:el,createElement:el,querySelectorAll:()=>[],body:el(),addEventListener:(name,cb)=>{if(name==='click')click=cb}}
@@ -77,7 +92,8 @@ startRound(symptom);
 session.state.symptomLocations = session.state.symptomClues.map(clue=>clue[1]);
 interaction("symptom-check","check");
 assert(app.innerHTML.includes('data-insert-chart="cases-lunch-is-untouched"'));
-toggleRoundFlag("cases-lunch-is-untouched");
+setRoundFlag("cases-lunch-is-untouched", false);
+setRoundFlag("cases-lunch-is-untouched", false);
 `)
 runArcade(script, String.raw`
 assert(!flaggedRounds.has("cases-lunch-is-untouched"));
@@ -97,6 +113,19 @@ for(const h of [false,true]){
   all++;startRound(r.key);
   const st=session.state,d=r.data,m=r.mode.id;
   assert(d.guide.every(p=>guidePages[p]),r.key);
+  if (m==="cases" || m==="priority") {
+    assert.equal(new Set(d.choices).size,d.choices.length,r.key)
+    assert.equal(d.reasons.length,d.choices.length-1,r.key)
+    assert([d.why,...d.reasons].every(reason=>reason.trim().length>10),r.key)
+  }
+  if (m==="symptoms") {
+    const reasons = itemNotes[r.key.replace(/^hard-/,"")]
+    for (const variant of d.variants) {
+      for (const [label,group] of variant) {
+        assert(group>=-1 && group<d.groups.length && reasons[label]?.trim(),r.key+" "+label)
+      }
+    }
+  }
   const check=()=>{const review=roundExplanation(r,st);assert(review.length>80&&!/undefined|\[object Object\]/.test(review+app.innerHTML),r.key)};
   check();
   switch(m){
@@ -118,6 +147,11 @@ for(const h of [false,true]){
  }
 }
 assert.equal(all,everyRound.length);
+const sepsisRound = byKey.get("detective-recognize-deterioration-with-infection");
+assert(roundExplanation(sepsisRound, fresh(sepsisRound)).includes("sepsis response pathway"));
+const rolesRound = byKey.get("clusters-roles-in-patient-care");
+assert(roundExplanation(rolesRound, fresh(rolesRound)).includes("Related comparisons"));
+assert(roundExplanation(rolesRound, fresh(rolesRound)).includes("ANA Code of Ethics"));
 console.log(all,"rounds checked");
 let counts={};
 for (const hard of [false,true]) {

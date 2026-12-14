@@ -2,7 +2,7 @@
 
 [Library index](../README.md) · [Topic map](../topic-map.md)
 
-**Search terms:** K+, hypokalemia, hyperkalemia, U wave, peaked T, hemolysis, arrhythmia, potassium replacement, insulin and dextrose, salt substitute, peaked T wave, insulin shift
+**Search terms:** K+, hypokalemia, hyperkalemia, ECG, QRS, U wave, peaked T, hemolysis, arrhythmia, potassium replacement, insulin and dextrose, salt substitute, peaked T wave, insulin shift
 
 ## Two patients say their legs feel heavy
 
@@ -18,7 +18,7 @@ When potassium outside a skeletal muscle cell falls, that cell may start farther
 
 When potassium outside the cell rises, the resting voltage becomes less negative. If the membrane stays in that state, some of the sodium channels it needs for another impulse become unavailable. Conduction can slow. That helps explain how Devin and Lucia can both feel weak.
 
-![Low and high potassium](potassium-comparison.png)
+![Low and high potassium](potassium-comparison.svg)
 
 **Text description:** Low potassium commonly follows losses or movement into cells. ECG clues include flattened T waves and prominent U waves. High potassium commonly follows impaired excretion or movement out of cells. ECG clues include peaked T waves or a wider QRS. Both can cause weakness and dangerous rhythms.
 
@@ -33,7 +33,9 @@ A common adult reference range is **3.5–5.0 mmol/L**. Use the reporting lab’
 
 ### What does the ECG add?
 
-Lucia’s tracing shows a flattened T wave and a prominent **U wave**, the small deflection after the T wave. ST depression can also occur with hypokalemia. In hyperkalemia, you may see tall, peaked T waves or a widened QRS. Dangerous hyperkalemia can also have a near-normal tracing. Devin’s **6.6 mmol/L** warrants immediate escalation and cardiac monitoring even if those findings are absent. [Merck Manual on hypokalemia](https://www.merckmanuals.com/professional/nephrology/electrolyte-disorders/hypokalemia) · [UK Kidney Association hyperkalemia guideline](https://guidelines.ukkidney.org/hyperkalaemia/)
+Lucia’s tracing shows a flattened T wave and a prominent **U wave**, the small deflection after the T wave. ST depression can also occur with hypokalemia. Report Lucia’s **2.8 mmol/L**, weakness and ECG changes immediately and maintain rhythm monitoring while the team addresses the losses and replacement.
+
+In hyperkalemia, you may see tall, peaked T waves or a widened QRS. Dangerous hyperkalemia can also have a near-normal tracing. Devin’s **6.6 mmol/L** warrants immediate escalation and cardiac monitoring even if those findings are absent. [Merck Manual on hypokalemia](https://www.merckmanuals.com/professional/nephrology/electrolyte-disorders/hypokalemia) · [UK Kidney Association hyperkalemia guideline](https://guidelines.ukkidney.org/hyperkalaemia/)
 
 ## Is the potassium gone or has it moved?
 
@@ -59,7 +61,7 @@ Keep track of what each part of the treatment does. A safer rhythm and a lower l
 | Lower potassium in the blood quickly | Insulin shifts potassium into cells. Dextrose helps prevent treatment-related hypoglycemia. Follow glucose and potassium after treatment. |
 | Remove potassium from the body | The team may use dialysis, a potassium binder, or urinary removal when appropriate. For severe hyperkalemia after missed dialysis, the team needs an urgent dialysis assessment. |
 
-What if Devin’s repeat potassium falls after insulin? The shift buys time. The level may rise again as that effect wears off, especially if the excess potassium still needs to be removed. [UK Kidney Association hyperkalemia guideline](https://guidelines.ukkidney.org/hyperkalaemia/)
+What if Devin’s repeat potassium falls after insulin? The shift buys time. In the insulin and dextrose pair, insulin moves potassium into cells and dextrose helps protect blood glucose. Dextrose alone cannot reliably replace the ordered pair. The level may rise again as that effect wears off, especially if the excess potassium still needs to be removed. [UK Kidney Association hyperkalemia guideline](https://guidelines.ukkidney.org/hyperkalaemia/)
 
 ## What if the sample was hemolyzed?
 
@@ -135,3 +137,4 @@ Insulin can keep lowering glucose after the initial dextrose effect. Potassium c
 - [Reading CBC, clotting and kidney results together](../protection-and-regulation/lab-trends.md)
 - [Beta blockers, digoxin and the PR interval](../oxygen-circulation/rate-and-conduction.md)
 - [Blood pressure medicines, diuretics and potassium](../oxygen-circulation/pressure-and-diuretics.md)
+- [Medication decisions when meals, ECGs or kidney function change](medication-lab-trends.md)

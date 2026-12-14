@@ -10,7 +10,7 @@ Lina works rotating shifts, wants a baby in a few years, and sometimes sees flas
 
 ## Move the decision into an ordinary week
 
-Ask when the patient wants to think about contraception. At each sexual encounter, external or internal condoms can reduce STI transmission as well as pregnancy risk. A diaphragm or cervical cap covers the cervix but does not offer equivalent STI protection. A condom can accompany another contraceptive method.
+Ask which tasks fit the patient’s routine. At each sexual encounter, external or internal condoms can reduce STI transmission as well as pregnancy risk. A diaphragm or cervical cap covers the cervix but does not offer equivalent STI protection. For example, a patient can choose an implant for ongoing pregnancy prevention and an external **or** internal condom for STI risk reduction. Using an external and internal condom together can cause tearing. [CDC condom guidance](https://www.cdc.gov/condom-use/resources/internal.html)
 
 If the patient prefers a daily method, discuss the particular progestin-only pill’s timing and missed-dose instructions. Depot medroxyprogesterone (DMPA) replaces a daily task with repeat injections. Ask about access to appointments and how soon pregnancy might be desired after stopping.
 
@@ -20,7 +20,7 @@ An etonogestrel implant such as Nexplanon suppresses ovulation. A hormonal IUD m
 
 A breastfeeding patient asks whether the absence of periods protects them. Ovulation can precede the first period. **Lactational amenorrhea (LAM)** requires all three conditions together. The infant is under six months, periods have not returned, and breastfeeding is full or nearly full with intervals no longer than four hours by day or six hours at night. Ask about actual feeds, including nights and time away from the baby. Discuss another method before relying on a pattern that has changed. [CDC on LAM](https://www.cdc.gov/contraception/hcp/usmec/lactational-amenorrhea-method.html)
 
-Likewise a basal temperature rise usually confirms ovulation after it happens. The Billings method follows cervical mucus changes to recognize fertile days. Neither observation should be improvised as a guarantee. After unprotected intercourse, discuss emergency contraception promptly because options depend on timing. Sterilization is intended to be permanent, and vasectomy needs follow-up confirmation before reliance.
+A sustained rise in basal temperature can suggest ovulation has already occurred. The Billings method follows cervical mucus changes to recognize fertile days. Neither observation should be improvised as a guarantee. After unprotected intercourse, discuss emergency contraception promptly because options depend on timing. Sterilization is intended to be permanent, and vasectomy needs follow-up confirmation before reliance.
 
 ## What changes when the goal becomes pregnancy?
 
@@ -58,7 +58,7 @@ Discuss a long-acting reversible method if it fits their preferences, and discus
 
 ### 3. What changes when the baby sleeps longer?
 
-A four-month-old now sleeps eight hours at night. The parent has no periods and breastfeeds exclusively. What changes for LAM?
+A four-month-old now goes eight hours between breastfeeds overnight. The parent has no periods and breastfeeds exclusively. What changes for LAM?
 
 ### Show the reasoning
 

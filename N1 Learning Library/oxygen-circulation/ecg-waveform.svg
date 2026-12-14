@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="336" viewBox="0 0 680 336" role="img" aria-labelledby="t d">
+  <title id="t">ECG waveform and key intervals</title>
+  <desc id="d">An ECG beat showing P wave, QRS complex, T wave, PR interval (0.12 to 0.20 seconds), narrow QRS (under 0.12 seconds), ST segment, and QT interval.</desc>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#0a5d60"/>
+    </marker>
+    <marker id="arr-muted" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#4f6d75"/>
+    </marker>
+    <marker id="arr-warn" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#a84a2a"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="680" height="336" rx="14" fill="#eef6f6"/>
+  <text x="24" y="38" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="750" fill="#102a36">An ECG beat and its intervals</text>
+  <rect x="24" y="58" width="632" height="238" rx="12" fill="#ffffff" stroke="#bdd4d4" stroke-width="1.5"/>
+  <line x1="40" y1="74" x2="40" y2="242" stroke="#d8e6e6" stroke-width="1.2"/>
+  <line x1="64" y1="74" x2="64" y2="242" stroke="#edf4f4" stroke-width="0.8"/>
+  <line x1="88" y1="74" x2="88" y2="242" stroke="#edf4f4" stroke-width="0.8"/>
+  <line x1="112" y1="74" x2="112" y2="242" stroke="#edf4f4" stroke-width="0.8"/>
+  <line x1="136" y1="74" x2="136" y2="242" stroke="#edf4f4" stroke-width="0.8"/>
+  <line x1="160" y1="74" x2="160" y2="242" stroke="#d8e6e6" stroke-width="1.2"/>
+  <line x1="184" y1="74" x2="184" y2="242" stroke="#edf4f4" stroke-width="0.8"/>
+  <line x1="208" y1="74" x2="208" y2="242" stroke="#edf4f4" stroke-width="0.8"/>
+  <line x1="232" y1="74" x2="232" y2="242" stroke="#edf4f4" stroke-width="0.8"/>
+  <line x1="256" y1="74" x2="256" y2="242" stroke="#edf4f4" stroke-width="0.8"/>
+  <line x1="280" y1="74" x2="280" y2="242" stroke="#d8e6e6" stroke-width="1.2"/>
+  <line x1="304" y1="74" x2="304" y2="242" stroke="#edf4f4" stroke-width="0.8"/>
+  <line x1="328" y1="74" x2="328" y2="242" stroke="#edf4f4" stroke-width="0.8"/>
+  <line x1="352" y1="74" x2="352" y2="242" stroke="#edf4f4" stroke-width="0.8"/>
+  <line x1="376" y1="74" x2="376" y2="242" stroke="#edf4f4" stroke-width="0.8"/>
+  <line x1="400" y1="74" x2="400" y2="242" stroke="#d8e6e6" stroke-width="1.2"/>
+  <line x1="424" y1="74" x2="424" y2="242" stroke="#edf4f4" stroke-width="0.8"/>
+  <line x1="448" y1="74" x2="448" y2="242" stroke="#edf4f4" stroke-width="0.8"/>
+  <line x1="472" y1="74" x2="472" y2="242" stroke="#edf4f4" stroke-width="0.8"/>
+  <line x1="496" y1="74" x2="496" y2="242" stroke="#edf4f4" stroke-width="0.8"/>
+  <line x1="520" y1="74" x2="520" y2="242" stroke="#d8e6e6" stroke-width="1.2"/>
+  <line x1="544" y1="74" x2="544" y2="242" stroke="#edf4f4" stroke-width="0.8"/>
+  <line x1="568" y1="74" x2="568" y2="242" stroke="#edf4f4" stroke-width="0.8"/>
+  <line x1="592" y1="74" x2="592" y2="242" stroke="#edf4f4" stroke-width="0.8"/>
+  <line x1="616" y1="74" x2="616" y2="242" stroke="#edf4f4" stroke-width="0.8"/>
+  <line x1="640" y1="74" x2="640" y2="242" stroke="#d8e6e6" stroke-width="1.2"/>
+  <line x1="40" y1="74" x2="640" y2="74" stroke="#d8e6e6" stroke-width="1.2"/>
+  <line x1="40" y1="98" x2="640" y2="98" stroke="#edf4f4" stroke-width="0.8"/>
+  <line x1="40" y1="122" x2="640" y2="122" stroke="#edf4f4" stroke-width="0.8"/>
+  <line x1="40" y1="146" x2="640" y2="146" stroke="#edf4f4" stroke-width="0.8"/>
+  <line x1="40" y1="170" x2="640" y2="170" stroke="#edf4f4" stroke-width="0.8"/>
+  <line x1="40" y1="194" x2="640" y2="194" stroke="#d8e6e6" stroke-width="1.2"/>
+  <line x1="40" y1="218" x2="640" y2="218" stroke="#edf4f4" stroke-width="0.8"/>
+  <line x1="40" y1="242" x2="640" y2="242" stroke="#edf4f4" stroke-width="0.8"/>
+  <path d="M 40 182 L 112 182 C 128 182 132 148 148 148 C 164 148 168 182 184 182 L 208 182 L 217 196 L 232 90 L 247 214 L 256 182 L 328 182 C 350 182 362 142 388 142 C 414 142 426 182 448 182 L 640 182" fill="none" stroke="#0a5d60" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="148" y="136" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="750" fill="#102a36" text-anchor="middle">P</text>
+  <text x="274" y="106" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="750" fill="#102a36">QRS</text>
+  <text x="388" y="130" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="750" fill="#102a36" text-anchor="middle">T</text>
+  <line x1="258" y1="168" x2="326" y2="168" stroke="#1b5e91" stroke-width="1.8"/>
+  <line x1="258" y1="163" x2="258" y2="173" stroke="#1b5e91" stroke-width="1.8"/>
+  <line x1="326" y1="163" x2="326" y2="173" stroke="#1b5e91" stroke-width="1.8"/>
+  <text x="292" y="160" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#1b5e91" text-anchor="middle">ST segment</text>
+  <line x1="112" y1="224" x2="208" y2="224" stroke="#0a5d60" stroke-width="1.8"/>
+  <line x1="112" y1="218" x2="112" y2="230" stroke="#0a5d60" stroke-width="1.8"/>
+  <line x1="208" y1="218" x2="208" y2="230" stroke="#0a5d60" stroke-width="1.8"/>
+  <text x="160" y="247" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0a5d60" text-anchor="middle">PR (0.12–0.20 s)</text>
+  <line x1="208" y1="224" x2="256" y2="224" stroke="#a84a2a" stroke-width="1.8"/>
+  <line x1="256" y1="218" x2="256" y2="230" stroke="#a84a2a" stroke-width="1.8"/>
+  <text x="266" y="229" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#a84a2a">QRS (&lt;0.12 s)</text>
+  <line x1="208" y1="264" x2="448" y2="264" stroke="#4f6d75" stroke-width="1.8"/>
+  <line x1="208" y1="258" x2="208" y2="270" stroke="#4f6d75" stroke-width="1.8"/>
+  <line x1="448" y1="258" x2="448" y2="270" stroke="#4f6d75" stroke-width="1.8"/>
+  <text x="328" y="284" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#4f6d75" text-anchor="middle">QT interval (ventricular activation &amp; recovery)</text>
+  <rect x="466" y="82" width="164" height="58" rx="8" fill="#eef6f6" stroke="#bdd4d4" stroke-width="1"/>
+  <text x="478" y="102" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#102a36">Standard paper (25 mm/s)</text>
+  <text x="478" y="119" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#1c3540">1 small box = 0.04 s</text>
+  <text x="478" y="134" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#1c3540">1 large box = 0.20 s</text>
+  <text x="24" y="318" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#46606a">Teaching sketch · verify rhythm regularity and measure durations on calibrated ECG paper</text>
+</svg>

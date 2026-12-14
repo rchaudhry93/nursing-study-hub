@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="534" viewBox="0 0 540 534" role="img" aria-labelledby="t d">
+  <title id="t">Clinical judgment cycle</title>
+  <desc id="d">Assess, prioritize, plan, act, and reassess cues in a repeating cycle.</desc>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#0a5d60"/>
+    </marker>
+    <marker id="arr-muted" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#4f6d75"/>
+    </marker>
+    <marker id="arr-warn" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#a84a2a"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="540" height="534" rx="14" fill="#eef6f6"/>
+  <text x="24" y="36" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="750" fill="#102a36">Clinical judgment cycle</text>
+  <rect x="24" y="58" width="462" height="64" rx="12" fill="#ffffff" stroke="#bdd4d4" stroke-width="1.5"/>
+  <text x="42" y="85" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#0a5d60">Assess</text>
+  <text x="42" y="106" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" fill="#1c3540">Observe and verify cues</text>
+  <line x1="255" y1="125" x2="255" y2="145" stroke="#0a5d60" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="24" y="150" width="462" height="64" rx="12" fill="#ffffff" stroke="#bdd4d4" stroke-width="1.5"/>
+  <text x="42" y="177" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#0a5d60">Prioritize</text>
+  <text x="42" y="198" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" fill="#1c3540">Identify the most urgent problem</text>
+  <line x1="255" y1="217" x2="255" y2="237" stroke="#0a5d60" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="24" y="242" width="462" height="64" rx="12" fill="#ffffff" stroke="#bdd4d4" stroke-width="1.5"/>
+  <text x="42" y="269" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#0a5d60">Plan</text>
+  <text x="42" y="290" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" fill="#1c3540">Choose a measurable outcome</text>
+  <line x1="255" y1="309" x2="255" y2="329" stroke="#0a5d60" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="24" y="334" width="462" height="64" rx="12" fill="#ffffff" stroke="#bdd4d4" stroke-width="1.5"/>
+  <text x="42" y="361" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#0a5d60">Act</text>
+  <text x="42" y="382" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" fill="#1c3540">Implement safe care</text>
+  <line x1="255" y1="401" x2="255" y2="421" stroke="#0a5d60" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="24" y="426" width="462" height="84" rx="12" fill="#faf0d8" stroke="#d4b572" stroke-width="1.5"/>
+  <text x="42" y="453" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#0a5d60">Reassess</text>
+  <text x="42" y="474" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" fill="#1c3540">Compare with baseline</text>
+  <text x="42" y="494" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" fill="#1c3540">Revise the plan if needed</text>
+  <path d="M 486 468 L 518 468 L 518 90 L 492 90" fill="none" stroke="#4f6d75" stroke-width="1.8" stroke-dasharray="5 4" marker-end="url(#arr-muted)"/>
+  <text x="512" y="279" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#4f6d75" text-anchor="middle" transform="rotate(-90 512 279)">Re-evaluate cycle</text>
+</svg>

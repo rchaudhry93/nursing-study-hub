@@ -6,11 +6,11 @@
 
 ## The contractions are five minutes apart. What else do you ask?
 
-Tessa calls at 39 weeks to say the contractions are five minutes apart. A friend told her to wait until she can’t talk through them. Ask how long they last, what else has changed, and whether there’s leaking fluid, bleeding, or reduced movement. The interval is one clue. Progressive cervical change helps the obstetric team assess labor.
+Tessa calls at 39 weeks to say the contractions are five minutes apart. A friend told her to wait until she can’t talk through them. Ask how long they last, what else has changed, and whether there’s leaking fluid, bleeding, or reduced movement. If one contraction starts at 8:00 and ends at 8:00:45, and the next starts at 8:05, the duration is 45 seconds and the frequency is every five minutes. Neither tells you how far the cervix has opened. Progressive cervical change helps the obstetric team assess labor.
 
 ## How a contraction changes the route out
 
-Imagine a thick, narrow opening that must become thin and wide. As labor progresses the cervix shortens and thins (effacement), then opens further (dilation). Pressure from the presenting part and coordinated contractions help produce that change. Painful tightening can occur without progressive change. The obstetric team compares examinations and the maternal and fetal response over time.
+Imagine a thick, narrow opening that must become thin and wide. As labor progresses the cervix shortens and thins (effacement, charted as a percentage) and opens (dilation, charted in centimeters). These changes can overlap. Pressure from the presenting part and coordinated contractions help produce that change. Painful tightening can occur without progressive change. The obstetric team compares examinations and the maternal and fetal response over time.
 
 Ask how far along the pregnancy is, how long each contraction lasts and the interval from the start of one to the start of the next. Ask about leaking fluid, bleeding and usual fetal movement. Follow obstetric triage instructions promptly. Reduced movement or heavy bleeding changes urgency regardless of the interval. Support position changes, breathing, a chosen support person and the agreed analgesia plan.
 
@@ -18,7 +18,7 @@ Ask how far along the pregnancy is, how long each contraction lasts and the inte
 
 Before birth the placenta handles gas exchange. The lungs are fluid-filled and relatively little blood flows through them. As the newborn takes effective breaths, air enters the sacs, lung vessels relax and more blood flows through to collect oxygen. Breathing and circulation change together.
 
-Observe breathing or crying and muscle tone immediately. Poor tone, apnea, or gasping needs prompt neonatal team evaluation and support. For a stable newborn, dry and keep warm with monitored skin-to-skin contact and a visible, unobstructed airway. Evaporation removes heat. Replacing that heat consumes glucose and oxygen during transition. Clear secretions when they obstruct ventilation and follow the neonatal protocol. [AHA neonatal resuscitation guidance](https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/neonatal-resuscitation/)
+Observe breathing or crying and muscle tone immediately. Poor tone, apnea, or gasping needs prompt neonatal team evaluation and support. After initial steps, the trained neonatal team starts assisted ventilation within the first minute of birth for a newborn who is apneic, gasping, or whose heart rate stays below 100/min. For a stable newborn, dry and keep warm with monitored skin-to-skin contact and a visible, unobstructed airway. Evaporation removes heat. Replacing that heat consumes glucose and oxygen during transition. Clear secretions when they obstruct ventilation and follow the neonatal protocol. [AHA/AAP neonatal resuscitation guidance](https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/neonatal-resuscitation)
 
 ## Why can a premature newborn struggle even when the airway is open?
 
@@ -32,7 +32,9 @@ One newborn cries strongly, flexes arms and legs and starts rooting. Another is 
 
 The first infant’s breathing and tone support continued observation and feeding help. The second needs immediate resuscitation assessment. Occasional gasps cannot reliably inflate the lungs.
 
-Once stable, verify identity, observe latch or coordinated bottle feeding, and track urine and stool. Explain that vitamin K helps prevent bleeding and eye prophylaxis helps prevent certain serious infections. Check maternal hepatitis B results and the current newborn prevention plan. When the caregiver becomes sleepy, place the baby on their back on a separate, firm, flat sleep surface free of loose bedding and objects.
+Once stable, verify identity, observe latch or coordinated bottle feeding, and track urine and stool. Explain that vitamin K helps prevent bleeding and eye prophylaxis helps prevent certain serious infections. When the caregiver becomes sleepy, place the baby on their back on a separate, firm, flat sleep surface free of loose bedding and objects.
+
+**Additional safety context for newborn prophylaxis.** Check the birth parent’s hepatitis B surface antigen (HBsAg) result. A positive result means the newborn needs single-antigen hepatitis B vaccine and hepatitis B immune globulin (HBIG) in separate limbs within **12 hours**. If the result is unknown, notify the team promptly and verify the vaccine is given within the same 12-hour window. An infant under **2,000 g** also needs HBIG within 12 hours when the result is unknown. For an infant weighing 2,000 g or more, verify the urgent maternal test and HBIG follow-up plan. [CDC hepatitis B vaccination schedule notes](https://www.cdc.gov/vaccines/hcp/imz-schedules/child-adolescent-notes.html)
 
 ## Why does a healthy newborn receive two different preventive medicines?
 
@@ -62,7 +64,7 @@ At term, a patient calls about irregular contractions and says the baby is movin
 
 ### Show the reasoning
 
-Direct the patient to prompt obstetric triage according to the local plan. Report the movement change and any leaking fluid, bleeding, or other symptoms. The contraction interval doesn’t settle the concern about reduced movement.
+Direct the patient to obstetric triage now according to the local plan. Report the movement change and any leaking fluid, bleeding, or other symptoms. The contraction interval doesn’t settle the concern about reduced movement.
 
 ### 2. Why are vitamin K and eye ointment given for different reasons?
 

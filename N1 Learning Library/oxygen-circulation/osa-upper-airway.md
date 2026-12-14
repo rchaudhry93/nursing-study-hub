@@ -32,15 +32,19 @@ A child who snored before tonsil surgery now keeps swallowing while resting. The
 
 Blood can trickle down the back of the throat and be swallowed. The pulse may be rising to compensate for blood loss. Assess airway and circulation and urgently alert the surgical or emergency team. [Children’s Hospital of Philadelphia post-tonsillectomy bleeding pathway](https://www.chop.edu/clinical-pathway/postoperative-tonsillectomy-adenoidectomy-bleed-clinical-pathway)
 
-With an ordinary upper respiratory illness, inflammation in the nose (rhinitis), throat (pharyngitis), tonsils or adenoids can make eating and sleeping uncomfortable. Check intake, hydration and swallowing. Testing helps distinguish bacterial causes that may need antibiotics from viral illness. Drooling with inability to swallow, noisy inspiration or increasing retractions changes the question from “What caused this?” to “Can this child keep the airway open?” Seek immediate airway help.
+## How does a sore throat change the airway assessment?
+
+With an ordinary upper respiratory illness, inflammation in the nose (rhinitis), throat (pharyngitis), tonsils or adenoids can make eating and sleeping uncomfortable. Check intake, hydration and swallowing. In a stable patient, a rapid strep test can help identify group A streptococcal pharyngitis when indicated. Fever and redness alone reflect inflammation that can occur with either bacterial or viral illness. This is why relief of throat pain and a decision about antibiotics are separate questions.
+
+Drooling with inability to swallow, noisy inspiration or increasing retractions changes the question from “What caused this?” to “Can this child keep the airway open?” Seek immediate airway help.
 
 ## What exactly is the cold medicine trying to change?
 
-A person with a blocked nose and thick secretions asks for a cough suppressant. Ask which symptom keeps them awake. Oxymetazoline constricts vessels locally in the nose. Prolonged use can cause rebound congestion, so follow the short label limit. Oral pseudoephedrine can raise pressure or cause palpitations. Review hypertension and interactions. Guaifenesin helps loosen mucus, while dextromethorphan dampens the cough reflex. Consider whether the patient needs to clear secretions and check for duplicate ingredients or interacting medicines.
-
-With obstructive sleep apnea, ask about bedtime alcohol, sedatives and position. More relaxed throat tissue and lying on the back can worsen collapse in susceptible people. Discuss prescribed support and safe positioning with the team.
+An adult with a blocked nose and thick secretions asks for a cough suppressant. Ask which symptom keeps them awake. Oxymetazoline constricts vessels locally in the nose. Prolonged use can cause rebound congestion, so follow the short label limit. Oral pseudoephedrine can raise pressure or cause palpitations. Review hypertension and interactions. Guaifenesin helps loosen mucus, while dextromethorphan dampens the cough reflex. Consider whether the patient needs to clear secretions and check for duplicate ingredients or interacting medicines.
 
 ## Back to Cam
+
+Ask about bedtime alcohol, sedatives and position. More relaxed throat tissue and lying on the back can worsen collapse in susceptible people. Discuss prescribed support and safe positioning with the team.
 
 Explain how the effort during a pause helps you recognize the possibility of obstruction. Ask Cam and their partner what they’ve noticed before and after using prescribed pressure support. Use the answer to discuss mask fit, sleep position, and when difficulty breathing or waking needs urgent help.
 
@@ -70,7 +74,7 @@ A child with a sore throat begins drooling, struggles to swallow, and develops a
 
 ### Show the reasoning
 
-Seek immediate airway help. These findings raise concern for upper-airway obstruction. Keep the child calm and follow the emergency assessment plan.
+Seek immediate airway help. These findings raise concern for upper-airway obstruction. Keep the child calm in their preferred position and avoid a throat exam that could agitate them while the airway team responds. [Pediatric acute upper-airway obstruction guideline](https://www.rch.org.au/clinicalguide/guideline_index/acute_upper_airway_obstruction/)
 
 ## Key terms at a glance
 

@@ -6,7 +6,7 @@
 
 ## Two patients are bleeding. Where could the blood be coming from?
 
-One patient at 34 weeks has new bleeding and abdominal pain. Another has blood pooling on the bed just after birth. Start the appropriate obstetric response while you assess. Before birth, placental bleeding can threaten oxygen delivery to the fetus. After birth, one question is whether the uterus is compressing the vessels at the placental site.
+One patient at 34 weeks has new bleeding and abdominal pain. Another has blood pooling on the bed just after birth. Start the appropriate obstetric response while you assess. The prenatal warning signs are the course foundation. The birth and postpartum examples extend that recognition to a new setting. Before birth, placental bleeding can threaten oxygen delivery to the fetus. After birth, one question is whether the uterus is compressing the vessels at the placental site.
 
 ## Before birth, ask where the placenta is
 
@@ -16,13 +16,15 @@ In **placental abruption**, part of the placenta separates from the uterine wall
 
 ## Worked example — the fundus tells you where to look next
 
-After delivery, the patient becomes pale and blood is pooling on the bed. The uterus feels soft and enlarged. Imagine the placental vessels running between muscle fibers. When the muscle contracts, the fibers compress those vessels. A boggy uterus suggests **atony**. Call for help, quantify loss, monitor circulation and follow the hemorrhage protocol, including trained uterine assessment and massage when indicated.
+After delivery, the patient becomes pale and blood is pooling on the bed. The uterus feels soft and enlarged. Imagine the placental vessels running between muscle fibers. When the muscle contracts, the fibers compress those vessels. A boggy uterus suggests **atony**. Activate the hemorrhage response, quantify loss, assess circulation, and begin uterine massage when indicated under the protocol. Prepare the ordered uterotonic, usually oxytocin, to help the uterus contract. Tranexamic acid helps limit clot breakdown and may be ordered early in the hemorrhage response, within three hours of birth. [WHO postpartum hemorrhage recommendations](https://www.ncbi.nlm.nih.gov/books/NBK619233/)
 
 Now change one finding. The fundus is firm and bleeding continues. Alert the team to possible trauma such as a laceration. Retained tissue and clotting problems also need assessment. The **four Ts** organize the search for cause: tone, trauma, tissue, and thrombin. Continue responding to blood loss while the cause is investigated. [WHO postpartum hemorrhage guidance](https://www.who.int/publications/i/item/9789240116115/)
 
 ## What if there is a severe headache instead?
 
-After 20 weeks or postpartum, high pressure with persistent headache, visual changes, upper abdominal pain, or breathlessness raises concern for preeclampsia with organ involvement. Seek immediate obstetric evaluation. A new seizure in this setting raises concern for eclampsia. Activate emergency help, protect against injury, support the airway, position laterally when feasible, and time the seizure. Keep objects out of the mouth. With ordered magnesium sulfate, monitor respiratory rate, reflexes, and urine output. Impaired clearance increases toxicity risk. [CDC urgent maternal warning signs](https://www.cdc.gov/hearher/maternal-warning-signs/index.html) · [Sodium, calcium, and magnesium imbalances](../ndee/sodium-calcium-and-magnesium.md)
+After 20 weeks or postpartum, high pressure with persistent headache, visual changes, upper abdominal pain, or breathlessness raises concern for preeclampsia with organ involvement. Seek immediate obstetric evaluation. A systolic pressure of **160 mm Hg or higher** or a diastolic pressure of **110 mm Hg or higher** is severe range. Notify the team promptly and repeat the measurement according to the emergency protocol. Confirmed acute severe hypertension needs prompt antihypertensive treatment to reduce stroke risk. [CDC urgent maternal warning signs](https://www.cdc.gov/hearher/maternal-warning-signs/index.html) · [ACOG guidance on acute severe hypertension](https://pubmed.ncbi.nlm.nih.gov/30575639/)
+
+A new seizure in this setting raises concern for eclampsia. Activate emergency help, protect against injury, support the airway, position laterally when feasible, and time the seizure. Keep objects out of the mouth. Magnesium sulfate helps treat and prevent further eclamptic seizures. During treatment, monitor respiratory rate, reflexes, and urine output. New respiratory depression or loss of reflexes needs an immediate response under the magnesium toxicity protocol. [ACOG eclampsia guidance](https://dam.acog.org/download/assets/model-ems-guidelines_eclampsia.pdf/f04fc12064e011f19e937e45b2f3a0ce) · [Sodium, calcium, and magnesium imbalances](../ndee/sodium-calcium-and-magnesium.md)
 
 ## Put the timing first in the handoff
 
@@ -38,7 +40,7 @@ Heavy bleeding continues after birth. The fundus is firm. What do you communicat
 
 ### Show the reasoning
 
-Continue the hemorrhage response and quantify loss. Report the firm fundus and ongoing bleeding so the team can evaluate trauma, retained tissue, and clotting problems alongside uterine tone.
+Continue the hemorrhage response and quantify loss. A firm uterus can compress vessels at the placental site while a tear elsewhere keeps bleeding. Report the ongoing loss, current pulse and pressure, and firm fundus so the team can check for trauma, retained tissue and clotting problems. Waiting for the uterus to soften would delay care.
 
 ### 2. Which finding makes a small visible loss less reassuring?
 
@@ -50,11 +52,11 @@ Blood can stay trapped behind a separating placenta. The patient’s circulation
 
 ### 3. Does a headache need reassessment after delivery?
 
-Three days after birth, a patient develops a severe persistent headache and flashing spots. Their blood pressure is markedly elevated. What comes next?
+Three days after birth, a patient develops a severe persistent headache and flashing spots. Their blood pressure is 164/112 mm Hg. What comes next?
 
 ### Show the reasoning
 
-Seek immediate obstetric evaluation for possible postpartum preeclampsia or another urgent cause. Report the date of delivery, symptoms and onset, and current vital signs.
+Activate the urgent obstetric response for possible postpartum preeclampsia. The blood pressure is in severe range. Report the date of delivery, symptoms and onset, and current vital signs. Repeat the blood pressure per protocol while urgent care is being arranged.
 
 ## Key terms at a glance
 

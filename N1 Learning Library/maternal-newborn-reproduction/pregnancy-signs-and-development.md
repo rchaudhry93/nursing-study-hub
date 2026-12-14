@@ -20,7 +20,7 @@ Ask whose tissue the examiner is seeing. It is the patient’s cervix and vagina
 
 Now return to the urine test. After implantation, trophoblastic tissue makes hCG. This signal keeps the corpus luteum producing progesterone so the uterine lining is maintained. Even a pregnancy implanted outside the uterus can produce hCG. That is why a positive strip counts as probable evidence and why pain or bleeding with a positive test needs prompt evaluation.
 
-![Signs of pregnancy](pregnancy-signs.png)
+![Signs of pregnancy](pregnancy-signs.svg)
 
 **Text description:** The three categories move from reported symptoms to indirect findings to direct fetal evidence. Missed period and first movement felt by the patient are presumptive. A positive hCG test and Chadwick, Goodell, and Hegar signs are probable. A fetus visualized on ultrasound or an identified fetal heartbeat is positive clinical evidence.
 
@@ -32,7 +32,7 @@ An ultrasound that shows an embryo provides direct evidence. So does an identifi
 
 A patient reports a missed period and fluttering. The examiner sees a violet cervix. A Doppler picks up a rhythm that matches the patient’s radial pulse exactly. How many positive clinical signs have you established?
 
-None yet. The history is presumptive, the color change is probable and the sound may be maternal. Verify the source. If ultrasound then shows a fetus in the uterus, you have direct evidence and information about location.
+None yet. The history is presumptive, the color change is probable and the sound may be maternal. Compare the Doppler rhythm with the maternal pulse at the same time. Recording a number makes it objective, but calling it a fetal heart rate requires identifying its source. If ultrasound then shows a fetus in the uterus, you have direct evidence and information about location.
 
 ## Follow the developing pregnancy one step further
 
@@ -56,7 +56,7 @@ As the embryo develops, ectoderm contributes to the outer skin and nervous syste
 
 ## Back to Nia
 
-Explain what hCG measures and what ultrasound can help clarify. Ask about current pain, bleeding, or faintness and seek prompt evaluation if those symptoms occur. For dating or exposure questions, record the actual dates and refer to the established clinical dating plan. [Estimated due dates and GTPAL](dating-and-gtpal.md)
+Explain what hCG measures and what ultrasound can help clarify. Arrange prompt assessment for pain or bleeding. Faintness, severe pain or heavy bleeding requires emergency care. For dating or exposure questions, record the actual dates and refer to the established clinical dating plan. [Estimated due dates and GTPAL](dating-and-gtpal.md)
 
 ## Self-check
 

@@ -6,7 +6,7 @@
 
 ## The headlights look clearer. The words still bend.
 
-Marta has diabetes and recently had a cataract removed from her right eye. The glare from headlights has improved, but this morning the center of each printed word looks bent. Ask when the distortion started, which eye sees it, and whether there are flashes, floaters, or missing vision. Arrange prompt eye evaluation for the new change.
+Marta has diabetes and recently had a cataract removed from her right eye. The glare from headlights has improved, but this morning the center of each printed word looks bent. Ask when the distortion started, which eye sees it, and whether there are flashes, floaters, or missing vision. Contact the eye team immediately for this new postoperative change.
 
 ## Follow light from the lens to the macula
 
@@ -28,7 +28,7 @@ Severe or increasing pain, decreasing vision, increasing redness or new flashes 
 
 ## Back to Marta — check which eye is seeing the distortion
 
-Marta reads with both eyes open, then notices distortion as soon as she covers her left eye. The right eye is the one looking at the page at that moment. Report the change and its onset. At home, follow the eye team’s instructions for checking each eye and when to call. [Vision changes and eye emergencies](vision-change-triage.md)
+Marta reads with both eyes open, then notices distortion as soon as she covers her left eye. The uncovered right eye is seeing the distortion. Try the phone report aloud. “My right eye had surgery. The glare improved, but this morning letters began to bend when I looked through that eye.” The surgeon now knows the side, the change from baseline and when it began. A clearer lens cannot correct swelling in the retina. The eye exam can help determine the cause before treatment is chosen. At home, follow the eye team’s instructions for checking each eye and when to call. [Vision changes and eye emergencies](vision-change-triage.md)
 
 ## Self-check
 
@@ -70,7 +70,7 @@ The eye team can see early changes in the retinal blood vessels before the patie
 
 ## Course sources and references
 
-- Course background — Slides 11–13, childhood glaucoma and the different eye assessments. Slides 7–13, 29–57 and 64–71. [Boehm 1 Eyes N1 FA STUDENT.pptx](../../resources/neuromuscular-skeletal-sensory/Boehm%201%20Eyes%20N1%20FA%20STUDENT.pptx).
+- Course background — Slides 31–43 (cataracts and postoperative care), slide 48 (vitrectomy), slides 51–63 (macular degeneration and diabetic retinopathy), and slide 73 (conjunctivitis). [Boehm 1 Eyes N1 FA STUDENT.pptx](../../resources/neuromuscular-skeletal-sensory/Boehm%201%20Eyes%20N1%20FA%20STUDENT.pptx).
 - Group review — Neuro remediation page 1, semester notes pages 12–17 and Neuro practice sets 1–3.
 - [National Eye Institute on cataract surgery](https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/cataracts/cataract-surgery).
 - [National Eye Institute on diabetic retinopathy](https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/diabetic-retinopathy).

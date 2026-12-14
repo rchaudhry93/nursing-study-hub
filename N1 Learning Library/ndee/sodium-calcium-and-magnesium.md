@@ -26,9 +26,9 @@ Remember Leon’s swelling in the RAAS lesson. A sodium result measures **concen
 
 When calcium is high, weakness and constipation can fit reduced neuromuscular activity. Frequent urination can worsen dehydration, which may contribute to confusion. [Merck Manual on hypercalcemia](https://www.msdmanuals.com/professional/nephrology/electrolyte-disorders/hypercalcemia)
 
-### Worked example — total calcium is low. What about the active fraction?
+## Worked example — total calcium is low. What about the active fraction?
 
-Some calcium travels bound to albumin. **Ionized calcium** measures the free, active fraction. A patient with low albumin can have a low total calcium result while ionized calcium stays in range. This can explain a low total with no tingling or spasms. A common adult total calcium range is about **8.5–10.5 mg/dL**. Check which form was measured and compare with that lab’s interval. [Nutrition, growth, and bedside assessment](nutrition-assessment-and-nutrients.md)
+Some calcium travels bound to albumin. **Ionized calcium** measures the free, active fraction. A patient with low albumin can have a low total calcium result while ionized calcium stays in range. This can explain a low total with no tingling or spasms. For total calcium, the lecture uses **9–10.5 mg/dL**. A lab may use a different lower limit. Use the interval supplied with the result and check whether the sample reports total or ionized calcium. [Nutrition, growth, and bedside assessment](nutrition-assessment-and-nutrients.md)
 
 ## Magnesium — compare the reflexes and breathing
 
@@ -39,7 +39,9 @@ Some calcium travels bound to albumin. **Ionized calcium** measures the free, ac
 
 If magnesium toxicity is suspected, follow the emergency protocol for stopping the exposure and supporting breathing. Ordered IV **calcium gluconate** can temporarily counter magnesium’s effects. The team may still need to remove magnesium, including with dialysis when indicated. [Merck Manual on hypermagnesemia](https://www.msdmanuals.com/professional/nephrology/electrolyte-disorders/hypermagnesemia) · [Hypokalemia versus hyperkalemia](potassium-low-and-high.md)
 
-Look at the printed units. A magnesium of **2.4 mg/dL** and **2.4 mEq/L** are different concentrations. One example reference interval is **1.7–2.4 mg/dL**. The basic metabolic panel (BMP) typically includes sodium, potassium, calcium, glucose, and kidney markers. A comprehensive metabolic panel (CMP) adds liver and protein tests. Magnesium usually requires a separate order. In a patient who recently restarted nutrition after prolonged poor intake, also consider phosphate. Severe phosphate depletion can cause weakness. [Therapeutic diets, dysphagia, and nutrition support](therapeutic-diets-and-feeding.md)
+**Check the magnesium units.** Slides 27 and 61 list **1.3–2.1** without units. Use that as the slide reference. A result in mg/dL needs a range in mg/dL. For example, [MedlinePlus](https://medlineplus.gov/ency/article/003487.htm) gives 1.7–2.2 mg/dL. A result of 1.5 mg/dL is low by that interval even though the number 1.5 falls inside the unitless slide range. Read the units and reference interval together.
+
+The basic metabolic panel (BMP) typically includes sodium, potassium, calcium, glucose, and kidney markers. A comprehensive metabolic panel (CMP) adds liver and protein tests. Magnesium usually requires a separate order. In a patient who recently restarted nutrition after prolonged poor intake, also consider phosphate. Severe phosphate depletion can cause weakness. [Therapeutic diets, dysphagia, and nutrition support](therapeutic-diets-and-feeding.md)
 
 ## Back to the three patients
 
@@ -85,6 +87,7 @@ Check the magnesium result and whether it was ordered. Low magnesium can coexist
 
 ## Course sources and references
 
+- Lines 444, 455 and 472 of [NDEE Day 3](../../resources/ndee/transcripts/NDEE%20Day%203.txt) give the calcium range and two slightly different upper boundaries for magnesium. The slide table is consistent across slides 27 and 61.
 - Group review — Shared lab board, F&E notes and clinical nutrition callouts.
 - Slides 9–13, comparing fluid status and sodium concentration. Slides 24–36 and 48–69. [Fluids & Electrolytes - Fall 2026.pptx](../../resources/ndee/Fluids%20%26%20Electrolytes%20-%20Fall%202026.pptx).
 - Opening sodium discussion. [NDEE Day 4.txt](../../resources/ndee/transcripts/NDEE%20Day%204.txt).
