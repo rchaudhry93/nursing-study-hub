@@ -888,13 +888,21 @@
         !Array.isArray(d.questionOrder) ||
         d.questionOrder.length === 0 ||
         typeof d.responses !== "object" ||
-        d.responses === null
+        d.responses === null ||
+        Array.isArray(d.responses)
       ) {
         addNotice("Ignored an incomplete diagnostic draft. Saved completed results are unaffected.");
         return null;
       }
       if (bank && d.assessmentId && d.assessmentId !== bank.assessmentId) {
         return null;
+      }
+      if (bank && Array.isArray(bank.items)) {
+        const validIds = new Set(bank.items.map((it) => it.id));
+        if (!d.questionOrder.every((id) => typeof id === "string" && validIds.has(id))) {
+          addNotice("Ignored an outdated or incomplete diagnostic draft. Saved completed results are unaffected.");
+          return null;
+        }
       }
       return {
         schemaVersion: SCHEMA_VERSION,

@@ -152,7 +152,9 @@
     if (nextView !== "results" && location.hash.startsWith("#diagnostic-assessment?")) {
       try {
         history.replaceState(null, "", "#diagnostic-assessment");
-      } catch (err) {}
+      } catch (err) {
+        location.hash = "#diagnostic-assessment";
+      }
     }
     render(moveFocus);
   }
@@ -571,10 +573,20 @@
     if (!report.moreEvidenceNeeded.length) return "";
     const cards = report.moreEvidenceNeeded
       .map((sk) => {
+        const missedText = (sk.missedSubskills || [])
+          .map((m) => `${m.subskillLabel} (${m.objective})`)
+          .join("; ");
         const skippedText = (sk.skippedSubskills || [])
           .map((s) => `${s.subskillLabel} (${s.objective})`)
           .join("; ");
-        const links = (sk.skippedSteps || [])
+        const combinedSteps = [];
+        const seenPairs = new Set();
+        for (const st of [...(sk.practiceSteps || []), ...(sk.skippedSteps || [])]) {
+          if (seenPairs.has(st.pairKey)) continue;
+          seenPairs.add(st.pairKey);
+          combinedSteps.push(st);
+        }
+        const links = combinedSteps
           .map(
             (st) =>
               `<a href="${esc(st.lesson.href)}">${esc(st.lesson.title)}</a> · <a href="${esc(st.round.href)}">Arcade: ${esc(st.round.title)}</a>`
@@ -587,8 +599,9 @@
               <span class="diag-muted"> (${esc(sk.unitLabel)}) · ${sk.correctCount}/${sk.answeredCount} answered · ${sk.scheduledCount} scheduled</span>
               ${renderStatusBadge(sk.status, sk.statusLabel)}
             </div>
+            ${missedText ? `<p class="sample">Missed topic(s): ${esc(missedText)}</p>` : ""}
             <p class="sample">Skipped topic(s): ${esc(skippedText || "Unanswered items in this skill")}</p>
-            ${links ? `<p class="diag-evidence-links">Optional revisit: ${links}</p>` : ""}
+            ${links ? `<p class="diag-evidence-links">${missedText ? "Review &amp; revisit" : "Optional revisit"}: ${links}</p>` : ""}
           </li>
         `;
       })
@@ -600,7 +613,9 @@
         <h3 id="diag-evidence-title">More evidence needed (${report.moreEvidenceNeeded.length} ${report.moreEvidenceNeeded.length === 1 ? "skill" : "skills"})</h3>
         <p>${
           leading
-            ? "No incorrect responses were recorded in this check, so your next step is to complete the skipped items or revisit these topics to confirm mastery."
+            ? report.incorrect > 0
+              ? "Review the missed and skipped items below. A full check gives you a ranked study plan."
+              : "No incorrect responses were recorded in this check, so your next step is to complete the skipped items or revisit these topics to confirm mastery."
             : "Skipped items represent missing evidence rather than confirmed mistakes. Try these items on another attempt or revisit the paired lessons and Arcade rounds below."
         }</p>
         <ul class="rows">${cards}</ul>

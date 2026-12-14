@@ -19,6 +19,23 @@ const calendarRoute = (() => {
   const status = demo ? 'Sample deadlines · Demo' : 'Central time';
   let selected = today();
   let nextState;
+  let fallbackState = null;
+  let useFallbackState = false;
+  function readHistoryState() {
+    if (useFallbackState) return fallbackState;
+    try { return history.state; } catch { return fallbackState; }
+  }
+  function mergeHistoryState(patch) {
+    const merged = {...(readHistoryState() || {}), ...patch};
+    try {
+      history.replaceState(merged, '');
+      useFallbackState = false;
+      fallbackState = null;
+    } catch {
+      useFallbackState = true;
+      fallbackState = merged;
+    }
+  }
   function el(tag, text, className) {
     const node = document.createElement(tag);
     if (text !== undefined) node.textContent = text;
@@ -133,7 +150,7 @@ const calendarRoute = (() => {
     }
   }
   function saveSelection() {
-    history.replaceState({...history.state, calendarDay:selected}, '');
+    mergeHistoryState({calendarDay:selected});
     renderFull();
   }
   byId('assignment-calendar').addEventListener('click', event => {
@@ -155,12 +172,13 @@ const calendarRoute = (() => {
     const a = event.target.closest('a');
     if (!a || event.defaultPrevented || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
     const hash = a.getAttribute('href');
+    const state = readHistoryState();
     if (hash === '#assignment-calendar') {
-      nextState = {calendarDay:a.dataset.date || history.state?.fromCalendar || today()};
+      nextState = {calendarDay:a.dataset.date || state?.fromCalendar || today()};
     } else if (a.closest('#assignment-calendar')) {
       nextState = {fromCalendar:selected};
-    } else if (a.closest('#d2l-lab-quiz, #d2l-lab-quiz-preview') && history.state?.fromCalendar) {
-      nextState = {fromCalendar:history.state.fromCalendar};
+    } else if (a.closest('#d2l-lab-quiz, #d2l-lab-quiz-preview') && state?.fromCalendar) {
+      nextState = {fromCalendar:state.fromCalendar};
     } else nextState = null;
   });
   let lastDate = today();
@@ -181,12 +199,14 @@ const calendarRoute = (() => {
   }
   renderMini();
   return function route(page, back) {
-    if (nextState) history.replaceState({...history.state, ...nextState}, '');
+    if (nextState) mergeHistoryState(nextState);
+    else if (useFallbackState) fallbackState = null;
     nextState = null;
+    const state = readHistoryState();
     if (page?.id === 'assignment-calendar') {
-      selected = history.state?.calendarDay || today();
+      selected = state?.calendarDay || today();
       renderFull();
-    } else if (page?.classList.contains('calendar-detail') && history.state?.fromCalendar) {
+    } else if (page?.classList.contains('calendar-detail') && state?.fromCalendar) {
       back.href = '#assignment-calendar';
       back.textContent = '← Assignment calendar';
     }

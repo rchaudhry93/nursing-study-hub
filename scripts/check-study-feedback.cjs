@@ -147,6 +147,11 @@ for(const h of [false,true]){
  }
 }
 assert.equal(all,everyRound.length);
+const sepsisRound = byKey.get("detective-recognize-deterioration-with-infection");
+assert(roundExplanation(sepsisRound, fresh(sepsisRound)).includes("sepsis response pathway"));
+const rolesRound = byKey.get("clusters-roles-in-patient-care");
+assert(roundExplanation(rolesRound, fresh(rolesRound)).includes("Related comparisons"));
+assert(roundExplanation(rolesRound, fresh(rolesRound)).includes("ANA Code of Ethics"));
 console.log(all,"rounds checked");
 let counts={};
 for (const hard of [false,true]) {

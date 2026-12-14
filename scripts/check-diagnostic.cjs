@@ -267,6 +267,10 @@ assert.equal(mgr.loadDraft(bank), null);
 assert.equal(mgr.loadAttempts().length, 2);
 backing.set(engine.STORAGE_KEYS.draft, JSON.stringify({ schemaVersion: 999, attemptId: "future" }));
 assert.equal(mgr.loadDraft(bank), null);
+backing.set(engine.STORAGE_KEYS.draft, JSON.stringify({ schemaVersion: 1, attemptId: "stale-ids", questionOrder: ["nonexistent-01"], responses: {} }));
+assert.equal(mgr.loadDraft(bank), null);
+backing.set(engine.STORAGE_KEYS.draft, JSON.stringify({ schemaVersion: 1, attemptId: "bad-responses", questionOrder: order1, responses: [] }));
+assert.equal(mgr.loadDraft(bank), null);
 assert.equal(mgr.loadAttempts().length, 2);
 assert(backing.has("n1-finals-arcade-v2-progress"), "Arcade progress untouched");
 

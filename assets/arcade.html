@@ -615,7 +615,7 @@ function reviewParagraph(text) {
  return text?'<p>'+esc(text)+'</p>':"";
 }
 function chartTakeaway(key,data) {
- if (key==="detective-3") return "Together, the changes in alertness, blood pressure, and urine output suggest possible organ dysfunction in a patient with infection. Promptly reassess and escalate using the facility’s deterioration or sepsis response pathway.";
+ if (key==="detective-recognize-deterioration-with-infection") return "Together, the changes in alertness, blood pressure, and urine output suggest possible organ dysfunction in a patient with infection. Promptly reassess and escalate using the facility’s deterioration or sepsis response pathway.";
  return data.why;
 }
 function groupingReview(key,round,state) {
@@ -702,7 +702,7 @@ function roundExplanation(round,state) {
    answer=reviewPart("Why each item belongs",itemReview(groupingReview(key,round,state)));
    if(mode.id==="symptoms")takeaway=reviewPart("How to tell the patterns apart",reviewParagraph(
     data.title==="Low urine output"?urineOutputReason:data.title==="Fluid volume deficit and excess"?fluidVolumeReason:data.why));
-   if(key==="clusters-0")takeaway=reviewPart("Related comparisons",itemReview([
+   if(key==="clusters-roles-in-patient-care")takeaway=reviewPart("Related comparisons",itemReview([
     ["ANA Code of Ethics",anaCode],["Palliative care and hospice",endOfLifeDistinction]
    ]));
  }
