@@ -14,6 +14,8 @@ At 8 a.m., assume the setting permits delegation and today’s assessment suppor
 
 Check the **right task, right circumstance, right person, right direction and communication, and right supervision and evaluation**. At 9 a.m. the helper still knows how to use the walker. Which right changed? **Right circumstance.** Chest pressure and dizziness make the earlier plan unsafe. The RN reassesses Dana and revises the plan. Nursing assessment and evaluation remain nursing responsibilities. [NCSBN nursing delegation guidelines](https://www.ncsbn.org/public-files/NCSBN_Delegation_Guidelines.pdf) · [Texas Board of Nursing delegation FAQ](https://www.bon.texas.gov/faq_delegation.asp)
 
+Suppose the helper calls halfway down the hall. “Dana got short of breath. We stopped and Dana is seated.” Assess Dana immediately and get help as indicated. Use the [breathing cues from clinical judgment](clinical-judgment.md). Can Dana finish a sentence? How hard is each breath? Those answers guide the response before you consider another walk.
+
 ## What if the patient refuses?
 
 Ask why and address barriers with a qualified interpreter when needed. Explain benefits and risks honestly (veracity), respect informed choice (autonomy) and keep your promise to return (fidelity). Promoting recovery (beneficence) has to be weighed against preventing harm (nonmaleficence). Justice requires fair access to help, including for the patient who takes longer.

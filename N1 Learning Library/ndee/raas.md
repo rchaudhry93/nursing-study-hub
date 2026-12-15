@@ -46,7 +46,7 @@ Follow what happens if the signal continues. More fluid increases filling pressu
 
 At the bedside, compare the breathing, lung findings, edema, blood pressure, and weight trend. Ask about intake and losses, and check urine output and renal labs. Assess Leon’s breathing and oxygenation immediately and escalate respiratory distress. Giving fluid based on urine volume alone could worsen congestion.
 
-Recall **preload** and **afterload** from the pump lesson. Ari’s fluid loss can reduce filling and stretch before contraction. Leon may already have high filling pressures. When angiotensin II narrows his arterioles, it also increases the resistance his ventricle must overcome to eject blood. That extra afterload helps explain why the same response can make his symptoms worse.
+Recall **preload** and **afterload** from the [cardiac pump lesson](../oxygen-circulation/pump-and-pressure.md). Ari’s fluid loss can reduce filling and stretch before contraction. Leon may already have high filling pressures. When angiotensin II narrows his arterioles, it also increases the resistance his ventricle must overcome to eject blood. That extra afterload helps explain why the same response can make his symptoms worse.
 
 ## Worked example — follow each medication to its step
 
@@ -72,7 +72,7 @@ Spironolactone acts farther downstream. Blocking aldosterone lets more sodium le
 
 To Ari, you could say, “When you’re losing water, the kidneys try to conserve salt and water to support circulation. We’ll assess what you’ve lost and follow your blood pressure, urine, and labs as we treat it.”
 
-Leon asks, “How could lowering my blood pressure help my weak heart?” You can explain that relaxing blood vessels can lower the resistance the heart has to pump against. The team follows his blood pressure and symptoms, as well as kidney function and potassium, because the same pathway affects all of them.
+Leon asks, “How could lowering my blood pressure help my weak heart?” You can explain that relaxing blood vessels can lower the resistance the heart has to pump against. The team follows his blood pressure and symptoms, as well as kidney function and potassium, because the same pathway affects all of them. Ask Leon how many pillows he needed last night. Compare his answer with the earlier breathlessness, lung sounds and weight trend to check whether congestion is easing.
 
 ## Self-check
 

@@ -34,6 +34,8 @@ The macula supplies fine central detail. Macular degeneration can distort straig
 
 Open-angle glaucoma can quietly damage optic nerve fibers carrying peripheral information. A good central reading can conceal that field loss. Ask about missing parts of the scene and compare each eye separately when safe.
 
+Think back to the [quiet bed alarm](../ron-bio/health-promotion-and-safety.md). You had to find out how the patient actually got to the bathroom. Here, ask which obstacles the patient misses on the way. Clear the route and arrange assistance. On the next supported trip, watch whether the patient can pass safely through the doorway.
+
 ## When pain changes the assessment
 
 | What you hear or see | What to do with the clue |

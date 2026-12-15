@@ -6,7 +6,7 @@
 
 ## Leon needed three pillows last night
 
-In the RAAS lesson, Leon gained weight and made less urine. Today his ankles are still swollen, and he tells you that lying flat made him short of breath. He used three pillows last night instead of one. Where has pressure been building? And how would you tell whether enough blood is moving forward? [RAAS, blood pressure, and potassium](../ndee/raas.md)
+Leon has gained weight and is making less urine. Today his ankles are still swollen, and he tells you that lying flat made him short of breath. He used three pillows last night instead of one. Where has pressure been building? And how would you tell whether enough blood is moving forward? [RAAS, blood pressure, and potassium](../ndee/raas.md)
 
 ## Follow the pressure backward
 
@@ -24,6 +24,8 @@ Right-sided congestion backs up into systemic veins. Look for neck vein distenti
 
 A ventricle fills with 120 mL and ejects 72 mL. Its **ejection fraction (EF)** is **72 ÷ 120 = 60%**. A stiff ventricle fills with 70 mL and ejects 42 mL. Its EF is also **60%**. With an equal heart rate, the second heart would move less blood each minute in this example. EF is a percentage of the filled volume. Heart failure can occur with preserved EF when filling pressures are high. BNP or NT-proBNP can support assessment for heart failure, and echocardiography helps evaluate heart structure, filling, valves, and pumping. [AHA on ejection fraction](https://www.heart.org/en/health-topics/heart-failure/diagnosing-heart-failure/ejection-fraction-heart-failure-measurement)
 
+Try the [cardiac output calculation](pump-and-pressure.md) at 75 beats/min. Multiplying by 72 mL gives 5.4 L/min. Multiplying by 42 mL gives just 3.15 L/min. Both hearts eject 60% of what they receive. To judge whether Leon’s organs are getting enough flow, check his alertness and urine output.
+
 ## When does low flow become shock?
 
 Leon sits upright and says breathing is easier. You notice his hands are cool. He’s newly confused and has made very little urine. These clues suggest poor organ perfusion. Get urgent help, assess breathing and circulation, and report the changes immediately. Shock can develop before a striking fall in cuff pressure. [Merck Manual on shock](https://www.merckmanuals.com/professional/critical-care-medicine/shock-and-fluid-resuscitation/shock)
@@ -35,7 +37,7 @@ Leon sits upright and says breathing is easier. You notice his hands are cool. H
 | Vascular tone or distribution | Sepsis or anaphylaxis can dilate vessels and cause fluid leakage in **distributive shock**. Skin may be warm early. |
 | Physical passage of blood | A large pulmonary embolus, cardiac tamponade, or tension pneumothorax can impede flow in **obstructive shock**. |
 
-Think back to Ari and Leon in the RAAS lesson. In both patients, the kidneys can respond to low flow by conserving sodium and water. In Ari, diarrhea depleted circulating volume. In Leon, retaining more fluid can raise pressure behind the struggling pump and worsen breathing.
+The RAAS lesson pairs Leon with Ari. In both patients, the kidneys can respond to low flow by conserving sodium and water. In Ari, diarrhea depleted circulating volume. In Leon, retaining more fluid can raise pressure behind the struggling pump and worsen breathing.
 
 The same low pressure can accompany all four types of shock. Increasing volume may help a patient with losses and worsen lung congestion in a patient with severe pump failure. Communicate lung findings, recent events and changes in mentation alongside pressure.
 

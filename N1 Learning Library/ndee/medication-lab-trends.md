@@ -97,7 +97,7 @@ A patient who needs nausea relief has low magnesium and takes another medication
 
 ### Show the reasoning
 
-Pause the IV dose and review the QTc, rhythm, electrolytes, and medication list. QTc includes ventricular recovery, which is where this risk arises. Report the combined risk factors and confirm how magnesium will be corrected before IV ondansetron, along with the plan for ECG monitoring and nausea relief.
+Pause the IV dose and review the QTc, rhythm, electrolytes, and medication list. Recall the [erythromycin check in the oral medication lab](../ron-bio/oral-medication-checks.md). A normal PR tells you about conduction from atria to ventricles. Both erythromycin and ondansetron can prolong QT, which includes ventricular recovery. Report the combined risk factors and confirm how magnesium will be corrected before IV ondansetron, along with the plan for ECG monitoring and nausea relief.
 
 ### 3. When can metformin restart after contrast?
 
@@ -105,7 +105,7 @@ Metformin was held for an iodinated contrast study. Forty-eight hours later, the
 
 ### Show the reasoning
 
-Keep metformin on hold and report the rising creatinine. The 48-hour point is when kidney function is reassessed. Confirm that kidney function is stable and the restart is ordered before giving the dose.
+Keep metformin on hold and report the rising creatinine. The 48-hour point is when kidney function is reassessed. Confirm that kidney function is stable and the restart is ordered before giving the dose. Think back to [Dee’s creatinine rise over 24 hours](../protection-and-regulation/lab-trends.md). An eGFR calculated while creatinine is climbing can overestimate filtration. Give the team the timed creatinine results and urine output so they can judge whether clearance has recovered.
 
 ## Key terms at a glance
 

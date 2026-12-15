@@ -22,6 +22,8 @@ Assess him and the drainage path right away. Pause irrigant inflow per the block
 
 Subtract again. **2,200 − 2,600 = −400 mL** means the bag returned 400 mL less than the irrigant that went in. The kidneys cannot make negative urine. Fluid could remain in the bladder or leak around the catheter. Document the separate volumes and leakage, report the discrepancy and reassess pressure and drainage after the team restores flow.
 
+Remember [Inez’s small void despite a full bladder](urinary-assessment-and-uti.md). What comes out can understate what’s inside. With irrigation running, the bag also receives fluid from a second source. Check that drainage has resumed before using the next interval to estimate kidney output.
+
 ## Why was the bladder having trouble emptying before surgery?
 
 The prostate surrounds the urethra near the bladder outlet. In **benign prostatic hyperplasia (BPH)**, enlargement can narrow that outlet. The patient may strain to start, have a weak stream, or retain some urine and feel the need to go again soon.
@@ -36,7 +38,7 @@ Severe painful fullness needs prompt evaluation for retention and drainage. If a
 
 ## What if the blockage is above the bladder?
 
-In Marisol’s kidney stone lesson, one ureter was blocked while the opposite kidney could still fill the bladder. The shared outlet in BPH sits below the bladder. Trace the level of each blockage before interpreting a void or drainage-bag total.
+You’ll meet Marisol in the kidney stone lesson. One blocked ureter can leave the opposite kidney free to fill the bladder. The shared outlet in BPH sits below the bladder. Trace the level of each blockage before interpreting a void or drainage-bag total.
 
 A ureteral stone can cause waves of flank pain toward the groin or blood in the urine. Pressure can widen the kidney’s collecting system (**hydronephrosis**). Fever or chills with suspected obstruction require emergency evaluation. Review urine output, kidney function, imaging, and the plan to strain urine when ordered. [Kidney stones, imaging and prevention](kidney-stones.md)
 

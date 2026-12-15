@@ -55,7 +55,7 @@ Think about **nutrient density** when a patient can manage only a small amount o
 
 ## If the patient were a child, what would you plot?
 
-Go back to the [growth chart lesson](growth-charts.md). Maya and Jo were both at the 10th percentile for weight, and earlier measurements showed two different paths. Use the appropriate chart and look at the child’s growth over time. Adult BMI cutoffs don’t account for how children grow.
+In the [growth chart lesson](growth-charts.md), Maya and Jo are both at the 10th percentile for weight, and earlier measurements show two different paths. Use the appropriate chart and look at the child’s growth over time. Adult BMI cutoffs don’t account for how children grow.
 
 In severe malnutrition, the **marasmus** pattern is marked by loss of fat and muscle. In **kwashiorkor**, nutritional edema on both sides can obscure that loss. Wasting and edema can occur together. A child with severe wasting or suspected nutritional edema needs urgent skilled assessment. [WHO guidance on wasting and nutritional edema](https://www.who.int/publications/i/item/9789240082830)
 
@@ -81,7 +81,7 @@ Review supplements during the intake history. Excessive doses of fat-soluble vit
 
 “Some of today’s weight could be fluid from the swelling. You’d lost weight before that, and meals have been hard to chew. Let’s find foods you can eat comfortably, then watch how much you eat and how getting out of that chair feels over the next few days.”
 
-As the edema improves, Nora’s weight may fall even if her intake and strength improve. Track each change so the team can tell how she’s recovering.
+As the edema improves, Nora’s weight may fall even if her intake and strength improve. Track each change so the team can tell how she’s recovering. Consider [how bed rest affects muscle strength](../neuromuscular-skeletal-sensory/immobility-contractures-bone.md). Inactive muscle can lose protein even when meals improve. At the next assisted transfer, record how much help Nora needs to rise and compare that with her earlier effort.
 
 ## Self-check
 

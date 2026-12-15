@@ -76,6 +76,8 @@ After a week of limited movement, the thigh looks smaller. The knee stops short 
 
 The smaller thigh suggests muscle atrophy. Limited passive extension raises concern for a contracture. Check for pain and follow the approved positioning and range-of-motion plan.
 
+Suppose the knee straightens fully with gentle assistance within the permitted range. The smaller thigh still suggests atrophy. The full assisted movement makes a fixed shortening less likely. Use the [movement description from the mobility exam](mobility-neuro-and-falls.md) to record how far the patient can straighten the knee alone and how much help they need.
+
 ### 3. How could bed rest affect fracture risk over time?
 
 A person with low bone density wants to stay in bed to avoid fractures. Which two long-term effects would you discuss?

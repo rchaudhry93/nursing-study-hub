@@ -10,7 +10,7 @@ A practice order reads “24 mg/kg/day in three equal doses.” The weight-based
 
 ## Worked example — from the recorded weight to the measuring device
 
-A child in the exercise weighs 44 lb. Using the course conversion, divide by 2.2 lb per kg to get 20 kg. The kilogram number should be smaller than the pound number. At the bedside, verify the measured weight and its unit before doing the calculation. Remember the transfer visit where 28 pounds became 28 kg on the record. [Reading a child’s growth chart](../ndee/growth-charts.md)
+A child in the exercise weighs 44 lb. Using the course conversion, divide by 2.2 lb per kg to get 20 kg. The kilogram number should be smaller than the pound number. At the bedside, verify the measured weight and its unit before doing the calculation. The growth chart lesson shows how 28 pounds became 28 kg on a transfer record. [Reading a child’s growth chart](../ndee/growth-charts.md)
 
 **Follow the units down the page.**
 
@@ -21,6 +21,8 @@ A child in the exercise weighs 44 lb. Using the course conversion, divide by 2.2
 480 mg/day ÷ 3 doses/day → **160 mg/dose**
 
 A practice label reads 80 mg in 5 mL. The required amount is twice 80 mg, so the volume should be twice 5 mL. Calculate 160 mg × 5 mL ÷ 80 mg = **10 mL**. Check backward. Three 10 mL doses supply 480 mg altogether.
+
+Would the breakfast dose change if the order read **8 mg/kg/dose three times daily**? At 20 kg you get 160 mg **per dose** in one step. The same label still gives 10 mL. Dividing by three again would give the child only a third of the intended dose.
 
 ## How many doses fall in my shift?
 
@@ -82,6 +84,7 @@ For the pump, 75 minutes is 1.25 hours. Divide 150 mL by 1.25 hours to get **120
 
 ## Related lessons
 
+- [N2 Dosage Math: Adult and Pediatric Calculations (N2 bridge guide)](../n2-dosage-math.md)
 - [Nursing process, clinical judgment, and priorities](clinical-judgment.md)
 - [Perioperative care and anesthesia risks](../protection-and-regulation/surgery-and-anesthesia.md)
 - [Insulin and noninsulin medication safety](../ndee/insulin-and-diabetes-medicines.md)

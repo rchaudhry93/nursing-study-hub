@@ -27,7 +27,9 @@ For Mr. Chen, **Weber goes left**, and on the left **bone lasts at least as long
 
 ### Change one clue. This time the left hearing change is sudden.
 
-A patient wakes up with sudden muffling in the left ear. Weber now goes **right**, and **air lasts longer than bone** on both sides. Both routes on the left lead to a cochlea that may be receiving or transmitting less sound. Weber toward the better right ear can fit left **sensorineural** loss even when Rinne keeps its usual relationship. Sudden hearing change needs urgent evaluation. [Merck Manual hearing assessment](https://www.msdmanuals.com/professional/ear-nose-and-throat-disorders/hearing-loss/hearing-loss) · [NIDCD on sudden hearing loss](https://www.nidcd.nih.gov/health/sudden-deafness)
+Keep Mr. Chen’s original fork results for a moment. If the muffling started suddenly this morning, arrange urgent evaluation even with an apparent conductive pattern. As with [Alma’s sudden loss of part of her visual field](vision-change-triage.md), the timing changes how long you can safely wait to find the cause.
+
+Now change the fork findings too. The left ear still sounds muffled, but Weber goes **right**, and **air lasts longer than bone** on both sides. Both routes on the left lead to a cochlea that may be receiving or transmitting less sound. Weber toward the better right ear can fit left **sensorineural** loss even when Rinne keeps its usual relationship. Sudden hearing change needs urgent evaluation. [Merck Manual hearing assessment](https://www.msdmanuals.com/professional/ear-nose-and-throat-disorders/hearing-loss/hearing-loss) · [NIDCD on sudden hearing loss](https://www.nidcd.nih.gov/health/sudden-deafness)
 
 Weber to the right could also fit a **right conductive** problem. If bone lasts longer than air on the right, that clue favors right conductive loss. Mixed or bilateral loss can blur these classroom patterns. Audiometry measures hearing thresholds and helps distinguish the type of loss.
 

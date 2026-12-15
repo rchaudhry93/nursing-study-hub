@@ -75,7 +75,7 @@ During an isotonic infusion, a patient’s pressure improves, but they become mo
 
 ### Show the reasoning
 
-Assess breathing and escalate promptly while checking the order, IV, and rate. Tonicity predicts how water moves across cell membranes. An isotonic infusion still increases extracellular volume and can raise pressure in lung capillaries.
+Assess breathing and escalate promptly while checking the order, IV, and rate. Tonicity predicts how water moves across cell membranes. An isotonic infusion still increases extracellular volume and can raise pressure in lung capillaries. As in the [comparison of persistent crackles at both bases](../oxygen-circulation/lung-sounds.md), listen at matching sites and compare effort and oxygen needs with baseline. Report when the change began in relation to the infusion.
 
 ### 2. How much fluid might account for the weight change?
 
@@ -83,7 +83,7 @@ Two comparable morning weights are 71.0 and 71.9 kg. The intake and output recor
 
 ### Show the reasoning
 
-If fluid is the main change, the gain could be roughly **0.9 L**. Check how the weights were taken and whether drinks, flushes, medicines, or output were missed. Compare the findings with the exam and symptoms.
+If fluid is the main change, the gain could be roughly **0.9 L**, about **700 mL more** than the recorded balance. Check whether the weights are comparable and look for unrecorded intake such as drinks, flushes or IV medicines. Adding a missed void would make the recorded balance even smaller. Compare the findings with the exam and symptoms.
 
 ### 3. Where does the water from D5W go?
 

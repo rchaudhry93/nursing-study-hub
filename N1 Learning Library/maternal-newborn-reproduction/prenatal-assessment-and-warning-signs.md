@@ -12,6 +12,8 @@ At 32 weeks, Maren feels nauseated and lightheaded a few minutes into an examina
 
 Blood from the lower body travels up the inferior vena cava to the heart. Lying flat can place the weight of the uterus over this vein. Less blood returns, so the heart fills less and ejects less per beat. Pressure can fall and the brain briefly receives less flow. Turning sideways takes weight off the vein.
 
+Remember [Theo’s first attempt to stand after bed rest](../neuromuscular-skeletal-sensory/immobility-contractures-bone.md)? More blood stayed in the legs when Theo moved upright. Maren feels faint while lying flat. In both patients less blood reaches the heart, but the position that brings on the problem differs. After the turn, recheck Maren’s pulse, pressure and symptoms and compare them with any earlier findings.
+
 The improvement supports a positional explanation. Persistent dizziness, fainting, bleeding, chest pain or difficulty breathing requires urgent evaluation. Finding one plausible mechanism should never make a conflicting clue disappear.
 
 ## How can pregnancy increase red cell mass while hemoglobin falls?

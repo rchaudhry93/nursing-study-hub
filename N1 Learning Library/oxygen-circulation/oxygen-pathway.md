@@ -68,6 +68,8 @@ In an infant, you cannot ask how hard breathing feels. Watch the nostrils flare 
 
 “After the opioid, they’re difficult to wake and breathing eight shallow breaths a minute on oxygen. Saturation is 96%, but I’m concerned they aren’t clearing carbon dioxide.” That last clause explains exactly why the number did not reassure you.
 
+What if Kira now takes twelve breaths a minute, all just as shallow? Apply the [breathing goal from clinical judgment](../ron-bio/clinical-judgment.md). The rate has increased, but little fresh air may be reaching the sacs. Keep supporting ventilation and report how chest rise and responsiveness change with support.
+
 ## How does a tiring patient look different from a recovering patient?
 
 Early restlessness, faster breathing or a rising pulse can reflect compensation. As the patient tires, breaths may become smaller and responsiveness can fall. A slowing pulse in a severely compromised patient is ominous. Act on deterioration early because visible cyanosis can be late or difficult to appreciate.

@@ -76,7 +76,7 @@ A patient with a regular sinus rate of 120 has been vomiting and becomes dizzy o
 
 ### Show the reasoning
 
-Check pressure, alertness, perfusion, intake and losses, pain, temperature, and oxygenation. A faster rate can temporarily compensate for reduced filling. Report the relevant changes and follow the assessment and treatment plan.
+Check pressure, alertness, perfusion, intake and losses, pain, temperature, and oxygenation. A faster rate can temporarily compensate for reduced filling. If the rate falls to 90 but the patient remains dizzy and cool, [cardiac output](pump-and-pressure.md) may still be low. Each beat may still be moving too little blood. Keep the patient safe, reassess pressure and alertness and promptly report the persistent symptoms with the new rate.
 
 ## Key terms at a glance
 

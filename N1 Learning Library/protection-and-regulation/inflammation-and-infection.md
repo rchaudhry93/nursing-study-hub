@@ -37,6 +37,8 @@ On day three, Victor’s wound drains cloudy material. He’s breathing faster, 
 
 Look beyond the incision. Altered thinking and falling urine suggest that organs may be affected. With suspected infection, that raises concern for sepsis. Activate urgent assessment according to protocol, support airway and circulation, compare vital signs, and report the timeline. Older or immunocompromised patients may deteriorate without a striking fever. A low temperature can also be concerning. [CDC on caring for patients with sepsis](https://www.cdc.gov/sepsis/hcp/clinical-care/)
 
+Suppose Victor’s neutrophil count is very low. In the [scraped knee example](immune-defenses.md), neutrophils were among the first cells to reach the wound. With fewer available, Victor may show less local inflammation. Even a quiet incision would leave his new confusion and falling urine output just as urgent.
+
 ## What can the lab add after you act?
 
 A CBC differential shows which white cells are circulating. Increased immature neutrophils, a left shift, can reflect rapid marrow release. A normal or low total white count cannot rule out serious infection. CRP and ESR can rise with many inflammatory conditions, including surgery. A trend may support the story but cannot identify the cause.

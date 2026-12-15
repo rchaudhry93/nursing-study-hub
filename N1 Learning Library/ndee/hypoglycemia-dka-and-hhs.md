@@ -142,7 +142,7 @@ During DKA treatment, glucose is falling but ketones remain high and acidosis pe
 
 ### Show the reasoning
 
-Activate emergency help and reassess airway and breathing immediately. The patient may be losing the ability to compensate for acidosis. Report the change in alertness and breathing, glucose trend, ketones, pH or bicarbonate, potassium, fluid balance, current infusions, and when repeat checks are due.
+Activate emergency help and reassess airway and breathing immediately. Recall the [rise in PaCO₂ from 24 to 40 mm Hg during DKA](../oxygen-circulation/blood-gases.md). Deep breaths were removing extra CO₂. If bicarbonate is still low, losing that compensation can drive pH down even as glucose improves. Report the change in alertness and breathing, glucose trend, ketones, pH or bicarbonate, potassium, fluid balance, current infusions, and when repeat checks are due.
 
 ## Key terms at a glance
 

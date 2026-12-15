@@ -70,6 +70,8 @@ A patient has a heart rate of 80 beats/min and a stroke volume of 60 mL/beat. Wh
 
 The first output is **4.8 L/min** (80 × 60), and the second is **4.0 L/min** (100 × 40). The faster rate only partly compensates for the smaller amount ejected per beat.
 
+Remember [Mira’s dizziness after vomiting](../ron-bio/head-to-toe.md)? Less blood returned to fill the heart. Here you can see how output can fall even as the pulse rises. After care, compare alertness, skin warmth and urine output over time alongside the pulse to see whether tissue flow is improving.
+
 ### 3. Where in the cycle is a sound between S1 and S2?
 
 You hear a new murmur after S1 and before S2. What does that timing tell you, and what else do you report?

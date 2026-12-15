@@ -12,6 +12,13 @@ const portable = 'convika/Nursing Study Hub.html';
 const due = fixture.assignments;
 const evidence = process.env.CALENDAR_EVIDENCE;
 const day = key => '#full-grid button[data-date="' + key + '"]';
+async function localContext(browser, url, options) {
+  const context = await browser.newContext({...options,serviceWorkers:'block'});
+  const origin = new URL(url).origin;
+  await context.route(/^https?:/, route => new URL(route.request().url()).origin === origin
+    ? route.continue() : route.abort());
+  return context;
+}
 async function shot(locator, name) {
   if (evidence) await locator.screenshot({path:path.join(evidence, name + '.png')});
 }
@@ -20,7 +27,7 @@ async function fits(p) {
   assert(await p.evaluate(() => document.documentElement.scrollWidth <= innerWidth), 'horizontal overflow');
 }
 async function walk(browser, url, built, capture) {
-  const ctx = await browser.newContext({viewport:{width:1280,height:940},hasTouch:true});
+  const ctx = await localContext(browser,url,{viewport:{width:1280,height:940},hasTouch:true});
   const p = await ctx.newPage();
   p.setDefaultTimeout(4000);
   const errors = [];
@@ -138,7 +145,23 @@ async function walk(browser, url, built, capture) {
   await p.reload();
   await visible(p,'#assignment-calendar');
   await p.goto(url);
-  assert.match(await p.locator('#mini-upcoming').innerText(),/No upcoming assignments/);
+  const realInfo = await p.evaluate(() => {
+    const raw = document.querySelector('#calendar-schedule')?.textContent || '{}';
+    const sched = JSON.parse(raw);
+    const parts = new Intl.DateTimeFormat('en-CA', { timeZone: 'America/Chicago', year: 'numeric', month: '2-digit', day: '2-digit' }).formatToParts(new Date());
+    const today = `${parts.find(x => x.type === 'year').value}-${parts.find(x => x.type === 'month').value}-${parts.find(x => x.type === 'day').value}`;
+    const real = Array.isArray(sched.realAssignments) ? sched.realAssignments : [];
+    const upcoming = real.filter(a => (a.date || a.dueDate || '') >= today).sort((a, b) => (a.date || a.dueDate || '').localeCompare(b.date || b.dueDate || ''));
+    const dueToday = real.filter(a => (a.date || a.dueDate || '') === today);
+    return { today, firstUpcomingTitle: upcoming[0]?.title || null, firstDueTodayTitle: dueToday[0]?.title || null };
+  });
+  if (realInfo.firstUpcomingTitle) {
+    const upcomingText = await p.locator('#mini-upcoming').innerText();
+    assert.match(upcomingText, /Coming up/);
+    assert(upcomingText.includes(realInfo.firstUpcomingTitle), `Expected #mini-upcoming to include "${realInfo.firstUpcomingTitle}"`);
+  } else {
+    assert.match(await p.locator('#mini-upcoming').innerText(), /No upcoming (?:calendar items|assignments)/);
+  }
   assert.equal(await p.locator('.assignment-column .assignment-entry a').count(),4);
   for(const hash of ['#skills-checkoff','#crosswalk-number-three','#clinical-paperwork','#reading-quiz','#course-documents']){
     await p.locator('#dashboard a[href="'+hash+'"]').first().click();
@@ -147,7 +170,11 @@ async function walk(browser, url, built, capture) {
   }
   await p.getByText('View full calendar').click();
   await visible(p,'#assignment-calendar');
-  assert.match(await p.locator('#day-agenda').innerText(),/No assignments due/);
+  if (realInfo.firstDueTodayTitle) {
+    assert((await p.locator('#day-agenda').innerText()).includes(realInfo.firstDueTodayTitle));
+  } else {
+    assert.match(await p.locator('#day-agenda').innerText(), /No (?:calendar items|assignments due)/);
+  }
   assert.deepEqual(diskDownloadAborts.filter(url => !verifiedDownloads.has(url)), []);
   assert.deepEqual(errors,[]);
   await ctx.close();
@@ -156,7 +183,7 @@ async function walk(browser, url, built, capture) {
 
 async function clockChecks(browser,url) {
   for(const tz of ['America/Los_Angeles','Asia/Tokyo']){
-    const ctx=await browser.newContext({timezoneId:tz});
+    const ctx=await localContext(browser,url,{timezoneId:tz});
     const p=await ctx.newPage();
     // Supply a temporary real schedule in memory, leaving shipped data intact.
     await p.addInitScript(() => {
@@ -195,7 +222,7 @@ async function clockChecks(browser,url) {
     }
     await p.locator('#header-back').click();
     await p.clock.fastForward(4*86400000);
-    assert.match(await p.locator('#mini-upcoming').innerText(),/No upcoming assignments/);
+    assert.match(await p.locator('#mini-upcoming').innerText(), /No upcoming (?:calendar items|assignments)/);
     await ctx.close();
     console.log('PASS midnight Central, expired list, real schedule, crowded day and wrapped title:',tz);
   }
@@ -213,7 +240,10 @@ async function clockChecks(browser,url) {
       res.end(bytes);
     }catch{res.writeHead(404);res.end();}
   });
-  await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));
+  await new Promise((resolve,reject)=>{
+    server.once('error',reject);
+    server.listen(0,'127.0.0.1',resolve);
+  });
   const browser=await chromium.launch(process.env.CHROME_BIN?{executablePath:process.env.CHROME_BIN}:{channel:'chrome'});
   try{
     console.log('Browser',browser.version(),'demo reference',fixture.previewToday);
@@ -223,7 +253,7 @@ async function clockChecks(browser,url) {
       try {
         await walk(browser,pathToFileURL(path.resolve(file)).href,file===portable,false);
       } catch(error) {
-        if(!error.message.includes('ERR_BLOCKED_BY_ADMINISTRATOR')) throw error;
+        if(process.env.CI || !error.message.includes('ERR_BLOCKED_BY_ADMINISTRATOR')) throw error;
         console.warn('BLOCKED by browser administrator policy: direct file navigation',file);
       }
       await clockChecks(browser,url);

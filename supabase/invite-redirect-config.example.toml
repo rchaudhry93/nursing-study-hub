@@ -1,0 +1,22 @@
+# Nursing Study Hub · Hosted Staging Supabase Auth Invite Configuration (EXAMPLE)
+#
+# Primary Developer applies these settings to the hosted staging Supabase project
+# (Dashboard -> Authentication -> URL Configuration & Email Templates, or CLI
+# supabase/config.toml) before sending staging test invites.
+#
+# Requirements:
+# - site_url MUST be the hosted staging HTTPS URL (never http://127.0.0.1 or http://localhost).
+# - additional_redirect_urls MUST list only trusted HTTPS staging/production app URLs.
+# - Invite email template MUST NOT use {{ .ConfirmationURL }}.
+# - Keep real project refs, personal emails, keys, and live URLs out of git.
+
+[auth]
+site_url = "https://STAGING_HOST.example.invalid/nursing-study-hub/"
+additional_redirect_urls = [
+  "https://STAGING_HOST.example.invalid/nursing-study-hub/",
+  "https://STAGING_HOST.example.invalid/nursing-study-hub/**"
+]
+
+[auth.email.template.invite]
+subject = "You have been invited to Nursing Study Hub"
+content_path = "./templates/invite.html"

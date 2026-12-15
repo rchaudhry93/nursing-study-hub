@@ -48,6 +48,8 @@ Now imagine saline soaking through a sterile drape onto a nonsterile surface und
 
 ## Back to Ren’s IV site
 
+Think of the [skin barrier before the scrape](immune-defenses.md). Ren’s IV already crosses that barrier. A glove that carried organisms from stool to the IV supplies could bring them right to an entry point.
+
 Remove the gloves used for toileting, clean your hands, and set up for the IV care with the protection and aseptic technique the procedure requires. The transition between tasks is when you can interrupt transmission.
 
 ## Self-check

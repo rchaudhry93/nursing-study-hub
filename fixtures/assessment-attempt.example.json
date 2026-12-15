@@ -1,0 +1,11 @@
+{
+  "assessment_id": "demo-assessment",
+  "assessment_version": "1",
+  "attempt_id": "38670228-b043-4566-b5d5-a269a46a1338",
+  "score": 1,
+  "max_score": 2,
+  "completed_at": "2026-12-11T17:00:00Z",
+  "flagged_question_ids": [
+    "demo-q02"
+  ]
+}

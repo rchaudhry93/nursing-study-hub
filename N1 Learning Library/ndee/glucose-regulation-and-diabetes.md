@@ -133,7 +133,7 @@ A patient’s glucose is higher before breakfast than it was at bedtime. The pat
 
 ### Show the reasoning
 
-The liver supplies glucose overnight by breaking down glycogen and making new glucose. If insulin doesn’t sufficiently slow that release, blood glucose can rise during a fast. Review the overnight pattern and medication history before drawing conclusions about food intake.
+The liver supplies glucose overnight by breaking down glycogen and making new glucose. If insulin doesn’t sufficiently slow that release, blood glucose can rise during a fast. Review the overnight pattern and medication history before drawing conclusions about food intake. Remember [Joel’s canceled breakfast before surgery](../protection-and-regulation/stress-and-adaptation.md)? Stress can also stimulate glucose release from the liver. Ask about new pain or illness overnight and compare the timing with the glucose rise.
 
 ### 2. Does a glucose of 310 tell you the type?
 

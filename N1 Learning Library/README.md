@@ -1,6 +1,6 @@
 # N1 Learning Library
 
-[Medication section](medications.md) · [Patient cases and Symptom Match](../assets/arcade.html#essential-games) · [Diagnostic Assessment](../Nursing_Study_Hub_Layout_Revised.html#diagnostic-assessment)
+[Medication section](medications.md) · [N2 Dosage Math (Beyond N1)](n2-dosage-math.md) · [Patient cases and Symptom Match](../assets/arcade.html#essential-games) · [Diagnostic Assessment](../Nursing_Study_Hub_Layout_Revised.html#diagnostic-assessment)
 
 RNSG 1523 Nursing I · Fall 2026 course reference
 

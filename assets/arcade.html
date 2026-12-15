@@ -110,10 +110,72 @@
 .review-sources a{color:#b8f0df}
 .route-notice{margin:16px 0 0;padding:12px 16px;border:1px solid #d89c4a;border-radius:13px;background:#2b261d;color:#ffe6bf}
 .nav-return{display:inline-flex;align-items:center;text-decoration:none}
+.sync-banner{margin:10px auto 0;display:grid;gap:8px}
+.nsh-sync-bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;padding:10px 14px;border-radius:10px;border:1px solid #3c5470;background:#142235;font-size:.9rem;color:#e6f0fb}
+.nsh-sync-bar.nsh-tone-bad{border-color:#c96c79;background:#2a1721}
+.nsh-sync-bar.nsh-tone-warn{border-color:#b8944f;background:#272013}
+.nsh-sync-bar.nsh-tone-info{border-color:#4b9a8f;background:#11272b}
+.nsh-sync-actions{display:flex;flex-wrap:wrap;gap:8px}
+.nsh-btn-primary,.nsh-btn-ghost{font:inherit;font-size:.86rem;font-weight:650;border-radius:8px;padding:7px 12px;min-height:36px;cursor:pointer}
+.nsh-btn-primary{border:1px solid #6bdcc8;background:#6bdcc8;color:#0d292a}
+.nsh-btn-ghost{border:1px solid #49627e;background:transparent;color:#e6f0fb}
+.nsh-btn-primary:disabled,.nsh-btn-ghost:disabled{opacity:.5;cursor:default}
+#account-button[data-tone="good"]{border-color:#5ecdb9;color:#b8f5e8}
+#account-button[data-tone="bad"]{border-color:#d87a86;color:#ffd0d6}
+#account-button[data-tone="warn"]{border-color:#d1ab61;color:#fce4b0}
+.nsh-account-dialog{width:min(460px,calc(100% - 28px));padding:0;border:1px solid #425a75;border-radius:14px;background:#121e2e;color:#edf4fc}
+.nsh-account-dialog::backdrop{background:rgba(5,10,18,.72)}
+.nsh-dialog-head{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 18px;border-bottom:1px solid #2b3d54}
+.nsh-dialog-head h2{margin:0;font-size:1.12rem}
+.nsh-dialog-body{padding:16px 18px 20px;display:grid;gap:14px}
+.nsh-dialog-copy,.nsh-muted{margin:0;font-size:.92rem;line-height:1.5;color:#b8cae0}
+.nsh-form{display:grid;gap:12px}
+.nsh-form label{display:grid;gap:6px;font-size:.9rem;font-weight:600}
+.nsh-form input{font:inherit;padding:10px 12px;border-radius:8px;border:1px solid #3d5470;background:#0c1522;color:#f3f7fd;min-height:42px}
+.nsh-form-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}
+.nsh-account-summary,.nsh-import-card{display:grid;gap:8px;padding:12px 14px;border-radius:10px;border:1px solid #304661;background:#0e1928}
+.nsh-account-summary p,.nsh-import-card p{margin:0}
+.nsh-feedback{margin:0;padding:10px 12px;border-radius:8px;font-size:.9rem;border:1px solid #3c5470;background:#162538}
+.nsh-feedback.nsh-tone-good{border-color:#4ba896;background:#102b28;color:#c9f7ec}
+.nsh-feedback.nsh-tone-bad{border-color:#c96c79;background:#2d1620;color:#ffd8dd}
+.nsh-status-tag{display:inline-block;padding:1px 7px;border-radius:6px;font-weight:650;font-size:.82rem;border:1px solid #425a75}
+.nsh-status-tag.nsh-tone-good{border-color:#4ba896;color:#b8f5e8}
+.nsh-status-tag.nsh-tone-bad{border-color:#c96c79;color:#ffd0d6}
+.nsh-status-tag.nsh-tone-warn{border-color:#b8944f;color:#fce4b0}
+.nsh-hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+</style>
+<style>
+.n2-bridge-band{margin-top:28px;padding-top:22px;border-top:1px solid #2b4159}
+.n2-badge{display:inline-block;padding:2px 8px;border-radius:999px;border:1px solid #59a9c8;background:#132a3c;color:#9de3ff;font-size:.76rem;font-weight:700;letter-spacing:.03em;text-transform:uppercase}
+.n2-label-box{margin:12px 0 16px;padding:12px 14px;border:1px solid #456887;border-radius:11px;background:#122334;color:#d9eeff;font-size:.95rem;line-height:1.45}
+.n2-label-box strong{color:#8be2ff}
+.n2-fieldset{border:1px solid #35506b;border-radius:11px;padding:12px 14px;margin:14px 0;background:#101e2d}
+.n2-fieldset legend{padding:0 6px;font-weight:700;color:#c9e6ff;font-size:.92rem}
+.n2-choice-list{display:grid;gap:8px;margin-top:8px}
+.n2-choice{text-align:left;width:100%;padding:11px 13px;border-radius:9px;border:1px solid #3d5a75;background:#16283b;color:#eef6ff;cursor:pointer;font:inherit;line-height:1.35}
+.n2-choice:hover{border-color:#74c9ec}
+.n2-choice[aria-pressed="true"]{border-color:#76e3cb;background:#163844;box-shadow:0 0 0 2px rgba(118,227,203,.25)}
+.n2-choice:disabled{opacity:.78;cursor:default}
+.n2-inputs{display:grid;grid-template-columns:repeat(auto-fit,minmax(175px,1fr));gap:12px;margin:14px 0}
+.n2-field{display:grid;gap:6px}
+.n2-field label{font-weight:700;font-size:.9rem;color:#d2e7fb}
+.n2-input-row{display:flex;align-items:center;gap:8px}
+.n2-input-row input{flex:1;min-width:0;padding:11px 12px;border-radius:9px;border:1px solid #486987;background:#0e1b29;color:#f5faff;font:inherit;font-size:1.05rem}
+.n2-input-row input:focus{outline:2px solid #76e3cb;outline-offset:1px}
+.n2-unit{font-weight:700;color:#9de3ff;white-space:nowrap}
+.n2-status{margin:14px 0;padding:12px 14px;border-radius:10px;border:1px solid #44627f;background:#132334;color:#eaf4ff;line-height:1.45}
+.n2-status.good{border-color:#49b995;background:#12332a;color:#d6ffef}
+.n2-status.warn{border-color:#e09a52;background:#2f2316;color:#ffe7c7}
+.n2-breakdown{margin:14px 0;padding:14px;border-radius:11px;border:1px solid #3c5b78;background:#101f2f;display:grid;gap:8px;line-height:1.45}
+.n2-breakdown p{margin:0}
+.n2-seg{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.n2-seg button{flex:1 1 130px}
+.n2-progress-row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;font-size:.9rem;color:#b7cee4;margin-bottom:10px}
 </style>
 </head>
 <body>
-<header class="top"><nav class="wrap nav" aria-label="Review navigation"><button class="brand" type="button" data-home><span class="mark" aria-hidden="true">✚</span>Clark&#39;s N1 Finals Arcade</button><div class="nav-actions"><button type="button" class="button ghost" id="hard-toggle" aria-haspopup="dialog" aria-pressed="false">Enter Hard Mode</button><button type="button" class="button ghost" id="projector" aria-pressed="false">Projector mode</button></div></nav></header>
+<header class="top"><nav class="wrap nav" aria-label="Review navigation"><button class="brand" type="button" data-home><span class="mark" aria-hidden="true">✚</span>Clark&#39;s N1 Finals Arcade</button><div class="nav-actions"><button type="button" class="button ghost" id="account-button" aria-haspopup="dialog">Guest mode</button><button type="button" class="button ghost" id="hard-toggle" aria-haspopup="dialog" aria-pressed="false">Enter Hard Mode</button><button type="button" class="button ghost" id="projector" aria-pressed="false">Projector mode</button></div></nav></header>
+<div class="wrap sync-banner" id="sync-banner" hidden role="status" aria-live="polite"></div>
 <div id="progress-warning" class="wrap" hidden><span id="progress-message" role="status"></span> <button type="button" class="button ghost" id="retry-progress">Retry save</button></div>
 <main class="wrap" id="app"></main>
 <dialog class="guide-dialog" id="guide-dialog" aria-labelledby="guide-heading">
@@ -243,6 +305,8 @@ const progressKey = "n1-finals-arcade-v2-progress";
 const roundProgress = {missed:new Set(), practiced:new Set(), mastered:new Set(), "flagged-rounds":new Set()};
 const {missed, practiced, mastered, "flagged-rounds":flaggedRounds} = roundProgress;
 let progressSnapshot = readStorage(progressKey);
+let progressMode = "guest";
+let onAccountMutation = null;
 function restoreRoundProgress(snapshot) {
  const saved = parseStored(snapshot);
  for (const [name, rounds] of Object.entries(roundProgress)) {
@@ -253,6 +317,34 @@ function restoreRoundProgress(snapshot) {
    if (byKey.has(key)) rounds.add(key);
   }
  }
+}
+function applyProgressObject(data) {
+ for (const [name, rounds] of Object.entries(roundProgress)) {
+  const keys = Array.isArray(data?.[name]) ? data[name] : [];
+  rounds.clear();
+  for (const key of keys) {
+   if (byKey.has(key)) rounds.add(key);
+  }
+ }
+}
+function serializeRoundProgress() {
+ return Object.fromEntries(Object.entries(roundProgress).map(([name, keys]) => [name, [...keys]]));
+}
+function readGuestProgressObject(raw = readStorage(progressKey)) {
+ const saved = parseStored(raw);
+ const out = {missed:[], practiced:[], mastered:[], "flagged-rounds":[]};
+ for (const name of Object.keys(out)) {
+  const savedKeys = saved?.[name];
+  const keys = Array.isArray(savedKeys) ? savedKeys : getStored(name, []).map(key => legacyRoundKeys.get(key));
+  const seen = new Set();
+  for (const key of keys) {
+   if (byKey.has(key) && !seen.has(key)) {
+    seen.add(key);
+    out[name].push(key);
+   }
+  }
+ }
+ return out;
 }
 // Retain explicit updates while storage is unavailable, then replay them over the latest save.
 const pendingProgress = new Map();
@@ -271,22 +363,29 @@ function showProgressFailure() {
 }
 function flushRoundProgress() {
  try {
+  // A lock may arrive after account entry. Never serialize the account view.
   const latest = localStorage.getItem(progressKey);
-  if (latest !== progressSnapshot) {
-   restoreRoundProgress(latest);
-   progressSnapshot = latest;
+  const data = readGuestProgressObject(latest);
+  for (const [key, fields] of pendingProgress) {
+   for (const [field, include] of Object.entries(fields)) {
+    const keys = new Set(data[field]);
+    if (include) keys.add(key);
+    else keys.delete(key);
+    data[field] = [...keys];
+   }
   }
-  for (const [key, fields] of pendingProgress) applyRoundChanges(key, fields);
-  const data = Object.fromEntries(Object.entries(roundProgress).map(([field, rounds]) => [field, [...rounds]]));
   const snapshot = JSON.stringify(data);
   localStorage.setItem(progressKey, snapshot);
   progressSnapshot = snapshot;
+  if (progressMode === "guest") applyProgressObject(data);
+  else window.dispatchEvent(new Event("nsh-guest-saved"));
   pendingProgress.clear();
   progressWarning.hidden = true;
   progressMessage.textContent = "";
  } catch { showProgressFailure(); }
 }
 function saveRoundProgress() {
+ if (progressMode === "account") return;
  if (progressWriteScheduled) return;
  try {
   if (typeof navigator !== "undefined" && navigator.locks) {
@@ -303,7 +402,14 @@ function saveRoundProgress() {
  } catch { progressWriteScheduled = false; }
  flushRoundProgress();
 }
-function changeRoundProgress(key, fields) {
+function changeRoundProgress(key, fields, mutationMeta) {
+ if (progressMode === "account") {
+  applyRoundChanges(key, fields);
+  if (mutationMeta && typeof onAccountMutation === "function") {
+   onAccountMutation(mutationMeta);
+  }
+  return;
+ }
  pendingProgress.set(key, {...pendingProgress.get(key), ...fields});
  applyRoundChanges(key, fields);
  saveRoundProgress();
@@ -381,11 +487,11 @@ function home(move=true) {
  newScreen("home",
   '<section class="hero" aria-labelledby="hero-title"><div class="hero-copy"><div class="eyebrow">'+(hardMode?'RNSG 1523 · Hard Mode':'RNSG 1523 · N1 Review Arcade')+'</div><h1 id="hero-title">Clark&#39;s N1 <span>Finals Arcade</span></h1>'+
   '<p>'+esc(description)+'</p>'+controls()+
-  '<div class="actions"><button class="button primary" data-start="mixed" '+(available.length?"":"disabled")+'>'+(selections.unit<0?'Play mixed review':'Play this unit')+'</button><button class="button ghost" data-start="review" '+(filteredMissed?"":"disabled")+'>Replay missed'+(filteredMissed?' ('+filteredMissed+')':"")+'</button><button type="button" class="button ghost" data-essential-games>Essential Games</button></div></div>'+
+  '<div class="actions"><button class="button primary" data-start="mixed" '+(available.length?"":"disabled")+'>'+(selections.unit<0?'Play mixed review':'Play this unit')+'</button><button class="button ghost" data-start="review" '+(filteredMissed?"":"disabled")+'>Replay missed'+(filteredMissed?' ('+filteredMissed+')':"")+'</button><button type="button" class="button ghost" data-essential-games>Essential Games</button><button type="button" class="button ghost" data-n2-home>N2 Dosage Math</button></div></div>'+
   '<div class="hero-art"><canvas id="hero-canvas" aria-hidden="true"></canvas><div class="hero-stat">'+available.length+' rounds</div></div></section>'+
   focusAreasMarkup()+'<section aria-labelledby="pick-heading"><div class="section-head"><h2 id="pick-heading">Choose a game</h2><button type="button" class="link-button" data-browse>Browse rounds</button></div><div class="grid">'+
   modes.filter(mode=>counts.get(mode.id)>0).map(mode=>'<article class="game-card" style="--accent:'+mode.color+'">'+icon(mode.icon,mode.color)+'<h3>'+mode.name+'</h3><p>'+mode.tagline+'</p><small>'+counts.get(mode.id)+' rounds</small><button class="button ghost" data-start="'+mode.id+'">'+mode.action+'</button></article>').join("")+
-  '</div></section><footer class="footer"><span>Play with touch, a mouse or keyboard</span><span>'+filteredMissed+' missed in this selection</span></footer>',move);
+  '</div></section>'+n2HomeCardsMarkup()+'<footer class="footer"><span>Play with touch, a mouse or keyboard</span><span>'+filteredMissed+' missed in this selection</span></footer>',move);
  drawIcons();drawHero();
 }
 
@@ -861,7 +967,7 @@ function focusAreasMarkup() {
 
 function setRoundFlag(key, flagged) {
  if (!byKey.has(key)) return;
- changeRoundProgress(key, {"flagged-rounds": flagged});
+ changeRoundProgress(key, {"flagged-rounds": flagged}, { kind: "set_flag", roundKey: key, flagged });
  if (screen === "play") play({key:"flag-round"});
  if (screen === "home") {
   home(false);
@@ -1043,7 +1149,7 @@ function markIncorrect(state,text,attempt=null) {
  state.mistakes++;
  state.lastMiss=attempt;
  const round=session.queue[session.position];
- changeRoundProgress(round.key, {missed:true});
+ changeRoundProgress(round.key, {missed:true}, { kind: "mark_missed", roundKey: round.key });
  state.status=text;
  state.tone="bad";
 }
@@ -1053,7 +1159,7 @@ function clearRound(state,round,fromReveal=false) {
  session.completed++;
  const fields = {practiced:true, mastered:!state.mistakes};
  if (!state.mistakes) fields.missed = false;
- changeRoundProgress(round.key, fields);
+ changeRoundProgress(round.key, fields, { kind: state.mistakes ? "clear_with_mistakes" : "clear_clean", roundKey: round.key });
  if (!state.mistakes) session.clean++;
  const data=round.data;
  const summary=round.mode.id==="recall"?(fromReveal?"Added to Replay missed.":"Recall checked."):
@@ -1261,6 +1367,17 @@ document.addEventListener("click",event=>{
  if(target===projector){toggleProjection(true);return;}
  if(target.hasAttribute("data-home")){home();return;}
  if(target.hasAttribute("data-essential-games")){essentialGames();return;}
+ if(target.hasAttribute("data-n2-home")){n2Home();return;}
+ if(target.hasAttribute("data-n2-guide")){openN2Guide();return;}
+ if(target.dataset.n2Start){startN2(target.dataset.n2Start);return;}
+ if(target.dataset.n2Setup!==undefined&&n2Session&&!n2Session.state.done){n2Session.state.selectedSetup=Number(target.dataset.n2Setup);renderN2Play(false);return;}
+ if(target.dataset.n2Safety&&n2Session&&!n2Session.state.done){n2Session.state.selectedSafety=target.dataset.n2Safety;renderN2Play(false);return;}
+ if(target.dataset.n2Day&&n2Session&&!n2Session.state.done){n2Session.state.selectedDay=target.dataset.n2Day;renderN2Play(false);return;}
+ if(target.hasAttribute("data-n2-next")&&n2Session?.state.done){
+  if(n2Session.position+1===n2Session.queue.length)renderN2Results();
+  else{n2Session.position++;n2Session.state=n2FreshState(n2Session.queue[n2Session.position]);renderN2Play(true);}
+  return;
+ }
  if(target.hasAttribute("data-flag-round")){setRoundFlag(target.dataset.flagRound, target.getAttribute("aria-pressed") === "false");return;}
  if(target.hasAttribute("data-guide-open")){openGuide(target);return;}
  if(target.hasAttribute("data-guide-close")){guideDialog.close();return;}
@@ -1306,9 +1423,11 @@ app.addEventListener("keydown",event=>{
 });
 app.addEventListener("submit",event=>{
  if(event.target.hasAttribute("data-math")){event.preventDefault();submitMath(event.target);}
+ if(event.target.hasAttribute("data-n2-form")){event.preventDefault();submitN2Form(event.target);}
 });
 app.addEventListener("input",event=>{
  if(event.target.id==="answer"&&session)session.state.value=event.target.value;
+ if(event.target.name&&event.target.name.startsWith("n2")&&n2Session)n2Session.state.values[event.target.name]=event.target.value;
 });
 function drawIcons() {
  for(const canvas of app.querySelectorAll("[data-icon]")){
@@ -1463,6 +1582,10 @@ function applyArcadeHash(){
   essentialGames(false);
   return;
  }
+ if(openN2Route(raw)){
+  setStandaloneReturnLink("");
+  return;
+ }
  if(raw.includes("round=")||raw.includes("returnResult=")){
   const params=parseHashParams(raw);
   const ret=params.returnResult||"";
@@ -1487,11 +1610,460 @@ window.addEventListener("message",event=>{
   return;
  }
  if(data.view==="essential-games")essentialGames(false);
+ else if(openN2Route(data.view))return;
  else if(data.view==="arcade")home(false);
 });
+function rerenderAfterSync(resetScreen) {
+ if (resetScreen) {
+  session = undefined;
+  n2Session = null;
+  if (screen === "essential-games") essentialGames(false);
+  else home(false);
+  return;
+ }
+ if (screen === "home") home(false);
+ else if (screen === "essential-games") essentialGames(false);
+ else if (screen === "browse") browse();
+ else if (screen === "play" && session) play({move:false});
+ else if (screen === "results" && session) results();
+}
+
+window.__nshArcadeHooks = {
+ isValidRoundKey(key) { return byKey.has(key); },
+ getGuestSnapshot() { return readGuestProgressObject(); },
+ setGuestMode({ resetScreen = false } = {}) {
+  progressMode = "guest";
+  onAccountMutation = null;
+  progressSnapshot = readStorage(progressKey);
+  restoreRoundProgress(progressSnapshot);
+  for (const [key, fields] of pendingProgress) applyRoundChanges(key, fields);
+  if (pendingProgress.size) saveRoundProgress();
+  rerenderAfterSync(resetScreen);
+ },
+ setAccountMode(snapshot, mutationHandler, { resetScreen = false } = {}) {
+  progressMode = "account";
+  onAccountMutation = typeof mutationHandler === "function" ? mutationHandler : null;
+  applyProgressObject(snapshot);
+  rerenderAfterSync(resetScreen);
+ },
+ applyAccountSnapshot(snapshot) {
+  if (progressMode !== "account") return;
+  applyProgressObject(snapshot);
+  rerenderAfterSync(false);
+ },
+ getCurrentState() {
+  return {
+   progressMode,
+   screen,
+   hardMode,
+   hasSession: Boolean(session),
+   progress: serializeRoundProgress()
+  };
+ }
+};
+
+// ==================== N2 DOSAGE MATH STUDIO (BEYOND N1) ====================
+const n2MathBank = [{"id":"n2-setup-g-to-mg","mode":"n2-setup","kind":"setup-num","topic":"Metric conversion · g to mg","title":"Gram to milligram order conversion","prompt":"A fictional oral order reads 0.45 g. Convert this dose to milligrams (mg).","setupPrompt":"Choose the conversion factor that cancels grams (g) and leaves milligrams (mg):","setupChoices":["0.45 g × (1,000 mg / 1 g)","0.45 g × (1 g / 1,000 mg)","0.45 g × (100 mg / 1 g)"],"setupCorrect":0,"setupWhy":"Place grams in the denominator so g cancels and mg remains in the numerator (1 g = 1,000 mg).","unit":"mg","answer":"450","places":0,"rule":"Exact metric conversion (1 g = 1,000 mg); drop trailing zeros.","equation":"0.45 g × (1,000 mg / 1 g) = 450 mg","traps":{"0.00045":"You divided by 1,000 instead of multiplying. Because mg is a smaller unit than g, the number of mg must be larger.","45":"You multiplied by 100 instead of 1,000. Metric prefixes g → mg move three decimal places (× 1,000).","4500":"Check the decimal shift: moving 0.45 three places right gives 450, not 4,500."},"check":"0.45 g is just under half a gram (500 mg), so 450 mg is reasonable."},{"id":"n2-setup-mg-to-g","mode":"n2-setup","kind":"setup-num","topic":"Metric conversion · mg to g","title":"Milligram to gram conversion","prompt":"A fictional IV supply contains 1,650 mg of medication. Express this amount in grams (g).","setupPrompt":"Choose the setup that cancels mg and leaves g:","setupChoices":["1,650 mg × (1 g / 1,000 mg)","1,650 mg × (1,000 mg / 1 g)","1,650 mg × (1 g / 100 mg)"],"setupCorrect":0,"setupWhy":"Converting a smaller unit (mg) to a larger unit (g) divides by 1,000 so mg cancels.","unit":"g","answer":"1.65","places":2,"rule":"Exact metric conversion (1,000 mg = 1 g); no trailing zero.","equation":"1,650 mg × (1 g / 1,000 mg) = 1.65 g","traps":{"1650000":"You multiplied by 1,000 instead of dividing. Grams are larger than mg, so the number must be smaller.","16.5":"You divided by 100 instead of 1,000. Shift three decimal places left."},"check":"1,650 mg is between 1,000 mg (1 g) and 2,000 mg (2 g), matching 1.65 g."},{"id":"n2-setup-mg-to-mcg","mode":"n2-setup","kind":"setup-num","topic":"Metric conversion · mg to mcg","title":"Milligram to microgram conversion","prompt":"A fictional thyroid tablet contains 0.075 mg. Convert this strength to micrograms (mcg).","setupPrompt":"Select the dimensional analysis setup that leaves mcg:","setupChoices":["0.075 mg × (1,000 mcg / 1 mg)","0.075 mg × (1 mg / 1,000 mcg)","0.075 mg × (100 mcg / 1 mg)"],"setupCorrect":0,"setupWhy":"1 mg = 1,000 mcg. Put mg in the denominator so mg cancels and mcg remains.","unit":"mcg","answer":"75","places":0,"rule":"Exact metric conversion (1 mg = 1,000 mcg); never use µg when course rules specify mcg.","equation":"0.075 mg × (1,000 mcg / 1 mg) = 75 mcg","traps":{"7.5":"Check the decimal shift: 0.075 × 1,000 shifts three places right to 75, not 7.5.","750":"That is a factor-of-10 shift error: 0.75 mg = 750 mcg, whereas 0.075 mg = 75 mcg."},"check":"0.1 mg is 100 mcg, so 0.075 mg is three-quarters of 100 mcg (75 mcg)."},{"id":"n2-setup-mcg-to-mg","mode":"n2-setup","kind":"setup-num","topic":"Metric conversion · mcg to mg","title":"Microgram to milligram conversion","prompt":"A fictional order calls for 625 mcg. The vial is labeled in milligrams. Convert 625 mcg to mg.","setupPrompt":"Select the setup that cancels mcg and leaves mg:","setupChoices":["625 mcg × (1 mg / 1,000 mcg)","625 mcg × (1,000 mcg / 1 mg)","625 mcg × (1 mg / 100 mcg)"],"setupCorrect":0,"setupWhy":"Put mcg in the denominator (1 mg / 1,000 mcg) so mcg cancels.","unit":"mg","answer":"0.625","places":3,"rule":"Exact conversion; include the leading zero (0.625, never .625).","equation":"625 mcg × (1 mg / 1,000 mcg) = 0.625 mg","traps":{"6.25":"You divided by 100 instead of 1,000. 1,000 mcg = 1 mg.","625000":"You multiplied by 1,000 instead of dividing."},"check":"625 mcg is a bit over half of 1,000 mcg (1 mg), matching 0.625 mg."},{"id":"n2-setup-l-to-ml","mode":"n2-setup","kind":"setup-num","topic":"Volume conversion · L to mL","title":"Liters to milliliters for IV fluid total","prompt":"A patient is prescribed 1.75 L of isotonic fluid over 12 hours. Convert 1.75 L to milliliters (mL).","setupPrompt":"Which conversion factor leaves mL in the numerator?","setupChoices":["1.75 L × (1,000 mL / 1 L)","1.75 L × (1 L / 1,000 mL)","1.75 L × (100 mL / 1 L)"],"setupCorrect":0,"setupWhy":"1 L = 1,000 mL. Liters cancel when placed in the denominator.","unit":"mL","answer":"1750","places":0,"rule":"Exact conversion (1 L = 1,000 mL).","equation":"1.75 L × (1,000 mL / 1 L) = 1,750 mL","traps":{"175":"You multiplied by 100 instead of 1,000. 1 L equals 1,000 mL.","0.00175":"You divided instead of multiplying. mL is smaller than L, so the number must be larger."},"check":"1 L is 1,000 mL and 0.75 L is 750 mL; together they equal 1,750 mL."},{"id":"n2-setup-ml-to-l","mode":"n2-setup","kind":"setup-num","topic":"Volume conversion · mL to L","title":"Milliliters to liters intake check","prompt":"A shift intake log totals 1,350 mL. Express this fluid total in liters (L).","setupPrompt":"Select the setup that cancels mL and leaves L:","setupChoices":["1,350 mL × (1 L / 1,000 mL)","1,350 mL × (1,000 mL / 1 L)","1,350 mL × (1 L / 100 mL)"],"setupCorrect":0,"setupWhy":"Divide by 1,000 mL/L so mL cancels and L remains.","unit":"L","answer":"1.35","places":2,"rule":"Exact conversion; drop any trailing zero (1.35, not 1.350).","equation":"1,350 mL × (1 L / 1,000 mL) = 1.35 L","traps":{"13.5":"You divided by 100 instead of 1,000.","1350000":"You multiplied instead of dividing. Liters are larger than milliliters."},"check":"1,350 mL is slightly more than 1 L (1,000 mL), matching 1.35 L."},{"id":"n2-setup-lb-to-kg","mode":"n2-setup","kind":"setup-num","topic":"Weight conversion · lb to kg","title":"Adult weight in pounds to kilograms","prompt":"An adult weighs 143 lb. Convert this weight to kilograms (kg) using 1 kg ≈ 2.2 lb.","setupPrompt":"Choose the setup that cancels pounds (lb) and leaves kilograms (kg):","setupChoices":["143 lb × (1 kg / 2.2 lb)","143 lb × (2.2 lb / 1 kg)","143 lb ÷ (1 kg / 2.2 lb)"],"setupCorrect":0,"setupWhy":"Place lb in the denominator (1 kg / 2.2 lb) so lb cancels. Kilograms must be less than half the pound number.","unit":"kg","answer":"65","places":0,"rule":"1 kg ≈ 2.2 lb; report final weight to nearest tenth (drop trailing .0).","equation":"143 lb ÷ 2.2 lb/kg = 65 kg","traps":{"314.6":"You multiplied by 2.2 instead of dividing. Kilograms are always smaller than pounds."},"check":"65 kg × 2.2 lb/kg = 143 lb."},{"id":"n2-setup-neonatal-g-to-kg","mode":"n2-setup","kind":"setup-num","topic":"Neonatal weight · g to kg","title":"Preserve all neonatal weight digits","prompt":"A newborn’s measured weight is 2,365 g. Convert to kilograms (kg) and preserve all supplied neonatal digits.","setupPrompt":"Choose the conversion setup that preserves exact neonatal precision:","setupChoices":["2,365 g × (1 kg / 1,000 g) — keep all 3 decimal places","2,365 g × (1 kg / 1,000 g) — round immediately to 2.4 kg","2,365 g × (1 kg / 2.2 g)"],"setupCorrect":0,"setupWhy":"1 kg = 1,000 g, and course neonatal safety rules require preserving all supplied weight digits without early rounding.","unit":"kg","answer":"2.365","places":3,"rule":"Preserve all supplied neonatal weight digits (do not round to tenths).","equation":"2,365 g ÷ 1,000 g/kg = 2.365 kg","traps":{"2.4":"Do not round supplied neonatal weights to tenths; preserve all supplied digits (2.365 kg) for dosing accuracy.","2.37":"Preserve all supplied neonatal digits: 2,365 g = 2.365 kg exactly."},"check":"2.365 kg × 1,000 g/kg = 2,365 g."},{"id":"n2-setup-da-liquid","mode":"n2-setup","kind":"setup-num","topic":"Dimensional analysis · oral liquid","title":"Set up a liquid suspension equation","prompt":"Fictional order: 180 mg PO. Label reads: 120 mg per 5 mL (100 mL bottle). Calculate mL per dose.","setupPrompt":"Which dimensional analysis setup uses dosage strength (not total bottle volume) and cancels mg?","setupChoices":["180 mg × (5 mL / 120 mg)","180 mg × (120 mg / 5 mL)","180 mg × (100 mL / 120 mg)"],"setupCorrect":0,"setupWhy":"Use the labeled concentration (120 mg per 5 mL), not the 100 mL total bottle volume, with mg in the denominator so mg cancels.","unit":"mL","answer":"7.5","places":1,"rule":"Volume ≥ 1 mL: nearest tenth; 7.5 mL is exact.","equation":"180 mg × (5 mL / 120 mg) = 7.5 mL","traps":{"150":"You used the 100 mL total bottle volume instead of the 5 mL dosage strength quantity.","3.3":"Check that you did not invert D/H (120 ÷ 180 × 5 = 3.33). Ordered dose (180 mg) is larger than 120 mg, so volume must exceed 5 mL."},"check":"180 mg is 1.5 times 120 mg, so the volume is 1.5 × 5 mL = 7.5 mL."},{"id":"n2-setup-reconst-label","mode":"n2-setup","kind":"setup-num","topic":"Reconstitution label reading","title":"Final volume vs. diluent volume","prompt":"A fictional vial holds 900 mg of dry powder. Directions: add 5.1 mL sterile water to yield a final total volume of 6 mL. What is the final concentration in mg/mL?","setupPrompt":"Which denominator gives the true reconstituted concentration?","setupChoices":["900 mg ÷ 6 mL (final total volume)","900 mg ÷ 5.1 mL (diluent volume added)","900 mg ÷ (6 + 5.1) mL"],"setupCorrect":0,"setupWhy":"Dry powder adds displacement volume; always divide drug mass by the final reconstituted volume (6 mL), not the diluent volume (5.1 mL).","unit":"mg/mL","answer":"150","places":0,"rule":"Use final reconstituted volume from the label.","equation":"900 mg ÷ 6 mL = 150 mg/mL","traps":{"176.5":"You divided by the 5.1 mL diluent volume instead of the 6 mL final total volume."},"check":"150 mg/mL × 6 mL = 900 mg total drug in the vial."},{"id":"n2-setup-tablet-unit-match","mode":"n2-setup","kind":"setup-num","topic":"Unit matching · scored tablets","title":"Match g and mg before counting tablets","prompt":"Fictional order: 0.75 g PO. Available: 250 mg scored tablets. How many tablets should you give?","setupPrompt":"Choose the setup that converts g to mg and leaves tablets:","setupChoices":["0.75 g × (1,000 mg / 1 g) × (1 tablet / 250 mg)","0.75 g × (1 tablet / 250 mg)","0.75 g × (1 g / 1,000 mg) × (1 tablet / 250 mg)"],"setupCorrect":0,"setupWhy":"Convert 0.75 g to 750 mg first so mg cancels cleanly with 250 mg/tablet.","unit":"tablets","answer":"3","places":0,"rule":"Give the exact prescribed tablet count; match units before dividing.","equation":"0.75 g × (1,000 mg / 1 g) ÷ 250 mg/tablet = 3 tablets","traps":{"0.003":"You divided 0.75 g directly by 250 mg without converting grams to milligrams first."},"check":"3 tablets × 250 mg = 750 mg = 0.75 g."},{"id":"n2-setup-24hr-clock","mode":"n2-setup","kind":"setup-clock","topic":"24-hour international time","title":"Convert afternoon infusion start time","prompt":"An IV infusion is scheduled to begin at 6:45 PM. Express this start time on the 24-hour clock (four digits, HHMM).","setupPrompt":"How do you convert PM times between 1:00 PM and 11:59 PM to 24-hour time?","setupChoices":["Add 12 hours to the hour digit (6 + 12 = 18) and keep the minutes","Subtract 12 hours from the hour digit","Keep 0645 and write PM after it"],"setupCorrect":0,"setupWhy":"For 1:00 PM through 11:59 PM, add 12 to the hour and write four digits with no AM/PM.","answerClock":"1845","rule":"24-hour clock uses 4 digits (0000–2359) without AM/PM.","equation":"6:45 PM → (6 + 12):45 → 1845","check":"1800 is 6:00 PM, so 1845 is 6:45 PM."},{"id":"n2-dosing-oral-scored-half","mode":"n2-dosing","kind":"num","topic":"Adult oral · scored tablet","title":"Half-tablet scored oral order","prompt":"Fictional order: 12.5 mg PO daily. Supply label: 25 mg immediate-release scored tablets. How many tablets per dose?","label":"Fictional Tablet · 25 mg per tablet · Scored, immediate-release","unit":"tablets","answer":"0.5","places":1,"rule":"Split only scored immediate-release tablets; include leading zero (0.5).","equation":"12.5 mg ÷ 25 mg/tablet = 0.5 tablet","traps":{"2":"You inverted the ratio (25 ÷ 12.5). Ordered dose (12.5 mg) is smaller than one 25 mg tablet, so you need less than 1 tablet.","1":"Never round to a whole tablet when 0.5 of a scored tablet delivers the exact ordered dose."},"check":"0.5 tablet × 25 mg/tablet = 12.5 mg."},{"id":"n2-dosing-oral-liquid","mode":"n2-dosing","kind":"num","topic":"Adult oral · liquid solution","title":"Oral solution dose volume","prompt":"Fictional order: 37.5 mg PO every 6 hours. Supply label: Oral solution 50 mg per 5 mL (120 mL bottle). Calculate mL per dose.","label":"Fictional Oral Solution · 50 mg / 5 mL · Total bottle: 120 mL","unit":"mL","answer":"3.8","places":1,"rule":"Oral volume ≥ 1 mL: round to nearest tenth (3.75 → 3.8 mL, halfway rounds up).","equation":"37.5 mg × (5 mL / 50 mg) = 3.75 mL → 3.8 mL","traps":{"3.7":"Halfway values (.75) round UP to the nearest tenth (3.8 mL), not down to 3.7 mL.","3.75":"For oral/injectable volumes ≥ 1 mL, course rules round to the nearest tenth (3.75 → 3.8 mL).","0.75":"You calculated D/H (0.75) but forgot to multiply by Q (5 mL)."},"check":"37.5 mg is three-quarters of 50 mg, so the exact volume is 3.75 mL (3.8 mL to nearest tenth)."},{"id":"n2-dosing-inj-sub1ml","mode":"n2-dosing","kind":"num","topic":"Injectable · < 1 mL hundredths","title":"Small IM injection (< 1 mL precision)","prompt":"Fictional order: 14 mg IM once. Supply vial: 25 mg/mL. Calculate the volume to draw up in a 1 mL syringe.","label":"Fictional Injectable Vial · 25 mg/mL · Single-dose vial","unit":"mL","answer":"0.56","places":2,"rule":"Injectable volume < 1 mL: round to nearest hundredth (0.56 mL); use a 1 mL syringe.","equation":"14 mg ÷ 25 mg/mL = 0.56 mL","traps":{"0.6":"For volumes < 1 mL, course rules require the nearest HUNDREDTH (0.56 mL in a 1 mL syringe), not tenths.","1.79":"You inverted the division (25 ÷ 14). Ordered 14 mg is less than 25 mg/mL, so volume must be < 1 mL."},"check":"0.56 mL × 25 mg/mL = 14 mg."},{"id":"n2-dosing-inj-sub1ml-round","mode":"n2-dosing","kind":"num","topic":"Injectable · < 1 mL rounding boundary","title":"Hundredths rounding boundary (< 1 mL)","prompt":"Fictional order: 22 mg IM. Supply vial: 30 mg/mL. Calculate the volume to withdraw.","label":"Fictional Injectable Vial · 30 mg/mL","unit":"mL","answer":"0.73","places":2,"rule":"Injectable volume < 1 mL: nearest hundredth (0.7333... → 0.73 mL).","equation":"22 mg ÷ 30 mg/mL = 0.7333... mL → 0.73 mL","traps":{"0.7":"Volumes < 1 mL round to the nearest HUNDREDTH (0.73 mL), not tenths.","0.74":"The thousandths digit is 3 (< 5), so 0.7333... rounds to 0.73 mL."},"check":"0.73 mL × 30 mg/mL = 21.9 mg (closest hundredth to 22 mg)."},{"id":"n2-dosing-inj-ge1ml","mode":"n2-dosing","kind":"num","topic":"Injectable · ≥ 1 mL tenths","title":"Adult IM injection (≥ 1 mL precision)","prompt":"Fictional order: 85 mg IM. Supply vial: 60 mg/mL. Calculate the volume to withdraw in a 3 mL syringe.","label":"Fictional Injectable Vial · 60 mg/mL","unit":"mL","answer":"1.4","places":1,"rule":"Injectable volume ≥ 1 mL: round to nearest tenth (1.4166... → 1.4 mL).","equation":"85 mg ÷ 60 mg/mL = 1.4166... mL → 1.4 mL","traps":{"1.42":"Volumes ≥ 1 mL round to the nearest TENTH (1.4 mL) under course rules, not hundredths.","0.71":"You inverted the division (60 ÷ 85). Ordered 85 mg exceeds 60 mg, so volume must be > 1 mL."},"check":"1.4 mL × 60 mg/mL = 84 mg (within nearest tenth of 85 mg)."},{"id":"n2-dosing-reconst-1","mode":"n2-dosing","kind":"num","topic":"Reconstitution · powdered vial","title":"Reconstituted IM vial dose","prompt":"A fictional vial contains 750 mg powder. Directions: add 2.6 mL sterile water for a final total volume of 3 mL. Order: 450 mg IM. Calculate the volume to administer.","label":"Fictional Powder Vial · 750 mg · Add 2.6 mL diluent → Final volume 3 mL (250 mg/mL)","unit":"mL","answer":"1.8","places":1,"rule":"Divide powder mass by final total volume (3 mL); volume ≥ 1 mL rounds to nearest tenth.","equation":"750 mg ÷ 3 mL = 250 mg/mL; 450 mg ÷ 250 mg/mL = 1.8 mL","traps":{"1.6":"You used the 2.6 mL diluent volume instead of the 3 mL final total volume (450 ÷ (750/2.6) = 1.56 → 1.6 mL)."},"check":"1.8 mL × 250 mg/mL = 450 mg."},{"id":"n2-dosing-reconst-2","mode":"n2-dosing","kind":"num","topic":"Reconstitution · unit conversion + < 1 mL","title":"Reconstituted gram vial (< 1 mL dose)","prompt":"A fictional vial holds 1 g powder. After reconstitution, the final volume is 4 mL. Order: 165 mg IM. Calculate the volume to withdraw.","label":"Fictional Powder Vial · 1 g · Final reconstituted volume: 4 mL","unit":"mL","answer":"0.66","places":2,"rule":"Convert 1 g = 1,000 mg first; volume < 1 mL rounds to nearest hundredth (0.66 mL).","equation":"1,000 mg ÷ 4 mL = 250 mg/mL; 165 mg ÷ 250 mg/mL = 0.66 mL","traps":{"0.7":"Volumes < 1 mL round to the nearest HUNDREDTH (0.66 mL in a 1 mL syringe).","660":"Convert 1 g to 1,000 mg so mg cancels."},"check":"0.66 mL × 250 mg/mL = 165 mg."},{"id":"n2-dosing-peds-safe-daily","mode":"n2-dosing","kind":"safety-num","topic":"Pediatric safe range · within range","title":"Pediatric q8h order — verify safety and volume","prompt":"A child weighs 39.6 lb. Fictional order: 90 mg PO every 8 hours. Safe reference range: 12–18 mg/kg/day. Supply: 60 mg per 5 mL. Choose the safety decision and enter the ordered DAILY dose (mg/day).","label":"Patient: 39.6 lb · Order: 90 mg PO q8h · Safe range: 12–18 mg/kg/day","safetyCorrect":"safe","unit":"mg/day","answer":"270","places":0,"rule":"Compare on the same time basis (mg/day vs mg/day) using unrounded weight.","equation":"39.6 ÷ 2.2 = 18 kg; Safe range = 18×12 to 18×18 = 216–324 mg/day; Ordered = 90 × 3 = 270 mg/day (within range; 7.5 mL/dose).","traps":{"90":"90 mg is a SINGLE dose, not the daily total. Multiply by 3 doses/day (q8h) to compare against mg/kg/day.","180":"Every 8 hours is 3 doses/day (24 ÷ 8 = 3), not 2 doses/day.","360":"Every 8 hours is 3 doses/day, not 4 doses/day (q6h)."},"check":"270 mg/day lies cleanly inside 216–324 mg/day, so the order is safe to prepare (7.5 mL per dose)."},{"id":"n2-dosing-peds-above-daily","mode":"n2-dosing","kind":"safety-num","topic":"Pediatric safe range · above range","title":"Catch an overdose on a q6h pediatric order","prompt":"A child weighs 30.8 lb. Fictional order: 75 mg PO every 6 hours. Safe reference range: 10–15 mg/kg/day. Choose the safety decision and enter the ordered DAILY dose (mg/day).","label":"Patient: 30.8 lb · Order: 75 mg PO q6h · Safe range: 10–15 mg/kg/day","safetyCorrect":"above","unit":"mg/day","answer":"300","places":0,"rule":"q6h = 4 doses/day. Hold and clarify any order above the upper safe limit.","equation":"30.8 ÷ 2.2 = 14 kg; Safe range = 140–210 mg/day; Ordered = 75 × 4 = 300 mg/day (> 210 mg/day → hold & clarify).","traps":{"75":"75 mg is one dose. Multiply by 4 doses/day (q6h) to get 300 mg/day.","225":"Every 6 hours is 4 doses/day (24 ÷ 6 = 4), not 3 doses/day."},"check":"300 mg/day exceeds the 210 mg/day upper limit—hold and clarify with the prescriber."},{"id":"n2-dosing-peds-below-daily","mode":"n2-dosing","kind":"safety-num","topic":"Pediatric safe range · below range","title":"Catch a subtherapeutic pediatric order","prompt":"A child weighs 48.4 lb. Fictional order: 65 mg PO every 12 hours. Safe reference range: 8–12 mg/kg/day. Choose the safety decision and enter the ordered DAILY dose (mg/day).","label":"Patient: 48.4 lb · Order: 65 mg PO q12h · Safe range: 8–12 mg/kg/day","safetyCorrect":"below","unit":"mg/day","answer":"130","places":0,"rule":"q12h = 2 doses/day. Hold and clarify subtherapeutic orders too—below range risks treatment failure.","equation":"48.4 ÷ 2.2 = 22 kg; Safe range = 176–264 mg/day; Ordered = 65 × 2 = 130 mg/day (< 176 mg/day → hold & clarify).","traps":{"65":"65 mg is one dose; multiply by 2 doses/day (q12h) to get 130 mg/day.","195":"Every 12 hours is 2 doses/day, not 3."},"check":"130 mg/day is below the 176 mg/day minimum—hold and clarify."},{"id":"n2-dosing-peds-per-dose","mode":"n2-dosing","kind":"safety-num","topic":"Pediatric safe range · per-dose basis","title":"Per-dose reference range (mg/kg/dose)","prompt":"A child weighs 28.6 lb. Fictional order: 65 mg PO every 8 hours. Reference range: 4–6 mg/kg/dose. Choose the safety decision and enter the UPPER safe limit for ONE DOSE (mg/dose).","label":"Patient: 28.6 lb · Order: 65 mg PO q8h · Safe range: 4–6 mg/kg/dose","safetyCorrect":"safe","unit":"mg/dose","answer":"78","places":0,"rule":"When reference is mg/kg/dose, compare directly with one ordered dose—do NOT multiply by 3.","equation":"28.6 ÷ 2.2 = 13 kg; Safe per-dose range = 52–78 mg/dose; Ordered = 65 mg/dose (within range).","traps":{"234":"234 mg is the daily upper limit (78 × 3), not the per-dose upper limit. Read the unit: mg/kg/dose.","52":"52 mg/dose is the LOWER limit (13 × 4). The question asks for the UPPER limit (13 × 6 = 78 mg/dose)."},"check":"65 mg/dose sits right in the middle of 52–78 mg/dose."},{"id":"n2-dosing-peds-max-cap","mode":"n2-dosing","kind":"safety-num","topic":"Pediatric safety · maximum daily cap","title":"Within mg/kg range, but exceeds max cap","prompt":"An adolescent weighs 99 lb. Fictional order: 260 mg PO every 8 hours. Reference range: 15–20 mg/kg/day, maximum 750 mg/day. Choose the safety decision and enter the ordered DAILY dose (mg/day).","label":"Patient: 99 lb · Order: 260 mg PO q8h · Range: 15–20 mg/kg/day · MAX 750 mg/day","safetyCorrect":"above","unit":"mg/day","answer":"780","places":0,"rule":"Always check the stated maximum single or daily dose—even if weight-based math is in range, exceeding the max cap requires holding and clarifying.","equation":"99 ÷ 2.2 = 45 kg; Weight range = 675–900 mg/day; Ordered = 260 × 3 = 780 mg/day > 750 mg/day MAX → hold & clarify.","traps":{"260":"260 mg is a single dose; multiply by 3 (q8h) to get 780 mg/day."},"check":"780 mg/day is inside 675–900 mg/day by weight, but exceeds the 750 mg/day maximum cap—hold and clarify."},{"id":"n2-dosing-peds-safe-volume","mode":"n2-dosing","kind":"safety-num","topic":"Pediatric weight-based · volume calculation","title":"Weight-based dose to oral syringe volume","prompt":"A child weighs 41.8 lb. Fictional order: 190 mg PO every 12 hours. Safe range: 16–22 mg/kg/day. Supply: 100 mg per 5 mL. Choose the safety decision and calculate mL per SINGLE DOSE.","label":"Patient: 41.8 lb · Order: 190 mg q12h · Safe: 16–22 mg/kg/day · Supply: 100 mg/5 mL","safetyCorrect":"safe","unit":"mL","answer":"9.5","places":1,"rule":"Verify safety first (380 mg/day within 304–418 mg/day), then compute volume ≥ 1 mL to nearest tenth.","equation":"41.8 ÷ 2.2 = 19 kg; Safe = 304–418 mg/day; Ordered = 190 × 2 = 380 mg/day (safe); Volume = 190 × 5 ÷ 100 = 9.5 mL/dose.","traps":{"19":"19 mL is the FULL DAY volume (2 doses). The prompt asks for mL per SINGLE DOSE (9.5 mL).","1.9":"You calculated D/H (190 ÷ 100 = 1.9) and forgot to multiply by Q (5 mL)."},"check":"9.5 mL × (100 mg / 5 mL) = 190 mg/dose; × 2 = 380 mg/day (inside 304–418 mg/day)."},{"id":"n2-dosing-neonatal-precision","mode":"n2-dosing","kind":"num","topic":"Neonatal dosing · preserved digits","title":"Neonatal weight-based volume (< 1 mL)","prompt":"A newborn weighs 1.625 kg. Fictional order: 12 mg/kg/day divided every 8 hours. Final concentration: 10 mg/mL. Preserve all weight digits and calculate mL per SINGLE DOSE.","label":"Neonate: 1.625 kg · Order: 12 mg/kg/day div q8h · Supply: 10 mg/mL","unit":"mL","answer":"0.65","places":2,"rule":"Preserve all 3 neonatal weight digits; volume < 1 mL rounds to nearest hundredth (0.65 mL).","equation":"1.625 kg × 12 mg/kg/day = 19.5 mg/day; 19.5 ÷ 3 = 6.5 mg/dose; 6.5 ÷ 10 = 0.65 mL/dose.","traps":{"1.95":"1.95 mL is the FULL DAY volume (19.5 ÷ 10). Divide by 3 doses/day (q8h) for one dose (0.65 mL).","0.7":"Volumes < 1 mL require nearest HUNDREDTH (0.65 mL in a 1 mL syringe), not tenths.","0.64":"Do not round 1.625 kg to 1.6 kg early (1.6 × 12 ÷ 3 ÷ 10 = 0.64 mL). Keep all neonatal weight digits."},"check":"0.65 mL × 10 mg/mL × 3 doses = 19.5 mg/day; 19.5 ÷ 1.625 = 12 mg/kg/day."},{"id":"n2-iv-pump-subhour","mode":"n2-iv","kind":"num","topic":"IV pump · sub-hour infusion","title":"Sub-hour IV pump rate (mL/hr)","prompt":"Fictional order: Infuse 120 mL over 40 minutes via IV pump. Calculate the pump rate in mL/hr.","label":"IV Pump · Volume: 120 mL · Time: 40 min","unit":"mL/hr","answer":"180","places":0,"rule":"mL/hr = mL × 60 ÷ min; nearest tenth (drop trailing .0).","equation":"120 mL × 60 min/hr ÷ 40 min = 180 mL/hr","traps":{"80":"You multiplied 120 × (40/60) instead of dividing. Because 40 min < 1 hr, the hourly rate must be HIGHER than 120 mL.","3":"3 is mL/min (120 ÷ 40). Multiply by 60 min/hr to convert to mL/hr (180 mL/hr)."},"check":"At 180 mL/hr, 40 min (2/3 hr) delivers 120 mL."},{"id":"n2-iv-pump-decimal","mode":"n2-iv","kind":"num","topic":"IV pump · tenths rounding","title":"Multi-hour IV pump rate (nearest tenth)","prompt":"Fictional order: Infuse 850 mL over 6 hours via IV pump. Calculate the pump rate in mL/hr.","label":"IV Pump · Volume: 850 mL · Time: 6 hr (360 min)","unit":"mL/hr","answer":"141.7","places":1,"rule":"IV pump rates round to the nearest tenth (141.666... → 141.7 mL/hr).","equation":"850 mL ÷ 6 hr = 141.666... → 141.7 mL/hr","traps":{"142":"Course rules round IV pump rates to the nearest TENTH (141.7 mL/hr), not whole numbers.","141.6":"The hundredths digit is 6 (≥ 5), so 141.666... rounds up to 141.7 mL/hr."},"check":"141.7 mL/hr × 6 hr ≈ 850.2 mL."},{"id":"n2-iv-pump-75min","mode":"n2-iv","kind":"num","topic":"IV pump · mixed minutes","title":"Pump rate over 75 minutes","prompt":"Fictional order: Infuse 400 mL over 75 minutes via IV pump. Calculate the pump rate in mL/hr.","label":"IV Pump · Volume: 400 mL · Time: 75 min (1.25 hr)","unit":"mL/hr","answer":"320","places":0,"rule":"Convert 75 min = 1.25 hr (or use × 60 ÷ 75); nearest tenth.","equation":"400 mL × 60 ÷ 75 min = 320 mL/hr","traps":{"500":"You multiplied 400 × 1.25 instead of dividing. Because 75 min > 1 hr, the hourly rate must be LESS than 400 mL.","5.3":"5.33 is mL/min; multiply by 60 to get mL/hr (320 mL/hr)."},"check":"320 mL/hr × 1.25 hr = 400 mL."},{"id":"n2-iv-grav-macro15","mode":"n2-iv","kind":"num","topic":"IV gravity · 15 gtt/mL macrodrip","title":"Macrodrip gravity rate (halfway round-up)","prompt":"Fictional order: Infuse 450 mL over 3 hours by gravity. Tubing: 15 gtt/mL. Calculate the gravity flow rate in gtt/min.","label":"IV Gravity · 450 mL over 3 hr (180 min) · Tubing: 15 gtt/mL","unit":"gtt/min","answer":"38","places":0,"rule":"Gravity rates round to the nearest whole drop; halfway values (.5) round upward (37.5 → 38 gtt/min).","equation":"450 mL × 15 gtt/mL ÷ 180 min = 37.5 → 38 gtt/min","traps":{"37":"Halfway values (37.5) round UP to 38 gtt/min under course rules.","37.5":"Gravity drip rates must be whole drops (38 gtt/min)—you cannot count half a drop.","2250":"Remember to convert 3 hours to 180 minutes in the denominator."},"check":"150 mL/hr with 15 gtt/mL tubing is 150 ÷ 4 = 37.5 → 38 gtt/min."},{"id":"n2-iv-grav-macro20","mode":"n2-iv","kind":"num","topic":"IV gravity · 20 gtt/mL macrodrip","title":"20 gtt/mL gravity flow rate","prompt":"Fictional order: Infuse 650 mL over 5 hours by gravity. Tubing: 20 gtt/mL. Calculate gtt/min.","label":"IV Gravity · 650 mL over 5 hr (300 min) · Tubing: 20 gtt/mL","unit":"gtt/min","answer":"43","places":0,"rule":"Gravity flow rate = mL × drop factor ÷ min; nearest whole drop.","equation":"650 mL × 20 gtt/mL ÷ 300 min = 43.333... → 43 gtt/min","traps":{"43.3":"Gravity rates always round to the nearest WHOLE drop (43 gtt/min).","130":"130 is mL/hr (650 ÷ 5), not gtt/min. Divide by 3 (since 60 ÷ 20 = 3) to get 43 gtt/min."},"check":"130 mL/hr × 20 gtt/mL ÷ 60 min/hr = 43.33 → 43 gtt/min."},{"id":"n2-iv-grav-micro60","mode":"n2-iv","kind":"num","topic":"IV gravity · 60 gtt/mL microdrip","title":"Microdrip gravity flow rate","prompt":"Fictional order: Infuse 280 mL over 4 hours by gravity using microdrip tubing (60 gtt/mL). Calculate gtt/min.","label":"IV Gravity · 280 mL over 4 hr (240 min) · Microdrip: 60 gtt/mL","unit":"gtt/min","answer":"70","places":0,"rule":"With 60 gtt/mL microdrip tubing, gtt/min equals mL/hr (nearest whole drop).","equation":"280 mL × 60 gtt/mL ÷ 240 min = 70 gtt/min","traps":{"11.7":"Check the drop factor: microdrip is 60 gtt/mL, not 10 gtt/mL."},"check":"280 mL ÷ 4 hr = 70 mL/hr, which matches 70 gtt/min on 60 gtt/mL microdrip tubing."},{"id":"n2-iv-ivpb-dual-1","mode":"n2-iv","kind":"dual-num","topic":"IV piggyback · pump & gravity","title":"IVPB final volume: pump and gravity rates","prompt":"Fictional IVPB order: Final total volume 75 mL over 30 minutes. Tubing available for gravity backup: 15 gtt/mL. Enter BOTH the pump rate (mL/hr) and the gravity rate (gtt/min).","label":"IVPB · Final total volume: 75 mL · Time: 30 min · Gravity tubing: 15 gtt/mL","fields":[{"id":"pump","label":"Pump rate","unit":"mL/hr","answer":"150","places":0},{"id":"grav","label":"Gravity rate","unit":"gtt/min","answer":"38","places":0}],"rule":"Use final total IVPB volume. Pump: nearest tenth mL/hr; Gravity: nearest whole gtt/min (37.5 → 38).","equation":"Pump: 75 × 60 ÷ 30 = 150 mL/hr; Gravity: 75 × 15 ÷ 30 = 37.5 → 38 gtt/min","check":"75 mL in 30 min (half an hour) doubles to 150 mL/hr; 150 ÷ 4 = 37.5 → 38 gtt/min."},{"id":"n2-iv-ivpb-dual-2","mode":"n2-iv","kind":"dual-num","topic":"IV piggyback · pump & gravity","title":"IVPB 45-minute infusion: pump and gravity","prompt":"Fictional IVPB order: Final total volume 150 mL over 45 minutes. Gravity tubing: 20 gtt/mL. Enter BOTH the pump rate (mL/hr) and the gravity rate (gtt/min).","label":"IVPB · Final total volume: 150 mL · Time: 45 min · Gravity tubing: 20 gtt/mL","fields":[{"id":"pump","label":"Pump rate","unit":"mL/hr","answer":"200","places":0},{"id":"grav","label":"Gravity rate","unit":"gtt/min","answer":"67","places":0}],"rule":"Pump: nearest tenth mL/hr; Gravity: nearest whole gtt/min (66.666... → 67).","equation":"Pump: 150 × 60 ÷ 45 = 200 mL/hr; Gravity: 150 × 20 ÷ 45 = 66.666... → 67 gtt/min","check":"200 mL/hr × 0.75 hr = 150 mL; 200 ÷ 3 = 66.67 → 67 gtt/min."},{"id":"n2-iv-duration-same-day","mode":"n2-iv","kind":"clock-day","topic":"Infusion duration · same day","title":"Infusion completion time (24-hour clock)","prompt":"375 mL remains in an IV bag infusing at 100 mL/hr, starting at 0915. Enter the 24-hour completion time (HHMM) and select Same day or Next day.","label":"Remaining: 375 mL · Rate: 100 mL/hr · Start: 0915","answerClock":"1300","answerDay":"same","rule":"Duration = 375 ÷ 100 = 3.75 hr = 3 hr 45 min. Add to 0915 on the 24-hour clock.","equation":"375 ÷ 100 = 3.75 hr (3 hr 45 min); 0915 + 3 hr 45 min = 1300 (same day)","check":"0915 + 3 hr = 1215; + 45 min = 1300 (1:00 PM same day)."},{"id":"n2-iv-duration-next-day","mode":"n2-iv","kind":"clock-day","topic":"Infusion duration · next day wrap","title":"Remaining volume and next-day completion","prompt":"A 1,000 mL bag has already infused 280 mL. It infuses at 120 mL/hr starting at 2030. Enter the 24-hour completion time (HHMM) and select Same day or Next day.","label":"Bag: 1,000 mL (280 mL infused) · Rate: 120 mL/hr · Start: 2030","answerClock":"0230","answerDay":"next","rule":"Subtract infused volume first (1,000 − 280 = 720 mL); identify next-day completion when crossing 2400.","equation":"Remaining = 720 mL; 720 ÷ 120 = 6 hr; 2030 + 6 hr = 2630 → 0230 next day","check":"2030 to 2400 is 3 hr 30 min; remaining 2 hr 30 min finishes at 0230 next day."},{"id":"n2-iv-push-pacing-1","mode":"n2-iv","kind":"dual-num","topic":"IV push · even pacing (15 sec)","title":"IV push rate and 15-second pacing estimate","prompt":"Fictional IV push order: 36 mg. Final syringe concentration: 12 mg/mL. Administer evenly over 4 minutes. Calculate the rate per minute (mL/min) and pacing estimate per 15 seconds (mL/15 sec).","label":"IV Push · Order: 36 mg · Conc: 12 mg/mL · Time: 4 min (240 sec)","fields":[{"id":"permin","label":"Rate per minute","unit":"mL/min","answer":"0.75","places":2},{"id":"perint","label":"Pacing per 15 sec","unit":"mL/15 sec","answer":"0.19","places":2}],"rule":"IV push rates & interval volumes round to nearest hundredth (0.1875 → 0.19 mL/15 sec). Rounded intervals are math pacing estimates only.","equation":"Total = 36 ÷ 12 = 3 mL; 3 ÷ 4 = 0.75 mL/min; 3 × 15 ÷ 240 = 0.1875 → 0.19 mL/15 sec","check":"Never exceed the total 3 mL dose even though 16 × 0.19 = 3.04 mL; rounded intervals guide pacing only."},{"id":"n2-iv-push-pacing-2","mode":"n2-iv","kind":"dual-num","topic":"IV push · even pacing (30 sec)","title":"IV push rate and 30-second pacing estimate","prompt":"Fictional IV push order: 40 mg. Final syringe concentration: 10 mg/mL. Administer evenly over 6 minutes. Calculate mL/min and mL per 30 seconds.","label":"IV Push · Order: 40 mg · Conc: 10 mg/mL · Time: 6 min (360 sec)","fields":[{"id":"permin","label":"Rate per minute","unit":"mL/min","answer":"0.67","places":2},{"id":"perint","label":"Pacing per 30 sec","unit":"mL/30 sec","answer":"0.33","places":2}],"rule":"IV push rates & interval volumes round to nearest hundredth (0.666... → 0.67; 0.333... → 0.33).","equation":"Total = 40 ÷ 10 = 4 mL; 4 ÷ 6 = 0.67 mL/min; 4 × 30 ÷ 360 = 0.333... → 0.33 mL/30 sec","check":"Use the unrounded 4 mL total to compute 4 × 30 ÷ 360 = 0.33 mL/30 sec (not 0.67 ÷ 2 = 0.335 → 0.34!)."},{"id":"n2-iv-push-mintime-1","mode":"n2-iv","kind":"min-sec","topic":"IV push · minimum safe time","title":"Minimum IV push time (round UP to whole second)","prompt":"Fictional IV push order: 50 mg. Final concentration: 10 mg/mL. Maximum permitted rate in this exercise: 9 mg/min. Calculate the minimum safe administration time in minutes and seconds.","label":"IV Push · Order: 50 mg (5 mL) · Max rate: 9 mg/min","answerMin":5,"answerSec":34,"rule":"Minimum IV push time = ordered mg ÷ max mg/min × 60 sec. Always round UP (ceiling) to the next whole second.","equation":"50 ÷ 9 × 60 = 333.333... sec → round UP to 334 sec = 5 min 34 sec","check":"Giving 50 mg in 5 min 33 sec (333 sec) would exceed 9 mg/min, so round UP to 5 min 34 sec."},{"id":"n2-iv-push-mintime-2","mode":"n2-iv","kind":"min-sec","topic":"IV push · minimum safe time","title":"Minimum IV push time with ceiling second","prompt":"Fictional IV push order: 65 mg. Final concentration: 25 mg/mL. Maximum permitted rate in this exercise: 14 mg/min. Calculate the minimum safe administration time in minutes and seconds.","label":"IV Push · Order: 65 mg (2.6 mL) · Max rate: 14 mg/min","answerMin":4,"answerSec":39,"rule":"Always round UP to the next whole second when any fractional second remains.","equation":"65 ÷ 14 × 60 = 278.571... sec → round UP to 279 sec = 4 min 39 sec","check":"279 sec ÷ 60 = 4.65 min → 4 min 39 sec (65 ÷ 4.65 = 13.98 mg/min ≤ 14 mg/min)."}];
+const n2Modes = [
+ {id:"n2-setup",name:"Unit & Setup Lab",tagline:"Choose the valid conversion factor or dimensional analysis setup, then compute the exact value.",action:"Practice setup & conversions",color:"#82d6ff"},
+ {id:"n2-dosing",name:"Adult & Pediatric Dose Lab",tagline:"Verify weight-based safe ranges, catch max-dose caps, reconstitute vials, and measure < 1 mL vs ≥ 1 mL doses.",action:"Practice dosing & safety",color:"#76e3cb"},
+ {id:"n2-iv",name:"IV Pump, Gravity & Push Studio",tagline:"Calculate pump mL/hr, gravity gtt/min, IVPB dual rates, 24-hour completion times, and IV push pacing/minimum time.",action:"Practice IV & push math",color:"#ffcb80"},
+ {id:"n2-mixed",name:"N2 Mixed Practice",tagline:"Non-repeating 12-item session reusing all three N2 banks, prioritizing unpracticed and missed items.",action:"Start mixed N2 session",color:"#c4a6ff"}
+];
+const n2ById = new Map(n2MathBank.map(item => [item.id, item]));
+const n2ProgressKey = "n2-dosage-math-arcade-v1-progress";
+const n2Progress = {practiced:new Set(), mastered:new Set(), missed:new Set()};
+let n2Session = null;
+
+function loadN2Progress(){
+ try{
+  const raw = localStorage.getItem(n2ProgressKey);
+  if(!raw)return;
+  const parsed = JSON.parse(raw);
+  for(const k of ["practiced","mastered","missed"]){
+   if(Array.isArray(parsed[k])){
+    parsed[k].forEach(id=>{if(n2ById.has(id))n2Progress[k].add(id);});
+   }
+  }
+ }catch{}
+}
+function saveN2Progress(){
+ try{
+  localStorage.setItem(n2ProgressKey, JSON.stringify({
+   practiced:[...n2Progress.practiced],
+   mastered:[...n2Progress.mastered],
+   missed:[...n2Progress.missed]
+  }));
+ }catch{}
+}
+loadN2Progress();
+
+function openN2Guide(){
+ if(window.top !== window.self){
+  try{
+   window.parent.postMessage({type:"n1-arcade-navigate",hash:"#learn-n2-dosage-math"}, window.origin==="null"?"*":window.origin);
+   return;
+  }catch{}
+ }
+ location.href = "../learning-center/n2-dosage-math.html";
+}
+
+function n2HomeCardsMarkup(){
+ const total = n2MathBank.length;
+ const masteredCount = n2Progress.mastered.size;
+ const missedCount = n2Progress.missed.size;
+ const counts = {
+  "n2-setup": n2MathBank.filter(i=>i.mode==="n2-setup").length,
+  "n2-dosing": n2MathBank.filter(i=>i.mode==="n2-dosing").length,
+  "n2-iv": n2MathBank.filter(i=>i.mode==="n2-iv").length,
+  "n2-mixed": Math.min(12, total)
+ };
+ return '<section class="n2-bridge-band" aria-labelledby="n2-bridge-heading">'+
+  '<div class="section-head"><div><span class="n2-badge">Beyond N1 · N2 Bridge</span><h2 id="n2-bridge-heading" style="margin:6px 0 2px">N2 Dosage Math Studio</h2></div>'+
+  '<div class="actions"><button type="button" class="button ghost" data-n2-guide>Open N2 Math Guide</button>'+
+  '<button type="button" class="button ghost" data-n2-start="n2-review" '+(missedCount?'':'disabled')+'>Replay missed N2'+(missedCount?' ('+missedCount+')':'')+'</button></div></div>'+
+  '<p class="intro" style="margin:6px 0 14px">Adult, pediatric, neonatal, reconstitution, IV pump/gravity, IVPB, and IV push calculations using N2 course rounding and safety rules ('+masteredCount+' of '+total+' mastered).</p>'+
+  '<div class="grid">'+
+  n2Modes.map(m=>'<article class="game-card" style="--accent:'+m.color+'"><h3>'+esc(m.name)+'</h3><p>'+esc(m.tagline)+'</p><small>'+(m.id==="n2-mixed"?counts[m.id]+' mixed items':counts[m.id]+' items')+'</small><button type="button" class="button ghost" data-n2-start="'+m.id+'">'+esc(m.action)+'</button></article>').join("")+
+  '</div></section>';
+}
+
+function n2Home(move=true){
+ n2Session = null;
+ newScreen("n2-math",
+  '<section class="scene" aria-labelledby="n2-studio-title"><article class="play">'+
+  '<div class="eyebrow">Beyond N1 · N2 Bridge Practice</div><h1 id="n2-studio-title">N2 Dosage Math Studio</h1>'+
+  '<p class="intro">Untimed, keyboard- and touch-friendly practice built on fictional classroom cases. Every check validates units, rounding boundaries, and common dosing traps.</p>'+
+  '<div class="actions" style="margin-bottom:14px"><button type="button" class="button primary" data-n2-start="n2-mixed">Start 12-item mixed practice</button>'+
+  '<button type="button" class="button ghost" data-n2-guide>Open N2 Dosage Math Guide</button>'+
+  '<button type="button" class="button ghost" data-home>Back to N1 Arcade</button></div>'+
+  n2HomeCardsMarkup().replace('<div class="section-head">','<div class="section-head" hidden>')+
+  '</article></section>', move);
+}
+
+function n2QueueFor(modeId){
+ if(modeId==="n2-review"){
+  return shuffle(n2MathBank.filter(i=>n2Progress.missed.has(i.id)));
+ }
+ if(modeId==="n2-mixed"){
+  const limit = Math.min(12, n2MathBank.length);
+  const modesList = ["n2-setup","n2-dosing","n2-iv"];
+  const rank = item => !n2Progress.practiced.has(item.id) ? 0 : (n2Progress.missed.has(item.id) ? 1 : 2);
+  const pools = modesList.map(m => {
+   const sub = n2MathBank.filter(i=>i.mode===m);
+   const g0 = shuffle(sub.filter(i=>rank(i)===0));
+   const g1 = shuffle(sub.filter(i=>rank(i)===1));
+   const g2 = shuffle(sub.filter(i=>rank(i)===2));
+   return [...g0,...g1,...g2];
+  });
+  const out = [];
+  const seen = new Set();
+  while(out.length < limit && pools.some(p=>p.length)){
+   for(const p of pools){
+    if(p.length && out.length < limit){
+     const next = p.shift();
+     if(!seen.has(next.id)){seen.add(next.id); out.push(next);}
+    }
+   }
+  }
+  return out;
+ }
+ const items = n2MathBank.filter(i=>i.mode===modeId);
+ const unpracticed = shuffle(items.filter(i=>!n2Progress.practiced.has(i.id)));
+ const missedItems = shuffle(items.filter(i=>n2Progress.practiced.has(i.id) && n2Progress.missed.has(i.id)));
+ const masteredItems = shuffle(items.filter(i=>n2Progress.practiced.has(i.id) && !n2Progress.missed.has(i.id)));
+ return [...unpracticed, ...missedItems, ...masteredItems];
+}
+
+function n2FreshState(item){
+ const choiceOrder = item.setupChoices ? shuffle(indices(item.setupChoices.length)) : [];
+ return {
+  choiceOrder,
+  selectedSetup: null,
+  selectedSafety: null,
+  selectedDay: null,
+  values: {},
+  attempts: 0,
+  done: false,
+  status: "",
+  tone: ""
+ };
+}
+
+function startN2(modeId){
+ const queue = n2QueueFor(modeId);
+ if(!queue.length){ n2Home(true); return; }
+ n2Session = {modeId, queue, position:0, clean:0, completed:0, state:n2FreshState(queue[0])};
+ renderN2Play(true);
+}
+
+function validateN2Number(raw, expectedStr, places, traps){
+ const trimmed = String(raw ?? "").trim().replaceAll(",","").replace(/^−/,"-");
+ if(!trimmed){
+  return {ok:false, msg:"Enter a numeric value before checking."};
+ }
+ if(!/^[+-]?(?:\d+\.?\d*|\.\d+)$/.test(trimmed)){
+  return {ok:false, msg:"Enter a standard decimal number (for example, 0.45 or 125.5) with no units or scientific notation."};
+ }
+ const num = Number(trimmed);
+ if(!Number.isFinite(num) || num < 0){
+  return {ok:false, msg:"Enter a valid non-negative number."};
+ }
+ const expectedNum = Number(expectedStr);
+ const canonical = String(num);
+ // Check exact numeric value match first, then check ISMP safe notation!
+ if(Math.abs(num - expectedNum) < 1e-9){
+  if(/^\.\d+/.test(trimmed)){
+   return {ok:false, notation:true, msg:"Right value, but add a leading zero (write "+expectedStr+", never "+trimmed+") per ISMP/course safety rules."};
+  }
+  if(/\.\d*0$/.test(trimmed)){
+   return {ok:false, notation:true, msg:"Right value, but omit trailing zeros (write "+expectedStr+", not "+trimmed+") per ISMP/course safety rules."};
+  }
+  return {ok:true};
+ }
+ // Check item-specific traps
+ if(traps){
+  const trapHit = traps[trimmed] || traps[canonical];
+  if(trapHit) return {ok:false, msg:trapHit};
+ }
+ // Check rounding boundary / precision closeness
+ const diff = Math.abs(num - expectedNum);
+ const step = places === 0 ? 1 : Math.pow(10, -places);
+ if(diff <= step * 1.05 && diff > 1e-9){
+  return {ok:false, msg:"Very close — check your intermediate precision and the final rounding rule ("+(places===0?"nearest whole number":places===1?"nearest tenth":"nearest hundredth")+", halfway values round upward)."};
+ }
+ if(Math.abs(num - expectedNum * 10) < 1e-6 || Math.abs(num - expectedNum / 10) < 1e-6 || Math.abs(num - expectedNum * 1000) < 1e-6 || Math.abs(num - expectedNum / 1000) < 1e-6){
+  return {ok:false, msg:"Check your decimal placement or metric conversion factor (×1,000 vs ÷1,000)."};
+ }
+ return {ok:false, msg:"Not quite — recheck unit cancellation, unrounded intermediate values, and the target unit."};
+}
+
+function validateN2Clock(raw, expectedClock){
+ const trimmed = String(raw ?? "").trim().replace(":","");
+ if(!trimmed) return {ok:false, msg:"Enter a 4-digit 24-hour clock time (HHMM, such as 0230 or 1845)."};
+ if(!/^\d{4}$/.test(trimmed)) return {ok:false, msg:"Use four digits for 24-hour time (HHMM, e.g., 0230 or 1845) with no AM/PM."};
+ const hh = Number(trimmed.slice(0,2)), mm = Number(trimmed.slice(2,4));
+ if(hh > 23 || mm > 59) return {ok:false, msg:"Hours must be 00–23 and minutes 00–59 (midnight is 0000)."};
+ if(trimmed === expectedClock) return {ok:true};
+ return {ok:false, msg:"Recheck the hours and minutes added to the start time on the 24-hour clock."};
+}
+
+function submitN2Form(form){
+ if(!n2Session || n2Session.state.done) return;
+ const item = n2Session.queue[n2Session.position];
+ const st = n2Session.state;
+ const errors = [];
+
+ if(item.setupChoices){
+  if(st.selectedSetup === null){
+   errors.push("Select a conversion/equation setup first.");
+  }else if(st.selectedSetup !== item.setupCorrect){
+   errors.push("Check your setup choice: " + item.setupWhy);
+  }
+ }
+
+ if(item.kind === "safety-num"){
+  if(!st.selectedSafety){
+   errors.push("Choose the clinical safety decision (Safe, Below range, or Above range / max).");
+  }else if(st.selectedSafety !== item.safetyCorrect){
+   const safetyHint = item.safetyCorrect === "safe"
+    ? "Compare the ordered dose with the weight-based safe range on the same time basis — this order falls within the safe range."
+    : item.safetyCorrect === "below"
+     ? "Compare the ordered total against the lower limit of the safe range — this order is below the therapeutic range and should be held and clarified."
+     : "Compare the ordered total against both the upper weight-based limit and any stated maximum cap — this order exceeds the safe limit and must be held and clarified.";
+   errors.push(safetyHint);
+  }
+ }
+
+ if(item.kind === "setup-num" || item.kind === "num" || item.kind === "safety-num"){
+  const val = form.elements.n2val ? form.elements.n2val.value : "";
+  st.values.n2val = val;
+  const res = validateN2Number(val, item.answer, item.places, item.traps);
+  if(!res.ok) errors.push(res.msg);
+ }else if(item.kind === "setup-clock"){
+  const val = form.elements.n2clock ? form.elements.n2clock.value : "";
+  st.values.n2clock = val;
+  const res = validateN2Clock(val, item.answerClock);
+  if(!res.ok) errors.push(res.msg);
+ }else if(item.kind === "dual-num"){
+  for(const f of item.fields){
+   const raw = form.elements["n2_" + f.id] ? form.elements["n2_" + f.id].value : "";
+   st.values["n2_" + f.id] = raw;
+   const res = validateN2Number(raw, f.answer, f.places, item.traps);
+   if(!res.ok) errors.push(f.label + " (" + f.unit + "): " + res.msg);
+  }
+ }else if(item.kind === "clock-day"){
+  const val = form.elements.n2clock ? form.elements.n2clock.value : "";
+  st.values.n2clock = val;
+  const res = validateN2Clock(val, item.answerClock);
+  if(!res.ok) errors.push(res.msg);
+  if(!st.selectedDay){
+   errors.push("Select whether completion occurs on the Same day or Next day.");
+  }else if(st.selectedDay !== item.answerDay){
+   errors.push(item.answerDay === "next"
+    ? "Adding the duration crosses midnight (2400), so completion is on the NEXT day."
+    : "Adding the duration stays before 2400, so completion is on the SAME day.");
+  }
+ }else if(item.kind === "min-sec"){
+  const rawMin = String(form.elements.n2min?.value ?? "").trim();
+  const rawSec = String(form.elements.n2sec?.value ?? "").trim();
+  st.values.n2min = rawMin; st.values.n2sec = rawSec;
+  if(!/^\d+$/.test(rawMin) || !/^\d+$/.test(rawSec)){
+   errors.push("Enter whole non-negative integers for both minutes and seconds.");
+  }else{
+   const m = Number(rawMin), s = Number(rawSec);
+   if(s > 59){
+    errors.push("Seconds must be between 0 and 59 (carry 60 seconds into minutes).");
+   }else{
+    const enteredTotal = m * 60 + s;
+    const expectedTotal = item.answerMin * 60 + item.answerSec;
+    if(enteredTotal === expectedTotal - 1){
+     errors.push("You rounded DOWN by 1 second. For minimum IV push time, always round UP (ceiling) to the next whole second ("+item.answerMin+" min "+item.answerSec+" sec) so you never exceed the maximum permitted rate.");
+    }else if(enteredTotal !== expectedTotal){
+     errors.push("Recheck: Minimum time (sec) = ordered mg ÷ max mg/min × 60, then round UP to the next whole second.");
+    }
+   }
+  }
+ }
+
+ n2Progress.practiced.add(item.id);
+ if(errors.length === 0){
+  st.done = true;
+  st.tone = "good";
+  st.status = "Correct! Review the setup, rounding rule, and reverse check below.";
+  n2Session.completed++;
+  if(st.attempts === 0){
+   n2Session.clean++;
+   n2Progress.mastered.add(item.id);
+   n2Progress.missed.delete(item.id);
+  }
+  saveN2Progress();
+ }else{
+  st.attempts++;
+  st.tone = "warn";
+  st.status = errors.join(" ");
+  n2Progress.missed.add(item.id);
+  saveN2Progress();
+ }
+ announce(st.status);
+ renderN2Play(false);
+}
+
+function renderN2Play(move=false){
+ const item = n2Session.queue[n2Session.position];
+ const st = n2Session.state;
+ const modeObj = n2Modes.find(m=>m.id===n2Session.modeId) || {name:"N2 Missed Review", color:"#82d6ff"};
+ const idx = n2Session.position + 1, total = n2Session.queue.length;
+
+ let body = '<div class="n2-progress-row"><span><strong>'+esc(modeObj.name)+'</strong> · Question '+idx+' of '+total+'</span><span>Untimed · Clean: '+n2Session.clean+'/'+n2Session.completed+'</span></div>';
+ body += '<div class="eyebrow">'+esc(item.topic)+'</div><h1>'+esc(item.title)+'</h1>';
+ body += '<p class="intro">'+esc(item.prompt)+'</p>';
+ if(item.label){
+  body += '<div class="n2-label-box"><strong>Order / Supply Card:</strong> '+esc(item.label)+'</div>';
+ }
+
+ body += '<form data-n2-form novalidate>';
+ if(item.setupChoices){
+  body += '<fieldset class="n2-fieldset"><legend>Step 1 · '+esc(item.setupPrompt)+'</legend><div class="n2-choice-list">';
+  for(const origIdx of st.choiceOrder){
+   const pressed = st.selectedSetup === origIdx;
+   body += '<button type="button" class="n2-choice" data-n2-setup="'+origIdx+'" aria-pressed="'+pressed+'" '+(st.done?'disabled':'')+'>'+esc(item.setupChoices[origIdx])+'</button>';
+  }
+  body += '</div></fieldset>';
+ }
+
+ if(item.kind === "safety-num"){
+  const opts = [
+   ["safe","Safe to administer (within safe range and max limit)"],
+   ["below","Below safe range — hold and clarify"],
+   ["above","Above safe range or exceeds max — hold and clarify"]
+  ];
+  body += '<fieldset class="n2-fieldset"><legend>Step 1 · Clinical safety decision</legend><div class="n2-choice-list">';
+  for(const [val, text] of opts){
+   body += '<button type="button" class="n2-choice" data-n2-safety="'+val+'" aria-pressed="'+(st.selectedSafety===val)+'" '+(st.done?'disabled':'')+'>'+esc(text)+'</button>';
+  }
+  body += '</div></fieldset>';
+ }
+
+ if(item.kind === "setup-num" || item.kind === "num" || item.kind === "safety-num"){
+  body += '<div class="n2-inputs"><div class="n2-field"><label for="n2val">'+(item.setupChoices||item.kind==="safety-num"?'Step 2 · ':'')+'Calculated answer</label><div class="n2-input-row"><input id="n2val" name="n2val" inputmode="decimal" autocomplete="off" value="'+esc(st.values.n2val||"")+'" '+(st.done?'readonly':'')+'><span class="n2-unit">'+esc(item.unit)+'</span></div></div></div>';
+ }else if(item.kind === "setup-clock"){
+  body += '<div class="n2-inputs"><div class="n2-field"><label for="n2clock">Step 2 · 24-hour clock time (HHMM)</label><div class="n2-input-row"><input id="n2clock" name="n2clock" inputmode="numeric" maxlength="5" placeholder="e.g. 1845" autocomplete="off" value="'+esc(st.values.n2clock||"")+'" '+(st.done?'readonly':'')+'><span class="n2-unit">24-hr</span></div></div></div>';
+ }else if(item.kind === "dual-num"){
+  body += '<div class="n2-inputs">';
+  for(const f of item.fields){
+   const k = "n2_" + f.id;
+   body += '<div class="n2-field"><label for="'+k+'">'+esc(f.label)+'</label><div class="n2-input-row"><input id="'+k+'" name="'+k+'" inputmode="decimal" autocomplete="off" value="'+esc(st.values[k]||"")+'" '+(st.done?'readonly':'')+'><span class="n2-unit">'+esc(f.unit)+'</span></div></div>';
+  }
+  body += '</div>';
+ }else if(item.kind === "clock-day"){
+  body += '<div class="n2-inputs"><div class="n2-field"><label for="n2clock">Completion time (HHMM)</label><div class="n2-input-row"><input id="n2clock" name="n2clock" inputmode="numeric" maxlength="5" placeholder="e.g. 0230" autocomplete="off" value="'+esc(st.values.n2clock||"")+'" '+(st.done?'readonly':'')+'><span class="n2-unit">24-hr</span></div></div>'+
+   '<div class="n2-field"><label>Completion day</label><div class="n2-seg">'+
+   '<button type="button" class="n2-choice" data-n2-day="same" aria-pressed="'+(st.selectedDay==="same")+'" '+(st.done?'disabled':'')+'>Same day</button>'+
+   '<button type="button" class="n2-choice" data-n2-day="next" aria-pressed="'+(st.selectedDay==="next")+'" '+(st.done?'disabled':'')+'>Next day</button>'+
+   '</div></div></div>';
+ }else if(item.kind === "min-sec"){
+  body += '<div class="n2-inputs">'+
+   '<div class="n2-field"><label for="n2min">Minutes</label><div class="n2-input-row"><input id="n2min" name="n2min" inputmode="numeric" autocomplete="off" value="'+esc(st.values.n2min||"")+'" '+(st.done?'readonly':'')+'><span class="n2-unit">min</span></div></div>'+
+   '<div class="n2-field"><label for="n2sec">Seconds (0–59)</label><div class="n2-input-row"><input id="n2sec" name="n2sec" inputmode="numeric" autocomplete="off" value="'+esc(st.values.n2sec||"")+'" '+(st.done?'readonly':'')+'><span class="n2-unit">sec</span></div></div>'+
+   '</div>';
+ }
+
+ if(st.status){
+  body += '<div class="n2-status '+st.tone+'" role="status">'+esc(st.status)+'</div>';
+ }
+
+ if(st.done){
+  body += '<div class="n2-breakdown">'+
+   '<p><strong>Setup &amp; Math:</strong> '+esc(item.equation)+'</p>'+
+   '<p><strong>Rounding &amp; Safety Rule:</strong> '+esc(item.rule)+'</p>'+
+   '<p><strong>Sanity / Reverse Check:</strong> '+esc(item.check)+'</p>'+
+   '</div>';
+ }
+
+ body += '<div class="actions">';
+ if(!st.done){
+  body += '<button type="submit" class="button primary">Check answer</button>';
+ }else{
+  body += '<button type="button" class="button primary" data-n2-next>'+(idx===total?'View session summary':'Next question')+'</button>';
+ }
+ body += '<button type="button" class="button ghost" data-n2-guide>Open N2 Math Guide</button>';
+ body += '<button type="button" class="button ghost" data-n2-home>N2 Math Studio</button>';
+ body += '</div></form>';
+
+ newScreen("n2-play", '<section class="scene"><article class="play">'+body+'</article></section>', move);
+}
+
+function renderN2Results(){
+ const total = n2Session.queue.length;
+ const clean = n2Session.clean;
+ const missedCount = n2Progress.missed.size;
+ const modeId = n2Session.modeId;
+ newScreen("n2-results",
+  '<section class="scene" aria-labelledby="n2-res-title"><article class="play">'+
+  '<div class="eyebrow">N2 Dosage Math · Session complete</div><h1 id="n2-res-title">Session Summary</h1>'+
+  '<p class="intro">Completed <strong>'+total+'</strong> of '+total+' questions with <strong>'+clean+'</strong> solved cleanly on the first attempt.</p>'+
+  '<div class="actions">'+
+  '<button type="button" class="button primary" data-n2-start="'+esc(modeId)+'">Practice again</button>'+
+  '<button type="button" class="button ghost" data-n2-start="n2-review" '+(missedCount?'':'disabled')+'>Replay missed N2'+(missedCount?' ('+missedCount+')':'')+'</button>'+
+  '<button type="button" class="button ghost" data-n2-guide>Review N2 Math Guide</button>'+
+  '<button type="button" class="button ghost" data-n2-home>N2 Math Studio</button>'+
+  '<button type="button" class="button ghost" data-home>Back to N1 Arcade</button>'+
+  '</div></article></section>', true);
+}
+
+function openN2Route(view){
+ if(view==="n2-math"){ n2Home(false); return true; }
+ if(["n2-setup","n2-dosing","n2-iv","n2-mixed","n2-review"].includes(view)){ startN2(view); return true; }
+ return false;
+}
+
 toggleProjection(false);
 applyArcadeHash();
 
 </script>
+<script src="supabase-config.js"></script>
+<script src="study-sync.js"></script>
+<script src="account-ui.js"></script>
 </body>
 </html>

@@ -40,6 +40,11 @@ async function flashcardTabs(browser, edition) {
   const context = await createContext(browser);
   const [a,b] = await Promise.all([context.newPage(), context.newPage()]);
   await Promise.all([a,b].map(p => p.goto(origin + edition + '#flashcards')));
+  for (const p of [a,b]) {
+    assert.equal(await p.locator('#account-trigger').innerText(), 'Guest mode');
+    assert.equal(await p.evaluate(() => window.NSH_SUPABASE_CONFIG.url), '');
+    assert.equal(await p.evaluate(() => window.NSH_SUPABASE_CONFIG.publishableKey), '');
+  }
   await b.locator('#flashcard-next').click();
   await Promise.all([a,b].map(p => p.locator('#save-card').click()));
   for (const p of [a,b]) await savedCount(p, 2);
@@ -225,7 +230,8 @@ async function lessonNavigation(browser, edition) {
 }
 
 (async () => {
-  const browser = await chromium.launch({channel:'chrome'});
+  const browser = await chromium.launch(process.env.CHROME_BIN
+    ? {executablePath:process.env.CHROME_BIN} : {channel:'chrome'});
   try {
     for (const edition of [dashboard,portable]) {
       await flashcardTabs(browser,edition);

@@ -22,6 +22,8 @@ The patient says, “I know I’m supposed to come back. I don’t drive anymore
 
 The barrier is transportation. Ask about clinic access, cost, preferred language, and who can help. Explore an accessible appointment or community service together. Have Ben explain where he’ll go, when, and what he’ll do if the ride falls through. Healthy People 2030 connects individual outcomes to conditions such as transportation, housing, and access to care. [Healthy People 2030 social determinants of health](https://odphp.health.gov/healthypeople/priority-areas/social-determinants-health)
 
+Remember [Grace’s first transfer of the day](nursing-roles-and-settings.md)? Her daughter’s evening visit left the morning transfer uncovered. If Ben’s daughter can drive him only after work, compare her hours with the clinic’s before you count the ride as arranged.
+
 ## Apply the same idea during tonight’s shift
 
 A patient takes a diuretic and repeatedly tries to walk alone because waiting feels impossible. A “call first” sign cannot shorten the wait. Plan rounding and assisted toileting around the usual urgency. Check the route, lighting, bed position, footwear, mobility aid and reachable call device. Verify patient identity before care and teach the patient how to request assistance.

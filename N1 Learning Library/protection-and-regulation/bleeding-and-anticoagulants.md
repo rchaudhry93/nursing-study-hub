@@ -28,6 +28,8 @@ Carmen’s BP has fallen from **132/78 to 88/52**, her pulse is **118**, and hem
 
 Iron can darken stool. Carmen’s worsening perfusion and large hemoglobin decline raise concern for major bleeding. Activate emergency assistance, assess circulation and mental status, protect against falls, and defer further anticoagulant pending urgent review. Report the last dose, interacting drugs, and trends, and prepare for ordered resuscitation and reversal. An INR in range can coexist with active bleeding.
 
+Would you wait if the first hemoglobin came back at **12 g/dL**? Recall why [hemoglobin can stay near baseline early in blood loss](lab-trends.md). Red cells and plasma leave together, so the hemoglobin concentration can change little at first. Carmen’s falling pressure, fast pulse and stool change still require emergency action. Reassess alertness, pressure and pulse as care proceeds.
+
 ## Extra practice — when a lower platelet count means more clotting
 
 On day six of heparin the platelet count falls from 320,000 to 145,000/µL. That is a drop of about 55%. A new painful swollen leg makes this especially concerning. In immune heparin-induced thrombocytopenia, antibodies activate platelets. Platelets are consumed while clots can form. Compare the percentage change, timing, new thrombosis and alternative causes.

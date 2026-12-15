@@ -48,7 +48,7 @@ A pregnant patient has severe abdominal pain, a tense uterus, and faintness, but
 
 ### Show the reasoning
 
-Blood can stay trapped behind a separating placenta. The patient’s circulation and the placenta’s exchange surface can both deteriorate. Escalate immediately and communicate maternal vital signs, pain, uterine findings, fetal concerns and the small visible loss together.
+Blood can stay trapped behind a separating placenta. Recall [Robin’s dry dressing during a fall in pressure](../protection-and-regulation/postoperative-priorities.md). The pad, like the dressing, shows only the blood that reached it. The patient’s circulation and the placenta’s exchange surface can both deteriorate. Escalate immediately and communicate maternal vital signs, pain, uterine findings, fetal concerns and the small visible loss together.
 
 ### 3. Does a headache need reassessment after delivery?
 

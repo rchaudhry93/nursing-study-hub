@@ -26,6 +26,8 @@ The outputs add to **900 mL**. Intake minus output is **500 − 900 = −400 mL*
 
 Keep track of when the count started. His illness began before this shift, and the record doesn’t capture water lost through breathing and skin or any missed stool or voids. Compare the number with his pulse, blood pressure, alertness, weight, and urine trend.
 
+Where else did you see **−400 mL**? In [Mr. Alvarez’s irrigation record](urinary-obstruction-and-turp.md), you subtracted irrigant from drainage. The shortfall prompted a check for blocked return or leakage. For Luis, you subtracted all measured losses from intake. His shortfall and dizziness prompt a check of circulation. Say what you subtracted before you report the number.
+
 If he can swallow safely and oral intake is appropriate, assess whether small amounts of oral rehydration solution stay down. The intestine absorbs sodium and glucose together, helping it absorb water. If he can’t retain intake or circulation is compromised, escalate for assessment and ordered replacement. Follow the pulse, alertness, intake, stool, and urine after treatment. [IDSA infectious diarrhea guidance](https://www.idsociety.org/practice-guideline/infectious-diarrhea/)
 
 ## Three findings that change the next action

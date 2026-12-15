@@ -67,6 +67,8 @@ The **autonomic nerves** help control stomach emptying. When these nerves are da
 
 This pattern is a clue. It takes further evaluation to diagnose gastroparesis. Treat a current low according to the patient’s plan. Then review the timing of insulin, how much the patient actually ate, when symptoms began, and the glucose readings with the care team.
 
+How is this like [Alex’s untouched lunch tray](insulin-and-diabetes-medicines.md)? Insulin is working before the carbohydrate reaches the blood. Here the patient did eat, so ask about early fullness and check the later glucose pattern too. Recording only the time lunch arrived would hide the delay.
+
 ## Why an afternoon walk can matter at bedtime
 
 Consider a different patient who takes insulin, has intact skin on both feet, and is planning a longer walk than usual. Working muscles take up more glucose. After the walk, the muscles can remain more sensitive to insulin for hours.
@@ -85,7 +87,7 @@ Illness changes the plan. If the patient is sick with high glucose and significa
 
 “I’d keep pressure off that spot and have it checked today. You’ve been able to walk on it without feeling it, so pain won’t tell us whether each step is making it worse. Let’s find an activity you can do safely while it heals.”
 
-Taking pressure off an injured area is called **offloading**. Once the immediate plan is in place, ask the patient to show you how they’ll check their feet tomorrow.
+Taking pressure off an injured area is called **offloading**. Remember [how you checked that June’s heel was actually off the bed](../neuromuscular-skeletal-sensory/pressure-injury-and-wound-healing.md)? Ask which part of the foot will bear weight during the proposed activity. Once the immediate plan is in place, ask the patient to show you how they’ll check their feet tomorrow.
 
 - Use a mirror or ask someone for help if the soles are hard to see.
 - Wash and dry the feet carefully, especially between the toes. Avoid heating pads and other direct heat.

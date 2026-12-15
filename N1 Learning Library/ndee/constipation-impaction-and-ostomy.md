@@ -66,7 +66,7 @@ A patient normally has loose ileostomy output. Today the pouch fills much faster
 
 ### Show the reasoning
 
-Report the increase from their usual output, the urine change, and any dizziness or signs of poor perfusion. Measure the losses, assess hydration and vital signs, and clarify the fluid and electrolyte plan.
+Report the increase from their usual output, the urine change, and any dizziness or signs of poor perfusion. Measure the losses, assess hydration and vital signs, and clarify the fluid and electrolyte plan. As in [Luis’s six-hour fluid record](upper-gi-nausea-and-diarrhea.md), list bowel losses and urine separately over the same interval. A large total output can hide a fall in urine. After the fluid plan starts, compare urine volume, pulse and dizziness while tracking what the pouch continues to collect.
 
 ## Key terms at a glance
 

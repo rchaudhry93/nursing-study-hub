@@ -67,7 +67,7 @@ A patient chews ice throughout the day and is eating less. What do you ask and r
 
 ### Show the reasoning
 
-Ask when the craving began, whether it replaces meals, and whether there are other cravings for nonfood items. Review intake, CBC, and iron studies as ordered. Persistent ice chewing can accompany iron deficiency.
+Ask when the craving began, whether it replaces meals, and whether there are other cravings for nonfood items. Review intake, CBC, and iron studies as ordered. Persistent ice chewing can accompany iron deficiency. Recall [what dilution can explain during pregnancy](prenatal-assessment-and-warning-signs.md). Extra plasma can lower the hemoglobin concentration. Small red cells together with low ferritin point toward depleted iron stores, so report those findings with the eating history.
 
 ### 2. What do you look at before adding another pain medicine?
 

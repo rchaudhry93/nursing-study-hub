@@ -10,6 +10,8 @@ Since starting timolol for glaucoma, Ruth gets lightheaded. You check her pulse 
 
 Assess her symptoms and vital signs promptly and escalate symptomatic bradycardia. Then follow the route tears take when you cry and your nose runs. A drop can drain through the same passage. Some of the drug can enter the blood from the nose. [Timolol ophthalmic prescribing information](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9db7322d-eb31-4fff-9b14-8a0294d01704)
 
+Remember [Jordan and Ruth at the same rate of 48](../oxygen-circulation/ecg-sinus-rhythms.md)? Ruth’s faintness made you check how well blood was reaching her tissues. Include her usual pulse, current pressure, alertness and the time of her last eye drop in the urgent report.
+
 ## Use that route to explain the technique
 
 Timolol lowers pressure by reducing production of **aqueous humor**, the fluid inside the front of the eye. Beta blockade elsewhere can slow the heart or cause bronchospasm. Review pulse, breathing, asthma history, and other heart rate–lowering medicines before giving another dose. Verify concerns with the prescriber. [Beta blockers, digoxin and the PR interval](../oxygen-circulation/rate-and-conduction.md)

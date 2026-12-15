@@ -32,7 +32,7 @@ It assumes a roughly 28-day cycle. If ovulation was much later, the menstrual da
 
 Draw a line beginning on the first day of the last period. In a typical 28-day cycle, mark ovulation and possible fertilization about two weeks farther along. At six weeks on the obstetric clock, about four weeks may have elapsed since fertilization. The two estimates differ because their starting events differ.
 
-Now change the cycle. If ovulation occurred later than expected, an early scan might show less development than the menstrual date suggests. Clarify menstrual certainty, usual cycle length and the established ultrasound dating plan. Never infer the outcome of a pregnancy from a calendar discrepancy by itself.
+Recall the [32-day cycle example](menstrual-cycle-and-menopause.md). Counting back from the expected end of that cycle puts ovulation near day 18, several days later than in the 28-day example. If that happened here, an early scan might show less development than the menstrual date suggests. Clarify menstrual certainty, usual cycle length and the established ultrasound dating plan. Never infer the outcome of a pregnancy from a calendar discrepancy by itself.
 
 ## A way to catch a charting mistake
 

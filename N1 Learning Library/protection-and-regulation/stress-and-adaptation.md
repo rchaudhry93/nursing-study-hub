@@ -12,7 +12,7 @@ Before surgery, Joel’s glucose is higher than it was overnight. His pulse is f
 
 Imagine a car horn sounding as you step off a curb. Your heart is already racing before you have put the event into words. Sympathetic signals reach the adrenal medulla, which releases epinephrine and norepinephrine. The heart pumps faster and stored fuel becomes available for muscle. This fast sympathetic–adrenal–medullary response is often abbreviated **SAM**.
 
-Remember the fasting liver from glucose regulation. Stress signals can increase the amount of glucose the liver releases even without food. Pain, illness, uncertainty, and an upcoming procedure can contribute. Check the current glucose, symptoms, and medicines and follow the ordered plan. [Glucose regulation, diabetes types, and testing](../ndee/glucose-regulation-and-diabetes.md)
+Stress signals can increase the amount of glucose the liver releases even without food. Pain, illness, uncertainty, and an upcoming procedure can contribute. Check the current glucose, symptoms, and medicines and follow the ordered plan. [Glucose regulation, diabetes types, and testing](../ndee/glucose-regulation-and-diabetes.md)
 
 ## What keeps the response going?
 
@@ -33,6 +33,8 @@ Try asking, “What do you think the rehabilitation visits will help you do?” 
 ## Worked example — teach one action when distress is high
 
 You begin discharge teaching while the patient is gripping the rails and asking the same question repeatedly. Mild anxiety can sharpen attention. Severe anxiety narrows it so much that only the perceived danger gets through. Assess for physical causes such as hypoxia, bleeding, pain or a glucose problem first. Then reduce distractions, name the concern and teach one immediate action. Ask for a demonstration once distress has eased.
+
+Try the [spirometer teaching from the breathing lesson](../oxygen-circulation/oxygen-devices.md). When the patient is ready, model one slow breath in. If they blow into the device, show the direction again. If they start correctly but stop with pain, reassess comfort and breathing before another attempt.
 
 If sleep and appetite have been disrupted for weeks, ask what is sustaining the demand and which supports still work. The general adaptation model calls the initial surge alarm, sustained effort resistance and depleted coping capacity exhaustion. A useful outcome is that the patient can rest, participate and explain the next step. A calmer appearance alone cannot tell you whether learning occurred.
 

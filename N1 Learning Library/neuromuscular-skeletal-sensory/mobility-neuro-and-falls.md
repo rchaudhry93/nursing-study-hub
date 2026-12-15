@@ -71,7 +71,7 @@ A patient with a new cast reports escalating pain and tingling. Passive toe move
 
 ### Show the reasoning
 
-Escalate immediately for possible compartment syndrome. Lead with escalating pain, pain with passive stretch, and tingling. A large artery can still carry a pulse while pressure compromises smaller vessels and nerves.
+Escalate immediately for possible compartment syndrome. Lead with escalating pain, pain with passive stretch, and tingling. A large artery can still carry a pulse while pressure compromises smaller vessels and nerves. Remember [Amina’s steady cuff pressure as urine output fell](../oxygen-circulation/pump-and-pressure.md)? Just as the cuff couldn’t tell you how much blood reached Amina’s kidneys, the pulse can’t tell you how well the compressed tissue is perfused. Here, follow pain, sensation and movement as help arrives.
 
 ### 3. Which assessment answers the skin question?
 

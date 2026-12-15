@@ -39,9 +39,9 @@ In hyperkalemia, you may see tall, peaked T waves or a widened QRS. Dangerous hy
 
 ## Is the potassium gone or has it moved?
 
-Potassium in Lucia’s stool has left her body. Now think about what happened in the medication lesson when Elena’s insulin and potassium were being reviewed. Insulin can lower the potassium measured in blood by moving it **into cells**. The body still contains that potassium. [Medication decisions when meals, ECGs or kidney function change](medication-lab-trends.md)
+Potassium in Lucia’s stool has left her body. Insulin can lower the potassium measured in blood by moving it **into cells**. The body still contains that potassium. You’ll use this distinction again in [Elena’s medication review](medication-lab-trends.md).
 
-The two processes can happen together. In DKA, urine carries potassium away while insulin deficiency and shifts across cell membranes can leave the first blood result normal or high. Once insulin is given, potassium moves back into cells and the blood level can fall quickly. Put the first potassium, repeat value, and treatment times in the same handoff. [Hypoglycemia, DKA, and HHS](hypoglycemia-dka-and-hhs.md)
+Why does the team check potassium before insulin in DKA? Loss and shifting can happen together. Urine carries potassium away while insulin deficiency and shifts across cell membranes can leave the first blood result normal or high. Once insulin is given, potassium moves back into cells and the blood level can fall quickly. Put the first potassium, repeat value, and treatment times in the same handoff. [Hypoglycemia, DKA, and HHS](hypoglycemia-dka-and-hhs.md)
 
 ## Before replacing potassium, can the patient clear the next dose?
 
@@ -101,7 +101,7 @@ The ECG looks better and potassium has fallen after IV calcium and insulin with 
 
 ### Show the reasoning
 
-Insulin can keep lowering glucose after the initial dextrose effect. Potassium can move back out of cells as the insulin effect wears off. Check when each lab is due and what treatment is planned to remove potassium from the body.
+Insulin can keep lowering glucose after the initial dextrose effect. Potassium can move back out of cells as the insulin effect wears off. Check when each lab is due and what treatment is planned to remove potassium from the body. During DKA treatment you watch for a potassium drop as insulin treats the crisis. For Devin, that same shift is intentional. In both situations, compare the repeat results with the time insulin was given.
 
 ## Key terms at a glance
 

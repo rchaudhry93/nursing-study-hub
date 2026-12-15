@@ -26,6 +26,8 @@ Ask the patient what the next morning feels like. Ask a bed partner, with permis
 
 Opioids and sedatives can diminish the drive to breathe and the ability to wake up. Report known or suspected apnea at handoff, confirm the monitoring and prescribed airway support plan, and assess effort, airflow, and arousability directly. A patient who is difficult to rouse with poor breathing needs emergency help. [PACU assessment and postoperative complications](../protection-and-regulation/postoperative-priorities.md)
 
+Think of the [wheeze that faded as airflow fell](lung-sounds.md). Snoring also needs moving air. If Cam goes quiet, look for an effort to breathe and check whether air actually passes. Tell the responding team what you see. Chest movement with little airflow suggests obstruction. Little effort after an opioid raises concern about respiratory drive.
+
 ## Worked example — a child keeps swallowing after tonsil surgery
 
 A child who snored before tonsil surgery now keeps swallowing while resting. The parent thinks the throat is sore. You see pallor and a rising pulse. Why would you worry even if the child spits out no blood?

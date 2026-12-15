@@ -26,6 +26,8 @@ For a rough illustration, count back 14 days from the expected end of a 32-day c
 
 Arielle’s irritability and breast tenderness ease as bleeding starts. That timing fits a premenstrual pattern. The new cramping fits increased prostaglandin activity and uterine contractions. Heat can improve comfort. An appropriate NSAID can reduce prostaglandin production when safe. Ask about pregnancy possibility, medicine risks, and how much the pain affects daily life.
 
+Suppose Arielle mentions a previous bleeding ulcer. The [ibuprofen safety check](../protection-and-regulation/pain-and-reversal.md) matters here because reducing prostaglandins can also weaken the stomach’s protection. Bring that history to the clinician before suggesting an NSAID. After the agreed comfort measures, ask whether she can get through class or sleep through the night.
+
 Change the history to progressively worse pain between periods or with intercourse. That deserves evaluation for a secondary cause such as endometriosis. Ask about heavy bleeding, discharge and products used. Gentle external hygiene will not correct pelvic disease.
 
 ## What happens when ovulation becomes unpredictable?

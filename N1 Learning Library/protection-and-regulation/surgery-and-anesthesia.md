@@ -32,6 +32,8 @@ During anesthesia, exhaled carbon dioxide climbs unexpectedly, the heart rate ri
 
 In malignant hyperthermia, a triggering anesthetic can cause excessive calcium release inside susceptible skeletal muscle. The muscles stay contracted, use more oxygen and produce more CO₂ and heat. The exhaled CO₂ can rise before a large temperature change. Alert anesthesia immediately and activate the emergency protocol. The team stops triggers, supports oxygenation and ventilation, and administers dantrolene per protocol. Report the anesthetic timing, changes observed, and monitoring needs directly at handoff. [MHAUS crisis guidance](https://www.mhaus.org/healthcare-professionals/managing-a-crisis/)
 
+Why mention the rigidity in the first call? In [Mo’s blood gas example](../oxygen-circulation/blood-gases.md), shallow breathing slowed CO₂ removal and arterial CO₂ rose. Here the team is measuring CO₂ at the end of each exhalation. The rigid muscles and recent anesthetic exposure raise concern that muscle is producing extra CO₂. Report that combination immediately.
+
 ## How do the anesthetic names change the question?
 
 Volatile anesthetics such as sevoflurane and isoflurane and the depolarizing muscle relaxant succinylcholine can trigger malignant hyperthermia in susceptible people. Propofol, local anesthetics, and rocuronium are examples of agents that do not trigger this particular condition. They have their own monitoring needs. A patient given rocuronium still needs adequate anesthesia and ventilation. [MHAUS anesthetic agents](https://www.mhaus.org/healthcare-professionals/be-prepared/safe-and-unsafe-anesthetics/)

@@ -36,6 +36,8 @@ Once stable, verify identity, observe latch or coordinated bottle feeding, and t
 
 **Additional safety context for newborn prophylaxis.** Check the birth parent’s hepatitis B surface antigen (HBsAg) result. A positive result means the newborn needs single-antigen hepatitis B vaccine and hepatitis B immune globulin (HBIG) in separate limbs within **12 hours**. If the result is unknown, notify the team promptly and verify the vaccine is given within the same 12-hour window. An infant under **2,000 g** also needs HBIG within 12 hours when the result is unknown. For an infant weighing 2,000 g or more, verify the urgent maternal test and HBIG follow-up plan. [CDC hepatitis B vaccination schedule notes](https://www.cdc.gov/vaccines/hcp/imz-schedules/child-adolescent-notes.html)
 
+For a positive result, why check for two entries in the newborn record? Recall [the newborn who received both kinds of protection](../protection-and-regulation/immune-defenses.md). HBIG supplies antibodies that can act now. The vaccine starts the baby’s own response. If the handoff mentions only the vaccine, verify HBIG administration and timing with the team immediately.
+
 ## Why does a healthy newborn receive two different preventive medicines?
 
 A parent asks whether the eye ointment and injection are both antibiotics. Explain where each acts. Little vitamin K crosses the placenta, and newborns begin with limited stores. The liver needs it to make functional clotting factors. The **vitamin K injection** helps protect against bleeding that may first become apparent weeks after birth.

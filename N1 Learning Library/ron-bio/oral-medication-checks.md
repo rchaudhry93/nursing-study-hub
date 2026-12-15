@@ -61,7 +61,7 @@ An order calls for 200 mg, and the new suspension contains 400 mg per 5 mL. Calc
 
 ### Show the reasoning
 
-200 mg is half the amount in 5 mL, so the measured volume is **2.5 mL**. Verify the device can measure it accurately and shake the suspension as directed.
+200 mg is half the amount in 5 mL, so the measured volume is **2.5 mL**. Verify the device can measure it accurately and shake the suspension as directed. [Check the dose backward](dose-and-infusion-math.md) using the bottle in your hand. Each mL contains 80 mg, so 2.5 mL delivers the ordered 200 mg.
 
 ### 3. Which ECG interval matters before erythromycin?
 

@@ -21,6 +21,8 @@ Read the four equally likely boxes. One has two usual copies, two have a single 
 
 Now suppose a child is known to be unaffected. Cover the aa box. Two of the three remaining boxes are carriers. The chance of being a carrier **among unaffected children** is two thirds. The wording changed the denominator.
 
+In the [prenatal screening exercise](prenatal-tests-and-fetal-surveillance.md), nine cases appeared in both answers. You divided by ten when you started with affected pregnancies and by 29 when you started with positive screens. Try asking the family, “Are you asking about a child you know is unaffected or about another pregnancy?” Only the first question lets you cover a box.
+
 ## What changes with dominant inheritance?
 
 For a fully penetrant autosomal dominant condition, one disease-associated copy is enough. A parent with one altered copy and a partner with two usual copies give each child a one-in-two chance of inheriting the variant. In the diagram below, **A** labels the dominant variant and **a** the usual copy in this new family. Compare the two **Aa** children. In the first family one altered copy makes a child a carrier. In this family one altered copy produces the condition. Read the inheritance pattern before assigning meaning to a letter.

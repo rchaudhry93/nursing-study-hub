@@ -1,6 +1,6 @@
 # N1 objective and source audit
 
-[Medication section](medications.md) · [Patient cases and Symptom Match](../assets/arcade.html#essential-games)
+[Medication section](medications.md) · [N2 Dosage Math (Beyond N1)](n2-dosage-math.md) · [Patient cases and Symptom Match](../assets/arcade.html#essential-games)
 
 [Library index](README.md) · [Topic map](topic-map.md)
 

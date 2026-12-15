@@ -38,6 +38,8 @@ Promptly assess the patient and rhythm, escalate the result, verify the specimen
 
 Reverse the case. A patient on a loop has K 2.9 and ventricular ectopy. Urgently escalate, monitor rhythm and review magnesium, renal function and ordered replacement. Concentrated IV potassium chloride must be properly diluted and infused under controlled conditions. **Never give IV potassium by push.** Check the actual formulation, access, prescribed rate, pump and monitoring requirements.
 
+Now add digoxin to that patient’s list. Recall [why low potassium increases sensitivity to digoxin](rate-and-conduction.md). Include the last digoxin dose and the kidney trend in the urgent report. Poor clearance could also increase exposure, so both findings matter as the team reviews the rhythm.
+
 ## Extra practice — other medication safety checks
 
 **Nitroglycerin** relaxes veins, so less blood returns to fill the heart. That can lower myocardial oxygen demand and also drop pressure. For new or changing chest pain, activate the appropriate urgent assessment pathway. Check BP and recent sildenafil, tadalafil or similar drug use, including prescriptions for pulmonary hypertension. Nitrates are contraindicated with PDE-5 inhibitors or riociguat because profound hypotension can result. Verify the agent and timing before use.

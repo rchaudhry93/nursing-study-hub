@@ -73,7 +73,11 @@ class PublishBuild:
                 return 'href="#arcade"'
             target = (source.parent / unquote(url.path)).resolve()
             if target == ROOT / "assets/arcade.html":
-                return 'href="#essential-games"' if url.fragment == "essential-games" else 'href="#arcade"'
+                if url.fragment == "essential-games":
+                    return 'href="#essential-games"'
+                if url.fragment in {"n2-math", "n2-setup", "n2-dosing", "n2-iv", "n2-mixed"}:
+                    return f'href="#arcade?view={url.fragment}"'
+                return 'href="#arcade"'
             if target == HUB:
                 return f'href="#{html.escape(url.fragment or "dashboard")}"'
             if target in self.pages:
@@ -172,6 +176,13 @@ class PublishBuild:
             raise ValueError(f"{len(self.missing)} Drive links are missing: {sorted(self.missing)[:8]}")
 
         arcade = (ROOT / "assets/arcade.html").read_text()
+        study_sync_js = inline_script_safe((ROOT / "assets/study-sync.js").read_text())
+        account_ui_js = inline_script_safe((ROOT / "assets/account-ui.js").read_text())
+        # Embedded iframe uses the parent Hub's Supabase session via postMessage, so
+        # strip supabase-config.js and inline only the sync protocol + bridge UI.
+        arcade = replace_once(arcade, '<script src="supabase-config.js"></script>\n', "")
+        arcade = replace_once(arcade, '<script src="study-sync.js"></script>', f"<script>\n{study_sync_js}\n</script>")
+        arcade = replace_once(arcade, '<script src="account-ui.js"></script>', f"<script>\n{account_ui_js}\n</script>")
         arcade_data = json.dumps(arcade, ensure_ascii=False).replace("<", "\\u003c")
         after = (
             f'\n<script type="application/json" id="arcade-document">{arcade_data}</script>'
@@ -205,6 +216,14 @@ function sendArcadeRoute() {
   );
 }
 arcadeFrame.addEventListener("load", sendArcadeRoute);
+window.addEventListener("message", event => {
+  if (event.source !== arcadeFrame.contentWindow) return;
+  if (window.origin !== "null" && event.origin !== window.origin) return;
+  const data = event.data;
+  if (data && data.type === "n1-arcade-navigate" && typeof data.hash === "string" && /^#[A-Za-z0-9_-]+$/.test(data.hash)) {
+    location.hash = data.hash;
+  }
+});
 
 function showView(moveFocus) {""",
     )
@@ -249,14 +268,16 @@ arcadeLink.href = "assets/arcade.html";
     headerBack.href = "#dashboard";
   }
   if (activePage?.id === "arcade") {
-    const nextArcadeView = route === "#essential-games" ? "essential-games" : "arcade";
-    const rawRound = route === "#essential-games" ? "" : (routeParams.get("round") || "");
+    const rawView = routeParams.get("view") || "";
+    const n2Views = new Set(["n2-math", "n2-setup", "n2-dosing", "n2-iv", "n2-mixed"]);
+    const nextArcadeView = route === "#essential-games" ? "essential-games" : (n2Views.has(rawView) ? rawView : "arcade");
+    const rawRound = (route === "#essential-games" || n2Views.has(rawView)) ? "" : (routeParams.get("round") || "");
     const nextRoundKey = SAFE_ARCADE_ROUND.test(rawRound) ? rawRound : "";
-    const changed = nextArcadeView !== arcadeView || nextRoundKey !== arcadeRoundKey || arcadeView === "essential-games" || Boolean(nextRoundKey);
+    const changed = nextArcadeView !== arcadeView || nextRoundKey !== arcadeRoundKey || arcadeView === "essential-games" || n2Views.has(nextArcadeView) || Boolean(nextRoundKey);
     arcadeView = nextArcadeView;
     arcadeRoundKey = nextRoundKey;
     activePage.querySelector("h1").textContent =
-      arcadeView === "essential-games" ? "Essential Games" : "N1 Finals Arcade";
+      arcadeView === "essential-games" ? "Essential Games" : (n2Views.has(arcadeView) ? "N2 Dosage Math Studio" : "N1 Finals Arcade");
     if (!arcadeFrame.hasAttribute("srcdoc")) {
       arcadeFrame.srcdoc = JSON.parse(document.getElementById("arcade-document").textContent);
     } else if (changed) {
@@ -321,6 +342,8 @@ window.addEventListener("hashchange", () => showView(true));""",
         "assets/diagnostic-engine.js",
         "assets/diagnostic-ui.js",
         "assets/theme.js",
+        "assets/supabase-config.js",
+        "assets/study-sync.js",
     ):
         asset_code = inline_script_safe((ROOT / asset_rel).read_text())
         script = replace_once(
@@ -328,6 +351,12 @@ window.addEventListener("hashchange", () => showView(true));""",
             f'<script src="{asset_rel}"></script>',
             f"<script>\n{asset_code}\n</script>",
         )
+    account_ui_code = inline_script_safe((ROOT / "assets/account-ui.js").read_text())
+    script = replace_once(
+        script,
+        '<script src="assets/account-ui.js"></script>',
+        f"<script>\n{account_ui_code}\nwindow.NSHAccountUI?.attachArcadeFrame(document.getElementById('arcade-frame'));\n</script>",
+    )
     return script
 
 

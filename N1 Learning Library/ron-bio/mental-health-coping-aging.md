@@ -18,6 +18,8 @@ Assess immediate safety, oxygenation, vital signs, and glucose when indicated, a
 
 The patient points to a coat in a dim corner and says a stranger is there. Turn on the light and move the coat. Misinterpreting a real object is an illusion. Seeing someone when there is no corresponding stimulus may be a hallucination. Try “That sounds frightening. I’m here with you. I don’t see anyone there.” Assess danger and the new symptom without arguing or confirming the frightening belief.
 
+Suppose Dale recognizes the coat but still drifts off halfway through your question. Better lighting explains why the stranger disappeared. It doesn’t explain the new sleepiness. As you escalate, [lead with the change from baseline](communication-and-documentation.md). “Yesterday Dale followed a conversation. The family says Dale was fine at breakfast. Now they can’t stay awake through a question.”
+
 During turning, the patient grimaces. Ask what provokes or eases pain, what it feels like, where it travels, how severe it is and when it occurs (PQRST). Use self-report whenever possible. If limited, choose a validated tool for that population, such as FLACC in appropriate children. Reassess comfort and function after care, including breathing and sedation after opioids.
 
 ## What if attention is intact but behavior has changed?

@@ -52,7 +52,7 @@ Ask when the last anticoagulant was taken, what the surgeon and anesthesia team 
 
 ## Back to Robin — what does the floor nurse need to hear?
 
-Once Robin is stable and cleared for transfer, report the earlier ventilation problem and response to support, when the last sedating dose was given, and the change in pulse and pressure. Identify what the receiving nurse should recheck first. [Therapeutic communication, SBAR, and charting](../ron-bio/communication-and-documentation.md)
+Once Robin is stable and cleared for transfer, report the earlier ventilation problem and response to support, when the last sedating dose was given, and the change in pulse and pressure. Agree on an immediate check of alertness, airflow, rate and depth on arrival. Then compare pulse, pressure, skin and urine output with the transfer findings. Recall [how blood loss reduces filling](../oxygen-circulation/heart-failure-and-shock.md). A rising pulse with cool skin could signal another fall in flow while the dressing still looks dry. [Therapeutic communication, SBAR, and charting](../ron-bio/communication-and-documentation.md)
 
 ## Self-check
 

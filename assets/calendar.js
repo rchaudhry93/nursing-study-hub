@@ -55,8 +55,8 @@ const calendarRoute = (() => {
     const heading = el('h1', item.title);
     heading.tabIndex = -1;
     const panel = el('div', undefined, 'panel');
-    panel.append(el('p', demo ? 'Sample deadline · Demo' : 'Assignment deadline', 'cal-status'),
-      el('h2', 'Due ' + fullDate(item.dueDate)), el('p', item.course + ' · ' + item.kind), el('p', item.summary));
+    panel.append(el('p', demo ? 'Sample deadline · Demo' : item.event ? 'Class calendar' : 'Assignment deadline', 'cal-status'),
+      el('h2', (item.event ? '' : 'Due ') + fullDate(item.dueDate)), el('p', item.course + ' · ' + item.kind), el('p', item.summary));
     if (item.materials?.length) {
       const files = el('ul');
       for (const file of item.materials) {
@@ -97,11 +97,11 @@ const calendarRoute = (() => {
       const control = mini && items.length ? link(label, '#assignment-calendar') : el(mini ? 'span' : 'button', label);
       control.dataset.date = day;
       control.className = 'cal-date' + (items.length ? ' has-due' : '');
-      control.setAttribute('aria-label', fullDate(day) + (items.length ? ', ' + items.length + ' due' : ''));
+      control.setAttribute('aria-label', fullDate(day) + (items.length ? ', ' + items.length + (demo ? ' due' : ' items') : ''));
       if (day === today()) control.setAttribute('aria-current', 'date');
       if (!mini) {
         control.setAttribute('aria-pressed', day === selected);
-        if (items.length) control.append(el('span', items.length + ' due', 'cal-count'));
+        if (items.length) control.append(el('span', items.length + (demo ? ' due' : ' items'), 'cal-count'));
       }
       cell.append(control);
       if (!mini) for (const item of items) cell.append(detailLink(item, 'cal-event'));
@@ -117,11 +117,11 @@ const calendarRoute = (() => {
     const box = byId('mini-upcoming');
     box.replaceChildren();
     if (!upcoming.length) {
-      box.append(el('p', 'No upcoming assignments. Check D2L for current due dates.'));
+      box.append(el('p', 'No upcoming calendar items. Check D2L for current dates.'));
       return;
     }
     const list = el('ul');
-    box.append(el('h3', 'Next deadline'), list);
+    box.append(el('h3', demo ? 'Next deadline' : 'Coming up'), list);
     for (const [index, item] of upcoming.entries()) {
       const row = el('li');
       const time = el('time', (item.dueDate === now ? 'Today · ' : '') + shortDate(item.dueDate));
@@ -140,7 +140,7 @@ const calendarRoute = (() => {
     const agenda = byId('day-agenda');
     agenda.replaceChildren(el('h2', fullDate(selected)));
     const items = forDay(selected);
-    if (!items.length) agenda.append(el('p','No assignments due'));
+    if (!items.length) agenda.append(el('p',demo ? 'No assignments due' : 'No calendar items'));
     for (const item of items) {
       const article = el('article');
       const heading = el('h3');

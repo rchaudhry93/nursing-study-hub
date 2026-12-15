@@ -66,7 +66,7 @@ After birth, the lungs remain hard to perfuse. Why does that matter when you’v
 
 ### Show the reasoning
 
-Air and blood must meet. Persistently high pulmonary resistance can divert blood around ventilated lungs through fetal connections. A newborn with central cyanosis, grunting or poor transition needs immediate neonatal evaluation. The mechanism explains the concern while the team investigates the cause.
+Remember the [air sac that received air but very little blood](../oxygen-circulation/oxygen-pathway.md)? Chest movement is one clue to ventilation. Only the blood reaching those air sacs can pick up oxygen there. Persistently high pulmonary resistance can divert blood around ventilated lungs through fetal connections. A newborn with central cyanosis, grunting or poor transition needs immediate neonatal evaluation. The mechanism explains the concern while the team investigates the cause.
 
 ## Key terms at a glance
 

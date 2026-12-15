@@ -104,7 +104,7 @@ At a transfer visit, the new record lists 28 kg. The parent remembers 28 pounds 
 
 ### Show the reasoning
 
-Reweigh the child in kilograms and verify the original units before calculating the dose. Twenty-eight pounds is about 12.7 kg. Copying the number and changing the unit more than doubles the recorded weight. Communicate and correct the discrepancy through the clinical record process.
+Reweigh the child in kilograms and verify the original units before calculating the dose. Use the [pounds-to-kilograms check](../ron-bio/dose-and-infusion-math.md). Dividing 28 lb by 2.2 gives about 12.7 kg. Using 28 kg in the same mg/kg calculation would more than double the calculated dose. Communicate and correct the discrepancy through the clinical record process.
 
 ### 2. Which child needs a closer look?
 

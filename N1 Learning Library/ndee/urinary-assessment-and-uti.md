@@ -27,6 +27,8 @@ Imagine a patient has 450 mL in the bladder before voiding and passes 400 mL. A 
 
 Inez’s scan just after voiding shows a large residual. She still feels pressure. Follow the retention protocol and reassess after drainage. Luis’s scan shows little urine, his pulse is rising, and his mouth is dry. Escalate the perfusion concern and follow his output as the losses are evaluated and treated. [GI assessment, vomiting, and diarrheal illness](upper-gi-nausea-and-diarrhea.md)
 
+What if Inez denies pressure but the residual is just as large? Recall [how anesthesia can dull the urge to void](../protection-and-regulation/postoperative-priorities.md). Follow the retention plan and check how well she empties at the next void. Relief of pressure alone would be a poor way to judge recovery in someone who never felt it.
+
 ## What if the repeated trips burn?
 
 **Dysuria**, frequency, and suprapubic discomfort fit cystitis. Add fever, chills, flank tenderness, or nausea and assess promptly for a kidney infection (**pyelonephritis**). If an older patient develops new confusion, assess promptly for delirium and its possible causes. Bacteria in urine can be incidental when urinary symptoms and systemic signs are absent. Escalate fever with unstable vital signs for possible sepsis. Urine odor alone gives you limited information. [IDSA guidance on asymptomatic bacteriuria](https://www.idsociety.org/practice-guideline/asymptomatic-bacteriuria/)

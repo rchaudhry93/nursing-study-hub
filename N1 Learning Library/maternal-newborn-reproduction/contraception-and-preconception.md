@@ -62,7 +62,7 @@ A four-month-old now goes eight hours between breastfeeds overnight. The parent 
 
 ### Show the reasoning
 
-The overnight gap exceeds the interval used for this method. Exclusive breastfeeding and no period are only part of the assessment. Discuss another method promptly and ask about recent unprotected intercourse because emergency contraception may be time-sensitive. A longer sleep stretch changes the contraceptive plan without requiring a change to the family’s feeding goals.
+The overnight gap exceeds the interval used for this method. Think of the [order of events in the ovarian cycle](menstrual-cycle-and-menopause.md). An egg can be released before the lining sheds. Waiting for the first period to switch methods could miss that first fertile interval. Discuss another method promptly and ask about recent unprotected intercourse because emergency contraception may be time-sensitive. A longer sleep stretch changes the contraceptive plan without requiring a change to the family’s feeding goals.
 
 ## Key terms at a glance
 

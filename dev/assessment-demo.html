@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dev Harness · Assessment Results &amp; Question Flags</title>
+<link rel="stylesheet" href="../assets/hub.css">
+<style>
+  .dev-wrap{width:min(860px,calc(100% - 36px));margin:28px auto 64px;display:grid;gap:18px}
+  .dev-banner{padding:12px 16px;border-radius:12px;border:1px solid #c59b49;background:color-mix(in srgb,#c59b49 12%,var(--panel));font-size:.92rem}
+  .dev-grid{display:grid;gap:14px}
+  .dev-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+  .dev-log{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.84rem;white-space:pre-wrap;background:var(--shade);border:1px solid var(--line);border-radius:10px;padding:12px;max-height:300px;overflow:auto}
+  .dev-table{width:100%;border-collapse:collapse;font-size:.9rem}
+  .dev-table th,.dev-table td{border:1px solid var(--line);padding:8px 10px;text-align:left}
+  .dev-table th{background:var(--shade)}
+</style>
+</head>
+<body>
+<main class="dev-wrap">
+  <div>
+    <p class="eyebrow">Developer-only harness · NSH-ARCADE-SYNC-01</p>
+    <h1>Assessment results &amp; question flags demo</h1>
+    <div class="dev-banner">
+      <strong>Personal practice demo only.</strong> Separate from the live Hub and Reading quiz resource placeholder.
+      Future graded assessments will require an authoritative server-side scoring path rather than client-submitted scores.
+    </div>
+  </div>
+
+  <section class="panel dev-grid">
+    <h2>1. Synthetic student session (offline fake adapter)</h2>
+    <p class="sample" id="session-status">Signed out</p>
+    <div class="dev-actions">
+      <button type="button" id="signin-a">Sign in as Student A</button>
+      <button type="button" id="signin-b">Sign in as Student B</button>
+      <button type="button" id="signout">Sign out</button>
+      <button type="button" id="reload-session">Simulate fresh reload</button>
+    </div>
+  </section>
+
+  <section class="panel dev-grid">
+    <h2>2. Save attempts &amp; retry idempotency</h2>
+    <p class="sample">Uses the synthetic fixture payload (<code>fixtures/assessment-attempt.example.json</code>) plus a second distinct attempt.</p>
+    <div class="dev-actions">
+      <button type="button" id="save-attempt-1">Save Fixture Attempt #1</button>
+      <button type="button" id="retry-attempt-1">Retry Attempt #1 (same attempt_id)</button>
+      <button type="button" id="save-attempt-2">Save Attempt #2 (new attempt_id)</button>
+      <button type="button" id="reload-history">Reload history</button>
+    </div>
+    <table class="dev-table" aria-label="Saved assessment attempts">
+      <thead><tr><th>Attempt ID</th><th>Assessment</th><th>Version</th><th>Score</th><th>Completed</th></tr></thead>
+      <tbody id="attempts-body"><tr><td colspan="5">No attempts loaded.</td></tr></tbody>
+    </table>
+  </section>
+
+  <section class="panel dev-grid">
+    <h2>3. Assessment question flags (independent of Arcade rounds)</h2>
+    <p class="sample" id="flags-summary">Flagged questions: none</p>
+    <div class="dev-actions">
+      <button type="button" id="flag-q02">Flag demo-q02</button>
+      <button type="button" id="unflag-q02">Unflag demo-q02</button>
+      <button type="button" id="flag-q05">Flag demo-q05</button>
+      <button type="button" id="unflag-q05">Unflag demo-q05</button>
+    </div>
+  </section>
+
+  <section class="panel dev-grid">
+    <h2>Event log</h2>
+    <pre class="dev-log" id="event-log"></pre>
+  </section>
+</main>
+
+<script src="../assets/study-sync.js"></script>
+<script src="fake-study-adapter.js"></script>
+<script>
+(function () {
+  "use strict";
+  const Sync = window.NSHStudySync;
+  const Fake = window.NSHFakeStudyAdapter;
+
+  // Matches fixtures/assessment-attempt.example.json
+  const FIXTURE_ATTEMPT_1 = {
+    assessment_id: "demo-assessment",
+    assessment_version: "1",
+    attempt_id: "38670228-b043-4566-b5d5-a269a46a1338",
+    score: 1,
+    max_score: 2,
+    completed_at: "2026-12-11T17:00:00Z",
+    flagged_question_ids: ["demo-q02"]
+  };
+
+  const FIXTURE_ATTEMPT_2 = {
+    assessment_id: "demo-assessment",
+    assessment_version: "1",
+    attempt_id: "8a1c64e2-9234-4b2f-a35c-4488a0d19e10",
+    score: 2,
+    max_score: 2,
+    completed_at: "2026-12-11T18:15:00Z",
+    flagged_question_ids: []
+  };
+
+  const backend = Fake.createFakeStudyBackend();
+  const deviceStorage = Fake.createMemoryStorage();
+  let adapter = backend.createClientAdapter({ storage: deviceStorage });
+  let controller = Sync.createStudySyncController({ adapter, storage: deviceStorage });
+
+  const sessionStatus = document.getElementById("session-status");
+  const attemptsBody = document.getElementById("attempts-body");
+  const flagsSummary = document.getElementById("flags-summary");
+  const eventLog = document.getElementById("event-log");
+
+  function log(line) {
+    eventLog.textContent = `[${new Date().toISOString().slice(11, 19)}] ${line}\n` + eventLog.textContent;
+  }
+
+  async function renderData() {
+    const state = controller.getState();
+    sessionStatus.textContent = state.user
+      ? `Signed in as ${state.user.email} (${state.user.id})`
+      : "Signed out (anonymous access denied by policy)";
+    if (!state.user) {
+      attemptsBody.innerHTML = '<tr><td colspan="5">Sign in to view account attempts.</td></tr>';
+      flagsSummary.textContent = "Flagged questions: sign in first";
+      return;
+    }
+    const [histRes, flagRes] = await Promise.all([
+      controller.assessments.listAttempts({ assessmentId: "demo-assessment" }),
+      controller.assessments.listFlags({ assessmentId: "demo-assessment" })
+    ]);
+    const attempts = histRes.ok ? histRes.attempts : [];
+    attemptsBody.innerHTML = attempts.length
+      ? attempts.map((a) =>
+          `<tr><td><code>${a.attempt_id.slice(0, 8)}…</code></td><td>${a.assessment_id}</td><td>${a.assessment_version}</td><td>${a.score} / ${a.max_score}</td><td>${a.completed_at}</td></tr>`
+        ).join("")
+      : '<tr><td colspan="5">No saved attempts for this account yet.</td></tr>';
+    const qIds = flagRes.ok ? flagRes.questionIds : [];
+    flagsSummary.textContent = qIds.length
+      ? "Flagged questions: " + qIds.join(", ")
+      : "Flagged questions: none";
+  }
+
+  async function bootController() {
+    await controller.init();
+    await renderData();
+  }
+
+  document.getElementById("signin-a").onclick = async () => {
+    await controller.signIn("student-a@example.test", "study-pass-a");
+    log("Signed in as student-a@example.test");
+    await renderData();
+  };
+  document.getElementById("signin-b").onclick = async () => {
+    await controller.signIn("student-b@example.test", "study-pass-b");
+    log("Signed in as student-b@example.test");
+    await renderData();
+  };
+  document.getElementById("signout").onclick = async () => {
+    await controller.signOut();
+    log("Signed out and cleared screen state");
+    await renderData();
+  };
+  document.getElementById("reload-session").onclick = async () => {
+    controller.destroy();
+    adapter = backend.createClientAdapter({ storage: deviceStorage });
+    controller = Sync.createStudySyncController({ adapter, storage: deviceStorage });
+    await bootController();
+    log("Simulated fresh browser reload — session restored and history reloaded");
+  };
+  document.getElementById("save-attempt-1").onclick = async () => {
+    const res = await controller.assessments.saveAttempt(FIXTURE_ATTEMPT_1, { applyFlaggedQuestionIds: true });
+    log("saveAttempt(#1): " + JSON.stringify({ ok: res.ok, deduplicated: res.deduplicated, code: res.code }));
+    await renderData();
+  };
+  document.getElementById("retry-attempt-1").onclick = async () => {
+    const res = await controller.assessments.saveAttempt(FIXTURE_ATTEMPT_1);
+    log("retryAttempt(#1): " + JSON.stringify({ ok: res.ok, deduplicated: res.deduplicated, code: res.code }));
+    await renderData();
+  };
+  document.getElementById("save-attempt-2").onclick = async () => {
+    const res = await controller.assessments.saveAttempt(FIXTURE_ATTEMPT_2);
+    log("saveAttempt(#2): " + JSON.stringify({ ok: res.ok, deduplicated: res.deduplicated, code: res.code }));
+    await renderData();
+  };
+  document.getElementById("reload-history").onclick = async () => {
+    await renderData();
+    log("Reloaded assessment history and flags");
+  };
+  document.getElementById("flag-q02").onclick = async () => {
+    const res = await controller.assessments.flagQuestion({ assessmentId: "demo-assessment", questionId: "demo-q02" });
+    log("flagQuestion(demo-q02): " + JSON.stringify({ ok: res.ok, applied: res.applied, code: res.code }));
+    await renderData();
+  };
+  document.getElementById("unflag-q02").onclick = async () => {
+    const res = await controller.assessments.unflagQuestion({ assessmentId: "demo-assessment", questionId: "demo-q02" });
+    log("unflagQuestion(demo-q02): " + JSON.stringify({ ok: res.ok, applied: res.applied, code: res.code }));
+    await renderData();
+  };
+  document.getElementById("flag-q05").onclick = async () => {
+    const res = await controller.assessments.flagQuestion({ assessmentId: "demo-assessment", questionId: "demo-q05" });
+    log("flagQuestion(demo-q05): " + JSON.stringify({ ok: res.ok, applied: res.applied, code: res.code }));
+    await renderData();
+  };
+  document.getElementById("unflag-q05").onclick = async () => {
+    const res = await controller.assessments.unflagQuestion({ assessmentId: "demo-assessment", questionId: "demo-q05" });
+    log("unflagQuestion(demo-q05): " + JSON.stringify({ ok: res.ok, applied: res.applied, code: res.code }));
+    await renderData();
+  };
+
+  bootController();
+})();
+</script>
+</body>
+</html>

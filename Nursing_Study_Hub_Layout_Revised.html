@@ -9,7 +9,7 @@
 <body>
 <header><div class="wrap top">
 <a class="brand" href="#dashboard"><span class="logo"><svg aria-hidden="true" viewBox="0 0 24 24" class="icon"><path d="M2 12h5l3-8 4 16 3-8h5"/></svg></span>Nursing Study Hub</a>
-<div class="tools"><span class="semester">N1 · Fall 2026</span><button class="theme" aria-label="Switch color theme" title="Switch color theme"><svg aria-hidden="true" viewBox="0 0 24 24" class="icon"><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1 1m12 12 1 1M5 19l1-1M18 6l1-1M17 12a5 5 0 1 1-10 0 5 5 0 1 1 10 0"/></svg></button></div>
+<div class="tools"><span class="semester">N1 · Fall 2026</span><button type="button" class="account-trigger" id="account-trigger" aria-haspopup="dialog">Guest mode</button><button class="theme" aria-label="Switch color theme" title="Switch color theme"><svg aria-hidden="true" viewBox="0 0 24 24" class="icon"><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1 1m12 12 1 1M5 19l1-1M18 6l1-1M17 12a5 5 0 1 1-10 0 5 5 0 1 1 10 0"/></svg></button></div>
 </div></header>
 <main>
 <a class="wrap back" id="header-back" href="#dashboard" hidden>← Dashboard</a>
@@ -51,13 +51,13 @@
           <a class="assignment-link" href="#reading-quiz">Reading quiz</a>
         </li>
       </ul><p class="sample">Check D2L for current due dates.</p></div></section>
-<h2 class="resource-heading">Course resources</h2><nav aria-label="Course resources" class="panel quick-links"><a class="route-link quick" href="#study-guide"><svg aria-hidden="true" viewBox="0 0 24 24" class="icon"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></svg>Study guides by unit<svg aria-hidden="true" viewBox="0 0 24 24" class="icon"><path d="m9 5 7 7-7 7"/></svg></a><a href="#course-documents" class="route-link quick"><svg aria-hidden="true" viewBox="0 0 24 24" class="icon"><path d="M5 2h9l5 5v15H5z M14 2v6h5 M9 12h6 M9 16h6"/></svg>Course documents<svg aria-hidden="true" viewBox="0 0 24 24" class="icon"><path d="m9 5 7 7-7 7"/></svg></a><a href="#lab" class="route-link quick"><svg aria-hidden="true" viewBox="0 0 24 24" class="icon"><path d="M8 2h8 M10 2v8L3 20q0 2 2 2h14q2 0 2-2l-7-10V2 M7 14h10"/></svg>Lab<svg aria-hidden="true" viewBox="0 0 24 24" class="icon"><path d="m9 5 7 7-7 7"/></svg></a><a href="#clinicals" class="route-link quick"><svg aria-hidden="true" viewBox="0 0 24 24" class="icon"><path d="M3 3v6a5 5 0 0 0 10 0V3 M3 3h2 M13 3h-2 M8 14v2a6 6 0 0 0 12 0v-4 M22 10a2 2 0 1 1-4 0 2 2 0 1 1 4 0"/></svg>Clinicals<svg aria-hidden="true" viewBox="0 0 24 24" class="icon"><path d="m9 5 7 7-7 7"/></svg></a></nav></div></div>
+<h2 class="resource-heading">Course resources</h2><nav aria-label="Course resources" class="panel quick-links"><a class="route-link quick" href="#study-guide"><svg aria-hidden="true" viewBox="0 0 24 24" class="icon"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></svg>Study guides by unit<svg aria-hidden="true" viewBox="0 0 24 24" class="icon"><path d="m9 5 7 7-7 7"/></svg></a><a href="#course-documents" class="route-link quick"><svg aria-hidden="true" viewBox="0 0 24 24" class="icon"><path d="M5 2h9l5 5v15H5z M14 2v6h5 M9 12h6 M9 16h6"/></svg>Course documents<svg aria-hidden="true" viewBox="0 0 24 24" class="icon"><path d="m9 5 7 7-7 7"/></svg></a><a href="#lab" class="route-link quick"><svg aria-hidden="true" viewBox="0 0 24 24" class="icon"><path d="M8 2h8 M10 2v8L3 20q0 2 2 2h14q2 0 2-2l-7-10V2 M7 14h10"/></svg>Lab<svg aria-hidden="true" viewBox="0 0 24 24" class="icon"><path d="m9 5 7 7-7 7"/></svg></a><a href="#clinicals" class="route-link quick"><svg aria-hidden="true" viewBox="0 0 24 24" class="icon"><path d="M3 3v6a5 5 0 0 0 10 0V3 M3 3h2 M13 3h-2 M8 14v2a6 6 0 0 0 12 0v-4 M22 10a2 2 0 1 1-4 0 2 2 0 1 1 4 0"/></svg>Clinicals<svg aria-hidden="true" viewBox="0 0 24 24" class="icon"><path d="m9 5 7 7-7 7"/></svg></a><a href="learning-center/n2-dosage-math.html" class="route-link quick"><svg aria-hidden="true" viewBox="0 0 24 24" class="icon"><path d="M4 4h16v16H4z M8 8h8 M8 13h3 M14 13h2 M8 17h3 M14 17h2"/></svg>N2 Dosage Math (Beyond N1)<svg aria-hidden="true" viewBox="0 0 24 24" class="icon"><path d="m9 5 7 7-7 7"/></svg></a></nav></div></div>
 </div>
   <section class="wrap subpage" id="learning-center" aria-labelledby="learning-center-title" hidden>
     <h1 id="learning-center-title" tabindex="-1">Learning Center</h1>
     <div class="panel d2l-files">
       <label class="search-field"><svg aria-hidden="true" viewBox="0 0 24 24" class="icon"><path d="M17 17l5 5 M19 10.5a8.5 8.5 0 1 1-17 0 8.5 8.5 0 1 1 17 0"/></svg><input type="search" id="lesson-query" aria-label="Search lessons" placeholder="Search all 69 lessons"></label><p class="sample" id="lesson-status" role="status"></p>
-      <p><a class="resource-link" href="#diagnostic-assessment">Diagnostic Assessment</a> · <a class="resource-link" href="learning-center/medications.html">Medications</a> · <a class="resource-link" href="assets/arcade.html#essential-games">Patient cases and Symptom Match</a> · <a class="resource-link" href="learning-center/index.html">Full library index</a> · <a class="resource-link" href="learning-center/topic-map.html">Topic map</a> · <a class="resource-link" href="#study-guide">Study Guide</a></p>
+      <p><a class="resource-link" href="#diagnostic-assessment">Diagnostic Assessment</a> · <a class="resource-link" href="learning-center/medications.html">Medications</a> · <a class="resource-link" href="learning-center/n2-dosage-math.html">N2 Dosage Math (Beyond N1)</a> · <a class="resource-link" href="assets/arcade.html#essential-games">Patient cases and Symptom Match</a> · <a class="resource-link" href="learning-center/index.html">Full library index</a> · <a class="resource-link" href="learning-center/topic-map.html">Topic map</a> · <a class="resource-link" href="#study-guide">Study Guide</a></p>
       <details><summary>RON/BIO (11)</summary>
         <ul class="rows">
           <li><a class="resource-link" data-file-title="Nursing process, clinical judgment, and priorities" data-file-context="Learning Center / RON/BIO" data-search-terms="AAPIE, ADPIE, CJMM, Tanner, Maslow, ABCs, SMART goals, actual versus risk, cue clustering, SMART outcome" href="learning-center/ron-bio/clinical-judgment.html">Nursing process, clinical judgment, and priorities</a></li>
@@ -149,6 +149,11 @@
           <li><a class="resource-link" data-file-title="Kidney stones, imaging and prevention" data-file-context="Learning Center / NDEE" data-search-terms="renal calculi, calcium oxalate, uric acid, struvite, cystine, KUB, CT, ESWL, ureteroscopy, PCNL" href="learning-center/ndee/kidney-stones.html">Kidney stones, imaging and prevention</a></li>
           <li><a class="resource-link" data-file-title="Diabetes, daily routines and long-term complications" data-file-context="Learning Center / NDEE" data-search-terms="microvascular, macrovascular, neuropathy, nephropathy, gastroparesis, foot care, exercise, sick day" href="learning-center/ndee/diabetes-over-time.html">Diabetes, daily routines and long-term complications</a></li>
           <li><a class="resource-link" data-file-title="Medication decisions when meals, ECGs or kidney function change" data-file-context="Learning Center / NDEE" data-search-terms="medications, pharmacology, insulin, lispro, NPH, glargine, regular insulin, hypoglycemia, metformin, eGFR, contrast, ondansetron, Zofran, QTc, phenazopyridine, Pyridium, alendronate, Fosamax, contraindications" href="learning-center/ndee/medication-lab-trends.html">Medication decisions when meals, ECGs or kidney function change</a></li>
+        </ul>
+      </details>
+      <details><summary>N2 Bridge · Dosage Math (1)</summary>
+        <ul class="rows">
+          <li><a class="resource-link" data-file-title="N2 Dosage Math: Adult and Pediatric Calculations" data-file-context="N2 Bridge / Beyond N1" data-search-terms="N2, N2 math, dosage calculation, dimensional analysis, ratio and proportion, D/H x Q, metric conversion, oral dose, injectable, reconstitution, weight-based, pediatric, neonatal, safe dose range, hold and clarify, IV pump, mL/hr, IV gravity, gtt/min, drop factor, infusion duration, 24-hour clock, IV push, minimum administration time, IV piggyback, IVPB, rounding rules" href="learning-center/n2-dosage-math.html">N2 Dosage Math: Adult and Pediatric Calculations</a></li>
         </ul>
       </details>
     </div>
@@ -1258,7 +1263,258 @@
       }
     }
   ],
-  "realAssignments": []
+  "realAssignments": [
+    {
+      "id": "spring-2027-calendar-01",
+      "title": "Reading & Clinical Orientation",
+      "dueDate": "2027-01-19",
+      "course": "Nursing",
+      "kind": "Orientation",
+      "summary": "9:00 a.m.–4:00 p.m. · HPB 102/103. Mandatory. Meet your clinical instructor.",
+      "materials": [],
+      "event": true
+    },
+    {
+      "id": "spring-2027-calendar-02",
+      "title": "Lab Orientation",
+      "dueDate": "2027-01-20",
+      "course": "Nursing",
+      "kind": "Orientation",
+      "summary": "9:00 a.m.–1:00 p.m. · HPB 102/103. Mandatory.",
+      "materials": [],
+      "event": true
+    },
+    {
+      "id": "spring-2027-calendar-03",
+      "title": "Math Review",
+      "dueDate": "2027-01-20",
+      "course": "Nursing",
+      "kind": "Review",
+      "summary": "1:00–2:00 p.m. · HPB 102/103. Boehm/Tran.",
+      "materials": [],
+      "event": true
+    },
+    {
+      "id": "spring-2027-calendar-04",
+      "title": "Lab #1: Crisis Intervention",
+      "dueDate": "2027-01-21",
+      "course": "Nursing",
+      "kind": "Lab",
+      "summary": "9:00 a.m.–noon · HPB 209. Mandatory. Pre/post quiz.",
+      "materials": [],
+      "event": true
+    },
+    {
+      "id": "spring-2027-calendar-05",
+      "title": "Clinical on Campus",
+      "dueDate": "2027-01-22",
+      "course": "Nursing",
+      "kind": "Clinical",
+      "summary": "9:00 a.m.–2:00 p.m. · HPB 102/103. Mandatory. Nurse incivility, conflict resolution and de-escalation.",
+      "materials": [],
+      "event": true
+    },
+    {
+      "id": "spring-2027-calendar-06",
+      "title": "Math Exam #1",
+      "dueDate": "2027-01-25",
+      "course": "Nursing",
+      "kind": "Exam",
+      "summary": "9:00–10:00 a.m. · HPB 111.",
+      "materials": [],
+      "event": true
+    },
+    {
+      "id": "spring-2027-calendar-07",
+      "title": "Math Exam #1 Remediation",
+      "dueDate": "2027-01-25",
+      "course": "Nursing",
+      "kind": "Remediation",
+      "summary": "10:30–11:00 a.m. · HPB 109. Boehm/Tran.",
+      "materials": [],
+      "event": true
+    },
+    {
+      "id": "spring-2027-calendar-08",
+      "title": "v-Sim Interview & Assessment",
+      "dueDate": "2027-01-26",
+      "course": "Nursing",
+      "kind": "Clinical",
+      "summary": "9:00–11:00 a.m. · HPB 109. Includes reflection. Schedule also lists 2.5 hours; duration needs confirmation.",
+      "materials": [],
+      "event": true
+    },
+    {
+      "id": "spring-2027-calendar-09",
+      "title": "Clinical on Campus: Interview & Assessment",
+      "dueDate": "2027-01-27",
+      "course": "Nursing",
+      "kind": "Clinical",
+      "summary": "9:00 a.m.–2:00 p.m. · HPB 206/208. Mandatory. Check which clinical date applies to you.",
+      "materials": [],
+      "event": true
+    },
+    {
+      "id": "spring-2027-calendar-10",
+      "title": "Clinical on Campus: Interview & Assessment",
+      "dueDate": "2027-01-28",
+      "course": "Nursing",
+      "kind": "Clinical",
+      "summary": "9:00 a.m.–2:00 p.m. · HPB 206/208. Mandatory. Check which clinical date applies to you.",
+      "materials": [],
+      "event": true
+    },
+    {
+      "id": "spring-2027-calendar-11",
+      "title": "Math Exam #2",
+      "dueDate": "2027-02-01",
+      "course": "Nursing",
+      "kind": "Exam",
+      "summary": "9:00–10:00 a.m. · HPB 111.",
+      "materials": [],
+      "event": true
+    },
+    {
+      "id": "spring-2027-calendar-12",
+      "title": "Math Exam #2 Remediation",
+      "dueDate": "2027-02-01",
+      "course": "Nursing",
+      "kind": "Remediation",
+      "summary": "1:30–2:00 p.m. · HPB 109. Boehm/Tran.",
+      "materials": [],
+      "event": true
+    },
+    {
+      "id": "spring-2027-calendar-13",
+      "title": "Lab #2: Documentation — Group A",
+      "dueDate": "2027-02-02",
+      "course": "Nursing",
+      "kind": "Lab",
+      "summary": "9:00–11:00 a.m. · HPB 206/208. Group A is the first listed lab date; confirm your group.",
+      "materials": [],
+      "event": true
+    },
+    {
+      "id": "spring-2027-calendar-14",
+      "title": "Lab #2: Documentation — Group B",
+      "dueDate": "2027-02-04",
+      "course": "Nursing",
+      "kind": "Lab",
+      "summary": "9:00–11:00 a.m. · HPB 206/208. Group B is the second listed lab date; confirm your group.",
+      "materials": [],
+      "event": true
+    },
+    {
+      "id": "spring-2027-calendar-15",
+      "title": "Math Exam #3",
+      "dueDate": "2027-02-04",
+      "course": "Nursing",
+      "kind": "Exam",
+      "summary": "11:00 a.m.–noon · HPB 111.",
+      "materials": [],
+      "event": true
+    },
+    {
+      "id": "spring-2027-calendar-16",
+      "title": "PrepU Set #1: RON/Bio",
+      "dueDate": "2027-02-08",
+      "course": "Nursing",
+      "kind": "Assignment",
+      "summary": "Due 8:00 a.m.",
+      "materials": [],
+      "event": false
+    },
+    {
+      "id": "spring-2027-calendar-17",
+      "title": "Exam #1: RON/Biopsychosocial",
+      "dueDate": "2027-02-08",
+      "course": "Nursing",
+      "kind": "Exam",
+      "summary": "9:00–10:50 a.m. · HPB 111. Arrive no later than 8:45 a.m.",
+      "materials": [],
+      "event": true
+    },
+    {
+      "id": "spring-2027-calendar-18",
+      "title": "Lab #3: Foley — Group A",
+      "dueDate": "2027-02-09",
+      "course": "Nursing",
+      "kind": "Lab",
+      "summary": "8:00–11:00 a.m. · HPB 206/208. Group A is the first listed lab date; confirm your group.",
+      "materials": [],
+      "event": true
+    },
+    {
+      "id": "spring-2027-calendar-19",
+      "title": "Lab #3: Foley — Group B",
+      "dueDate": "2027-02-11",
+      "course": "Nursing",
+      "kind": "Lab",
+      "summary": "8:00–11:00 a.m. · HPB 206/208. Group B is the second listed lab date; confirm your group.",
+      "materials": [],
+      "event": true
+    },
+    {
+      "id": "spring-2027-calendar-20",
+      "title": "Reading Lecture: RON/Biopsychosocial",
+      "dueDate": "2027-01-25",
+      "course": "Nursing",
+      "kind": "Lecture",
+      "summary": "11:00 a.m.–1:20 p.m. · HPB 109. Curto/Boehm.",
+      "materials": [],
+      "event": true
+    },
+    {
+      "id": "spring-2027-calendar-21",
+      "title": "Reading Lecture: RON/Biopsychosocial",
+      "dueDate": "2027-01-26",
+      "course": "Nursing",
+      "kind": "Lecture",
+      "summary": "11:00 a.m.–1:20 p.m. · HPB 109. Curto/Boehm.",
+      "materials": [],
+      "event": true
+    },
+    {
+      "id": "spring-2027-calendar-22",
+      "title": "Reading Lecture: RON/Biopsychosocial",
+      "dueDate": "2027-02-01",
+      "course": "Nursing",
+      "kind": "Lecture",
+      "summary": "11:00 a.m.–1:20 p.m. · HPB 109. Curto/Boehm.",
+      "materials": [],
+      "event": true
+    },
+    {
+      "id": "spring-2027-calendar-23",
+      "title": "Reading Lecture: RON/Biopsychosocial",
+      "dueDate": "2027-02-02",
+      "course": "Nursing",
+      "kind": "Lecture",
+      "summary": "11:00 a.m.–1:20 p.m. · HPB 109. Curto/Boehm.",
+      "materials": [],
+      "event": true
+    },
+    {
+      "id": "spring-2027-calendar-24",
+      "title": "Reading Lecture: Protection & Regulation",
+      "dueDate": "2027-02-08",
+      "course": "Nursing",
+      "kind": "Lecture",
+      "summary": "11:00 a.m.–1:20 p.m. · HPB 109. Tran.",
+      "materials": [],
+      "event": true
+    },
+    {
+      "id": "spring-2027-calendar-25",
+      "title": "Reading Lecture: Protection & Regulation",
+      "dueDate": "2027-02-09",
+      "course": "Nursing",
+      "kind": "Lecture",
+      "summary": "11:00 a.m.–1:20 p.m. · HPB 109. Tran.",
+      "materials": [],
+      "event": true
+    }
+  ]
 }</script>
   <section class="wrap subpage" id="diagnostic-assessment" aria-labelledby="diagnostic-assessment-title" hidden>
     <h1 id="diagnostic-assessment-title" tabindex="-1">Diagnostic Assessment</h1>
@@ -1675,5 +1931,8 @@ showView(false);
 <script src="assets/diagnostic-engine.js"></script>
 <script src="assets/diagnostic-ui.js"></script>
 <script src="assets/theme.js"></script>
+<script src="assets/supabase-config.js"></script>
+<script src="assets/study-sync.js"></script>
+<script src="assets/account-ui.js"></script>
 </body>
 </html>

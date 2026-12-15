@@ -32,7 +32,7 @@ Mira’s pulse is faster than usual, she feels dizzy sitting up and urine output
 
 ## Back to Mira
 
-For a focused recheck, compare pulse and pressure in a safe position with earlier readings. Ask about dizziness and measure urine output over a stated interval. If dizziness persists even as the pulse slows, revisit the transfer plan before Mira gets up. [The cardiac pump, blood pressure, and tissue perfusion](../oxygen-circulation/pump-and-pressure.md)
+For a focused recheck, compare pulse and pressure in a safe position with earlier readings. Ask about dizziness and measure urine output over a stated interval. If dizziness persists even as the pulse slows, remember [what changed before Dana’s second walk](scope-ethics-delegation.md). Tell the helper to pause the earlier transfer plan while you reassess what assistance Mira needs. [The cardiac pump, blood pressure, and tissue perfusion](../oxygen-circulation/pump-and-pressure.md)
 
 ## Self-check
 

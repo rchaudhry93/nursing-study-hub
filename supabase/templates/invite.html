@@ -1,0 +1,17 @@
+<h2>You have been invited to Nursing Study Hub</h2>
+<p>
+  Open the link below to confirm your invitation and choose your password.
+  Your invitation will only be activated after you submit your new password.
+</p>
+<p>
+  <a href="{{ .SiteURL }}#invite_token_hash={{ .TokenHash }}&type=invite" rel="noopener noreferrer">
+    Accept invitation &amp; set password
+  </a>
+</p>
+<p>
+  If the link does not open directly, open Nursing Study Hub, select
+  <strong>Sign in &rarr; Have an invite code?</strong>, and enter your email
+  address with this one-time code:
+</p>
+<p><strong>{{ .Token }}</strong></p>
+<p>If you were not expecting this invitation, you can safely ignore this email.</p>

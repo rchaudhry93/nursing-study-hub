@@ -50,6 +50,8 @@ Count the apical pulse for a full minute and assess rhythm. Review recent doses,
 
 Lead with the faintness, low pressure, and slow pulse. Report the longer PR and when the two rate-slowing medicines were given. That shows what may have changed in her conduction and why the current dose needs review.
 
+Suppose Priya’s PR returns to 0.16 second but she still feels faint at 84/48. The signal is reaching the ventricles sooner. That tells you little about how much blood reaches her brain. Keep emergency support underway and update the team on alertness, pulse, pressure and rhythm together.
+
 ## Self-check
 
 Try each case before opening the explanation.

@@ -85,6 +85,8 @@ A patient reaches a high marker with a fast gasp but can’t sustain the breath.
 
 Watch the flow guide and coach a slower, steady inspiration. Ask whether pain is shortening the breath and support the incision as appropriate. Have the patient rest and demonstrate again.
 
+What if the patient now barely wakes to your voice and takes shallow breaths between attempts? Recall [how little fresh air reaches the sacs with a shallow breath](oxygen-pathway.md). Stop coaching, get emergency help and assess and support ventilation immediately, even if saturation is still near target.
+
 ## Key terms at a glance
 
 | Term | Meaning |

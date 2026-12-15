@@ -1,0 +1,457 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>N2 Dosage Math: Adult and Pediatric Calculations | Nursing Study Hub</title><link rel="stylesheet" href="../assets/hub.css"></head><body class="reader" id="top"><header><div class="wrap top">
+<a class="brand" href="../Nursing_Study_Hub_Layout_Revised.html#dashboard"><span class="logo"><svg aria-hidden="true" viewBox="0 0 24 24" class="icon"><path d="M2 12h5l3-8 4 16 3-8h5"/></svg></span>Nursing Study Hub</a>
+<div class="tools"><span class="semester">N1 · Fall 2026</span><button type="button" class="account-trigger" id="account-trigger" aria-haspopup="dialog">Guest mode</button><button class="theme" aria-label="Switch color theme" title="Switch color theme"><svg aria-hidden="true" viewBox="0 0 24 24" class="icon"><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1 1m12 12 1 1M5 19l1-1M18 6l1-1M17 12a5 5 0 1 1-10 0 5 5 0 1 1 10 0"/></svg></button></div>
+</div></header><main><nav aria-label="Learning Center"><a href="../Nursing_Study_Hub_Layout_Revised.html#learning-center">Learning Center</a><a href="index.html">Library index</a></nav><h1>N2 Dosage Math: Adult and Pediatric Calculations</h1>
+<p><a href="ron-bio/dose-and-infusion-math.html">N1 Prerequisite: From pounds to a dose and an IV rate</a> · <a href="../assets/arcade.html#n2-math">Practice in N2 Math Lab (Arcade)</a> · <a href="index.html">Library index</a> · <a href="topic-map.html">Topic map</a></p>
+<p><strong>Beyond N1 · N2 Bridge Reference.</strong> This guide extends the <a href="ron-bio/dose-and-infusion-math.html">N1 dosage math prerequisite</a> to full adult, pediatric, neonatal, reconstitution, IV pump, IV gravity, IV piggyback, and IV push calculations. All medication orders, labels, reference ranges, and infusion rates below are fictional classroom examples for calculation practice. In clinical practice, always verify the active order, drug-specific limits, dilution, compatibility, monitoring, measuring-device precision, and institutional policy.</p>
+<h2>Start with two real-world decisions</h2>
+<p>Before memorizing formulas, trace how units answer the clinical question in both an adult and a pediatric case.</p>
+<h3>Worked example — Adult reconstitution and IV piggyback</h3>
+<p>A fictional order reads: <strong>600 mg IV every 8 hours</strong>, infused in a piggyback bag over <strong>45 minutes</strong>. The pharmacy supplies a powdered vial labeled <strong>1.2 g</strong>, with reconstitution directions stating that adding sterile water yields a <strong>final total volume of 6 mL</strong>. After drawing the dose and mixing into the piggyback, the <strong>final total infusion volume is 120 mL</strong>.</p>
+<ol>
+<li><strong>Match the mass units first.</strong> Convert <code>1.2 g</code> to milligrams: <code>1.2 g × 1,000 mg/g = 1,200 mg</code>.</li>
+<li><strong>Find the reconstituted concentration.</strong> Divide total drug by <strong>final total volume</strong>: <code>1,200 mg ÷ 6 mL = 200 mg/mL</code>.</li>
+<li><strong>Calculate the syringe volume to withdraw.</strong> <code>600 mg ÷ 200 mg/mL = 3 mL</code>. (Magnitude check: <code>600 mg</code> is half of <code>1,200 mg</code>, so <code>3 mL</code> is half of <code>6 mL</code>.)</li>
+<li><strong>Calculate the IV pump rate (<code>mL/hr</code>).</strong> Convert <code>45 min</code> to <code>0.75 hr</code>, or multiply by <code>60 min/hr</code>:
+<code>120 mL × (60 min / 1 hr) ÷ 45 min = 160 mL/hr</code>.</li>
+<li><strong>Calculate the gravity drip rate (<code>gtt/min</code>) on <code>15 gtt/mL</code> tubing.</strong>
+<code>120 mL × 15 gtt/mL ÷ 45 min = 40 gtt/min</code>.</li>
+</ol>
+<h3>Worked example — Pediatric weight-based safe-range check</h3>
+<p>A child weighs <strong>35.2 lb</strong>. A fictional order reads <strong>96 mg PO every 8 hours</strong>. The drug reference lists a safe range of <strong>12–16 mg/kg/day</strong>. Should you give the dose?</p>
+<ol>
+<li><strong>Convert weight to kilograms (keep unrounded for checks).</strong> <code>35.2 lb ÷ 2.2 lb/kg = 16 kg</code>. (Sanity check: kilograms are smaller than pounds.)</li>
+<li><strong>Compute the safe daily range.</strong>
+Lower limit: <code>16 kg × 12 mg/kg/day = 192 mg/day</code>.
+Upper limit: <code>16 kg × 16 mg/kg/day = 256 mg/day</code>.</li>
+<li><strong>Put the ordered dose on the same time basis (<code>mg/day</code>).</strong> Every 8 hours = <code>3 doses/day</code>.
+<code>96 mg/dose × 3 doses/day = 288 mg/day</code>.</li>
+<li><strong>Decide before drawing up anything.</strong> <code>288 mg/day</code> exceeds the upper safe limit of <code>256 mg/day</code>. <strong>Hold the dose and clarify the order</strong> with the prescriber.</li>
+<li><strong>If the prescriber revises the order to <code>72 mg PO every 8 hours</code></strong> (<code>216 mg/day</code>, safely inside <code>192–256 mg/day</code>) and the oral suspension is labeled <strong>120 mg per 5 mL</strong>:
+<code>72 mg × (5 mL / 120 mg) = 3 mL per dose</code>.
+Reverse check: <code>3 mL × (120 mg / 5 mL) × 3 doses/day = 216 mg/day</code>.</li>
+</ol>
+<h2>The 6-step calculation sequence</h2>
+<p>Use the same sequence on every problem so you catch setup errors before touching a calculator:</p>
+<ol>
+<li><strong>Identify the requested unit and time basis.</strong> Are you solving for <code>mL/dose</code>, <code>tablets/dose</code>, <code>mg/day</code>, <code>mL/hr</code>, <code>gtt/min</code>, or <code>min and sec</code>?</li>
+<li><strong>Read the available supply carefully.</strong> Separate the <strong>dosage strength</strong> (e.g., <code>120 mg per 5 mL</code>), the <strong>total bottle or vial volume</strong>, the <strong>formulation</strong> (scored tablet vs. extended-release), and any <strong>reconstitution final volume</strong>.</li>
+<li><strong>Convert to matching units and cancel unwanted units.</strong> Arrange conversion factors so every unwanted unit appears once in a numerator and once in a denominator.</li>
+<li><strong>Set up the equation cleanly.</strong> Write units next to every number. If the remaining unit does not match the question, the setup is inverted.</li>
+<li><strong>Calculate with unrounded intermediate values.</strong> Keep full calculator precision through every intermediate step (including converted weights and neonatal weights) until the final answer.</li>
+<li><strong>Apply the final rounding rule, check magnitude, and reverse-check.</strong> Ask whether the number makes clinical sense for a real syringe, cup, or pump, then multiply backward to confirm you recover the ordered dose.</li>
+</ol>
+<h2>Course rounding and notation rules</h2>
+<p>Question-specific instructions always override general conventions. Otherwise, follow these course rules:</p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Calculation Type</th>
+<th>Course Rounding Rule</th>
+<th>Safety &amp; Formatting Note</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Intermediate steps &amp; safe-range checks</td>
+<td><strong>Do not round</strong></td>
+<td>Keep full precision; preserve all supplied neonatal weight digits</td>
+</tr>
+<tr>
+<td>Halfway values (<code>.5</code>)</td>
+<td><strong>Round halfway values upward</strong></td>
+<td>E.g., <code>0.475 mL</code> to hundredths → <code>0.48 mL</code>; <code>93.75 mL/hr</code> to tenths → <code>93.8 mL/hr</code></td>
+</tr>
+<tr>
+<td>Oral &amp; injectable volumes <code>&lt; 1 mL</code></td>
+<td><strong>Nearest hundredth</strong> (2 decimal places)</td>
+<td>Measure in a <code>1 mL</code> tuberculin/oral syringe; include leading zero (<code>0.48 mL</code>)</td>
+</tr>
+<tr>
+<td>Oral &amp; injectable volumes <code>≥ 1 mL</code></td>
+<td><strong>Nearest tenth</strong> (1 decimal place)</td>
+<td>Drop trailing zeros (<code>2 mL</code>, not <code>2.0 mL</code>)</td>
+</tr>
+<tr>
+<td>IV pump rates (<code>mL/hr</code>)</td>
+<td><strong>Nearest tenth</strong></td>
+<td>Verify pump precision for pediatric/neonatal infusions</td>
+</tr>
+<tr>
+<td>IV gravity flow rates (<code>gtt/min</code>)</td>
+<td><strong>Nearest whole drop</strong></td>
+<td>You cannot count a fraction of a drop</td>
+</tr>
+<tr>
+<td>Weight (<code>kg</code>) &amp; weight-based doses (<code>mg</code>)</td>
+<td><strong>Nearest tenth</strong> for final reported value</td>
+<td>Compare safe ranges using <strong>unrounded</strong> values first</td>
+</tr>
+<tr>
+<td>IV push rate (<code>mL/min</code>) &amp; timed interval (<code>mL/15 sec</code>, <code>mL/30 sec</code>)</td>
+<td><strong>Nearest hundredth</strong></td>
+<td>Rounded interval volumes are math estimates, not repeated syringe increments</td>
+</tr>
+<tr>
+<td>Minimum IV push administration time</td>
+<td><strong>Round UP (ceiling) to next whole second</strong></td>
+<td>Never round down—shortening push time exceeds the maximum safe rate</td>
+</tr>
+<tr>
+<td>Infusion completion times</td>
+<td><strong>24-hour clock</strong> (<code>0000</code>–<code>2359</code>)</td>
+<td>Explicitly state <strong>next day</strong> when crossing midnight</td>
+</tr>
+<tr>
+<td>Tablets</td>
+<td><strong>Exact prescribed amount</strong></td>
+<td>Split <strong>only</strong> scored, immediate-release tablets; never round to a tablet size that changes the ordered dose</td>
+</tr>
+<tr>
+<td>Safe notation (ISMP / TJC)</td>
+<td>Leading zero (<code>0.5</code>), <strong>no trailing zero</strong> (<code>5</code>, not <code>5.0</code>)</td>
+<td>Write <code>mL</code>, <code>mcg</code>, and spell out <strong>units</strong> in full (never <code>U</code>)</td>
+</tr>
+</tbody></table></div>
+<h2>Three calculation methods: same answer, different setup</h2>
+<p>All three standard methods are algebraically identical. Pick one primary method and use it consistently; dimensional analysis is especially reliable for multi-step pediatric and IV problems.</p>
+<h3>Worked example — Single-step oral suspension (<code>90 mg</code> ordered; supply <code>150 mg per 5 mL</code>)</h3>
+<ul>
+<li><strong>Desired / Have × Quantity (<code>D/H × Q</code>):</strong>
+<code>90 mg ÷ 150 mg × 5 mL = 3 mL</code>. <code>D/H</code> gives the fraction of the available strength needed (<code>0.6</code>), multiplied by the quantity (<code>5 mL</code>).</li>
+<li><strong>Ratio and Proportion:</strong>
+<code>150 mg / 5 mL = 90 mg / x mL</code> → <code>150x = 450</code> → <code>x = 3 mL</code>. Keep matching units in the same numerator/denominator positions.</li>
+<li><strong>Dimensional Analysis:</strong>
+<code>90 mg × (5 mL / 150 mg) = 3 mL</code>. Milligrams cancel, leaving only <code>mL</code>.</li>
+</ul>
+<h3>Worked example — Multi-step pediatric dose (<code>33 lb</code>; <code>12 mg/kg/day</code> divided <code>q8h</code>; supply <code>100 mg per 5 mL</code>)</h3>
+<ul>
+<li><strong>Step-by-step:</strong> <code>33 lb ÷ 2.2 lb/kg = 15 kg</code> → <code>15 kg × 12 mg/kg/day = 180 mg/day</code> → <code>180 mg/day ÷ 3 doses/day = 60 mg/dose</code> → <code>60 mg ÷ 100 mg × 5 mL = 3 mL/dose</code>.</li>
+<li><strong>Single-line Dimensional Analysis:</strong>
+<code>33 lb × (1 kg / 2.2 lb) × (12 mg / 1 kg / day) × (1 day / 3 doses) × (5 mL / 100 mg) = 3 mL/dose</code>.</li>
+<li><strong>Reverse check:</strong> <code>3 mL/dose × (100 mg / 5 mL) × 3 doses/day = 180 mg/day</code>; <code>180 mg/day ÷ 15 kg = 12 mg/kg/day</code>.</li>
+</ul>
+<p><strong>Practice this skill:</strong> <a href="../assets/arcade.html#n2-setup">Unit &amp; Setup Lab in Arcade</a></p>
+<h2>1. Metric conversions and reading medication labels</h2>
+<p>Metric prefixes move by powers of <code>1,000</code>:</p>
+<ul>
+<li><strong>Larger unit → smaller unit (multiply by <code>1,000</code>):</strong> <code>1 g = 1,000 mg</code>, <code>1 mg = 1,000 mcg</code>, <code>1 L = 1,000 mL</code>. Example: <code>0.35 g × 1,000 = 350 mg</code>; <code>0.125 mg × 1,000 = 125 mcg</code>.</li>
+<li><strong>Smaller unit → larger unit (divide by <code>1,000</code>):</strong> Example: <code>650 mg ÷ 1,000 = 0.65 g</code>; <code>750 mL ÷ 1,000 = 0.75 L</code>.</li>
+<li><strong>Weight conversions:</strong> <code>1 kg ≈ 2.2 lb</code> (<code>lb ÷ 2.2 = kg</code>; <code>kg × 2.2 = lb</code>). For infants weighed in grams, divide by <code>1,000</code> (<code>2,480 g ÷ 1,000 = 2.48 kg</code>).</li>
+</ul>
+<p><strong>Medication label checklist before calculating:</strong></p>
+<ol>
+<li>Confirm <strong>generic and brand name</strong> match the active order and allergy check.</li>
+<li>Separate <strong>dosage strength</strong> (concentration per tablet, per <code>mL</code>, or per <code>5 mL</code>) from <strong>total bottle/vial volume</strong> (e.g., a <code>100 mL</code> bottle labeled <code>250 mg per 5 mL</code> has concentration <code>250 mg / 5 mL</code>, not <code>250 mg / 100 mL</code>).</li>
+<li>Confirm <strong>route</strong> (oral, IM, IV, subcutaneous), <strong>formulation</strong> (scored vs. enteric-coated or extended-release), <strong>expiration date</strong>, and <strong>reconstitution directions</strong>.</li>
+</ol>
+<h2>2. Adult oral, injectable, and reconstitution doses</h2>
+<h3>Solid and liquid oral doses</h3>
+<ul>
+<li><strong>Tablets:</strong> <code>Ordered dose ÷ strength per tablet</code>. If the calculation yields <code>0.5 tablet</code>, verify that the tablet is <strong>scored</strong> and immediate-release. Never split enteric-coated, extended-release, or capsule formulations; clarify with pharmacy or the prescriber instead.</li>
+<li><strong>Oral liquids:</strong> <code>Ordered dose ÷ available dose × available volume</code>. Measure small oral doses (<code>&lt; 5 mL</code> or decimal volumes) with a calibrated oral syringe rather than a <code>30 mL</code> medicine cup.</li>
+</ul>
+<h3>Parenteral (injectable) doses and syringe selection</h3>
+<ul>
+<li>Match syringe precision to the final volume: use a <strong>1 mL syringe</strong> (calibrated in hundredths) for volumes <strong>less than <code>1 mL</code></strong> (round to nearest <strong>hundredth</strong>), and a <strong>3 mL syringe</strong> (calibrated in tenths) for volumes <strong><code>1 mL</code> or greater</strong> (round to nearest <strong>tenth</strong>).</li>
+<li><strong>Worked example (<code>&lt; 1 mL</code>):</strong> Order <code>18 mg</code> IM. Supply <code>40 mg/mL</code>. <code>18 mg ÷ 40 mg/mL = 0.45 mL</code> (measured in a <code>1 mL</code> syringe).</li>
+<li><strong>Worked example (<code>≥ 1 mL</code>):</strong> Order <code>70 mg</code> IM. Supply <code>50 mg/mL</code>. <code>70 mg ÷ 50 mg/mL = 1.4 mL</code> (measured in a <code>3 mL</code> syringe).</li>
+</ul>
+<h3>Powdered vial reconstitution</h3>
+<p>Dry powder displaces volume when mixed with diluent. Always read the label for the <strong>final reconstituted volume</strong> or the <strong>resulting concentration</strong> (<code>mg/mL</code>), not just the volume of diluent added.</p>
+<ul>
+<li><strong>Worked example:</strong> A vial contains <code>800 mg</code> of dry powder. Label directions state that adding <code>3.4 mL</code> of sterile water yields a <strong>final volume of <code>4 mL</code></strong> (<code>200 mg/mL</code>). Order: <code>320 mg</code> IM.<ol>
+<li>Final concentration: <code>800 mg ÷ 4 mL = 200 mg/mL</code> (do <strong>not</strong> divide by <code>3.4 mL</code>).</li>
+<li>Volume to administer: <code>320 mg ÷ 200 mg/mL = 1.6 mL</code>.</li>
+<li>For a multi-dose vial, label with date, time, resulting concentration, expiration/beyond-use date, and initials per facility policy.</li>
+</ol>
+</li>
+</ul>
+<p><strong>Practice this skill:</strong> <a href="../assets/arcade.html#n2-dosing">Adult &amp; Pediatric Dose Lab in Arcade</a></p>
+<h2>3. Pediatric and neonatal weight-based dosing and safe ranges</h2>
+<p>Weight-based errors are high-consequence because a single decimal shift or time-basis mistake can double or triple a child’s dose.</p>
+<ol>
+<li><strong>Always verify a current measured weight in kilograms.</strong> Convert pounds by dividing by <code>2.2</code>, or infant grams by dividing by <code>1,000</code>. Keep unrounded weights during calculation and <strong>preserve all supplied neonatal weight digits</strong>.</li>
+<li><strong>Distinguish <code>mg/kg/day</code> from <code>mg/kg/dose</code>.</strong><ul>
+<li>Every <code>6 hr</code> (<code>q6h</code>) = <code>4 doses/day</code></li>
+<li>Every <code>8 hr</code> (<code>q8h</code>) = <code>3 doses/day</code></li>
+<li>Every <code>12 hr</code> (<code>q12h</code>) = <code>2 doses/day</code></li>
+</ul>
+</li>
+<li><strong>Compare on the same time basis before rounding.</strong> Either convert the ordered single dose to <code>mg/day</code> to compare against a <code>mg/kg/day</code> range, or divide the daily range by doses/day to compare per dose. Also check any <strong>maximum single dose</strong> or <strong>maximum daily dose</strong>—even if a weight-based calculation falls inside the <code>mg/kg</code> range, an order exceeding the stated maximum must be <strong>held and clarified</strong>.</li>
+<li><strong>Act on out-of-range orders.</strong> If an ordered dose is <strong>below</strong> the therapeutic range (risk of treatment failure) or <strong>above</strong> the safe range / maximum limit (risk of toxicity), <strong>hold and clarify</strong> with the prescriber.</li>
+</ol>
+<h3>Worked example — Neonatal precision (<code>&lt; 1 mL</code>)</h3>
+<p>A newborn weighs <strong>1.845 kg</strong>. Order: <strong>8 mg/kg/day divided every 12 hours</strong>. Supply: <strong>20 mg/mL</strong>.</p>
+<ol>
+<li>Daily dose (preserve all 3 weight decimal places): <code>1.845 kg × 8 mg/kg/day = 14.76 mg/day</code>.</li>
+<li>Single dose (<code>q12h</code> = <code>2 doses/day</code>): <code>14.76 mg/day ÷ 2 = 7.38 mg/dose</code>.</li>
+<li>Volume per dose: <code>7.38 mg ÷ 20 mg/mL = 0.369 mL</code> → round to nearest hundredth = <strong><code>0.37 mL</code></strong>.</li>
+<li>Safety reflection: <code>0.37 mL × 20 mg/mL = 7.4 mg</code> (<code>+0.02 mg</code> difference). Never round a tiny neonatal dose to zero or independently bump a dose to make it easier to draw; verify syringe/pump precision and consult pharmacy or supervising faculty if a volume cannot be accurately measured.</li>
+</ol>
+<p><strong>Practice this skill:</strong> <a href="../assets/arcade.html#n2-dosing">Adult &amp; Pediatric Dose Lab in Arcade</a></p>
+<h2>4. IV pump rates, gravity drips, and IV piggyback (IVPB)</h2>
+<h3>IV pump rates (<code>mL/hr</code>)</h3>
+<p><code>Pump rate (mL/hr) = Total volume (mL) ÷ Time (hr)</code>
+Or when time is in minutes: <code>Pump rate (mL/hr) = Total volume (mL) × 60 ÷ Time (min)</code>. Round to the <strong>nearest tenth <code>mL/hr</code></strong>.</p>
+<ul>
+<li><strong>Sub-hour infusion example:</strong> Infuse <code>150 mL</code> over <code>45 min</code>.
+<code>150 × 60 ÷ 45 = 200 mL/hr</code>.
+<em>Magnitude check:</em> Because <code>45 min</code> is less than <code>1 hour</code>, the hourly rate (<code>200 mL/hr</code>) <strong>must be larger</strong> than the bag volume (<code>150 mL</code>).</li>
+<li><strong>Multi-hour repeating decimal example:</strong> Infuse <code>500 mL</code> over <code>6 hours</code> (<code>360 min</code>).
+<code>500 ÷ 6 = 83.333...</code> → <strong><code>83.3 mL/hr</code></strong>.</li>
+</ul>
+<h3>IV gravity flow rates (<code>gtt/min</code>)</h3>
+<p><code>Gravity rate (gtt/min) = Volume (mL) × Drop factor (gtt/mL) ÷ Time (min)</code>. Round to the <strong>nearest whole drop (<code>gtt/min</code>)</strong>.</p>
+<ul>
+<li>Common tubing drop factors (always verify package labeling):<ul>
+<li><strong>Macrodrip:</strong> <code>10</code>, <code>15</code>, or <code>20 gtt/mL</code></li>
+<li><strong>Microdrip:</strong> <code>60 gtt/mL</code></li>
+</ul>
+</li>
+<li><strong>Microdrip check:</strong> When the drop factor is <code>60 gtt/mL</code>, the <code>60</code> in the numerator cancels the <code>60 min/hr</code> in the denominator, so <strong><code>gtt/min</code> equals <code>mL/hr</code></strong> (rounded to the nearest whole number).</li>
+<li><strong>Worked example:</strong> Infuse <code>600 mL</code> over <code>4 hours</code> (<code>240 min</code>) using <code>15 gtt/mL</code> tubing.
+<code>600 × 15 ÷ 240 = 37.5</code> → round halfway upward → <strong><code>38 gtt/min</code></strong>.</li>
+</ul>
+<h3>IV piggyback (IVPB)</h3>
+<p>Always use the <strong>final total volume</strong> of the piggyback bag (including medication volume if not already accounted for).</p>
+<ul>
+<li><strong>Worked example:</strong> IVPB final volume <code>80 mL</code> over <code>40 min</code> with <code>20 gtt/mL</code> tubing.<ul>
+<li>Pump rate: <code>80 × 60 ÷ 40 = 120 mL/hr</code>.</li>
+<li>Gravity rate: <code>80 × 20 ÷ 40 = 40 gtt/min</code>.</li>
+</ul>
+</li>
+</ul>
+<h2>5. Infusion duration and 24-hour completion time</h2>
+<p><code>Duration (hr) = Remaining volume (mL) ÷ Rate (mL/hr)</code>. Convert any decimal fraction of an hour to minutes by multiplying by <code>60</code> (<code>0.5 hr = 30 min</code>, <code>0.25 hr = 15 min</code>, <code>0.75 hr = 45 min</code>).</p>
+<ul>
+<li><strong>Worked example (remaining volume + next-day completion):</strong> A <code>1,000 mL</code> bag has already infused <code>350 mL</code>. It runs at <code>100 mL/hr</code> starting at <code>1930</code>.<ol>
+<li>Remaining volume: <code>1,000 − 350 = 650 mL</code>.</li>
+<li>Duration: <code>650 mL ÷ 100 mL/hr = 6.5 hr</code> = <strong><code>6 hr 30 min</code></strong>.</li>
+<li>Completion time: <code>1930 + 6 hr 30 min = 2600</code> → subtract <code>2400</code> → <strong><code>0200 next day</code></strong>.</li>
+</ol>
+</li>
+</ul>
+<h2>6. IV push rates, timed intervals, and minimum administration time</h2>
+<h3>Even IV push volume and timed intervals</h3>
+<ol>
+<li><strong>Total syringe volume:</strong> <code>Ordered dose (mg) ÷ Final concentration (mg/mL)</code>.</li>
+<li><strong>Rate per minute (<code>mL/min</code>):</strong> <code>Total volume (mL) ÷ Prescribed minutes</code> (round to <strong>nearest hundredth</strong>).</li>
+<li><strong>Timed interval volume (<code>mL/15 sec</code> or <code>mL/30 sec</code>):</strong> <code>Total volume (mL) × Interval seconds ÷ Total seconds</code> (round to <strong>nearest hundredth</strong>).</li>
+</ol>
+<blockquote>
+<p><strong>Safety reminder:</strong> Rounded interval volumes are mathematical pacing estimates, not independent syringe increments to repeat blindly. Never exceed the total ordered dose, exceed the maximum permitted rate, or shorten the minimum administration time.</p>
+</blockquote>
+<ul>
+<li><strong>Worked example:</strong> Order <code>24 mg</code> IV push; final syringe concentration <code>8 mg/mL</code>; administer evenly over <code>4 min</code>.<ul>
+<li>Total volume: <code>24 ÷ 8 = 3 mL</code>.</li>
+<li>Rate per minute: <code>3 ÷ 4 = 0.75 mL/min</code>.</li>
+<li>Volume per <code>15 sec</code>: <code>3 × 15 ÷ (4 × 60) = 45 ÷ 240 = 0.1875</code> → <strong><code>0.19 mL/15 sec</code></strong> (math pacing estimate).</li>
+</ul>
+</li>
+</ul>
+<h3>Minimum safe IV push administration time</h3>
+<p><code>Minimum time (min) = Ordered dose (mg) ÷ Maximum permitted rate (mg/min)</code>.
+Convert to seconds (<code>× 60</code>) and <strong>round UP (ceiling) to the next whole second</strong> if there is any fractional second.</p>
+<ul>
+<li><strong>Worked example:</strong> Order <code>45 mg</code> IV push; final concentration <code>15 mg/mL</code>; maximum permitted rate <code>8 mg/min</code>.<ol>
+<li>Volume: <code>45 ÷ 15 = 3 mL</code>.</li>
+<li>Minimum time in seconds: <code>45 ÷ 8 × 60 = 337.5 sec</code>.</li>
+<li>Round <strong>UP</strong> to next whole second: <code>338 sec</code> = <strong><code>5 min 38 sec</code></strong> (giving it in <code>5 min 37 sec</code> would exceed <code>8 mg/min</code>).</li>
+</ol>
+</li>
+</ul>
+<p><strong>Practice this skill:</strong> <a href="../assets/arcade.html#n2-iv">IV Pump, Gravity &amp; Push Studio in Arcade</a> · <a href="../assets/arcade.html#n2-mixed">Mixed N2 Practice</a></p>
+<h2>Frequent mistakes and the cue that exposes each one</h2>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Frequent Mistake</th>
+<th>Example of What Goes Wrong</th>
+<th>Cue That Exposes It</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Confusing <code>mg/kg/day</code> with <code>mg/kg/dose</code></td>
+<td>Giving the full <code>24-hour</code> amount in one administration</td>
+<td>Check the denominator of the order (<code>/day</code> vs <code>/dose</code>) and multiply your final single dose by doses/day</td>
+</tr>
+<tr>
+<td>Multiplying pounds by <code>2.2</code> instead of dividing</td>
+<td>Turning a <code>44 lb</code> child into <code>96.8 kg</code></td>
+<td>Kilograms must always be <strong>less than half</strong> the pound number</td>
+</tr>
+<tr>
+<td>Shifting the metric decimal the wrong way</td>
+<td>Converting <code>0.25 g</code> to <code>0.00025 mg</code></td>
+<td>Milligrams are smaller units, so the <strong>number</strong> of <code>mg</code> must be <code>1,000×</code> larger than <code>g</code></td>
+</tr>
+<tr>
+<td>Using diluent volume instead of final volume</td>
+<td>Dividing <code>800 mg</code> by <code>3.4 mL</code> diluent instead of <code>4 mL</code> final volume</td>
+<td>Re-read the reconstitution label for <strong>final volume</strong> or <strong>resulting <code>mg/mL</code></strong></td>
+</tr>
+<tr>
+<td>Rounding intermediate weight or dose</td>
+<td>Rounding <code>1.845 kg</code> to <code>1.8 kg</code> before multiplying</td>
+<td>Keep full precision until the final answer; never truncate neonatal weights</td>
+</tr>
+<tr>
+<td>Comparing per-dose order against per-day range</td>
+<td>Calling <code>96 mg q8h</code> &quot;below <code>192–256 mg/day</code>&quot; because <code>96 &lt; 192</code></td>
+<td>Match time periods (<code>mg/day</code> vs <code>mg/day</code> or <code>mg/dose</code> vs <code>mg/dose</code>) before judging safety</td>
+</tr>
+<tr>
+<td>Inverting sub-hour pump time</td>
+<td>Multiplying <code>150 mL × 0.75 hr</code> (<code>112.5 mL/hr</code>) instead of dividing</td>
+<td>An infusion under <code>60 min</code> must run at an hourly rate <strong>higher</strong> than the bag volume</td>
+</tr>
+<tr>
+<td>Rounding minimum IV push time down</td>
+<td>Rounding <code>337.5 sec</code> down to <code>337 sec</code></td>
+<td>Any downward rounding makes the push <strong>faster</strong> than the maximum safe rate—always round <strong>up</strong></td>
+</tr>
+<tr>
+<td>Trailing zeros or missing leading zeros</td>
+<td>Writing <code>.5 mL</code> or <code>5.0 mL</code></td>
+<td>Visually scan every final answer: add <code>0.</code> before decimals <code>&lt; 1</code>, strip <code>.0</code> from whole numbers</td>
+</tr>
+</tbody></table></div>
+<h2>Quick reference table</h2>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Category</th>
+<th>Key Relationship / Formula</th>
+<th>Rounding / Format</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Mass &amp; Volume</td>
+<td><code>1 g = 1,000 mg</code>; <code>1 mg = 1,000 mcg</code>; <code>1 L = 1,000 mL</code></td>
+<td>Exact conversion</td>
+</tr>
+<tr>
+<td>Weight &amp; Time</td>
+<td><code>1 kg ≈ 2.2 lb</code>; <code>1 kg = 1,000 g</code>; <code>1 hr = 60 min</code>; <code>1 min = 60 sec</code></td>
+<td>Report final <code>kg</code> to tenths; keep unrounded in work</td>
+</tr>
+<tr>
+<td>Dosing Frequency</td>
+<td><code>q12h = 2/day</code>; <code>q8h = 3/day</code>; <code>q6h = 4/day</code></td>
+<td>Match order &amp; range time basis</td>
+</tr>
+<tr>
+<td>Dose Volume</td>
+<td><code>Ordered dose ÷ Available concentration</code> (or <code>D/H × Q</code>)</td>
+<td><code>&lt; 1 mL</code> hundredths; <code>≥ 1 mL</code> tenths</td>
+</tr>
+<tr>
+<td>Safe Range</td>
+<td><code>kg × Lower limit</code> to <code>kg × Upper limit</code> (+ check stated max)</td>
+<td>Compare unrounded; hold &amp; clarify if outside</td>
+</tr>
+<tr>
+<td>IV Pump</td>
+<td><code>Volume (mL) ÷ Hours</code> = <code>Volume (mL) × 60 ÷ Minutes</code></td>
+<td>Nearest tenth <code>mL/hr</code></td>
+</tr>
+<tr>
+<td>IV Gravity</td>
+<td><code>Volume (mL) × Drop factor (gtt/mL) ÷ Minutes</code></td>
+<td>Nearest whole <code>gtt/min</code></td>
+</tr>
+<tr>
+<td>Tubing Factors</td>
+<td>Macrodrip: <code>10</code>, <code>15</code>, <code>20 gtt/mL</code>; Microdrip: <code>60 gtt/mL</code></td>
+<td>Verify package label</td>
+</tr>
+<tr>
+<td>Duration &amp; Clock</td>
+<td><code>Remaining mL ÷ mL/hr</code>; add to start time</td>
+<td>24-hour clock; note <strong>next day</strong> if past <code>2400</code></td>
+</tr>
+<tr>
+<td>IV Push Rate &amp; Interval</td>
+<td><code>mL/min = mL ÷ min</code>; <code>interval mL = mL × interval sec ÷ total sec</code></td>
+<td>Nearest hundredth</td>
+</tr>
+<tr>
+<td>Min IV Push Time</td>
+<td><code>Ordered mg ÷ Max mg/min × 60 sec</code></td>
+<td>Round <strong>UP</strong> to next whole second</td>
+</tr>
+</tbody></table></div>
+<h2>Self-check</h2>
+<p>Work each case on paper with units before opening <strong>Show the reasoning</strong>.</p>
+<h3>1. Microgram-to-milligram conversion and tablet check</h3>
+<p>A fictional order reads <strong>375 mcg PO</strong>. Available: <strong>0.25 mg scored tablets</strong>. How many tablets should you prepare?</p>
+<details class="reasoning"><summary>Show the reasoning</summary>
+<p>Convert units to match first: <code>375 mcg ÷ 1,000 = 0.375 mg</code> (or <code>0.25 mg × 1,000 = 250 mcg</code>).
+Divide ordered by available: <code>0.375 mg ÷ 0.25 mg = 1.5 tablets</code> (or <code>375 ÷ 250 = 1.5 tablets</code>).
+Because the tablets are <strong>scored</strong>, giving <code>1.5 tablets</code> delivers the exact ordered dose. Check: <code>1.5 × 250 mcg = 375 mcg</code>.</p>
+</details><h3>2. Reconstitution with final volume vs. diluent volume</h3>
+<p>A vial contains <strong>1 g</strong> of dry powder. Reconstitution instructions state that adding <code>4.2 mL</code> of diluent produces a <strong>final total volume of <code>5 mL</code></strong>. Order: <strong>180 mg IM</strong>. What is the final concentration and the volume to withdraw?</p>
+<details class="reasoning"><summary>Show the reasoning</summary>
+<p>Convert <code>1 g = 1,000 mg</code>. Divide by the <strong>final total volume</strong> (<code>5 mL</code>, not the <code>4.2 mL</code> diluent): <code>1,000 mg ÷ 5 mL = 200 mg/mL</code>.
+Calculate volume: <code>180 mg ÷ 200 mg/mL = 0.9 mL</code>.
+Because <code>0.9 mL</code> is under <code>1 mL</code>, draw it in a <code>1 mL</code> syringe. (No trailing zero—write <code>0.9 mL</code>, not <code>0.90 mL</code>.)</p>
+</details><h3>3. Pediatric safe range and maximum daily cap</h3>
+<p>A child weighs <strong>55 lb</strong>. Order: <strong>180 mg PO every 8 hours</strong>. Reference range: <strong>18–24 mg/kg/day</strong>, with a <strong>maximum daily dose of <code>500 mg/day</code></strong>. Calculate weight, weight-based safe daily range, ordered daily dose, and your nursing action.</p>
+<details class="reasoning"><summary>Show the reasoning</summary>
+<p>Weight: <code>55 lb ÷ 2.2 = 25 kg</code>.
+Weight-based safe daily range: <code>25 × 18 = 450 mg/day</code> to <code>25 × 24 = 600 mg/day</code>.
+Ordered daily dose (<code>q8h</code> = <code>3 doses/day</code>): <code>180 × 3 = 540 mg/day</code>.
+Even though <code>540 mg/day</code> falls inside <code>450–600 mg/day</code>, it <strong>exceeds the stated maximum of <code>500 mg/day</code></strong>. <strong>Hold the dose and clarify the order</strong> with the prescriber.</p>
+</details><h3>4. Neonatal dose with preserved weight digits</h3>
+<p>A neonate weighs <strong>2.125 kg</strong>. Order: <strong>6 mg/kg/day divided every 6 hours</strong>. Final concentration: <strong>5 mg/mL</strong>. Find the daily dose, single dose (<code>mg</code>), and single-dose volume (<code>mL</code>).</p>
+<details class="reasoning"><summary>Show the reasoning</summary>
+<p>Keep all three decimal places of weight:</p>
+<ul>
+<li>Daily dose: <code>2.125 kg × 6 mg/kg/day = 12.75 mg/day</code>.</li>
+<li>Single dose (<code>q6h</code> = <code>4 doses/day</code>): <code>12.75 ÷ 4 = 3.1875 mg/dose</code> (report to nearest tenth <code>3.2 mg/dose</code>, or hundredth <code>3.19 mg/dose</code> if requested—keep <code>3.1875 mg</code> unrounded for volume!).</li>
+<li>Volume per dose: <code>3.1875 mg ÷ 5 mg/mL = 0.6375 mL</code> → round to nearest hundredth = <strong><code>0.64 mL</code></strong> in a <code>1 mL</code> syringe. Verify device precision and drug-specific limits before administering.</li>
+</ul>
+</details><h3>5. IVPB pump and gravity rates plus completion time</h3>
+<p>An IVPB has a final volume of <strong>125 mL</strong> to infuse over <strong>50 minutes</strong>. Calculate the pump rate (<code>mL/hr</code>) and the gravity rate using <strong><code>15 gtt/mL</code></strong> tubing. Separately, a primary <code>1,000 mL</code> bag has infused <code>275 mL</code> and runs at <code>125 mL/hr</code> starting at <code>2015</code>. When will the primary bag finish?</p>
+<details class="reasoning"><summary>Show the reasoning</summary>
+<ul>
+<li><strong>IVPB pump rate:</strong> <code>125 mL × 60 ÷ 50 min = 150 mL/hr</code>.</li>
+<li><strong>IVPB gravity rate:</strong> <code>125 mL × 15 gtt/mL ÷ 50 min = 37.5</code> → round halfway upward → <strong><code>38 gtt/min</code></strong>.</li>
+<li><strong>Primary bag remaining volume:</strong> <code>1,000 − 275 = 725 mL</code>.</li>
+<li><strong>Duration:</strong> <code>725 ÷ 125 = 5.8 hr</code> = <code>5 hr</code> + (<code>0.8 × 60 = 48 min</code>) = <strong><code>5 hr 48 min</code></strong>.</li>
+<li><strong>Completion time:</strong> <code>2015 + 5 hr 48 min = 2603</code> → <strong><code>0203 next day</code></strong>.</li>
+</ul>
+</details><h3>6. IV push minimum administration time</h3>
+<p>An IV push order is <strong>35 mg</strong> from a syringe with a final concentration of <strong>10 mg/mL</strong>. The maximum permitted rate in this exercise is <strong>6 mg/min</strong>. Calculate the volume to withdraw and the minimum administration time in minutes and seconds.</p>
+<details class="reasoning"><summary>Show the reasoning</summary>
+<ul>
+<li><strong>Volume:</strong> <code>35 mg ÷ 10 mg/mL = 3.5 mL</code>.</li>
+<li><strong>Minimum time:</strong> <code>35 mg ÷ 6 mg/min × 60 sec/min = 350 sec</code> = <strong><code>5 min 50 sec</code></strong>.</li>
+<li>Whenever the exact seconds include any fractional remainder—for example, <code>25 mg</code> at max <code>7 mg/min</code> yields <code>25 ÷ 7 × 60 = 214.29 sec</code>—always round <strong>UP</strong> (<code>215 sec = 3 min 35 sec</code>) so you never exceed the maximum permitted rate.</li>
+</ul>
+</details><h2>Beyond this N2 guide</h2>
+<ul>
+<li>For <strong>insulin preparation, peak timing, and glycemic emergencies</strong>, review the N1 lesson <a href="ndee/insulin-and-diabetes-medicines.html">Insulin and noninsulin medication safety</a>.</li>
+<li>Advanced critical-care protocols (such as weight-based heparin titration, <code>mcg/kg/min</code> vasoactive drips, body surface area <code>BSA</code> dosing, and pediatric maintenance fluid formulas) extend beyond this N2 dosage math scope and are covered in upper-level specialty coursework.</li>
+</ul>
+<h2>Practice in the Arcade</h2>
+<ul>
+<li><a href="../assets/arcade.html#n2-math">Open N2 Dosage Math Lab (All 4 Modes)</a></li>
+<li><a href="../assets/arcade.html#n2-setup">Mode 1: Unit &amp; Setup Lab</a> — Metric/weight conversions, dimensional analysis cancellation, and 24-hour clock setup</li>
+<li><a href="../assets/arcade.html#n2-dosing">Mode 2: Adult &amp; Pediatric Dose &amp; Safety Lab</a> — Oral, injectable, reconstitution, weight-based safe ranges, and hold/clarify judgment</li>
+<li><a href="../assets/arcade.html#n2-iv">Mode 3: IV Pump, Gravity, Push &amp; IVPB Studio</a> — Pump rates, drop factors, completion times, and IV push pacing/minimum time</li>
+<li><a href="../assets/arcade.html#n2-mixed">Mode 4: N2 Mixed Practice</a> — Non-repeating mixed session across all N2 calculation skills</li>
+</ul>
+<h2>Authoritative safety references</h2>
+<ul>
+<li><a href="https://www.ismp.org/recommendations/error-prone-abbreviations-list">Institute for Safe Medication Practices (ISMP) List of Error-Prone Abbreviations, Symbols, and Dose Designations</a> — Leading zero, no trailing zero, and safe unit notation standards.</li>
+<li><a href="https://www.jointcommission.org/resources/news-and-multimedia/fact-sheets/facts-about-do-not-use-list/">The Joint Commission Official &quot;Do Not Use&quot; List</a> — Prohibits <code>U</code> for units, trailing zeros (<code>X.0 mg</code>), and missing leading zeros (<code>.X mg</code>).</li>
+</ul>
+<h2>Related lessons</h2>
+<ul>
+<li><a href="ron-bio/dose-and-infusion-math.html">From pounds to a dose and an IV rate (N1 prerequisite)</a></li>
+<li><a href="ron-bio/oral-medication-checks.html">Oral medication lab and antibiotic safety</a></li>
+<li><a href="ndee/insulin-and-diabetes-medicines.html">Insulin and noninsulin medication safety</a></li>
+<li><a href="ndee/volume-status-and-iv-fluids.html">Fluid deficit, overload, and IV fluid tonicity</a></li>
+</ul>
+</main><script src="../assets/theme.js"></script></body></html>

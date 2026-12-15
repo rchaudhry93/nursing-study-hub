@@ -50,6 +50,8 @@ A consult asks for another professional’s input on a question. A referral conn
 
 Tell her what you observed, who’s coming, and what you’ll do to keep her safe while she waits. Chart her words, the change in blood pressure, the time and recipient of the urgent call, and what happened after it.
 
+Build your update around the [original assessment cues](clinical-judgment.md). Does Noelle still feel faint? How have her pressure, pulse and skin changed since the call? If the pressure rises but she still feels faint and looks pale, report both parts of that change.
+
 ## Self-check
 
 Try each case before opening the explanation.
