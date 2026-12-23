@@ -256,6 +256,22 @@ async function january(browser, url, capture) {
     }
     if (capture && [1280,390].includes(width)) await shot(mini,'january-'+width);
     if (width===1280 || width===390) {
+      const feedback = p.locator('#hub-feedback-open');
+      const history = p.getByRole('link',{name:'Version history'});
+      await feedback.press('Enter');
+      await visible(p,'#hub-feedback-dialog');
+      await p.locator('#hub-feedback-comment').fill('Preview only');
+      await p.locator('#hub-feedback-close').press('Enter');
+      const box = await feedback.boundingBox();
+      assert((await history.boundingBox()).y >= box.y + box.height);
+      await feedback.press('Tab');
+      assert(await history.evaluate(n=>n.matches(':focus-visible')));
+      await p.keyboard.press('Enter');
+      const dialog = p.getByRole('dialog',{name:'Version history'});
+      assert.match(await dialog.locator('li').first().innerText(),/v14\.1 · Calendar improvements/);
+      await p.keyboard.press(width===1280?'Escape':'Enter');
+      await dialog.waitFor({state:'hidden'});
+      assert(await history.evaluate(n=>n===document.activeElement));
       if (width===1280) {
         await cell(date).locator('.cal-date').press('Tab');
         assert(await links.first().evaluate(n=>n.matches(':focus-visible')));

@@ -1951,7 +1951,15 @@ showView(false);
 <script src="assets/account-ui.js"></script>
 <footer id="hub-feedback-footer">
   <button type="button" class="nsh-btn-ghost" id="hub-feedback-open">Leave a comment</button>
+  <a id="history-open" href="#version-history" aria-haspopup="dialog">Version history</a>
 </footer>
+<dialog id="version-history" class="nsh-account-dialog" aria-labelledby="history-title">
+  <h2 id="history-title">Version history</h2>
+  <ul>
+    <li><strong>v14.1</strong> · Calendar improvements</li>
+  </ul>
+  <form method="dialog"><button class="nsh-btn-ghost" autofocus>Close</button></form>
+</dialog>
 <dialog id="hub-feedback-dialog" class="nsh-account-dialog" aria-labelledby="hub-feedback-title">
   <div class="nsh-dialog-head">
     <h2 id="hub-feedback-title">Leave a comment</h2>
@@ -1971,12 +1979,24 @@ showView(false);
 </dialog>
 <style>
   #hub-feedback-footer { padding: 1.5rem 1rem; text-align: center; }
-  #hub-feedback-dialog { box-sizing: border-box; width: min(28rem, calc(100% - 2rem)); max-height: calc(100% - 2rem); }
+  #history-open { display: block; width: fit-content; margin: .5rem auto 0; padding: .25rem; font-size: .875rem; text-decoration: underline; }
+  body:has(#dashboard[hidden]) #history-open { display: none; }
+  #version-history { padding: 1.25rem; }
+  #version-history h2 { margin-top: 0; }
+  #version-history ul { padding: 0; list-style: none; }
+  #version-history, #hub-feedback-dialog { box-sizing: border-box; width: min(28rem, calc(100% - 2rem)); max-height: calc(100% - 2rem); }
   #hub-feedback-comment { width: 100%; box-sizing: border-box; resize: vertical; font: inherit; }
   #hub-feedback-status:empty { display: none; }
 </style>
 <script>
   (() => {
+    const historyLink = document.getElementById("history-open");
+    const historyDialog = document.getElementById("version-history");
+    historyLink.addEventListener("click", event => {
+      event.preventDefault();
+      historyDialog.showModal();
+    });
+    historyDialog.addEventListener("close", () => historyLink.focus());
     const dialog = document.getElementById("hub-feedback-dialog");
     const form = document.getElementById("hub-feedback-form");
     const comment = document.getElementById("hub-feedback-comment");
