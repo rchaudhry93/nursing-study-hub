@@ -1370,9 +1370,9 @@ document.addEventListener("click",event=>{
  if(target.hasAttribute("data-n2-home")){n2Home();return;}
  if(target.hasAttribute("data-n2-guide")){openN2Guide();return;}
  if(target.dataset.n2Start){startN2(target.dataset.n2Start);return;}
- if(target.dataset.n2Setup!==undefined&&n2Session&&!n2Session.state.done){n2Session.state.selectedSetup=Number(target.dataset.n2Setup);renderN2Play(false);return;}
- if(target.dataset.n2Safety&&n2Session&&!n2Session.state.done){n2Session.state.selectedSafety=target.dataset.n2Safety;renderN2Play(false);return;}
- if(target.dataset.n2Day&&n2Session&&!n2Session.state.done){n2Session.state.selectedDay=target.dataset.n2Day;renderN2Play(false);return;}
+ if(target.dataset.n2Setup!==undefined&&n2Session&&!n2Session.state.done){syncN2FormValues(target.form);n2Session.state.selectedSetup=Number(target.dataset.n2Setup);renderN2Play(false,'[data-n2-setup="'+target.dataset.n2Setup+'"]');return;}
+ if(target.dataset.n2Safety&&n2Session&&!n2Session.state.done){syncN2FormValues(target.form);n2Session.state.selectedSafety=target.dataset.n2Safety;renderN2Play(false,'[data-n2-safety="'+target.dataset.n2Safety+'"]');return;}
+ if(target.dataset.n2Day&&n2Session&&!n2Session.state.done){syncN2FormValues(target.form);n2Session.state.selectedDay=target.dataset.n2Day;renderN2Play(false,'[data-n2-day="'+target.dataset.n2Day+'"]');return;}
  if(target.hasAttribute("data-n2-next")&&n2Session?.state.done){
   if(n2Session.position+1===n2Session.queue.length)renderN2Results();
   else{n2Session.position++;n2Session.state=n2FreshState(n2Session.queue[n2Session.position]);renderN2Play(true);}
@@ -1848,6 +1848,22 @@ function validateN2Clock(raw, expectedClock){
  return {ok:false, msg:"Recheck the hours and minutes added to the start time on the 24-hour clock."};
 }
 
+function syncN2FormValues(form){
+ if(!n2Session || !form) return;
+ const st = n2Session.state;
+ const item = n2Session.queue[n2Session.position];
+ if(form.elements.n2val) st.values.n2val = form.elements.n2val.value;
+ if(form.elements.n2clock) st.values.n2clock = form.elements.n2clock.value;
+ if(form.elements.n2min) st.values.n2min = form.elements.n2min.value;
+ if(form.elements.n2sec) st.values.n2sec = form.elements.n2sec.value;
+ if(item?.fields){
+  for(const f of item.fields){
+   const k = "n2_" + f.id;
+   if(form.elements[k]) st.values[k] = form.elements[k].value;
+  }
+ }
+}
+
 function submitN2Form(form){
  if(!n2Session || n2Session.state.done) return;
  const item = n2Session.queue[n2Session.position];
@@ -1946,10 +1962,10 @@ function submitN2Form(form){
   saveN2Progress();
  }
  announce(st.status);
- renderN2Play(false);
+ renderN2Play(false, st.done ? "[data-n2-next]" : ".n2-status");
 }
 
-function renderN2Play(move=false){
+function renderN2Play(move=false, focusSelector=""){
  const item = n2Session.queue[n2Session.position];
  const st = n2Session.state;
  const modeObj = n2Modes.find(m=>m.id===n2Session.modeId) || {name:"N2 Missed Review", color:"#82d6ff"};
@@ -1997,11 +2013,11 @@ function renderN2Play(move=false){
   }
   body += '</div>';
  }else if(item.kind === "clock-day"){
-  body += '<div class="n2-inputs"><div class="n2-field"><label for="n2clock">Completion time (HHMM)</label><div class="n2-input-row"><input id="n2clock" name="n2clock" inputmode="numeric" maxlength="5" placeholder="e.g. 0230" autocomplete="off" value="'+esc(st.values.n2clock||"")+'" '+(st.done?'readonly':'')+'><span class="n2-unit">24-hr</span></div></div>'+
-   '<div class="n2-field"><label>Completion day</label><div class="n2-seg">'+
+  body += '<div class="n2-inputs"><div class="n2-field"><label for="n2clock">Completion time (HHMM)</label><div class="n2-input-row"><input id="n2clock" name="n2clock" inputmode="numeric" maxlength="5" placeholder="e.g. 0230" autocomplete="off" value="'+esc(st.values.n2clock||"")+'" '+(st.done?'readonly':'')+'><span class="n2-unit">24-hr</span></div></div></div>'+
+   '<fieldset class="n2-fieldset"><legend>Completion day</legend><div class="n2-seg">'+
    '<button type="button" class="n2-choice" data-n2-day="same" aria-pressed="'+(st.selectedDay==="same")+'" '+(st.done?'disabled':'')+'>Same day</button>'+
    '<button type="button" class="n2-choice" data-n2-day="next" aria-pressed="'+(st.selectedDay==="next")+'" '+(st.done?'disabled':'')+'>Next day</button>'+
-   '</div></div></div>';
+   '</div></fieldset>';
  }else if(item.kind === "min-sec"){
   body += '<div class="n2-inputs">'+
    '<div class="n2-field"><label for="n2min">Minutes</label><div class="n2-input-row"><input id="n2min" name="n2min" inputmode="numeric" autocomplete="off" value="'+esc(st.values.n2min||"")+'" '+(st.done?'readonly':'')+'><span class="n2-unit">min</span></div></div>'+
@@ -2010,7 +2026,7 @@ function renderN2Play(move=false){
  }
 
  if(st.status){
-  body += '<div class="n2-status '+st.tone+'" role="status">'+esc(st.status)+'</div>';
+  body += '<div class="n2-status '+st.tone+'" role="status" tabindex="-1">'+esc(st.status)+'</div>';
  }
 
  if(st.done){
@@ -2032,6 +2048,9 @@ function renderN2Play(move=false){
  body += '</div></form>';
 
  newScreen("n2-play", '<section class="scene"><article class="play">'+body+'</article></section>', move);
+ if(!move && focusSelector){
+  app.querySelector(focusSelector)?.focus({preventScroll:true});
+ }
 }
 
 function renderN2Results(){
