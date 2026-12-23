@@ -779,8 +779,8 @@
       banner.hidden = !markup;
     }
 
-    if (state.authStatus === "recovery") {
-      openDialog();
+    if (state.authStatus === "recovery" && prevAuthStatus !== "recovery") {
+      openDialog({ preserveFeedback: Boolean(dialogFeedback) });
     } else if (state.authStatus === "invite-confirm" && prevAuthStatus !== "invite-confirm") {
       openDialog({ preserveFeedback: Boolean(dialogFeedback) });
     } else if (state.authStatus === "invite-password" && prevAuthStatus !== "invite-password") {
