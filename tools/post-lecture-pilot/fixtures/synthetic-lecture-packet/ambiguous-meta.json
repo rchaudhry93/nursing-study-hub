@@ -1,0 +1,11 @@
+{
+  "lectureId": "nx-2027-01-ambiguous-topic",
+  "lectureDate": "2027-01-16",
+  "lessonSlug": "ambiguous-topic",
+  "title": "Unmapped Synthetic Topic",
+  "unitId": "",
+  "subheaderId": "",
+  "sourceFiles": [
+    { "role": "transcript", "path": "transcript.txt", "targetSubdir": "transcripts" }
+  ]
+}

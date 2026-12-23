@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "semesterId": "NX",
+  "semesterLabel": "NX · Synthetic Pilot Semester",
+  "libraryRoot": "staged-library",
+  "resourcesRoot": "staged-resources",
+  "convikaByteLimit": 4000000,
+  "sourceAdapters": {
+    "transcript": "local-file",
+    "slides": "local-file"
+  },
+  "units": [
+    {
+      "id": "synthetic-foundations",
+      "label": "Synthetic Foundations",
+      "shortLabel": "Foundations",
+      "arcadeUnitIndex": 0,
+      "ankiDeckRoot": "NX",
+      "ankiDeckLeaf": "Synthetic Foundations",
+      "subheaders": [
+        { "id": "unit-materials", "label": "Unit materials" },
+        { "id": "supplemental-tools", "label": "Supplemental Tools" },
+        { "id": "study-guides", "label": "Study guides" }
+      ]
+    },
+    {
+      "id": "synthetic-systems",
+      "label": "Synthetic Systems",
+      "shortLabel": "Systems",
+      "arcadeUnitIndex": 1,
+      "ankiDeckRoot": "NX",
+      "ankiDeckLeaf": "Synthetic Systems",
+      "subheaders": [
+        { "id": "unit-materials", "label": "Unit materials" },
+        { "id": "study-guides", "label": "Study guides" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+SYNTHETIC LECTURE TRANSCRIPT — DUMMY NON-CLINICAL TEACHING TEXT
+Course: NX Synthetic Pilot · Unit: Synthetic Foundations
+Topic: Widget Flow Calibration and Sensor Checks
+
+[00:00] Today we cover how a standard demonstration widget moves fluid through a closed loop and how technicians verify calibration before trusting a digital readout.
+[01:15] First rule: check the physical intake line before resetting the digital gauge. A pinched intake tube causes low flow even when the pump motor sounds normal.
+[02:30] Second rule: baseline drift versus sudden drop. A gradual 2% drift over a week calls for scheduled recalibration, while an abrupt 40% drop with audible cavitation requires immediate pause and line inspection.
+[04:00] Third rule: after clearing a kinked intake tube, always re-measure the output rate for 60 seconds to confirm that flow returned to the target band (100 to 120 mL/min in this synthetic example).
+[05:20] Note on source reconciliation: Slide 4 lists a 60-second reassessment check, while an older lab handout listed 30 seconds. Use the current 60-second check from the slide deck and log the discrepancy for review.

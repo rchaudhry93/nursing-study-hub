@@ -1,0 +1,5 @@
+SYNTHETIC LEARNING OBJECTIVES (DUMMY TEXT)
+1. Distinguish a physical intake obstruction from an optical sensor calibration drift.
+2. Prioritize immediate inspection when an abrupt flow drop occurs with cavitation.
+3. Verify restored flow with a 60-second reassessment after clearing a line obstruction.
+4. Explain why silencing a low-flow alarm without physical inspection creates an equipment safety hazard.

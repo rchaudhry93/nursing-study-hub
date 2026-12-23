@@ -1,0 +1,21 @@
+{
+  "lectureId": "nx-2027-01-widget-flow-calibration",
+  "lectureDate": "2027-01-15",
+  "lessonSlug": "widget-flow-calibration",
+  "title": "Widget Flow Calibration and Sensor Checks (Synthetic Pilot)",
+  "unitId": "synthetic-foundations",
+  "subheaderId": "unit-materials",
+  "sourceFiles": [
+    { "role": "transcript", "path": "transcript.txt", "targetSubdir": "transcripts" },
+    { "role": "slides", "path": "slides.md", "targetSubdir": "" },
+    { "role": "objectives", "path": "objectives.txt", "targetSubdir": "" }
+  ],
+  "sourceConflicts": [
+    {
+      "id": "conflict-01",
+      "topic": "Reassessment window duration",
+      "sources": ["slides.md (Slide 4: 60 seconds)", "transcript.txt ([05:20]: older handout listed 30 seconds)"],
+      "disposition": "Use 60 seconds per current slides; flagged for instructor review"
+    }
+  ]
+}
