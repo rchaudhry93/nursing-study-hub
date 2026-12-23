@@ -3,8 +3,64 @@ const calendarRoute = (() => {
   const byId = id => document.getElementById(id);
   const schedule = JSON.parse(byId('calendar-schedule').textContent);
   const demo = new URLSearchParams(location.search).get('calendar') === 'demo';
-  const records = (demo ? schedule.assignments : schedule.realAssignments)
-    .slice().sort((a, b) => a.dueDate.localeCompare(b.dueDate));
+  const LAB_GROUP_KEY = 'nsh-calendar-lab-group';
+  function startMinutes(item) {
+    const s = String(item.summary || '');
+    if (/\ball[- ]day\b/i.test(s)) return -1;
+    const range = s.match(/\b(\d{1,2})(?::(\d{2}))?\s*(a\.m\.|p\.m\.)?\s*[–-]\s*(\d{1,2})(?::(\d{2}))?\s*(a\.m\.|p\.m\.)/i);
+    if (range) {
+      let h = Number(range[1]);
+      const mins = Number(range[2] || 0);
+      const startMer = range[3]?.toLowerCase() || '';
+      const endH = Number(range[4]);
+      const endMer = range[6].toLowerCase();
+      let meridiem = startMer || endMer;
+      if (!startMer && endMer === 'p.m.' && (endH === 12 || (h >= 7 && h <= 11 && endH < h))) {
+        meridiem = 'a.m.';
+      }
+      if (meridiem === 'p.m.' && h < 12) h += 12;
+      if (meridiem === 'a.m.' && h === 12) h = 0;
+      return h * 60 + mins;
+    }
+    const explicit = s.match(/\b(\d{1,2})(?::(\d{2}))?\s*(a\.m\.|p\.m\.)/i);
+    if (explicit) {
+      let h = Number(explicit[1]);
+      const mins = Number(explicit[2] || 0);
+      const meridiem = explicit[3].toLowerCase();
+      if (meridiem === 'p.m.' && h < 12) h += 12;
+      if (meridiem === 'a.m.' && h === 12) h = 0;
+      return h * 60 + mins;
+    }
+    if (/\bnoon\b/i.test(s)) return 12 * 60;
+    return 24 * 60;
+  }
+  function eventMeta(item) {
+    const s = String(item.summary || '').trim();
+    if (!s) return '';
+    const first = (s.match(/^(?:a\.m\.|p\.m\.|[^.])+/i)?.[0] || '').trim().replace(/\.$/, '');
+    return /\b(?:a\.m\.|p\.m\.|noon|midnight|all[- ]day|HPB|due)\b/i.test(first) ? first : '';
+  }
+  function labGroupOf(item) {
+    const text = String(item.title || '') + ' ' + String(item.summary || '');
+    const m = text.match(/\bGroup\s+([AB])\b/i);
+    return m ? m[1].toUpperCase() : null;
+  }
+  const allRecords = (demo ? schedule.assignments : schedule.realAssignments)
+    .slice().sort((a, b) => a.dueDate.localeCompare(b.dueDate) || startMinutes(a) - startMinutes(b));
+  const hasLabGroups = !demo && allRecords.some(item => labGroupOf(item) !== null);
+  let labGroup = 'all';
+  if (hasLabGroups) {
+    try {
+      const saved = localStorage.getItem(LAB_GROUP_KEY);
+      if (saved === 'A' || saved === 'B') labGroup = saved;
+    } catch {}
+  }
+  const activeRecords = () => labGroup === 'all'
+    ? allRecords
+    : allRecords.filter(item => {
+        const g = labGroupOf(item);
+        return !g || g === labGroup;
+      });
   const central = new Intl.DateTimeFormat('sv-SE', {
     timeZone: schedule.timeZone, year: 'numeric', month: '2-digit', day: '2-digit'
   });
@@ -15,9 +71,10 @@ const calendarRoute = (() => {
   const fullDate = key => format(key, {dateStyle:'full'});
   const monthName = key => format(key, {month:'long', year:'numeric'});
   const shortDate = key => format(key, {month:'short', day:'numeric'});
-  const forDay = key => records.filter(item => item.dueDate === key);
+  const forDay = key => activeRecords().filter(item => item.dueDate === key);
   const status = demo ? 'Sample deadlines · Demo' : 'Central time';
   let selected = today();
+  let miniMonth = today().slice(0, 7) + '-01';
   let nextState;
   let fallbackState = null;
   let useFallbackState = false;
@@ -48,7 +105,32 @@ const calendarRoute = (() => {
     return node;
   }
   const detailLink = (item, className) => link(item.title, '#' + item.id, className);
-  for (const item of records) {
+  function groupFilterNode(scope) {
+    if (!hasLabGroups) return null;
+    const bar = el('div', undefined, 'cal-group-filter');
+    bar.setAttribute('role', 'group');
+    bar.setAttribute('aria-label', 'Filter by lab group');
+    bar.append(el('span', 'Lab group:'));
+    for (const [val, label] of [['all', 'All'], ['A', 'Group A'], ['B', 'Group B']]) {
+      const btn = el('button', label);
+      btn.type = 'button';
+      btn.dataset.labGroup = val;
+      btn.dataset.groupScope = scope;
+      btn.setAttribute('aria-pressed', String(labGroup === val));
+      bar.append(btn);
+    }
+    return bar;
+  }
+  function setLabGroup(nextGroup, scope) {
+    if (!hasLabGroups || !['all', 'A', 'B'].includes(nextGroup)) return;
+    labGroup = nextGroup;
+    try { localStorage.setItem(LAB_GROUP_KEY, labGroup); } catch {}
+    renderMini();
+    if (location.hash === '#assignment-calendar') renderFull();
+    const host = scope === 'full' ? byId('full-month') : byId('mini-month');
+    host?.querySelector('button[data-lab-group="' + labGroup + '"]')?.focus({preventScroll:true});
+  }
+  for (const item of allRecords) {
     const page = el('section', undefined, 'wrap subpage calendar-detail');
     page.id = item.id;
     page.hidden = true;
@@ -68,6 +150,10 @@ const calendarRoute = (() => {
         files.append(row);
       }
       panel.append(el('h2', 'Instructions and files'), files);
+    } else if (!item.sampleQuizDestination) {
+      const fallback = el('p', 'No course files are attached to this calendar item yet. Check D2L for current handouts and announcements, or open ', 'cal-fallback');
+      fallback.append(link('Course documents', '#course-documents'), '.');
+      panel.append(fallback);
     }
     if (item.sampleQuizDestination) {
       const quiz = item.sampleQuizDestination;
@@ -111,9 +197,24 @@ const calendarRoute = (() => {
   }
   function renderMini() {
     const now = today();
-    byId('mini-month').replaceChildren(el('p', status + ' · Today ' + shortDate(today()), 'cal-status'), el('h3', monthName(now)));
-    renderGrid(byId('mini-grid'), now, true);
-    const upcoming = records.filter(item => item.dueDate >= now).slice(0, 4);
+    const bar = el('div', undefined, 'mini-month-bar');
+    const nav = el('div', undefined, 'mini-month-nav');
+    const prev = el('button', '‹');
+    prev.type = 'button';
+    prev.dataset.miniMonth = '-1';
+    prev.setAttribute('aria-label', 'Previous month on dashboard calendar');
+    const next = el('button', '›');
+    next.type = 'button';
+    next.dataset.miniMonth = '1';
+    next.setAttribute('aria-label', 'Next month on dashboard calendar');
+    nav.append(prev, next);
+    bar.append(el('h3', monthName(miniMonth)), nav);
+    const headerNodes = [el('p', status + ' · Today ' + shortDate(now), 'cal-status'), bar];
+    const filterBar = groupFilterNode('mini');
+    if (filterBar) headerNodes.push(filterBar);
+    byId('mini-month').replaceChildren(...headerNodes);
+    renderGrid(byId('mini-grid'), miniMonth, true);
+    const upcoming = activeRecords().filter(item => item.dueDate >= now).slice(0, 9);
     const box = byId('mini-upcoming');
     box.replaceChildren();
     if (!upcoming.length) {
@@ -124,18 +225,25 @@ const calendarRoute = (() => {
     box.append(el('h3', demo ? 'Next deadline' : 'Coming up'), list);
     for (const [index, item] of upcoming.entries()) {
       const row = el('li');
+      const main = el('div', undefined, 'cal-upcoming-main');
+      main.append(detailLink(item));
+      const meta = eventMeta(item);
+      if (meta) main.append(el('span', meta, 'cal-meta'));
       const time = el('time', (item.dueDate === now ? 'Today · ' : '') + shortDate(item.dueDate));
       time.dateTime = item.dueDate;
       if (index === 1) {
         const following = el('li', 'Also upcoming', 'cal-following');
         list.append(following);
       }
-      row.append(detailLink(item), time);
+      row.append(main, time);
       list.append(row);
     }
   }
   function renderFull() {
-    byId('full-month').replaceChildren(el('p', status + ' · Today ' + shortDate(today()), 'cal-status'), el('h2', monthName(selected)));
+    const fullHeader = [el('p', status + ' · Today ' + shortDate(today()), 'cal-status'), el('h2', monthName(selected))];
+    const filterBar = groupFilterNode('full');
+    if (filterBar) fullHeader.push(filterBar);
+    byId('full-month').replaceChildren(...fullHeader);
     renderGrid(byId('full-grid'), selected, false);
     const agenda = byId('day-agenda');
     agenda.replaceChildren(el('h2', fullDate(selected)));
@@ -153,10 +261,27 @@ const calendarRoute = (() => {
     mergeHistoryState({calendarDay:selected});
     renderFull();
   }
+  byId('mini-month').addEventListener('click', event => {
+    const groupBtn = event.target.closest('button[data-lab-group]');
+    if (groupBtn) {
+      setLabGroup(groupBtn.dataset.labGroup, 'mini');
+      return;
+    }
+    const button = event.target.closest('button[data-mini-month]');
+    if (!button) return;
+    const offset = Number(button.dataset.miniMonth);
+    const cursor = date(miniMonth);
+    cursor.setUTCMonth(cursor.getUTCMonth() + offset);
+    miniMonth = keyOf(cursor);
+    renderMini();
+    byId('mini-month').querySelector('button[data-mini-month="' + offset + '"]')?.focus({preventScroll:true});
+  });
   byId('assignment-calendar').addEventListener('click', event => {
     const button = event.target.closest('button');
     if (!button) return;
-    if (button.dataset.date) {
+    if (button.dataset.labGroup) {
+      setLabGroup(button.dataset.labGroup, 'full');
+    } else if (button.dataset.date) {
       selected = button.dataset.date;
       saveSelection();
       byId('full-grid').querySelector('[aria-pressed=true]').focus({preventScroll:true});
@@ -186,7 +311,9 @@ const calendarRoute = (() => {
     const now = today();
     if (lastDate === now) return;
     const follow = selected === lastDate;
+    const followMini = miniMonth.slice(0, 7) === lastDate.slice(0, 7);
     lastDate = now;
+    if (followMini) miniMonth = now.slice(0, 7) + '-01';
     renderMini();
     if (location.hash === '#assignment-calendar') {
       if (follow) selected = now;
