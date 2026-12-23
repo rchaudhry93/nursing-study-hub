@@ -14,7 +14,25 @@
 <main>
 <a class="wrap back" id="header-back" href="#dashboard" hidden>← Dashboard</a>
 <div class="wrap dashboard" id="dashboard">
-<div class="welcome"><div><p class="eyebrow">RNSG 1523 &nbsp; / &nbsp; Nursing I</p><h1>Study dashboard</h1></div><a id="resume" hidden></a></div>
+<div class="welcome"><div><p class="eyebrow">RNSG 1523 &nbsp; / &nbsp; Nursing I</p><h1 tabindex="-1">Study dashboard</h1></div><a id="resume" hidden></a></div>
+<section class="calendar-mini" aria-labelledby="mini-heading">
+  <div class="calendar-bar"><h2 id="mini-heading">Assignment calendar</h2><a id="calendar-open" href="#assignment-calendar">View full calendar</a></div>
+  <div class="panel calendar-plan">
+    <div id="mini-upcoming"></div>
+    <div class="month-preview">
+      <div class="calendar-bar">
+        <div id="mini-month" aria-live="polite" aria-atomic="true"></div>
+        <div class="calendar-controls">
+          <button data-month="-1" aria-label="Previous month">‹</button>
+          <button data-month="0">Today</button>
+          <button data-month="1" aria-label="Next month">›</button>
+        </div>
+      </div>
+      <div class="calendar-grid" id="mini-grid"></div>
+      <p class="cal-status" id="month-note"></p>
+    </div>
+  </div>
+</section>
 <div class="file-search home-file-search" data-file-search>
 <label class="search-field"><svg aria-hidden="true" viewBox="0 0 24 24" class="icon"><path d="M17 17l5 5 M19 10.5a8.5 8.5 0 1 1-17 0 8.5 8.5 0 1 1 17 0"/></svg><input id="home-file-query" type="search" aria-label="Search course files and lessons" placeholder="Search lessons and files" autocomplete="off"><kbd>/</kbd></label>
 <div class="search-output"><p class="file-search-status" role="status"></p><ul class="rows file-results" hidden></ul></div>
@@ -32,10 +50,6 @@
 <a class="route-link unit tone5" href="#ndee"><span class="symbol"><svg aria-hidden="true" viewBox="0 0 24 24" class="icon"><path d="M12 2C9 7 4 11 4 15a8 8 0 0 0 16 0C20 11 15 7 12 2 M8 15q0 3 3 3"/></svg></span><span><strong>NDEE</strong><small>Nutrition, diabetes, fluids &amp; elimination</small></span><svg aria-hidden="true" viewBox="0 0 24 24" class="icon"><path d="m9 5 7 7-7 7"/></svg></a>
 </nav></div>
 <div class="assignment-column">
-<section class="calendar-mini" aria-labelledby="mini-heading">
-  <div class="calendar-bar"><h2 id="mini-heading">Assignment calendar</h2><a href="#assignment-calendar">View full calendar</a></div>
-  <div class="panel"><div id="mini-month"></div><div class="calendar-grid" id="mini-grid"></div><div id="mini-upcoming"></div></div>
-</section>
 <section class="assignments"><h2><a href="#upcoming-assignments">Assignment resources <svg aria-hidden="true" viewBox="0 0 24 24" class="icon"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></h2>
 <div class="panel"><ul class="dates">
         <li class="assignment-entry">
@@ -1185,9 +1199,10 @@
 <section id="assignment-calendar" class="wrap subpage" hidden>
   <h1 tabindex="-1">Assignment calendar</h1>
   <div class="panel calendar-board">
-    <div class="calendar-bar"><div id="full-month"></div>
+    <div class="calendar-bar"><div id="full-month" aria-live="polite" aria-atomic="true"></div>
       <div class="calendar-controls"><button data-month="-1">Previous month</button><button data-month="0">Today</button><button data-month="1">Next month</button></div>
     </div>
+    <p class="cal-status" id="calendar-help">Choose a date for its agenda below. Use arrow keys to move by day or week.</p>
     <div class="calendar-grid" id="full-grid"></div>
   </div>
   <section id="day-agenda" class="panel" aria-live="polite" aria-atomic="true"></section>
@@ -1552,7 +1567,7 @@ function showView(moveFocus) {
   }
   document.title = heading ? heading.textContent + " | Nursing Study Hub" : "Nursing Study Hub · N1";
   if (moveFocus) {
-    (heading || dashboard.querySelector("input")).focus({preventScroll:true});
+    (heading || dashboard.querySelector("h1")).focus({preventScroll:true});
   }
   window.scrollTo(0, 0);
 }
@@ -1936,7 +1951,15 @@ showView(false);
 <script src="assets/account-ui.js"></script>
 <footer id="hub-feedback-footer">
   <button type="button" class="nsh-btn-ghost" id="hub-feedback-open">Leave a comment</button>
+  <a id="history-open" href="#version-history" aria-haspopup="dialog">Version history</a>
 </footer>
+<dialog id="version-history" class="nsh-account-dialog" aria-labelledby="history-title">
+  <h2 id="history-title">Version history</h2>
+  <ul>
+    <li><strong>v14.1</strong> · Calendar improvements</li>
+  </ul>
+  <form method="dialog"><button class="nsh-btn-ghost" autofocus>Close</button></form>
+</dialog>
 <dialog id="hub-feedback-dialog" class="nsh-account-dialog" aria-labelledby="hub-feedback-title">
   <div class="nsh-dialog-head">
     <h2 id="hub-feedback-title">Leave a comment</h2>
@@ -1956,12 +1979,24 @@ showView(false);
 </dialog>
 <style>
   #hub-feedback-footer { padding: 1.5rem 1rem; text-align: center; }
-  #hub-feedback-dialog { box-sizing: border-box; width: min(28rem, calc(100% - 2rem)); max-height: calc(100% - 2rem); }
+  #history-open { display: block; width: fit-content; margin: .5rem auto 0; padding: .25rem; font-size: .875rem; text-decoration: underline; }
+  body:has(#dashboard[hidden]) #history-open { display: none; }
+  #version-history { padding: 1.25rem; }
+  #version-history h2 { margin-top: 0; }
+  #version-history ul { padding: 0; list-style: none; }
+  #version-history, #hub-feedback-dialog { box-sizing: border-box; width: min(28rem, calc(100% - 2rem)); max-height: calc(100% - 2rem); }
   #hub-feedback-comment { width: 100%; box-sizing: border-box; resize: vertical; font: inherit; }
   #hub-feedback-status:empty { display: none; }
 </style>
 <script>
   (() => {
+    const historyLink = document.getElementById("history-open");
+    const historyDialog = document.getElementById("version-history");
+    historyLink.addEventListener("click", event => {
+      event.preventDefault();
+      historyDialog.showModal();
+    });
+    historyDialog.addEventListener("close", () => historyLink.focus());
     const dialog = document.getElementById("hub-feedback-dialog");
     const form = document.getElementById("hub-feedback-form");
     const comment = document.getElementById("hub-feedback-comment");

@@ -11,7 +11,7 @@ const source = 'Nursing_Study_Hub_Layout_Revised.html';
 const portable = 'convika/Nursing Study Hub.html';
 const due = fixture.assignments;
 const evidence = process.env.CALENDAR_EVIDENCE;
-const day = key => '#full-grid button[data-date="' + key + '"]';
+const day = key => '#full-grid button.cal-date[data-date="' + key + '"]';
 async function localContext(browser, url, options) {
   const context = await browser.newContext({...options,serviceWorkers:'block'});
   const origin = new URL(url).origin;
@@ -46,8 +46,9 @@ async function walk(browser, url, built, capture) {
   p.on('request', req => {if (/^https?:/.test(req.url()) && !req.url().startsWith('http://127.0.0.1:')) errors.push(req.url());});
   const dash = url + '?calendar=demo#dashboard';
   await p.goto(dash);
-  assert.deepEqual(await p.locator('#mini-upcoming a').allTextContents(), due.map(x=>x.title));
-  assert.match(await p.locator('#mini-month').innerText(), /Sample deadlines.*December 2026/s);
+  assert.deepEqual(await p.locator('#mini-upcoming a > span').evaluateAll(ns=>ns.map(n=>n.firstChild.data)), due.map(x=>x.title));
+  assert.match(await p.locator('#mini-upcoming').innerText(), /Nothing left this week.*Coming up/s);
+  assert.match(await p.locator('.calendar-mini').innerText(), /Sample deadlines.*December 2026/s);
   for (const [i, item] of due.entries()) {
     await visible(p, "#dashboard");
     const mark = p.locator('#mini-grid a[data-date="'+item.dueDate+'"]');
@@ -84,8 +85,8 @@ async function walk(browser, url, built, capture) {
     await p.locator('#header-back').click();
   }
   await visible(p, "#dashboard");
-  const width = await p.locator('.calendar-mini').evaluate(n=>[n.offsetWidth,n.closest('.columns').offsetWidth]);
-  assert(width[0]/width[1] > .28 && width[0]/width[1] < .38);
+  const width = await p.locator('.calendar-mini').evaluate(n=>[n.offsetWidth,n.closest('#dashboard').offsetWidth]);
+  assert(width[0] === width[1]);
   if (capture) {
     await shot(p,'desktop-dashboard');
     await shot(p.locator('.calendar-mini'),'desktop-mini');
@@ -133,6 +134,7 @@ async function walk(browser, url, built, capture) {
     assert(await selectedVisible());
     if(capture && w===390) await shot(p,'phone-full');
     await p.locator('#header-back').click();
+    await visible(p,'#dashboard');
     await fits(p);
     assert(await p.locator('.calendar-mini').evaluate(n=>n.getBoundingClientRect().bottom <= document.querySelector('.lecture-column').getBoundingClientRect().top));
     if(capture && w===390) await shot(p.locator('.calendar-mini'),'phone-mini');
@@ -157,7 +159,7 @@ async function walk(browser, url, built, capture) {
   });
   if (realInfo.firstUpcomingTitle) {
     const upcomingText = await p.locator('#mini-upcoming').innerText();
-    assert.match(upcomingText, /Coming up/);
+    assert.match(upcomingText, /This week/);
     assert(upcomingText.includes(realInfo.firstUpcomingTitle), `Expected #mini-upcoming to include "${realInfo.firstUpcomingTitle}"`);
   } else {
     assert.match(await p.locator('#mini-upcoming').innerText(), /No upcoming (?:calendar items|assignments)/);
@@ -201,7 +203,7 @@ async function clockChecks(browser,url) {
     await p.clock.install({time:new Date('2026-12-14T05:59:00Z')});
     await p.clock.pauseAt(new Date('2026-12-14T05:59:01Z'));
     await p.goto(url);
-    assert.match(await p.locator('#mini-upcoming li').first().innerText(),/Elder Project Test.*Today/s);
+    assert.match(await p.locator('#mini-upcoming li').first().innerText(),/Today.*Elder Project Test/s);
     await p.clock.fastForward(60000);
     assert.match(await p.locator('#mini-upcoming li').first().innerText(),/Culture Project Test/);
     assert.equal(await p.locator('#mini-grid [data-date="2026-12-13"]').getAttribute('class'),'cal-date has-due');
@@ -227,6 +229,168 @@ async function clockChecks(browser,url) {
     console.log('PASS midnight Central, expired list, real schedule, crowded day and wrapped title:',tz);
   }
 }
+async function january(browser, url, capture) {
+  const ctx = await localContext(browser,url,{viewport:{width:1280,height:940},hasTouch:true});
+  const p = await ctx.newPage();
+  p.setDefaultTimeout(4500);
+  await p.clock.setFixedTime(new Date('2027-01-26T14:00:00Z'));
+  await p.goto(url+'#dashboard');
+  const mini = p.locator('.calendar-mini');
+  const date = '2027-01-26';
+  const schedule = JSON.parse(await p.locator('#calendar-schedule').textContent()).realAssignments;
+  const events = schedule.filter(item => item.dueDate === date);
+  const cell = key => mini.locator('#mini-grid .cal-day:has(.cal-date[data-date="'+key+'"])');
+  const mobile = key => mini.locator('.month-agenda-day:has([data-date="'+key+'"])');
+  const times = ['9:00–11:00 a.m.', '11:00 a.m.–1:20 p.m.'];
+  assert.equal(events.length,2);
+  assert.equal(await cell('2027-01-24').locator('a').count(),0);
+  for (const width of [1280,941,940,390,320]) {
+    await p.setViewportSize({width,height:width>940?940:844});
+    await fits(p);
+    const links = (width>940 ? cell : mobile)(date).locator('.cal-event:visible');
+    assert.deepEqual(await links.locator('.cal-time').allTextContents(),times);
+    for (const [i,time] of times.entries()) {
+      const item = events.find(event => event.summary.startsWith(time));
+      assert.equal(await links.nth(i).getAttribute('href'),'#'+item.id);
+      assert.equal(await links.nth(i).textContent(),time+item.title);
+    }
+    if (capture && [1280,390].includes(width)) await shot(mini,'january-'+width);
+    if (width===1280 || width===390) {
+      const feedback = p.locator('#hub-feedback-open');
+      const history = p.getByRole('link',{name:'Version history'});
+      await feedback.press('Enter');
+      await visible(p,'#hub-feedback-dialog');
+      await p.locator('#hub-feedback-comment').fill('Preview only');
+      await p.locator('#hub-feedback-close').press('Enter');
+      const box = await feedback.boundingBox();
+      assert((await history.boundingBox()).y >= box.y + box.height);
+      await feedback.press('Tab');
+      assert(await history.evaluate(n=>n.matches(':focus-visible')));
+      await p.keyboard.press('Enter');
+      const dialog = p.getByRole('dialog',{name:'Version history'});
+      assert.match(await dialog.locator('li').first().innerText(),/v14\.1 · Calendar improvements/);
+      await p.keyboard.press(width===1280?'Escape':'Enter');
+      await dialog.waitFor({state:'hidden'});
+      assert(await history.evaluate(n=>n===document.activeElement));
+      if (width===1280) {
+        await cell(date).locator('.cal-date').press('Tab');
+        assert(await links.first().evaluate(n=>n.matches(':focus-visible')));
+        await links.first().press('Enter');
+      } else await links.first().tap();
+      await visible(p,'.calendar-detail:not([hidden])');
+      assert.equal(await p.locator('#header-back').getAttribute('href'),'#dashboard');
+      await p.locator('#header-back').click();
+      await visible(p,'#dashboard');
+    }
+  }
+  assert.equal(await mobile('2027-01-25').locator('.cal-event:visible').count(),3);
+  await mobile(date).locator('[data-date]').tap();
+  await visible(p,'#assignment-calendar');
+  assert.equal(await p.locator('#day-agenda a').count(),2);
+  await p.locator('#header-back').click();
+  await visible(p,'#dashboard');
+  await p.setViewportSize({width:1280,height:940});
+  const busy = cell('2027-01-25');
+  assert.equal(await busy.locator('.cal-event:visible').count(),2);
+  await busy.locator('.cal-more').press('Enter');
+  assert.equal(await busy.locator('.cal-event:visible').count(),3);
+  await busy.locator('.cal-more').press('Enter');
+  assert.equal(await busy.locator('.cal-event:visible').count(),2);
+  await mini.getByRole('button',{name:'Next month'}).click();
+  await mini.getByRole('combobox',{name:'Lab group'}).selectOption('A');
+  for (const selector of ['#mini-grid','.month-agenda']) {
+    const titles = await mini.locator(selector+' .cal-event').allTextContents();
+    assert(titles.some(t=>t.includes('Group A')));
+    assert(!titles.some(t=>t.includes('Group B')));
+  }
+  await ctx.close();
+  console.log('PASS January dashboard times, empty and dense dates, links, focus and return');
+}
+async function planning(browser, url, capture) {
+  const ctx = await localContext(browser,url,{viewport:{width:1280,height:940},hasTouch:true,timezoneId:'Asia/Tokyo'});
+  const p = await ctx.newPage();
+  p.setDefaultTimeout(4500);
+  await p.clock.setFixedTime(new Date('2027-01-01T04:30:00Z'));
+  await p.addInitScript(() => {
+    const parse = JSON.parse;
+    JSON.parse = function(input,...args) {
+      const data = parse(input,...args);
+      if (data?.previewToday && data.realAssignments) {
+        data.realAssignments = [
+          ['Skills lab · Group B','2:00–3:00 p.m.'],
+          ['Care plan workshop','9:00–1:00 p.m.'],
+          ['Skills lab · Group A','8:00–9:00 a.m.'],
+          ['Practice quiz','Due 11:00 a.m.'],
+          ['Study group','4:00–5:00 p.m.'],
+          ['Reading review','9:00 a.m.','2027-01-01'],
+          ...[2,5,8,9,12,14,19,20,22,23,29].map(day =>
+            ['Review session','10:00 a.m.', '2026-12-' + String(day).padStart(2,'0')])
+        ].map(([title,summary,dueDate='2026-12-31'],i) => ({
+          title,summary,dueDate,id:'sample-'+i,kind:'Practice',course:'Demo',event:true
+        }));
+      }
+      return data;
+    };
+  });
+  await p.goto(url+'#dashboard');
+  const mini = p.locator('.calendar-mini');
+  const agenda = p.locator('#mini-upcoming');
+  const next = mini.getByRole('button',{name:'Next month'});
+  const marked = mini.getByRole('link',{name:/December 31, 2026, 5 items/});
+  for (const width of [1280,390,320]) {
+    await p.setViewportSize({width,height:width === 1280 ? 940 : 844});
+    await fits(p);
+    assert(await mini.evaluate(n => n.previousElementSibling.matches('.welcome') &&
+      n.nextElementSibling.matches('.home-file-search') &&
+      n.getBoundingClientRect().bottom <= n.nextElementSibling.getBoundingClientRect().top));
+    const rect = await marked.boundingBox();
+    assert(rect.width >= 24 && rect.height >= 44);
+    if (width === 390) await p.locator('.theme').click();
+    if (capture) await shot(mini,'week-'+width);
+  }
+  assert.match(await agenda.innerText(),/Skills lab · Group A.*Care plan workshop.*Practice quiz/s);
+  await agenda.locator('summary').press('Enter');
+  assert.equal(await agenda.locator('a:visible').count(),6);
+  const pinned = await agenda.innerText();
+  await next.tap();
+  assert.match(await mini.innerText(),/January 2027/);
+  assert.equal(await agenda.innerText(),pinned);
+  await next.press('Enter');
+  assert(await next.evaluate(n => document.activeElement === n && n.matches(':focus-visible')));
+  assert.match(await mini.innerText(),/February 2027.*No items scheduled/s);
+  await mini.getByRole('button',{name:'Today'}).tap();
+  await marked.tap();
+  await visible(p,'#assignment-calendar');
+  await fits(p);
+  assert.equal(await p.locator('#day-agenda a').count(),5);
+  assert.equal(await p.locator('#full-grid button[tabindex="0"]').count(),1);
+  await p.locator(day('2026-12-31')).press('ArrowRight');
+  assert.equal(await p.locator(':focus').getAttribute('data-date'),'2027-01-01');
+  await p.keyboard.press('ArrowLeft');
+  await p.setViewportSize({width:1280,height:940});
+  if (capture) await shot(p,'busy-month');
+  await p.locator('#full-grid .cal-more').press('Enter');
+  assert.equal(await p.locator(':focus').innerText(),'Skills lab · Group A');
+  await p.locator('#day-agenda a').last().click();
+  await visible(p,'#sample-4');
+  await p.locator('#header-back').click();
+  await visible(p,'#assignment-calendar');
+  assert.equal(await p.locator('#day-agenda a').count(),5);
+  await p.getByRole('combobox',{name:'Lab group'}).selectOption('A');
+  assert.equal(await p.locator('#day-agenda a').count(),4);
+  await p.locator('#header-back').click();
+  await visible(p,'#dashboard');
+  assert.equal(await p.locator(':focus').innerText(),'Study dashboard');
+  await p.keyboard.press('/');
+  assert.equal(await p.locator(':focus').getAttribute('id'),'home-file-query');
+  await p.reload();
+  assert.equal(await p.getByRole('combobox',{name:'Lab group'}).inputValue(),'A');
+  await p.goto(url+'#sample-0');
+  await visible(p,'#sample-0');
+  assert.match(await p.locator('#sample-0').innerText(),/No files attached/);
+  await ctx.close();
+  console.log('PASS busy week, year boundary, empty month, group filter, detail, keyboard and touch');
+}
 (async()=>{
   if(evidence) await fs.mkdir(evidence,{recursive:true});
   const server=http.createServer(async(req,res)=>{
@@ -249,6 +413,8 @@ async function clockChecks(browser,url) {
     console.log('Browser',browser.version(),'demo reference',fixture.previewToday);
     for(const file of [source,portable]){
       const url='http://127.0.0.1:'+server.address().port+'/'+encodeURI(file);
+      await january(browser,url,file===portable);
+      await planning(browser,url,file===portable);
       await walk(browser,url,file===portable,file===portable);
       try {
         await walk(browser,pathToFileURL(path.resolve(file)).href,file===portable,false);
