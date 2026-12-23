@@ -167,7 +167,9 @@ function renderPage(page, pages, hubHeader) {
   const topicMap = href(folder, pages.get('topic-map.md').to);
   const stylesheet = href(folder, path.join(root, 'assets/hub.css'));
   const script = href(folder, path.join(root, 'assets/theme.js'));
-  const header = hubHeader.replace('href="#dashboard"', 'href="' + home + '#dashboard"');
+  const header = hubHeader
+    .replace('href="#dashboard"', 'href="' + home + '#dashboard"')
+    .replace(/<button\b[^>]*\bid="account-trigger"[^>]*>[\s\S]*?<\/button>/, '');
 
   let navigation = '<nav aria-label="Learning Center"><a href="' + home + '#learning-center">Learning Center</a>';
   let footer = '';

@@ -199,13 +199,15 @@ def edit_javascript(script):
     script = replace_once(
         script,
         'function showView(moveFocus) {',
-        """const arcadeFrame = document.getElementById("arcade-frame");
+        """let arcadeFrame = document.getElementById("arcade-frame");
 const SAFE_ARCADE_ROUND = /^[A-Za-z0-9_-]{1,120}$/;
 const SAFE_DIAG_RETURN = /^[A-Za-z0-9_-]{1,80}$/;
 let arcadeView;
 let arcadeRoundKey = "";
+let arcadeFrameLoading = false;
+let arcadeHtmlCache = null;
 function sendArcadeRoute() {
-  if (!arcadeView || !arcadeFrame.contentWindow) return;
+  if (!arcadeView || !arcadeFrame || !arcadeFrame.contentWindow) return;
   const payload = { type: "n1-arcade-route", view: arcadeView };
   if (arcadeRoundKey) {
     payload.roundKey = arcadeRoundKey;
@@ -215,9 +217,69 @@ function sendArcadeRoute() {
     window.origin === "null" ? "*" : window.origin
   );
 }
-arcadeFrame.addEventListener("load", sendArcadeRoute);
+function isArcadeFrameHealthy() {
+  if (!arcadeFrame || !arcadeFrame.isConnected || !arcadeFrame.hasAttribute("srcdoc")) return false;
+  if (arcadeFrameLoading) return true;
+  try {
+    const doc = arcadeFrame.contentDocument;
+    return Boolean(doc && doc.getElementById("app") && doc.getElementById("app").childElementCount > 0);
+  } catch {
+    return true;
+  }
+}
+function mountArcadeFrame() {
+  if (arcadeHtmlCache === null) {
+    arcadeHtmlCache = JSON.parse(document.getElementById("arcade-document").textContent);
+  }
+  const fresh = document.createElement("iframe");
+  fresh.className = "arcade-frame";
+  fresh.id = "arcade-frame";
+  fresh.title = "N1 Finals Arcade study games";
+  fresh.setAttribute("allow", "fullscreen");
+  // Set srcdoc before DOM insertion so iOS Safari/WebKit does not push an
+  // about:blank -> srcdoc iframe history entry that causes swipe-back white boxes.
+  fresh.srcdoc = arcadeHtmlCache;
+  arcadeFrameLoading = true;
+  fresh.addEventListener("load", () => {
+    arcadeFrameLoading = false;
+    let hasApp = true;
+    try {
+      const doc = fresh.contentDocument;
+      hasApp = Boolean(doc && doc.getElementById("app"));
+    } catch {}
+    if (!hasApp) {
+      if (arcadeFrame === fresh && !document.getElementById("arcade")?.hidden) {
+        mountArcadeFrame();
+      }
+      return;
+    }
+    sendArcadeRoute();
+  });
+  if (arcadeFrame && arcadeFrame.parentNode) {
+    arcadeFrame.replaceWith(fresh);
+  } else {
+    document.getElementById("essential-games")?.appendChild(fresh);
+  }
+  arcadeFrame = fresh;
+  window.NSHAccountUI?.attachArcadeFrame(arcadeFrame);
+}
+function checkArcadeHealth() {
+  if (!document.getElementById("arcade")?.hidden && !isArcadeFrameHealthy()) {
+    mountArcadeFrame();
+  }
+}
+window.addEventListener("pageshow", () => {
+  showView(false);
+  checkArcadeHealth();
+});
+window.addEventListener("popstate", () => {
+  setTimeout(checkArcadeHealth, 60);
+});
+document.addEventListener("visibilitychange", () => {
+  if (document.visibilityState === "visible") setTimeout(checkArcadeHealth, 60);
+});
 window.addEventListener("message", event => {
-  if (event.source !== arcadeFrame.contentWindow) return;
+  if (!arcadeFrame || event.source !== arcadeFrame.contentWindow) return;
   if (window.origin !== "null" && event.origin !== window.origin) return;
   const data = event.data;
   if (data && data.type === "n1-arcade-navigate" && typeof data.hash === "string" && /^#[A-Za-z0-9_-]+$/.test(data.hash)) {
@@ -278,8 +340,8 @@ arcadeLink.href = "assets/arcade.html";
     arcadeRoundKey = nextRoundKey;
     activePage.querySelector("h1").textContent =
       arcadeView === "essential-games" ? "Essential Games" : (n2Views.has(arcadeView) ? "N2 Dosage Math Studio" : "N1 Finals Arcade");
-    if (!arcadeFrame.hasAttribute("srcdoc")) {
-      arcadeFrame.srcdoc = JSON.parse(document.getElementById("arcade-document").textContent);
+    if (!isArcadeFrameHealthy()) {
+      mountArcadeFrame();
     } else if (changed) {
       sendArcadeRoute();
     }

@@ -577,7 +577,16 @@ function start(type) {
   }else queue=shuffle(queue);
  }
  if(!queue.length)return;
- session={type,queue,position:0,clean:0,completed:0,state:fresh(queue[0])};
+ let position=0;
+ if(type!=="mixed"&&type!=="review"){
+  const done=queue.filter(round=>practiced.has(round.key));
+  const todo=queue.filter(round=>!practiced.has(round.key));
+  if(done.length&&todo.length){
+   queue=[...done,...todo];
+   position=done.length;
+  }
+ }
+ session={type,queue,position,clean:0,completed:0,state:fresh(queue[position])};
  play({move:true});
 }
 
@@ -1134,8 +1143,9 @@ function play({move=false,key}={}) {
  const {mode,data} = queue[position];
  const instructions=mode.id==="symptoms"?symptomPrompt(type):(data.prompt??(mode.id==="recall"?"Say your answer aloud before you check it.":directions[mode.id])??"")+
   (mode.id==="detective"?" Select "+data.evidence.filter(row=>row[2]).length+" entries.":"");
+ const barDone=Math.min(queue.length, position+(state.done?1:0));
  newScreen("play",'<section class="scene"><article class="play" style="--accent:'+mode.color+'"><div class="mode-line"><span class="label">'+esc(mode.name)+'</span><span class="counter">'+(type==="mixed"?"Unit mix · ":type==="review"?"Replay · ":"")+'Round '+(position+1)+' of '+queue.length+'</span></div>'+
- '<div class="track" role="progressbar" aria-valuemin="0" aria-valuemax="'+queue.length+'" aria-valuenow="'+session.completed+'" aria-label="Rounds completed"><span style="width:'+ (100*session.completed/queue.length)+'%"></span></div>'+
+ '<div class="track" role="progressbar" aria-valuemin="0" aria-valuemax="'+queue.length+'" aria-valuenow="'+barDone+'" aria-label="Rounds completed"><span style="width:'+ (100*barDone/queue.length)+'%"></span></div>'+
  '<div class="meta">'+esc(data.topic)+'</div><h1>'+esc(data.title)+'</h1><p class="intro">'+esc(instructions)+'</p>'+
  guideLink(queue[position])+layouts[mode.id](data,state)+
  (state.status?'<div class="feedback '+state.tone+'" id="feedback">'+
