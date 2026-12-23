@@ -229,6 +229,67 @@ async function clockChecks(browser,url) {
     console.log('PASS midnight Central, expired list, real schedule, crowded day and wrapped title:',tz);
   }
 }
+async function january(browser, url, capture) {
+  const ctx = await localContext(browser,url,{viewport:{width:1280,height:940},hasTouch:true});
+  const p = await ctx.newPage();
+  p.setDefaultTimeout(4500);
+  await p.clock.setFixedTime(new Date('2027-01-26T14:00:00Z'));
+  await p.goto(url+'#dashboard');
+  const mini = p.locator('.calendar-mini');
+  const date = '2027-01-26';
+  const schedule = JSON.parse(await p.locator('#calendar-schedule').textContent()).realAssignments;
+  const events = schedule.filter(item => item.dueDate === date);
+  const cell = key => mini.locator('#mini-grid .cal-day:has(.cal-date[data-date="'+key+'"])');
+  const mobile = key => mini.locator('.month-agenda-day:has([data-date="'+key+'"])');
+  const times = ['9:00–11:00 a.m.', '11:00 a.m.–1:20 p.m.'];
+  assert.equal(events.length,2);
+  assert.equal(await cell('2027-01-24').locator('a').count(),0);
+  for (const width of [1280,941,940,390,320]) {
+    await p.setViewportSize({width,height:width>940?940:844});
+    await fits(p);
+    const links = (width>940 ? cell : mobile)(date).locator('.cal-event:visible');
+    assert.deepEqual(await links.locator('.cal-time').allTextContents(),times);
+    for (const [i,time] of times.entries()) {
+      const item = events.find(event => event.summary.startsWith(time));
+      assert.equal(await links.nth(i).getAttribute('href'),'#'+item.id);
+      assert.equal(await links.nth(i).textContent(),time+item.title);
+    }
+    if (capture && [1280,390].includes(width)) await shot(mini,'january-'+width);
+    if (width===1280 || width===390) {
+      if (width===1280) {
+        await cell(date).locator('.cal-date').press('Tab');
+        assert(await links.first().evaluate(n=>n.matches(':focus-visible')));
+        await links.first().press('Enter');
+      } else await links.first().tap();
+      await visible(p,'.calendar-detail:not([hidden])');
+      assert.equal(await p.locator('#header-back').getAttribute('href'),'#dashboard');
+      await p.locator('#header-back').click();
+      await visible(p,'#dashboard');
+    }
+  }
+  assert.equal(await mobile('2027-01-25').locator('.cal-event:visible').count(),3);
+  await mobile(date).locator('[data-date]').tap();
+  await visible(p,'#assignment-calendar');
+  assert.equal(await p.locator('#day-agenda a').count(),2);
+  await p.locator('#header-back').click();
+  await visible(p,'#dashboard');
+  await p.setViewportSize({width:1280,height:940});
+  const busy = cell('2027-01-25');
+  assert.equal(await busy.locator('.cal-event:visible').count(),2);
+  await busy.locator('.cal-more').press('Enter');
+  assert.equal(await busy.locator('.cal-event:visible').count(),3);
+  await busy.locator('.cal-more').press('Enter');
+  assert.equal(await busy.locator('.cal-event:visible').count(),2);
+  await mini.getByRole('button',{name:'Next month'}).click();
+  await mini.getByRole('combobox',{name:'Lab group'}).selectOption('A');
+  for (const selector of ['#mini-grid','.month-agenda']) {
+    const titles = await mini.locator(selector+' .cal-event').allTextContents();
+    assert(titles.some(t=>t.includes('Group A')));
+    assert(!titles.some(t=>t.includes('Group B')));
+  }
+  await ctx.close();
+  console.log('PASS January dashboard times, empty and dense dates, links, focus and return');
+}
 async function planning(browser, url, capture) {
   const ctx = await localContext(browser,url,{viewport:{width:1280,height:940},hasTouch:true,timezoneId:'Asia/Tokyo'});
   const p = await ctx.newPage();
@@ -292,7 +353,7 @@ async function planning(browser, url, capture) {
   await p.keyboard.press('ArrowLeft');
   await p.setViewportSize({width:1280,height:940});
   if (capture) await shot(p,'busy-month');
-  await p.locator('.cal-more').press('Enter');
+  await p.locator('#full-grid .cal-more').press('Enter');
   assert.equal(await p.locator(':focus').innerText(),'Skills lab · Group A');
   await p.locator('#day-agenda a').last().click();
   await visible(p,'#sample-4');
@@ -336,6 +397,7 @@ async function planning(browser, url, capture) {
     console.log('Browser',browser.version(),'demo reference',fixture.previewToday);
     for(const file of [source,portable]){
       const url='http://127.0.0.1:'+server.address().port+'/'+encodeURI(file);
+      await january(browser,url,file===portable);
       await planning(browser,url,file===portable);
       await walk(browser,url,file===portable,file===portable);
       try {

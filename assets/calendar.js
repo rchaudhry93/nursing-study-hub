@@ -136,7 +136,23 @@ const calendarRoute = (() => {
   } else {
     byId('d2l-lab-quiz-preview').remove();
   }
+  function eventLink(item) {
+    const anchor = detailLink(item, 'cal-event');
+    // Allow long compound titles to wrap at a slash before splitting a word.
+    if (item.title.includes('/')) {
+      const [first, ...rest] = item.title.split('/');
+      anchor.replaceChildren(first);
+      for (const part of rest) anchor.append('/', el('wbr'), part);
+    }
+    const time = timeText(item);
+    if (time) anchor.prepend(el('span', time, 'cal-time'));
+    anchor.setAttribute('aria-label', [fullDate(item.dueDate), time, item.title].filter(Boolean).join(', '));
+    return anchor;
+  }
+  const monthAgenda = el('div', undefined, 'month-agenda');
+  byId('mini-grid').after(monthAgenda);
   function renderGrid(grid, key, mini) {
+    if (mini) monthAgenda.replaceChildren();
     grid.replaceChildren(...['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].map(day => el('span', day, 'cal-weekday')));
     const cursor = date(key.slice(0,7) + '-01');
     const month = cursor.getUTCMonth();
@@ -160,18 +176,30 @@ const calendarRoute = (() => {
       }
       if (items.length) control.append(el('span', String(items.length), 'cal-count'));
       cell.append(control);
-      if (!mini) {
-        for (const item of items.slice(0,2)) {
-          const anchor = detailLink(item, 'cal-event');
-          if (timeText(item)) anchor.prepend(el('span', timeText(item), 'cal-time'));
-          cell.append(anchor);
-        }
-        if (items.length > 2) {
-          const more = el('button', '+' + (items.length - 2) + ' more', 'cal-more');
+      for (const item of items.slice(0,2)) cell.append(eventLink(item));
+      if (items.length > 2) {
+        const text = '+' + (items.length - 2) + ' more';
+        const more = el(mini ? 'summary' : 'button', text, 'cal-more');
+        more.setAttribute('aria-label', text + ' on ' + fullDate(day) + (mini ? '' : ', show all'));
+        if (mini) {
+          const details = el('details');
+          details.append(more, ...items.slice(2).map(eventLink));
+          cell.append(details);
+        } else {
           more.dataset.date = day;
-          more.setAttribute('aria-label', more.textContent + ' on ' + fullDate(day) + ', show all');
           cell.append(more);
         }
+      }
+      if (mini && items.length) {
+        const row = el('div', undefined, 'month-agenda-day');
+        const dateLink = link(format(day, {weekday:'short'}), '#assignment-calendar');
+        dateLink.append(el('strong', shortDate(day)));
+        dateLink.dataset.date = day;
+        dateLink.setAttribute('aria-label', 'Open day agenda for ' + fullDate(day));
+        const events = el('div');
+        events.append(...items.map(eventLink));
+        row.append(dateLink, events);
+        monthAgenda.append(row);
       }
       grid.append(cell);
       cursor.setUTCDate(cursor.getUTCDate() + 1);
@@ -183,6 +211,7 @@ const calendarRoute = (() => {
     byId('mini-month').replaceChildren(el('h3', monthName(preview)));
     byId('calendar-open').setAttribute('aria-label', 'View full calendar for ' + monthName(preview));
     renderGrid(byId('mini-grid'), preview, true);
+    if (total) monthAgenda.prepend(el('h3', format(preview, {month:'long'}) + ' agenda'));
     byId('month-note').textContent = total
       ? total + (total === 1 ? ' item' : ' items') + ' · Open a marked date for details.'
       : 'No items scheduled this month.';
