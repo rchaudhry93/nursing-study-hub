@@ -164,11 +164,22 @@ async function walk(browser, url, built, capture) {
   } else {
     assert.match(await p.locator('#mini-upcoming').innerText(), /No upcoming (?:calendar items|assignments)/);
   }
-  assert.equal(await p.locator('.assignment-column .assignment-entry a').count(),4);
+  assert.equal(await p.locator('.subpage#upcoming-assignments,section.assignments').count(),0);
+  const resources = p.locator('nav[aria-label="Course resources"] #upcoming-assignments');
+  assert.equal(await resources.locator('.assignment-entry a').count(),4);
+  await resources.locator('summary').press('Enter');
   for(const hash of ['#skills-checkoff','#crosswalk-number-three','#clinical-paperwork','#reading-quiz','#course-documents']){
     await p.locator('#dashboard a[href="'+hash+'"]').first().click();
     await visible(p,hash);
-    await p.locator('.brand').click();
+    if (hash === '#course-documents') await p.locator('.brand').click();
+    else {
+      assert.equal(await p.locator(hash+' a.resource-link').count(), {
+        '#skills-checkoff':3,'#crosswalk-number-three':7,'#clinical-paperwork':3,'#reading-quiz':0
+      }[hash]);
+      await p.locator('#header-back').click();
+      await visible(p,'#dashboard');
+      assert(await resources.locator('summary').evaluate(n=>n.parentElement.open && n===document.activeElement));
+    }
   }
   await p.getByText('View full calendar').click();
   await visible(p,'#assignment-calendar');

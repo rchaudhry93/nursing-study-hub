@@ -128,7 +128,10 @@ details[open]>summary{color:var(--accent)}
 .welcome h1{margin:4px 0 0;font-size:clamp(1.7rem,4vw,2.15rem)}
 .eyebrow{color:var(--accent);font-weight:700;letter-spacing:.12em;font-size:.75rem;text-transform:uppercase}
 #resume{max-width:46%;padding:10px 15px;background:var(--panel);border:1px solid var(--line);border-radius:12px;font-size:.95rem}
-.resource-heading{margin:24px 0 14px}
+.resource-heading{margin:0 0 14px}
+#upcoming-assignments{border-top:1px solid var(--line)}
+#upcoming-assignments .sample{padding:0 19px 14px}
+#upcoming-assignments summary:focus-visible{outline-offset:-3px}
 .quick-links{margin-top:0}
 .assignment-link:after{content:"›";margin-left:auto;color:var(--muted);font-size:1.25rem}
 .assignment-link{padding-block:12px}
