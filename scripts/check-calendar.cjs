@@ -280,6 +280,7 @@ async function january(browser, url, capture) {
       await p.keyboard.press('Enter');
       const dialog = p.getByRole('dialog',{name:'Version history'});
       assert.deepEqual(await dialog.locator('li').allInnerTexts(),[
+        'v14.4 · Moved the Spring 2027 calendar PDF to Google Drive and verified guest access to linked course files.',
         'v14.3 · Added expandable Review history to lessons, questions, flashcards, and Arcade practice. Moved search above Study dashboard.',
         'v14.2 · Search and study improvements',
         'v14.1 · Calendar improvements'

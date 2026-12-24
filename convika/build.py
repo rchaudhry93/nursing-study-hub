@@ -175,7 +175,7 @@ class PublishBuild:
             markup,
             '<h1 id="course-documents-title" tabindex="-1">Course documents</h1>',
             '<h1 id="course-documents-title" tabindex="-1">Course documents</h1>'
-            '<p class="drive-access">Course files use your Google Drive permissions. '
+            '<p class="drive-access">Course files open in Google Drive without a Google sign-in. '
             f'<a href="{html.escape(self.links["."])}" target="_blank" rel="noopener">'
             'Open the Nursing Study Hub folder in Drive</a>.</p>',
         )
