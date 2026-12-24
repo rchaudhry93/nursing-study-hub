@@ -280,6 +280,7 @@ async function january(browser, url, capture) {
       await p.keyboard.press('Enter');
       const dialog = p.getByRole('dialog',{name:'Version history'});
       assert.deepEqual(await dialog.locator('li').allInnerTexts(),[
+        'v14.3 · Added expandable Review history to lessons, questions, flashcards, and Arcade practice. Moved search above Study dashboard.',
         'v14.2 · Search and study improvements',
         'v14.1 · Calendar improvements'
       ]);
@@ -355,8 +356,10 @@ async function planning(browser, url, capture) {
     await p.setViewportSize({width,height:width === 1280 ? 940 : 844});
     await fits(p);
     assert(await mini.evaluate(n => n.previousElementSibling.matches('.welcome') &&
-      n.nextElementSibling.matches('.home-file-search') &&
-      n.getBoundingClientRect().bottom <= n.nextElementSibling.getBoundingClientRect().top));
+      n.previousElementSibling.previousElementSibling.matches('.home-file-search') &&
+      !n.previousElementSibling.querySelector('.eyebrow') &&
+      n.previousElementSibling.previousElementSibling.getBoundingClientRect().bottom <=
+        n.previousElementSibling.getBoundingClientRect().top));
     const rect = await marked.boundingBox();
     assert(rect.width >= 24 && rect.height >= 44);
     if (width === 390) await p.locator('.theme').click();
