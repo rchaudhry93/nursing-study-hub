@@ -56,3 +56,9 @@ python3 convika/check_release.py "$candidate_html" "$previous_production_html" \
 ```
 
 After Cloudflare reports success, run the same command with `--published https://nursing-study-hub-4xx.pages.dev/` to verify the canonical response matches the checked candidate. Keep the previous production HTML for this comparison. Record the verified deployment and rollback reference in the Session Log.
+
+### Course files on Google Drive
+
+Store student-facing course documents, PDFs, and downloadable guides under the linked Nursing Study Hub Drive folder. Before adding a link to a production package, confirm the file inherits **Anyone with the link · Viewer** and opens in a signed-out browser. Keep any materials designated for restricted access outside that public folder and the public search catalog. Keep the original file type when uploading.
+
+Include `convika/_redirects` at the root of every Cloudflare Pages upload so old links to the Spring 2027 calendar PDF still open its Drive copy.
