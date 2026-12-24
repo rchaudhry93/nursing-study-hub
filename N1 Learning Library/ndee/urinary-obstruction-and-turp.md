@@ -2,7 +2,7 @@
 
 [Library index](../README.md) · [Topic map](../topic-map.md)
 
-**Search terms:** renal calculi, kidney stones, BPH, TURP, CBI, tamsulosin, finasteride, hydronephrosis, resectoscope, suprapubic catheter, BPH surgery
+**Search terms:** renal calculi, kidney stones, BPH, TURP, CBI, tamsulosin, finasteride, hydronephrosis, resectoscope, suprapubic catheter, BPH surgery, benign prostatic hyperplasia, continuous bladder irrigation
 
 ## Three liters in the bag. How much came from the kidneys?
 

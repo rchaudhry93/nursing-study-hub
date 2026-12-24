@@ -2,7 +2,7 @@
 
 [Library index](../README.md) · [Topic map](../topic-map.md)
 
-**Search terms:** ABG, PaCO2, HCO3, acidosis, alkalosis, COPD, DKA, respiratory failure, Kussmaul, compensation
+**Search terms:** ABG, PaCO2, HCO3, acidosis, alkalosis, COPD, DKA, respiratory failure, Kussmaul, compensation, arterial blood gas
 
 ## Both patients have a low pH. Watch how they breathe.
 
@@ -27,6 +27,8 @@ Use the reporting lab’s intervals. PaO₂ is the pressure of oxygen dissolved 
 ## Worked example
 
 Mo has pH **7.28**, PaCO₂ **55**, and bicarbonate **25**. Start with the low pH. The high PaCO₂ explains the direction. Shallow breaths and declining alertness fit **respiratory acidosis** from inadequate ventilation. Continue emergency assessment and support. An acceptable saturation on supplemental oxygen can coexist with this gas. [PACU assessment and postoperative complications](../protection-and-regulation/postoperative-priorities.md)
+
+After ventilation support begins, reassess Mo’s breathing rate and depth, work of breathing and alertness. Report changes with the oxygen and ventilation settings. Follow the CO₂ trend using capnography when available and repeat blood gases as indicated. Oxygen saturation reflects oxygenation and cannot confirm that ventilation has cleared the excess CO₂. [Joint ESA/ESICM guideline on perioperative respiratory support](https://pmc.ncbi.nlm.nih.gov/articles/PMC7223056/) [Capnography and ventilation monitoring](https://www.ncbi.nlm.nih.gov/sites/books/NBK482169/)
 
 The patient with diabetes has pH **7.27**, PaCO₂ **25**, and bicarbonate **11**. The pH is again low. Here the low bicarbonate explains the direction. The low PaCO₂ tends to raise pH, so the deep breathing is helping compensate for **metabolic acidosis**. Assess glucose, ketones, perfusion, and electrolytes urgently. If the patient becomes exhausted and CO₂ rises, the loss of compensation is dangerous. [Hypoglycemia, DKA, and HHS](../ndee/hypoglycemia-dka-and-hhs.md)
 

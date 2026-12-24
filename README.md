@@ -4,7 +4,7 @@ An offline N1 nursing dashboard for six lecture units. Open `index.html` in a br
 
 ## Study
 
-- Search lessons and file titles from the dashboard. Press `/` to focus search.
+- Press `/` to search the dashboard for lessons, files, assignments, events, flashcards and practice. Use the arrow keys and Enter to open a result. Course documents searches files only. See [search coverage and release checks](SEARCH.md).
 - Browse 69 lessons with 15 diagrams, or open a unit and choose **Practice this unit**.
 - Review 1,901 flashcards or launch the bundled N1 Arcade. Browser progress is local to the browser and location.
 - Use the light or dark theme. Assignment dates are examples from the Fall 2026 prototype.

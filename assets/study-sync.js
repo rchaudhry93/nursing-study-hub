@@ -1582,30 +1582,66 @@
       return pendingByUser.get(uid);
     }
 
+    function isValidQueuedMutation(item) {
+      if (!item || typeof item !== "object" || typeof item.mutationId !== "string" || !item.mutationId.trim()) {
+        return false;
+      }
+      if (!Number.isFinite(item.clientVersion) || Math.trunc(item.clientVersion) < 1) {
+        return false;
+      }
+      return validateArcadeMutation(item).ok;
+    }
+
     function loadUserQueue(uid) {
       const base = queueKeyFor(uid);
       const prefix = base + ":item:";
+      const ackPrefix = base + ":ack:";
       const merged = new Map(localPending(uid));
       try {
         // v1 arrays are read-only here. Mark individual legacy IDs acknowledged
         // until every item has been accepted, then retire the whole old array.
-        const legacy = JSON.parse(storage.getItem(base) || "[]");
-        for (const item of legacy) {
-          if (!storage.getItem(base + ":ack:" + item.mutationId)) merged.set(item.mutationId, item);
+        const rawLegacy = storage.getItem(base);
+        let hasValidLegacy = false;
+        if (rawLegacy) {
+          const legacy = parseJson(rawLegacy, null);
+          if (Array.isArray(legacy)) {
+            for (const item of legacy) {
+              if (!isValidQueuedMutation(item)) continue;
+              hasValidLegacy = true;
+              if (!storage.getItem(ackPrefix + item.mutationId)) {
+                merged.set(item.mutationId, item);
+              }
+            }
+            if (!hasValidLegacy) {
+              safeStorageRemove(storage, base);
+            }
+          } else {
+            safeStorageRemove(storage, base);
+          }
         }
         const keys = typeof storage.keys === "function" ? storage.keys() :
           Array.from({ length: storage.length }, (_, i) => storage.key(i));
         for (const key of keys) {
-          if (!key?.startsWith(prefix)) continue;
-          const item = JSON.parse(storage.getItem(key));
-          if (item && key === prefix + item.mutationId) merged.set(item.mutationId, item);
+          if (!key) continue;
+          if (!rawLegacy && key.startsWith(ackPrefix)) {
+            safeStorageRemove(storage, key);
+            continue;
+          }
+          if (!key.startsWith(prefix)) continue;
+          const rawItem = storage.getItem(key);
+          const item = parseJson(rawItem, null);
+          if (isValidQueuedMutation(item) && key === prefix + item.mutationId) {
+            merged.set(item.mutationId, item);
+          } else {
+            safeStorageRemove(storage, key);
+          }
         }
         storageErrors.delete(uid);
       } catch {
         storageErrors.add(uid);
       }
-      return [...merged.values()].filter(item => !acknowledged.has(base + ":" + item.mutationId))
-        .sort((a, b) => a.clientVersion - b.clientVersion);
+      return [...merged.values()].filter(item => isValidQueuedMutation(item) && !acknowledged.has(base + ":" + item.mutationId))
+        .sort((a, b) => a.clientVersion - b.clientVersion || String(a.mutationId).localeCompare(String(b.mutationId)));
     }
 
     function removeMutationFromUserQueue(uid, id) {
@@ -1614,11 +1650,19 @@
       acknowledged.add(base + ":" + id);
       safeStorageRemove(storage, base + ":item:" + id);
       const legacy = parseJson(safeStorageGet(storage, base), []);
-      if (!Array.isArray(legacy) || !legacy.some(item => item.mutationId === id)) return;
+      if (!Array.isArray(legacy) || !legacy.some(item => item && item.mutationId === id)) return;
       safeStorageSet(storage, base + ":ack:" + id, "1");
-      if (legacy.every(item => safeStorageGet(storage, base + ":ack:" + item.mutationId)) &&
-          safeStorageRemove(storage, base)) {
-        for (const item of legacy) safeStorageRemove(storage, base + ":ack:" + item.mutationId);
+      const allAcked = legacy.every(item =>
+        !isValidQueuedMutation(item) ||
+        acknowledged.has(base + ":" + item.mutationId) ||
+        Boolean(safeStorageGet(storage, base + ":ack:" + item.mutationId))
+      );
+      if (allAcked && safeStorageRemove(storage, base)) {
+        for (const item of legacy) {
+          if (item && typeof item.mutationId === "string") {
+            safeStorageRemove(storage, base + ":ack:" + item.mutationId);
+          }
+        }
       }
     }
 

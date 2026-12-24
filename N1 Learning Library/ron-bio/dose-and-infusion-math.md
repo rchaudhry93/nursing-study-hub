@@ -38,7 +38,12 @@ For decimal dose answers, the **N1 math packet** asks you to round to tenths, or
 
 ## Check the result before it reaches the patient
 
-Say the result with its unit and time basis, such as “160 milligrams per dose.” Translate it to the amount the device can deliver. Then work backward to the daily total. Confirm the prescribed route, concentration, safe range and maximum, rounding rule, and required checks independently of the arithmetic.
+1. Match the patient’s weight unit to the order and confirm whether the dose is per dose or per day. Check the safe range and maximum.
+2. Calculate using the actual concentration and match the final unit to the device, such as mL for an oral syringe or mL/hr for a pump.
+3. Work backward from the measured volume or programmed rate to the ordered dose. Verify the rounding rule and the device precision.
+4. Use a leading zero for doses below one and omit trailing zeros in medication doses. Complete the checks required by local policy before administering.
+
+Practice oral-liquid, weight-based and infusion calculations in the [N2 Dosage Math Studio](../../assets/arcade.html#n2-math).
 
 ## Self-check
 
@@ -80,6 +85,7 @@ For the pump, 75 minutes is 1.25 hours. Divide 150 mL by 1.25 hours to get **120
 ## Course sources and references
 
 - Group review — August 25 dosage example, P&R remediation sheet pages 1–2 and RON applied care question 29. These are new arithmetic exercises.
+- [ISMP list of error-prone abbreviations and dose designations](https://www.ismp.org/system/files/resources/2024-04/ISMP_ErrorProneAbbreviation_List.pdf#page=3).
 - [N1 math packet, practice rules and unit conversions](../../resources/unsorted/RNSG%201523%20Lecture/Math/FA24%20N1%20Math%20Packet%20Rules%20Practice.docx).
 
 ## Related lessons

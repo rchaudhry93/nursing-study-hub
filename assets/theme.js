@@ -11,6 +11,15 @@ themeToggle.addEventListener('click', () => {
   try { localStorage.setItem('n1-light', light ? 'yes' : 'no'); } catch {}
 });
 
+document.querySelectorAll('.skip-link').forEach(link => {
+  link.addEventListener('click', event => {
+    const target = document.querySelector(link.getAttribute('href') || '');
+    if (!target) return;
+    event.preventDefault();
+    target.focus();
+  });
+});
+
 // Use local scrolling so section jumps never replace the Hub's route.
 for (const reader of document.querySelectorAll('.reader main, .library-reader')) {
   if (!reader.querySelector('nav[aria-label="Lesson navigation"]')) continue;
@@ -67,3 +76,19 @@ try {
     }
   }
 } catch {}
+
+// Link by heading text so reordering a lesson keeps section links valid.
+function focusSection(reader, title) {
+  if (!title) return;
+  const heading = [...reader.querySelectorAll('h2')].find(h => h.textContent.trim() === title);
+  if (!heading) return;
+  heading.tabIndex = -1;
+  heading.focus({preventScroll:true});
+  heading.scrollIntoView({block:'start'});
+}
+if (document.querySelector('.reader main')) {
+  const jump = () => focusSection(document.querySelector('.reader main'),
+    new URLSearchParams(location.hash.slice(1)).get('section'));
+  window.addEventListener('hashchange', jump);
+  jump();
+}

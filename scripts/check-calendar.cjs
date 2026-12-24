@@ -279,7 +279,10 @@ async function january(browser, url, capture) {
       assert(await history.evaluate(n=>n.matches(':focus-visible')));
       await p.keyboard.press('Enter');
       const dialog = p.getByRole('dialog',{name:'Version history'});
-      assert.match(await dialog.locator('li').first().innerText(),/v14\.1 · Calendar improvements/);
+      assert.deepEqual(await dialog.locator('li').allInnerTexts(),[
+        'v14.2 · Search and study improvements',
+        'v14.1 · Calendar improvements'
+      ]);
       await p.keyboard.press(width===1280?'Escape':'Enter');
       await dialog.waitFor({state:'hidden'});
       assert(await history.evaluate(n=>n===document.activeElement));

@@ -2,7 +2,7 @@
 
 [Library index](../README.md) · [Topic map](../topic-map.md)
 
-**Search terms:** handoff, telephone order, read-back, MAR, EHR, nursing informatics, teach-back, assertive, ISBARR, closed loop, consult, referral, incivility, lateral violence
+**Search terms:** handoff, telephone order, read-back, MAR, EHR, nursing informatics, teach-back, assertive, ISBARR, closed loop, consult, referral, incivility, lateral violence, handoff report
 
 ## “I don’t think I can do this.”
 

@@ -2,7 +2,7 @@
 
 [Library index](../README.md) · [Topic map](../topic-map.md)
 
-**Search terms:** medications, pharmacology, LPE, medication pass, amoxicillin, Amoxil, amoxicillin clavulanate, Augmentin, erythromycin, penicillin, beta lactam, allergy, anaphylaxis, QT prolongation, suspension, oral syringe, lisinopril, aspirin, captopril, metoprolol, acetaminophen
+**Search terms:** medications, pharmacology, LPE, medication pass, amoxicillin, Amoxil, amoxicillin clavulanate, Augmentin, erythromycin, penicillin, beta lactam, allergy, anaphylaxis, QT prolongation, suspension, oral syringe, lisinopril, aspirin, captopril, metoprolol, acetaminophen, medication rights, rights of medication administration
 
 [Medication section](../medications.md)
 
@@ -42,6 +42,8 @@ Rehearse the five medication rights. Check the **right patient** with two identi
 ## Back to the barcode check
 
 Tell the patient what you heard about the previous reaction and that you’re checking the ingredients with the prescriber and pharmacy. Record the reaction history, what was deferred, and the updated plan. Ask the patient to show you which label they’ll read and what reaction they’ll report if symptoms develop. [CDC antibiotic safety](https://www.cdc.gov/antibiotic-use/about/)
+
+For a concentration change, practice converting the order from mg to mL in the [Dosage Math Studio setup exercises](../../assets/arcade.html#n2-setup).
 
 ## Self-check
 

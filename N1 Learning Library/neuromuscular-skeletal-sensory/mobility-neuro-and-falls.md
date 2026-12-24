@@ -2,7 +2,7 @@
 
 [Library index](../README.md) · [Topic map](../topic-map.md)
 
-**Search terms:** Katz ADL, Banner, BMAT, Morse, Hendrich II, Johns Hopkins, gait belt, ROM, six Ps, Morse versus Braden, toileting, orthostasis
+**Search terms:** Katz ADL, Banner, BMAT, Morse, Hendrich II, Johns Hopkins, gait belt, ROM, six Ps, Morse versus Braden, toileting, orthostasis, compartment syndrome, neurovascular 6 Ps
 
 ## “I just need to get to the bathroom.”
 

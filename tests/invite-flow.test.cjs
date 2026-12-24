@@ -1141,3 +1141,196 @@ test("SDK notifications leave the auth lock before session reads and ignore obso
   assert.equal(env.calls.fetchArcadeProgress,1);
   ctrl.destroy();
 });
+
+test("account-ui.js recovery dialog stays closed and preserves feedback across unrelated emits", async () => {
+  const userA = { id: "aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa", email: "student-a@example.invalid" };
+  const { loc, hist } = createMockLocationAndHistory("https://staging.example.invalid/hub/#dashboard");
+  const env = createMockSupabaseEnv({
+    recovery: { user: userA },
+    updateUserImpl: () => ({ error: { message: "Password needs more complexity." } })
+  });
+
+  function createMockElement(tagName, id) {
+    const listeners = new Map();
+    return {
+      tagName: tagName.toUpperCase(),
+      id: id || "",
+      className: "",
+      innerHTML: "",
+      textContent: "",
+      title: "",
+      hidden: false,
+      open: false,
+      isConnected: true,
+      dataset: {},
+      focusedCount: 0,
+      focus() { this.focusedCount++; mockDocument.activeElement = this; },
+      contains(other) { return other === dialogBody; },
+      setAttribute(k) { if (k === "open") this.open = true; },
+      removeAttribute(k) { if (k === "open") this.open = false; },
+      showModal() { this.open = true; },
+      close() {
+        this.open = false;
+        for (const fn of listeners.get("close") || []) fn();
+      },
+      appendChild(child) { return child; },
+      prepend(child) { return child; },
+      querySelector(sel) { return sel === "#nsh-account-dialog-body" ? dialogBody : null; },
+      addEventListener(type, fn) {
+        if (!listeners.has(type)) listeners.set(type, []);
+        listeners.get(type).push(fn);
+      },
+      async dispatch(type, event) {
+        for (const fn of listeners.get(type) || []) await fn(event);
+      }
+    };
+  }
+
+  const trigger = createMockElement("button", "account-trigger");
+  const banner = createMockElement("div", "sync-banner");
+  const dialogBody = createMockElement("div", "nsh-account-dialog-body");
+  let createdDialog = null;
+
+  const mockDocument = {
+    activeElement: null,
+    body: createMockElement("body"),
+    getElementById(id) {
+      if (id === "account-trigger") return trigger;
+      if (id === "sync-banner") return banner;
+      if (id === "nsh-account-dialog") return createdDialog;
+      if (id === "nsh-account-dialog-body") return dialogBody;
+      return null;
+    },
+    querySelector() { return null; },
+    createElement(tag) {
+      const el = createMockElement(tag);
+      if (tag === "dialog") createdDialog = el;
+      return el;
+    }
+  };
+
+  const sandbox = {
+    NSHStudySync: Sync,
+    __NSH_TEST_ADAPTER__: env.adapter,
+    location: loc,
+    history: hist,
+    localStorage: createMemoryStorage(),
+    document: mockDocument
+  };
+  sandbox.window = sandbox;
+  sandbox.globalThis = sandbox;
+
+  const uiCode = fs.readFileSync(path.join(__dirname, "..", "assets", "account-ui.js"), "utf8");
+  vm.runInNewContext(uiCode, sandbox, { filename: "assets/account-ui.js" });
+  await new Promise((resolve) => setTimeout(resolve, 10));
+
+  assert.equal(createdDialog.open, true, "recovery transition opens dialog once");
+  await dialogBody.dispatch("submit", {
+    target: {
+      id: "nsh-recovery-form",
+      elements: {
+        password: { value: "WeakPass1" },
+        confirm: { value: "WeakPass1" }
+      }
+    },
+    preventDefault() {}
+  });
+  assert.equal(dialogBody.innerHTML.includes("Password needs more complexity."), true);
+  assert.match(dialogBody.innerHTML, /role="alert"/);
+
+  // Unrelated state emit while open must preserve feedback
+  sandbox.NSHAccountUI.controller.setExternalGuestSnapshot({ version: 2, missed: ["cases-lunch-is-untouched"], practiced: [], mastered: [], "flagged-rounds": [] });
+  assert.equal(dialogBody.innerHTML.includes("Password needs more complexity."), true, "feedback must survive unrelated state emit");
+
+  // Closing the dialog must not be undone by an unrelated state emit
+  createdDialog.close();
+  sandbox.NSHAccountUI.controller.setExternalGuestSnapshot({ version: 2, missed: [], practiced: ["cases-lunch-is-untouched"], mastered: [], "flagged-rounds": [] });
+  assert.equal(createdDialog.open, false, "closed recovery dialog must not be reopened by unrelated state emit");
+
+  // Custom opener focus return (e.g. embedded #arcade-frame or #sync-banner button)
+  const arcadeFrame = createMockElement("iframe", "arcade-frame");
+  sandbox.NSHAccountUI.openDialog({ opener: arcadeFrame });
+  assert.equal(createdDialog.open, true);
+  createdDialog.close();
+  assert.equal(arcadeFrame.focusedCount, 1, "closing dialog opened from iframe returns focus to iframe");
+});
+
+test("account-ui.js scrubs expired non-invite password recovery error redirects before init and opens forgot-password alert", async () => {
+  const { loc, hist, historyCalls } = createMockLocationAndHistory(
+    "https://staging.example.invalid/hub/#error=access_denied&error_code=otp_expired&error_description=Email+link+is+invalid+or+has+expired"
+  );
+  let initSawCleanHash = null;
+  const baseEnv = createMockSupabaseEnv();
+  const origInit = baseEnv.adapter.init;
+  baseEnv.adapter.init = async () => {
+    initSawCleanHash = loc.hash;
+    return origInit();
+  };
+
+  function makeEl(tag, id = "") {
+    const listeners = new Map();
+    return {
+      tagName: tag.toUpperCase(),
+      id,
+      innerHTML: "",
+      hidden: false,
+      open: false,
+      isConnected: true,
+      dataset: {},
+      focus() {},
+      contains() { return false; },
+      setAttribute(k) { if (k === "open") this.open = true; },
+      removeAttribute(k) { if (k === "open") this.open = false; },
+      showModal() { this.open = true; },
+      close() { this.open = false; for (const fn of listeners.get("close") || []) fn(); },
+      appendChild(c) { return c; },
+      prepend(c) { return c; },
+      querySelector(sel) { return sel === "#nsh-account-dialog-body" ? dialogBody : null; },
+      addEventListener(type, fn) { if (!listeners.has(type)) listeners.set(type, []); listeners.get(type).push(fn); },
+    };
+  }
+  const trigger = makeEl("button", "account-trigger");
+  const banner = makeEl("div", "sync-banner");
+  const dialogBody = makeEl("div", "nsh-account-dialog-body");
+  let createdDialog = null;
+  const mockDocument = {
+    activeElement: null,
+    body: makeEl("body"),
+    getElementById(id) {
+      if (id === "account-trigger") return trigger;
+      if (id === "sync-banner") return banner;
+      if (id === "nsh-account-dialog") return createdDialog;
+      if (id === "nsh-account-dialog-body") return dialogBody;
+      return null;
+    },
+    querySelector() { return null; },
+    createElement(tag) { const el = makeEl(tag); if (tag === "dialog") createdDialog = el; return el; },
+  };
+  const sandbox = {
+    NSHStudySync: Sync,
+    __NSH_TEST_ADAPTER__: baseEnv.adapter,
+    location: loc,
+    history: hist,
+    localStorage: createMemoryStorage(),
+    document: mockDocument,
+  };
+  sandbox.window = sandbox;
+  sandbox.globalThis = sandbox;
+  const uiCode = fs.readFileSync(path.join(__dirname, "..", "assets", "account-ui.js"), "utf8");
+  vm.runInNewContext(uiCode, sandbox, { filename: "assets/account-ui.js" });
+  await new Promise(resolve => setTimeout(resolve, 10));
+
+  assert.equal(initSawCleanHash, "", "error hash scrubbed BEFORE adapter.init()");
+  assert.ok(historyCalls.length >= 1);
+  assert.equal(createdDialog.open, true, "dialog auto-opens on expired recovery redirect");
+  assert.match(dialogBody.innerHTML, /id="nsh-forgot-form"/, "opens directly on forgot-password form");
+  assert.match(dialogBody.innerHTML, /role="alert"/, "renders accessible error alert");
+  assert.match(dialogBody.innerHTML, /password reset link has expired/i);
+});
+
+test("Hub and Arcade HTML declare document-level no-referrer meta policy", () => {
+  for (const relPath of ["Nursing_Study_Hub_Layout_Revised.html", path.join("assets", "arcade.html")]) {
+    const html = fs.readFileSync(path.join(__dirname, "..", relPath), "utf8");
+    assert.match(html, /<meta\s+name="referrer"\s+content="no-referrer"\s*>/i, `${relPath} must declare no-referrer meta`);
+  }
+});

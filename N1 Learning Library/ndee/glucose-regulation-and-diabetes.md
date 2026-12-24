@@ -2,7 +2,7 @@
 
 [Library index](../README.md) · [Topic map](../topic-map.md)
 
-**Search terms:** type 1, type 2, prediabetes, insulin resistance, metabolic syndrome, polyuria polydipsia polyphagia, A1c, OGTT, AC HS, metabolic syndrome criteria, fasting, postprandial, waist circumference
+**Search terms:** type 1, type 2, prediabetes, insulin resistance, metabolic syndrome, polyuria polydipsia polyphagia, A1c, OGTT, AC HS, metabolic syndrome criteria, fasting, postprandial, waist circumference, HbA1c, hemoglobin A1c, glycated hemoglobin
 
 ## Hungry, thirsty, and losing weight
 

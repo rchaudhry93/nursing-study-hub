@@ -2,7 +2,7 @@
 
 [Library index](../README.md) · [Topic map](../topic-map.md)
 
-**Search terms:** oxygenation, gas exchange, V/Q, hypoxia, hypoxemia, lung sounds, crackles, rhonchi, stridor, Cheyne-Stokes, stertor, cyanosis, clubbing, dead space, shunt
+**Search terms:** oxygenation, gas exchange, V/Q, hypoxia, hypoxemia, lung sounds, crackles, rhonchi, stridor, Cheyne-Stokes, stertor, cyanosis, clubbing, dead space, shunt, SpO2, pulse oximetry, oxygen saturation
 
 ## Kira’s saturation reads 96%. Count the breaths.
 
@@ -53,6 +53,13 @@ Consider two calls. “The saturation is 88% on room air after walking.” “Th
 At the bedside, assess the patient while checking the signal and the oxygen path from source to face. A displaced cannula can change the delivered oxygen even when the flowmeter has not moved. Compare effort, depth, speech and alertness. Escalate deterioration without waiting for a perfect reading.
 
 Now listen to matching places on the right and left. A loud, hollow sound over the trachea is expected. Hearing a similar sound over a peripheral area that normally sounds soft can mean sound is traveling through unusually dense lung tissue. Describe the location and change. A label alone loses that information.
+
+| Step | Example of a cue that shifts the assessment |
+| --- | --- |
+| Ventilation | Slow, shallow breaths and increasing drowsiness raise concern for inadequate CO₂ clearance. |
+| Diffusion | New crackles and falling oxygen saturation after IV fluid raise concern for impaired gas exchange. |
+| Transport | A patient with marked anemia can have a normal saturation and still carry less oxygen in the blood. |
+| Perfusion | A pulmonary embolism can leave ventilated alveoli without enough blood flow. Low systemic flow can reduce oxygen delivery to tissues. |
 
 ## Worked example — after IV fluid, breathing is fast and the bases crackle
 

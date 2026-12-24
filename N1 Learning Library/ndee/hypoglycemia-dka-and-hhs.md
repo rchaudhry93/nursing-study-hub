@@ -2,7 +2,7 @@
 
 [Library index](../README.md) · [Topic map](../topic-map.md)
 
-**Search terms:** low blood sugar, 15-15 rule, glucagon, ketoacidosis, Kussmaul, hyperosmolar, sick days, asymptomatic low, fruity breath, SGLT2, euglycemic DKA
+**Search terms:** low blood sugar, 15-15 rule, glucagon, ketoacidosis, Kussmaul, hyperosmolar, sick days, asymptomatic low, fruity breath, SGLT2, euglycemic DKA, rule of 15
 
 ## Two patients, the same question
 

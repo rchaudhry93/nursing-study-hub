@@ -24,7 +24,7 @@ A sustained rise in basal temperature can suggest ovulation has already occurred
 
 ## What changes when the goal becomes pregnancy?
 
-Review folic acid before conception because early development begins before many missed periods. Review medicines, chronic disease control, vaccines, substance exposures, and family history. Offer voluntary carrier screening and genetic counseling. Ask the patient to explain their chosen plan and when to seek help. [Inheritance patterns and pregnancy probabilities](inheritance-patterns.md)
+For people who could become pregnant, the CDC recommends **400 mcg of folic acid daily**, starting before conception. A previous pregnancy affected by a neural tube defect or another high-risk history calls for an individualized plan with the clinician. Review medicines, chronic disease control, vaccines, substance exposures, and family history. Offer voluntary carrier screening and genetic counseling. Ask the patient to explain their chosen plan and when to seek help. [Inheritance patterns and pregnancy probabilities](inheritance-patterns.md)
 
 ## What should the patient remember three months from now?
 
@@ -80,6 +80,7 @@ The overnight gap exceeds the interval used for this method. Think of the [order
 - [CDC, lactational amenorrhea criteria and feeding intervals](https://www.cdc.gov/contraception/hcp/usmec/lactational-amenorrhea-method.html).
 - Pages 21–22, instructor discussion of breastfeeding frequency. Pages 21–26, condom use and dual protection. [Maternity Day 1.pdf](../../resources/maternal-newborn-reproduction/transcripts/Maternity%20Day%201.pdf).
 - Pages 28–30, lactational amenorrhea and feeding intervals. PDF pages 27–48, methods, preconception and genetics. [_N1_day1-complete.pdf](../../resources/maternal-newborn-reproduction/_N1_day1-complete.pdf).
+- [CDC folic acid guidance for clinicians](https://www.cdc.gov/folic-acid/hcp/clinical-overview/index.html).
 - Course method comparison. [Contraceptives study tool.pdf](../../resources/maternal-newborn-reproduction/Contraceptives%20study%20tool.pdf).
 
 ## Related lessons

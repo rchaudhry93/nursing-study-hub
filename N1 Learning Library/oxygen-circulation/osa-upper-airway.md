@@ -32,7 +32,7 @@ Think of the [wheeze that faded as airflow fell](lung-sounds.md). Snoring also n
 
 A child who snored before tonsil surgery now keeps swallowing while resting. The parent thinks the throat is sore. You see pallor and a rising pulse. Why would you worry even if the child spits out no blood?
 
-Blood can trickle down the back of the throat and be swallowed. The pulse may be rising to compensate for blood loss. Assess airway and circulation and urgently alert the surgical or emergency team. [Children’s Hospital of Philadelphia post-tonsillectomy bleeding pathway](https://www.chop.edu/clinical-pathway/postoperative-tonsillectomy-adenoidectomy-bleed-clinical-pathway)
+Blood can trickle down the back of the throat and be swallowed. The pulse may be rising to compensate for blood loss. Assess airway and circulation and urgently alert the surgical or emergency team. Keep the child NPO while awaiting the team. Recheck breathing, pulse, blood pressure, capillary refill, alertness and swallowing frequency so you can report any deterioration. [Perth Children’s Hospital hemorrhage guideline](https://pch.health.wa.gov.au/For-health-professionals/Emergency-Department-Guidelines/Post-tonsillectomy-haemorrhage) [Children’s Hospital of Philadelphia post-tonsillectomy bleeding pathway](https://www.chop.edu/clinical-pathway/postoperative-tonsillectomy-adenoidectomy-bleed-clinical-pathway)
 
 ## How does a sore throat change the airway assessment?
 

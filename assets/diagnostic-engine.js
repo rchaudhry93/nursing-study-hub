@@ -641,7 +641,15 @@
 
     for (let idx = 0; idx < order.length; idx++) {
       const qid = order[idx];
-      const storedReview = hasEmbeddedReview ? snap.itemReviewSnapshots[qid] : null;
+      const storedReviewRaw = hasEmbeddedReview ? snap.itemReviewSnapshots[qid] : null;
+      const storedReview =
+        storedReviewRaw &&
+        typeof storedReviewRaw === "object" &&
+        Array.isArray(storedReviewRaw.choices) &&
+        storedReviewRaw.rationales &&
+        typeof storedReviewRaw.rationales === "object"
+          ? storedReviewRaw
+          : null;
       const storedResult = (snap.itemResults && snap.itemResults[qid]) || null;
 
       if (storedReview) {
@@ -897,12 +905,32 @@
       if (bank && d.assessmentId && d.assessmentId !== bank.assessmentId) {
         return null;
       }
+      let sanitizedResponses = d.responses;
+      let sanitizedFlags = Array.isArray(d.flaggedIds)
+        ? d.flaggedIds.filter((id) => typeof id === "string")
+        : [];
       if (bank && Array.isArray(bank.items)) {
-        const validIds = new Set(bank.items.map((it) => it.id));
-        if (!d.questionOrder.every((id) => typeof id === "string" && validIds.has(id))) {
+        const itemsById = new Map(bank.items.map((it) => [it.id, it]));
+        if (!d.questionOrder.every((id) => typeof id === "string" && itemsById.has(id))) {
           addNotice("Ignored an outdated or incomplete diagnostic draft. Saved completed results are unaffected.");
           return null;
         }
+        const cleanResp = {};
+        let droppedInvalidChoices = 0;
+        for (const [qid, choiceId] of Object.entries(d.responses)) {
+          const item = itemsById.get(qid);
+          if (!item || typeof choiceId !== "string") continue;
+          if (item.choices.some((c) => c.id === choiceId)) {
+            cleanResp[qid] = choiceId;
+          } else if (choiceId.length > 0) {
+            droppedInvalidChoices++;
+          }
+        }
+        if (droppedInvalidChoices > 0) {
+          addNotice("Ignored unrecognized answer selections in your saved diagnostic draft.");
+        }
+        sanitizedResponses = cleanResp;
+        sanitizedFlags = Array.from(new Set(sanitizedFlags.filter((id) => itemsById.has(id))));
       }
       return {
         schemaVersion: SCHEMA_VERSION,
@@ -915,8 +943,8 @@
         updatedAt: d.updatedAt || new Date().toISOString(),
         currentIndex: Number.isInteger(d.currentIndex) && d.currentIndex >= 0 ? d.currentIndex : 0,
         questionOrder: d.questionOrder,
-        responses: d.responses,
-        flaggedIds: Array.isArray(d.flaggedIds) ? d.flaggedIds : [],
+        responses: sanitizedResponses,
+        flaggedIds: sanitizedFlags,
       };
     }
 
@@ -1002,7 +1030,13 @@
     function loadFlags() {
       const raw = safeGet(STORAGE_KEYS.flags);
       const parsed = parseVersioned(raw, "diagnostic question flags");
-      if (!parsed.ok || !parsed.value || typeof parsed.value.flags !== "object" || parsed.value.flags === null) {
+      if (
+        !parsed.ok ||
+        !parsed.value ||
+        typeof parsed.value.flags !== "object" ||
+        parsed.value.flags === null ||
+        Array.isArray(parsed.value.flags)
+      ) {
         return {};
       }
       return { ...parsed.value.flags };

@@ -149,6 +149,8 @@
     return parts.join("");
   }
 
+  let lastDialogOpener = null;
+
   function ensureDialog() {
     let dialog = document.getElementById("nsh-account-dialog");
     if (dialog) return dialog;
@@ -166,6 +168,14 @@
     dialog.addEventListener("click", (event) => {
       if (event.target === dialog) dialog.close();
       if (event.target.closest("[data-nsh-close]")) dialog.close();
+    });
+    dialog.addEventListener("close", () => {
+      const opener = lastDialogOpener && lastDialogOpener.isConnected !== false ? lastDialogOpener : null;
+      lastDialogOpener = null;
+      const returnBtn = opener || document.getElementById("account-trigger") || document.getElementById("account-button");
+      if (returnBtn && typeof returnBtn.focus === "function") {
+        returnBtn.focus({ preventScroll: true });
+      }
     });
     return dialog;
   }
@@ -250,7 +260,7 @@
     }
     if (banner) {
       banner.addEventListener("click", (event) => {
-        const openBtn = event.target.closest("[data-nsh-open-account]");
+          const openBtn = event.target.closest("[data-nsh-open-account]");
         if (openBtn) {
           bridge.sendCommand("open-account");
           return;
@@ -339,10 +349,35 @@
   let lastUserId = null;
   let lastInviteConflict = false;
 
-  function renderDialog() {
+  function focusDialogContent(reason) {
+    if (!dialog.open || dialogBusy || typeof dialogBody.querySelector !== "function") return;
+    if (reason === "feedback-error") {
+      const alertEl = dialogBody.querySelector('.nsh-feedback[role="alert"]');
+      if (alertEl && typeof alertEl.focus === "function") {
+        alertEl.focus({ preventScroll: true });
+        return;
+      }
+    }
+    const first = dialogBody.querySelector("input:not([disabled]), button:not([disabled]), [tabindex='-1']");
+    if (first && typeof first.focus === "function") {
+      first.focus({ preventScroll: true });
+    }
+  }
+
+  function renderDialog(focusReason) {
+    if (typeof dialogBody.setAttribute === "function") {
+      dialogBody.setAttribute("aria-busy", String(Boolean(dialogBusy)));
+    }
+    renderDialogContent();
+    if (focusReason) focusDialogContent(focusReason);
+  }
+
+  function renderDialogContent() {
     const state = controller.getState();
+    const feedbackRole = dialogFeedback?.tone === "bad" ? "alert" : "status";
+    const feedbackFocusAttr = dialogFeedback?.tone === "bad" ? ' tabindex="-1"' : "";
     const feedbackHtml = dialogFeedback
-      ? `<p class="nsh-feedback nsh-tone-${escapeHtml(dialogFeedback.tone)}" role="status">${escapeHtml(dialogFeedback.text)}</p>`
+      ? `<p class="nsh-feedback nsh-tone-${escapeHtml(dialogFeedback.tone)}" role="${feedbackRole}"${feedbackFocusAttr}>${escapeHtml(dialogFeedback.text)}</p>`
       : "";
 
     if (state.authStatus === "unavailable") {
@@ -518,7 +553,14 @@
   }
 
   function openDialog(openOpts) {
-    const optsOpen = openOpts || {};
+    const isPlainOpts = Boolean(openOpts && typeof openOpts === "object" && !("preventDefault" in openOpts));
+    const optsOpen = isPlainOpts ? openOpts : {};
+    if (!dialog.open) {
+      const active = document.activeElement;
+      const activeValid = active && active !== document.body && active !== dialog &&
+        !(typeof dialog.contains === "function" && dialog.contains(active));
+      lastDialogOpener = optsOpen.opener || (openOpts && openOpts.currentTarget) || (activeValid ? active : null);
+    }
     if (!optsOpen.preserveFeedback) {
       dialogFeedback = null;
     }
@@ -530,6 +572,7 @@
     }
     renderDialog();
     showDialogSafe(dialog);
+    focusDialogContent(dialogFeedback?.tone === "bad" ? "feedback-error" : "view");
   }
 
   dialogBody.addEventListener("click", async (event) => {
@@ -537,7 +580,7 @@
     if (viewBtn) {
       dialogFeedback = null;
       dialogView = viewBtn.dataset.nshView;
-      renderDialog();
+      renderDialog("view");
       return;
     }
     const actionBtn = event.target.closest("[data-nsh-dialog-action]");
@@ -591,7 +634,7 @@
       }
     } finally {
       dialogBusy = false;
-      renderDialog();
+      renderDialog(dialogFeedback?.tone === "bad" ? "feedback-error" : "view");
     }
   });
 
@@ -704,7 +747,7 @@
       }
     } finally {
       dialogBusy = false;
-      renderDialog();
+      renderDialog(dialogFeedback?.tone === "bad" ? "feedback-error" : "view");
     }
   });
 
@@ -714,8 +757,9 @@
 
   if (banner) {
     banner.addEventListener("click", async (event) => {
-      if (event.target.closest("[data-nsh-open-account]")) {
-        openDialog();
+      const openBtn = event.target.closest("[data-nsh-open-account]");
+      if (openBtn) {
+        openDialog({ opener: openBtn });
         return;
       }
       const btn = event.target.closest("[data-nsh-action]");
@@ -779,8 +823,8 @@
       banner.hidden = !markup;
     }
 
-    if (state.authStatus === "recovery") {
-      openDialog();
+    if (state.authStatus === "recovery" && prevAuthStatus !== "recovery") {
+      openDialog({ preserveFeedback: Boolean(dialogFeedback) });
     } else if (state.authStatus === "invite-confirm" && prevAuthStatus !== "invite-confirm") {
       openDialog({ preserveFeedback: Boolean(dialogFeedback) });
     } else if (state.authStatus === "invite-password" && prevAuthStatus !== "invite-password") {
@@ -804,9 +848,70 @@
       win: root,
       frame,
       controller,
-      onOpenAccount: openDialog
+      onOpenAccount: () => openDialog({ opener: frame })
     });
     return parentBridge;
+  }
+
+  function consumeNonInviteAuthErrorUrl(loc, hist) {
+    if (!loc) return "";
+    const decodePart = (s) => {
+      try {
+        return decodeURIComponent(String(s || "").replace(/\+/g, " "));
+      } catch {
+        return String(s || "");
+      }
+    };
+    const scrubContainer = (raw, prefix) => {
+      if (typeof raw !== "string" || !raw.startsWith(prefix) || !raw.includes("=")) {
+        return { matched: false, cleaned: raw || "", message: "" };
+      }
+      const pairs = raw.slice(1).split("&").filter(Boolean).map((entry) => {
+        const eq = entry.indexOf("=");
+        return eq === -1
+          ? { raw: entry, key: decodePart(entry), val: "" }
+          : { raw: entry, key: decodePart(entry.slice(0, eq)), val: decodePart(entry.slice(eq + 1)) };
+      });
+      const getParam = (name) => {
+        const hit = pairs.find((p) => p.key === name);
+        return hit ? hit.val : "";
+      };
+      const hasParam = (name) => pairs.some((p) => p.key === name);
+      const type = String(getParam("type") || "").trim().toLowerCase();
+      if (type === "invite" || hasParam("invite_token_hash")) {
+        return { matched: false, cleaned: raw, message: "" };
+      }
+      const errCode = String(getParam("error_code") || "").trim().toLowerCase();
+      const errName = String(getParam("error") || "").trim().toLowerCase();
+      const isAuthErr = Boolean(
+        errCode === "otp_expired" ||
+        errCode === "otp_disabled" ||
+        errCode === "flow_state_expired" ||
+        errCode === "flow_state_not_found" ||
+        errCode === "bad_code_verifier" ||
+        (type === "recovery" && (errName || errCode)) ||
+        (errName === "access_denied" && hasParam("error_description"))
+      );
+      if (!isAuthErr) return { matched: false, cleaned: raw, message: "" };
+      const drop = new Set(["error", "error_code", "error_description", "type", "token_hash", "code"]);
+      const rest = pairs.filter((p) => !drop.has(p.key)).map((p) => p.raw).join("&");
+      return {
+        matched: true,
+        cleaned: rest ? (prefix + rest) : "",
+        message: "That password reset link has expired or was already used. Enter your email below to request a new reset link."
+      };
+    };
+
+    const sRes = scrubContainer(loc.search || "", "?");
+    const hRes = scrubContainer(loc.hash || "", "#");
+    if (!sRes.matched && !hRes.matched) return "";
+    if (hist && typeof hist.replaceState === "function") {
+      const nextUrl = (loc.pathname || "/") + sRes.cleaned + hRes.cleaned;
+      try {
+        hist.replaceState(hist.state ?? null, "", nextUrl);
+      } catch {}
+    }
+    return hRes.message || sRes.message;
   }
 
   root.NSHAccountUI = {
@@ -826,5 +931,14 @@
   if (typeof controller.stageInviteFromUrl === "function") {
     controller.stageInviteFromUrl(root.location, root.history);
   }
-  controller.init();
+  const recoveryUrlError = consumeNonInviteAuthErrorUrl(root.location, root.history);
+  if (recoveryUrlError) {
+    dialogFeedback = { tone: "bad", text: recoveryUrlError };
+    openDialog({ view: "forgot", preserveFeedback: true });
+  }
+  controller.init().then(() => {
+    if (recoveryUrlError && dialog.open) {
+      focusDialogContent("feedback-error");
+    }
+  });
 })(typeof globalThis !== "undefined" ? globalThis : window);

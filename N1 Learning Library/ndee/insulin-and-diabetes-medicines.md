@@ -54,9 +54,13 @@ Start with the **lecture estimates** from BOEHM DM slides 51–54. These are app
 | Intermediate-acting NPH | 1–4 hours → 6–8 hours → 12–16 hours |
 | Long-acting glargine U-100 | Gradual background effect → no pronounced peak → about 24 hours |
 
+### Predict the effect of a missed meal
+
 At 8 a.m., a patient receives regular insulin and NPH. Add the peak intervals to the injection time. The class estimates put the strongest effect of regular insulin around **10–11 a.m.** and NPH around **2–4 p.m.** If lunch is missed, the morning NPH is still working when the expected carbohydrate fails to arrive.
 
-**Reading the diagram.** The curves below use CDC class estimates. Their NPH peak window of 4–12 hours includes the lecture’s 6–8 hours. The diagram also shows a shorter rapid-acting duration. When comparing the slides and the curves, focus on the sequence. Check glucose whenever symptoms appear, even outside a predicted peak.
+### Compare the course estimates with the CDC curves
+
+The curves below use CDC class estimates. Their NPH peak window of 4–12 hours includes the lecture’s 6–8 hours. The diagram also shows a shorter rapid-acting duration. When comparing the slides and the curves, focus on the sequence. Check glucose whenever symptoms appear, even outside a predicted peak.
 
 ![Subcutaneous insulin action timelines](insulin-timing.svg)
 
