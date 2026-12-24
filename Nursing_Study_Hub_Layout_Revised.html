@@ -1167,6 +1167,10 @@
         <div id="flashcard-answer" hidden>
           <p id="flashcard-response"></p>
           <p id="flashcard-source" class="file-context"></p>
+          <details class="nsh-review-history" id="flashcard-review-history" data-review-content-id="">
+            <summary class="nsh-review-history-summary">Review history</summary>
+            <div class="nsh-review-history-body"><p class="nsh-review-empty">No editorial reviews recorded yet.</p></div>
+          </details>
         </div>
       </div>
       <div class="flashcard-controls">
@@ -1527,6 +1531,7 @@
   </section>
 </main>
 <script src="assets/calendar.js"></script>
+<script src="assets/content-reviews.js"></script>
 <script src="assets/search-catalog.js"></script>
 <script src="assets/diagnostic-bank.js"></script>
 <script src="assets/hub-search.js"></script>
@@ -1673,6 +1678,7 @@ const cardQuestion = document.getElementById("flashcard-question");
 const cardAnswer = document.getElementById("flashcard-answer");
 const cardResponse = document.getElementById("flashcard-response");
 const cardSource = document.getElementById("flashcard-source");
+const cardReviewHistory = document.getElementById("flashcard-review-history");
 const cardPrevious = document.getElementById("flashcard-previous");
 const cardNext = document.getElementById("flashcard-next");
 const cardReveal = document.getElementById("flashcard-reveal");
@@ -1764,6 +1770,14 @@ function renderCard() {
   document.querySelector("#shuffle").disabled = practiceCards.length < 2;
   document.querySelector(".flashcard-face").hidden = !card;
   cardSource.textContent = card?.source || "";
+  if (cardReviewHistory) {
+    const reviewId = card && window.NSHContentReviews ? window.NSHContentReviews.flashcardId(card) : "";
+    cardReviewHistory.open = false;
+    cardReviewHistory.setAttribute("data-review-content-id", reviewId);
+    if (reviewId && window.NSHContentReviews) {
+      window.NSHContentReviews.hydrateElement(cardReviewHistory);
+    }
+  }
   cardPrevious.disabled = !card || cardIndex === 0;
   cardNext.disabled = !card || cardIndex === practiceCards.length - 1;
   cardReveal.disabled = !card;

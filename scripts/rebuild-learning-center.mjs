@@ -167,8 +167,18 @@ function renderPage(page, pages, hubHeader) {
   const index = href(folder, pages.get('README.md').to);
   const topicMap = href(folder, pages.get('topic-map.md').to);
   const stylesheet = href(folder, path.join(root, 'assets/hub.css'));
+  const reviewScript = href(folder, path.join(root, 'assets/content-reviews.js'));
   const script = href(folder, path.join(root, 'assets/theme.js'));
   const header = hubHeader.replace('href="#dashboard"', 'href="' + home + '#dashboard"');
+  const relativePath = path.relative(library, page.from).split(path.sep).join('/');
+  const isLearnerContent = Boolean(page.unit) || relativePath === 'medications.md' || relativePath === 'n2-dosage-math.md';
+  const reviewId = isLearnerContent ? 'lesson:' + relativePath.replace(/\.md$/, '') : '';
+  const reviewHistory = reviewId
+    ? '<details class="nsh-review-history" data-review-content-id="' + escape(reviewId) + '">'
+      + '<summary class="nsh-review-history-summary">Review history</summary>'
+      + '<div class="nsh-review-history-body"><p class="nsh-review-empty">No editorial reviews recorded yet.</p></div></details>'
+    : '';
+  const reviewScriptTag = reviewId ? '<script src="' + reviewScript + '"></script>' : '';
 
   let navigation = '<nav aria-label="Learning Center"><a href="' + home + '#learning-center">Learning Center</a>';
   let footer = '';
@@ -182,16 +192,17 @@ function renderPage(page, pages, hubHeader) {
       .replaceAll('<p><strong>Text description:', '<p class="description"><strong>Text description:')
       .replace(/<h2>Course sources and references<\/h2>([\s\S]*?)(?=<h2>|$)/,
         '<details><summary>Course sources and references</summary>$1</details>');
-    footer = '<nav class="jump"><a href="#top">Back to top ↑</a></nav>';
+    footer = reviewHistory + '<nav class="jump"><a href="#top">Back to top ↑</a></nav>';
   } else if (page !== pages.get('README.md')) {
     navigation += '<a href="' + index + '">Library index</a>';
+    footer = reviewHistory;
   }
   return '<!doctype html><html lang="en"><head><meta charset="utf-8">'
     + '<meta name="viewport" content="width=device-width,initial-scale=1">'
     + '<title>' + escape(page.title) + ' | Nursing Study Hub</title>'
     + '<link rel="stylesheet" href="' + stylesheet + '"></head><body class="reader" id="top">'
     + header + '<main>' + navigation + '</nav>' + markup + footer
-    + '</main><script src="' + script + '"></script></body></html>\n';
+    + '</main>' + reviewScriptTag + '<script src="' + script + '"></script></body></html>\n';
 }
 
 function indexedLesson(index, url, pages) {
@@ -316,7 +327,7 @@ function main(args) {
   const original = read(hub);
   const header = original.match(/<header>[\s\S]*?<\/header>/)?.[0];
   if (!header?.includes('href="#dashboard"')) throw new Error('Missing Hub reader header.');
-  for (const file of ['assets/hub.css', 'assets/theme.js']) {
+  for (const file of ['assets/hub.css', 'assets/content-reviews.js', 'assets/theme.js']) {
     if (!existsSync(path.join(root, file))) throw new Error('Missing Hub asset: ' + file);
   }
 
