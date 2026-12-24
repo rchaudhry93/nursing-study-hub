@@ -4,7 +4,7 @@ import argparse
 from html import unescape
 from pathlib import Path
 import re
-from urllib.request import urlopen
+from urllib.request import Request, urlopen
 
 
 VERSION = r"v(\d+)\.(\d+)(?:\.(\d+))?"
@@ -37,7 +37,8 @@ def history(page):
 
 def read_page(location):
     if location.startswith("https://"):
-        with urlopen(location, timeout=20) as response:
+        request = Request(location, headers={"User-Agent": "Nursing Study Hub release check/1.0"})
+        with urlopen(request, timeout=20) as response:
             return response.read()
     return Path(location).read_bytes()
 
