@@ -43,3 +43,16 @@ Start with the [topic map](N1%20Learning%20Library/topic-map.md) to work through
 The Hub has 1,901 distinct flashcard prompts. The original import fields preserve saved study progress. Review fields supply the edited text. The 40-question diagnostic (bank 1.2.0) links each result to a lesson and practice round. Each answer option has a rationale. Scores guide study and cannot predict an exam grade. These materials have no faculty endorsement.
 
 Run `node scripts/check-study-feedback.cjs`, `python3 scripts/check-diagnostic.py` and `node scripts/check-answer-length.cjs` from the repository root. The public repository excludes local course files, the Drive mapping and the generated Convika edition. Building the hosted edition and running browser tests for it require the local workspace.
+
+## Production release history
+
+For each production publication, add the next version and a short user-facing note at the top of the Version history dialog in `Nursing_Study_Hub_Layout_Revised.html`. Preserve older entries and update the browser history assertion in `scripts/check-calendar.cjs`. Source-only pushes can happen between releases without changing history.
+
+Save the current production HTML as the rollback baseline. Build the exact production upload and run the gate below before uploading to the existing Cloudflare Pages project. The gate requires a newer version, the approved note, and all previous entries in order.
+
+```sh
+python3 convika/check_release.py "$candidate_html" "$previous_production_html" \
+  --version "$release_version" --note "$release_note"
+```
+
+After Cloudflare reports success, run the same command with `--published https://nursing-study-hub-4xx.pages.dev/` to verify the canonical response matches the checked candidate. Keep the previous production HTML for this comparison. Record the verified deployment and rollback reference in the Session Log.

@@ -16,7 +16,11 @@
 <main id="main-content" tabindex="-1">
 <a class="wrap back" id="header-back" href="#dashboard" hidden>← Dashboard</a>
 <div class="wrap dashboard" id="dashboard">
-<div class="welcome"><div><p class="eyebrow">RNSG 1523 &nbsp; / &nbsp; Nursing I</p><h1 tabindex="-1">Study dashboard</h1></div><a id="resume" hidden></a></div>
+<div class="file-search home-file-search" data-file-search>
+<label class="search-field"><svg aria-hidden="true" viewBox="0 0 24 24" class="icon"><path d="M17 17l5 5 M19 10.5a8.5 8.5 0 1 1-17 0 8.5 8.5 0 1 1 17 0"/></svg><input id="home-file-query" type="search" aria-label="Search the Study Hub" placeholder="Search lessons, files and practice" autocomplete="off"><kbd>/</kbd></label>
+<div class="search-output"><p class="file-search-status" role="status"></p><ul class="rows file-results" hidden></ul></div>
+</div>
+<div class="welcome"><div><h1 tabindex="-1">Study dashboard</h1></div><a id="resume" hidden></a></div>
 <section class="calendar-mini" aria-labelledby="mini-heading">
   <div class="calendar-bar"><h2 id="mini-heading">Assignment calendar</h2><a id="calendar-open" href="#assignment-calendar">View full calendar</a></div>
   <div class="panel calendar-plan">
@@ -35,10 +39,6 @@
     </div>
   </div>
 </section>
-<div class="file-search home-file-search" data-file-search>
-<label class="search-field"><svg aria-hidden="true" viewBox="0 0 24 24" class="icon"><path d="M17 17l5 5 M19 10.5a8.5 8.5 0 1 1-17 0 8.5 8.5 0 1 1 17 0"/></svg><input id="home-file-query" type="search" aria-label="Search the Study Hub" placeholder="Search lessons, files and practice" autocomplete="off"><kbd>/</kbd></label>
-<div class="search-output"><p class="file-search-status" role="status"></p><ul class="rows file-results" hidden></ul></div>
-</div>
 <nav class="study-shortcuts" aria-label="Study resources"><a class="route-link study-shortcut tone2" href="#learning-center"><svg class="art" viewBox="0 0 100 80" aria-hidden="true"><path d="M39 52Q23 42 29 26Q35 10 51 11Q71 11 73 30Q74 42 61 52L60 58H40Z M41 65h18 M45 71h10 M50 57V41l-8-8m8 8 8-8 M10 30h9 M81 30h9 M18 9l7 7 M76 16l7-7 M50 1v3"/></svg><strong>Learning Center</strong><small>Explore 69 lessons</small></a>
 <a class="route-link study-shortcut tone3" href="#flashcards"><svg class="art" viewBox="0 0 100 80" aria-hidden="true"><path d="M16 20l47-9 6 16 M16 20l8 41 11-2 M32 25l51 6-5 40-51-6Z M42 38l29 4 M41 46l20 3 M40 54l12 2"/></svg><strong>Flashcards</strong><small>Practice 1,901 cards</small></a>
 <a class="route-link study-shortcut tone0" href="../../../Desktop/N%20one%20course%20materials%20final%20exam/09%20Final%20Exam%20Games/Clarks_N1_Finals_Arcade.html" data-file-title="N1 Finals Arcade Study Games"><svg class="art" viewBox="0 0 100 80" aria-hidden="true"><path d="M13 47 Q18 26 23 22 Q29 16 42 22 H58 Q72 16 78 24 L88 55 Q91 69 80 69 Q75 69 64 56 H36 L23 68 Q9 75 11 57Z M24 38 H40 M32 30 V46 M62 40h1 M72 32h1 M46 48h7"/></svg><strong>Finals Arcade</strong><small>Play a mixed review</small></a>
@@ -2067,6 +2067,7 @@ showView(false);
 <dialog id="version-history" class="nsh-account-dialog" aria-labelledby="history-title">
   <h2 id="history-title">Version history</h2>
   <ul>
+    <li><strong>v14.3</strong> · Added expandable Review history to lessons, questions, flashcards, and Arcade practice. Moved search above Study dashboard.</li>
     <li><strong>v14.2</strong> · Search and study improvements</li>
     <li><strong>v14.1</strong> · Calendar improvements</li>
   </ul>
