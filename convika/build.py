@@ -6,9 +6,17 @@ import html
 from html.parser import HTMLParser
 import json
 import mimetypes
+import os
 from pathlib import Path
 import re
+import tempfile
 from urllib.parse import unquote, urlsplit
+
+
+if __package__:
+    from . import search_catalog
+else:
+    import search_catalog
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -81,7 +89,8 @@ class PublishBuild:
             if target == HUB:
                 return f'href="#{html.escape(url.fragment or "dashboard")}"'
             if target in self.pages:
-                return f'href="{self.pages[target]}"'
+                query_suffix = f"?{html.escape(url.query)}" if url.query else ""
+                return f'href="{self.pages[target]}{query_suffix}"'
             key = target.relative_to(ROOT).as_posix()
             if attr == "src" and key.startswith("N1 Learning Library/"):
                 if key not in self.images:
@@ -183,7 +192,8 @@ class PublishBuild:
         arcade = replace_once(arcade, '<script src="supabase-config.js"></script>\n', "")
         arcade = replace_once(arcade, '<script src="study-sync.js"></script>', f"<script>\n{study_sync_js}\n</script>")
         arcade = replace_once(arcade, '<script src="account-ui.js"></script>', f"<script>\n{account_ui_js}\n</script>")
-        arcade_data = json.dumps(arcade, ensure_ascii=False).replace("<", "\\u003c")
+        # JSON must escape HTML comment openers and script end tags.
+        arcade_data = re.sub(r"<(?=[!/])", lambda _: r"\u003c", json.dumps(arcade, ensure_ascii=False))
         after = (
             f'\n<script type="application/json" id="arcade-document">{arcade_data}</script>'
             + edit_javascript(after)
@@ -199,25 +209,90 @@ def edit_javascript(script):
     script = replace_once(
         script,
         'function showView(moveFocus) {',
-        """const arcadeFrame = document.getElementById("arcade-frame");
-const SAFE_ARCADE_ROUND = /^[A-Za-z0-9_-]{1,120}$/;
+        """let arcadeFrame = document.getElementById("arcade-frame");
+const SAFE_ARCADE_ROUND = /^[A-Za-z0-9_-]{1,200}$/;
 const SAFE_DIAG_RETURN = /^[A-Za-z0-9_-]{1,80}$/;
+const SAFE_LESSON_RETURN = /^[a-z0-9-]+\/[a-z0-9-]+$/;
 let arcadeView;
 let arcadeRoundKey = "";
+let arcadeFrameLoading = false;
+let arcadeHtmlCache = null;
+let arcadeReturnLesson = "";
 function sendArcadeRoute() {
-  if (!arcadeView || !arcadeFrame.contentWindow) return;
+  if (!arcadeView || !arcadeFrame || !arcadeFrame.contentWindow) return;
   const payload = { type: "n1-arcade-route", view: arcadeView };
   if (arcadeRoundKey) {
     payload.roundKey = arcadeRoundKey;
+  }
+  if (arcadeReturnLesson) {
+    payload.returnLesson = arcadeReturnLesson;
   }
   arcadeFrame.contentWindow.postMessage(
     payload,
     window.origin === "null" ? "*" : window.origin
   );
 }
-arcadeFrame.addEventListener("load", sendArcadeRoute);
+function isArcadeFrameHealthy() {
+  if (!arcadeFrame || !arcadeFrame.isConnected || !arcadeFrame.hasAttribute("srcdoc")) return false;
+  if (arcadeFrameLoading) return true;
+  try {
+    const doc = arcadeFrame.contentDocument;
+    return Boolean(doc && doc.getElementById("app") && doc.getElementById("app").childElementCount > 0);
+  } catch {
+    return true;
+  }
+}
+function mountArcadeFrame() {
+  if (arcadeHtmlCache === null) {
+    arcadeHtmlCache = JSON.parse(document.getElementById("arcade-document").textContent);
+  }
+  const fresh = document.createElement("iframe");
+  fresh.className = "arcade-frame";
+  fresh.id = "arcade-frame";
+  fresh.title = "N1 Finals Arcade study games";
+  fresh.setAttribute("allow", "fullscreen");
+  fresh.srcdoc = arcadeHtmlCache;
+  arcadeFrameLoading = true;
+  fresh.addEventListener("load", () => {
+    arcadeFrameLoading = false;
+    let hasApp = true;
+    try {
+      const doc = fresh.contentDocument;
+      hasApp = Boolean(doc && doc.getElementById("app"));
+    } catch {}
+    if (!hasApp) {
+      if (arcadeFrame === fresh && !document.getElementById("arcade")?.hidden) {
+        mountArcadeFrame();
+      }
+      return;
+    }
+    sendArcadeRoute();
+  });
+  if (arcadeFrame && arcadeFrame.parentNode) {
+    arcadeFrame.replaceWith(fresh);
+  } else {
+    document.getElementById("essential-games")?.appendChild(fresh);
+  }
+  arcadeFrame = fresh;
+  window.NSHAccountUI?.attachArcadeFrame(arcadeFrame);
+}
+function checkArcadeHealth() {
+  if (!document.getElementById("arcade")?.hidden && !isArcadeFrameHealthy()) {
+    mountArcadeFrame();
+  }
+}
+window.addEventListener("pageshow", () => {
+  showView(false);
+  checkArcadeHealth();
+});
+window.addEventListener("popstate", () => {
+  setTimeout(checkArcadeHealth, 60);
+});
+document.addEventListener("visibilitychange", () => {
+  if (document.visibilityState === "visible") setTimeout(checkArcadeHealth, 60);
+});
 window.addEventListener("message", event => {
-  if (event.source !== arcadeFrame.contentWindow) return;
+  if (!arcadeFrame || event.source !== arcadeFrame.contentWindow) return;
   if (window.origin !== "null" && event.origin !== window.origin) return;
   const data = event.data;
   if (data && data.type === "n1-arcade-navigate" && typeof data.hash === "string" && /^#[A-Za-z0-9_-]+$/.test(data.hash)) {
@@ -270,58 +345,24 @@ arcadeLink.href = "assets/arcade.html";
   if (activePage?.id === "arcade") {
     const rawView = routeParams.get("view") || "";
     const n2Views = new Set(["n2-math", "n2-setup", "n2-dosing", "n2-iv", "n2-mixed"]);
-    const nextArcadeView = route === "#essential-games" ? "essential-games" : (n2Views.has(rawView) ? rawView : "arcade");
-    const rawRound = (route === "#essential-games" || n2Views.has(rawView)) ? "" : (routeParams.get("round") || "");
+    const studyView = n2Views.has(rawView) || /^(guide-[0-9]+|game-[a-z-]+)$/.test(rawView);
+    const nextArcadeView = route === "#essential-games" ? "essential-games" : (studyView ? rawView : "arcade");
+    const rawRound = (route === "#essential-games" || studyView) ? "" : (routeParams.get("round") || "");
     const nextRoundKey = SAFE_ARCADE_ROUND.test(rawRound) ? rawRound : "";
-    const changed = nextArcadeView !== arcadeView || nextRoundKey !== arcadeRoundKey || arcadeView === "essential-games" || n2Views.has(nextArcadeView) || Boolean(nextRoundKey);
+    const rawLessonRet = routeParams.get("returnLesson") || "";
+    const nextReturnLesson = SAFE_LESSON_RETURN.test(rawLessonRet) ? rawLessonRet : "";
+    const changed = nextArcadeView !== arcadeView || nextRoundKey !== arcadeRoundKey || nextReturnLesson !== arcadeReturnLesson || arcadeView === "essential-games" || studyView || Boolean(nextRoundKey);
     arcadeView = nextArcadeView;
     arcadeRoundKey = nextRoundKey;
+    arcadeReturnLesson = nextReturnLesson;
     activePage.querySelector("h1").textContent =
       arcadeView === "essential-games" ? "Essential Games" : (n2Views.has(arcadeView) ? "N2 Dosage Math Studio" : "N1 Finals Arcade");
-    if (!arcadeFrame.hasAttribute("srcdoc")) {
-      arcadeFrame.srcdoc = JSON.parse(document.getElementById("arcade-document").textContent);
+    if (!isArcadeFrameHealthy()) {
+      mountArcadeFrame();
     } else if (changed) {
       sendArcadeRoute();
     }
   }""",
-    )
-    script = replace_once(
-        script,
-        'main a[href^="resources/"], [data-file-title]',
-        'main a[data-file-path], [data-file-title]',
-    )
-    script = replace_once(
-        script,
-        '  const url = link.getAttribute("href");\n  const section = link.closest(".subpage");',
-        '  const url = link.getAttribute("href");\n'
-        '  const lookupKey = link.dataset.filePath || url;\n'
-        '  const section = link.closest(".subpage");',
-    )
-    script = replace_once(
-        script,
-        'const previous = searchableFiles.get(url);',
-        'const previous = searchableFiles.get(lookupKey);',
-    )
-    script = replace_once(
-        script,
-        'searchableFiles.set(url, {',
-        'searchableFiles.set(lookupKey, {',
-    )
-    script = replace_once(
-        script,
-        'const filename = decodeURIComponent(url.split("/").at(-1));',
-        'const filename = link.dataset.filePath?.split("/").at(-1) || url.slice(1);',
-    )
-    script = replace_once(
-        script,
-        'if (previous && section?.id === "study-guide")',
-        'if (previous && section?.matches("#study-guide,.library-page"))',
-    )
-    script = replace_once(
-        script, '!file.url.startsWith("learning-center/")', '!file.url.startsWith("#")'
-    )
-    script = replace_once(
-        script, 'file.url.startsWith("learning-center/")', 'file.url.startsWith("#learn-")'
     )
     script = replace_once(
         script,
@@ -335,17 +376,26 @@ arcadeLink.href = "assets/arcade.html";
 });
 window.addEventListener("hashchange", () => showView(true));""",
     )
-    calendar = (ROOT / "assets/calendar.js").read_text()
+    calendar = inline_script_safe((ROOT / "assets/calendar.js").read_text())
     script = replace_once(script, '<script src="assets/calendar.js"></script>', f"<script>\n{calendar}</script>")
+    script = replace_once(script, '<script src="assets/search-catalog.js"></script>',
+                          f"<script>\n{search_catalog.javascript()}</script>")
     for asset_rel in (
+        "assets/hub-search.js",
         "assets/diagnostic-bank.js",
+        "assets/lesson-practice.js",
         "assets/diagnostic-engine.js",
         "assets/diagnostic-ui.js",
         "assets/theme.js",
         "assets/supabase-config.js",
         "assets/study-sync.js",
     ):
-        asset_code = inline_script_safe((ROOT / asset_rel).read_text())
+        asset_code = (ROOT / asset_rel).read_text()
+        if asset_rel == "assets/diagnostic-bank.js":
+            bank = diagnostic_bank_object(asset_code)
+            compact = json.dumps(json.loads(bank[1]), ensure_ascii=False, separators=(",", ":"))
+            asset_code = asset_code[:bank.start(1)] + compact + asset_code[bank.end(1):]
+        asset_code = inline_script_safe(asset_code)
         script = replace_once(
             script,
             f'<script src="{asset_rel}"></script>',
@@ -384,15 +434,18 @@ class VerifyHTML(HTMLParser):
                 raise ValueError(f"Unexpected relative or unsafe URL {value!r}")
 
 
+def diagnostic_bank_object(source):
+    match = re.search(r"\"use strict\";\s*return\s+(\{[\s\S]*\});\s*\}\);\s*$", source)
+    if not match:
+        raise ValueError("Could not parse diagnostic bank object in assets/diagnostic-bank.js")
+    return match
+
+
 def verify_diagnostic_targets(built_ids):
     bank_path = ROOT / "assets/diagnostic-bank.js"
     if not bank_path.is_file():
         return
-    raw = bank_path.read_text()
-    match = re.search(r"\"use strict\";\s*return\s+(\{[\s\S]*\});\s*\}\);\s*$", raw)
-    if not match:
-        raise ValueError("Could not parse diagnostic bank object in assets/diagnostic-bank.js")
-    bank = json.loads(match.group(1).replace("\\/", "/"))
+    bank = json.loads(diagnostic_bank_object(bank_path.read_text())[1])
     lessons = bank.get("lessonCatalog", {})
     rounds = bank.get("roundCatalog", {})
     targets = [(it["id"], it["lessonId"], it["roundKey"], it.get("sourceLessonPath")) for it in bank.get("items", [])]
@@ -412,11 +465,26 @@ def verify_diagnostic_targets(built_ids):
             raise ValueError(f"Dangling diagnostic roundKey {round_key!r} in {label}")
 
 
+def atomic_write_text(output_path: Path, content: str):
+    output_path = output_path.resolve()
+    output_path.parent.mkdir(parents=True, exist_ok=True)
+    fd, tmp_name = tempfile.mkstemp(prefix=f".{output_path.name}.", suffix=".tmp", dir=output_path.parent)
+    tmp_path = Path(tmp_name)
+    try:
+        with os.fdopen(fd, "w", encoding="utf-8") as handle:
+            handle.write(content)
+        os.replace(tmp_path, output_path)
+    except Exception:
+        tmp_path.unlink(missing_ok=True)
+        raise
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--links", required=True, type=Path)
     parser.add_argument("--output", required=True, type=Path)
     parser.add_argument("--allow-folder-fallback", action="store_true")
+    parser.add_argument("--max-bytes", type=int, default=4_000_000)
     args = parser.parse_args()
     links = json.loads(args.links.read_text())
     for url in links.values():
@@ -435,9 +503,10 @@ def main():
         raise ValueError(f"Links pointing to missing sections: {sorted(unmatched)}")
     verify_diagnostic_targets(checker.ids)
     byte_count = len(page.encode("utf-8"))
-    if byte_count >= 4_000_000:
-        raise ValueError(f"Convika page exceeds its 4 MB limit: {byte_count:,} bytes")
-    args.output.write_text(page)
+    max_bytes = min(args.max_bytes, 4_000_000)
+    if byte_count >= max_bytes:
+        raise ValueError(f"Convika page exceeds its {max_bytes:,}-byte limit: {byte_count:,} bytes")
+    atomic_write_text(args.output, page)
     print(f"{len(build.pages)} library pages, {len(build.images)} embedded illustrations, "
           f"{len(build.used_files)} resource links, {len(build.unavailable)} omitted rows, "
           f"{len(build.missing)} folder fallbacks, "

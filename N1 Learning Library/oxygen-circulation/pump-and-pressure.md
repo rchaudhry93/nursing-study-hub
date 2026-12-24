@@ -2,7 +2,7 @@
 
 [Library index](../README.md) · [Topic map](../topic-map.md)
 
-**Search terms:** cardiac cycle, systole, diastole, S1 S2, cardiac output, stroke volume, orthostatic hypotension, hypertension, APETM, Erb’s point, S3, S4, cardiac landmarks, orthostatic
+**Search terms:** cardiac cycle, systole, diastole, S1 S2, cardiac output, stroke volume, orthostatic hypotension, hypertension, APETM, Erb’s point, S3, S4, cardiac landmarks, orthostatic, preload, afterload, contractility, MAP, mean arterial pressure
 
 ## The pressure barely changed. The urine output did.
 

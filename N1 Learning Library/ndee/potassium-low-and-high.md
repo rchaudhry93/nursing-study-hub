@@ -61,7 +61,7 @@ Keep track of what each part of the treatment does. A safer rhythm and a lower l
 | Lower potassium in the blood quickly | Insulin shifts potassium into cells. Dextrose helps prevent treatment-related hypoglycemia. Follow glucose and potassium after treatment. |
 | Remove potassium from the body | The team may use dialysis, a potassium binder, or urinary removal when appropriate. For severe hyperkalemia after missed dialysis, the team needs an urgent dialysis assessment. |
 
-What if Devin’s repeat potassium falls after insulin? The shift buys time. In the insulin and dextrose pair, insulin moves potassium into cells and dextrose helps protect blood glucose. Dextrose alone cannot reliably replace the ordered pair. The level may rise again as that effect wears off, especially if the excess potassium still needs to be removed. [UK Kidney Association hyperkalemia guideline](https://guidelines.ukkidney.org/hyperkalaemia/)
+What if Devin’s repeat potassium falls after insulin? The shift buys time. In the insulin and dextrose pair, insulin moves potassium into cells and dextrose helps protect blood glucose. Dextrose alone cannot reliably replace the ordered pair. Keep Devin on cardiac monitoring. Follow serial serum potassium for rebound and check bedside glucose before and repeatedly after insulin for delayed hypoglycemia, using the facility protocol for timing. Report the ECG and lab trends with the treatment times at handoff. [UK Kidney Association guidance on potassium and glucose monitoring](https://guidelines.ukkidney.org/hyperkalaemia/11-1-ii-hyperkalaemia-in-hospital/11-1-5-ii-hyperkalaemia-in-hospital-17-1-17-2/)
 
 ## What if the sample was hemolyzed?
 

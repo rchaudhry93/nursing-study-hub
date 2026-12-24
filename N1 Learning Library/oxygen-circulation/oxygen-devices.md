@@ -2,7 +2,7 @@
 
 [Library index](../README.md) · [Topic map](../topic-map.md)
 
-**Search terms:** FiO2, nasal cannula, HFNC, simple mask, Venturi, nonrebreather, oxygen hood, BVM, incentive spirometry, flow rate, FiO2 ranges, oxygen fire safety
+**Search terms:** FiO2, nasal cannula, HFNC, simple mask, Venturi, nonrebreather, oxygen hood, BVM, incentive spirometry, flow rate, FiO2 ranges, oxygen fire safety, SpO2, pulse oximetry, oxygen saturation
 
 ## “You turned up the oxygen. Why are you still watching me breathe?”
 

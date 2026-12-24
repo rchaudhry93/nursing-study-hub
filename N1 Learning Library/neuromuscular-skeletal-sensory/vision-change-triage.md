@@ -48,7 +48,7 @@ Ask what happened just before the pain began. The mechanism can change the first
 
 ## Which action comes before the history?
 
-For a chemical splash, start copious irrigation immediately under the emergency protocol. Have someone obtain the substance details and contact emergency eye care while irrigation proceeds. Prompt dilution and removal take priority over a full history or acuity test. [AAO on acute chemical injuries](https://www.aao.org/eyenet/article/treating-acute-chemical-injuries-of-cornea)
+For a chemical splash, start copious irrigation immediately under the emergency protocol. Have someone obtain the substance details and contact emergency eye care while irrigation proceeds. Prompt dilution and removal take priority over a full history or acuity test. Check conjunctival pH under the emergency protocol and recheck it after irrigation pauses to detect a rebound. Repeat irrigation as directed if the pH drifts out of range. Reassess visual acuity and pain after irrigation and report the trends to emergency eye care. [Merck Manual eye-irrigation procedure](https://www.merckmanuals.com/professional/eye-disorders/how-to-do-eye-procedures/how-to-irrigate-the-eye-and-do-eyelid-eversion) [AAO on acute chemical injuries](https://www.aao.org/eyenet/article/treating-acute-chemical-injuries-of-cornea)
 
 A high-velocity fragment followed by sudden vision loss raises concern for an open globe. Prevent pressure, protect the eye with a rigid shield without touching the injury, and obtain emergency care. Leave an embedded object in place. [AAO on eye trauma](https://www.aao.org/education/disease-review/anterior-segment-injuries)
 

@@ -1,3 +1,4 @@
+import { execFileSync } from 'node:child_process';
 import {
   existsSync, mkdirSync, readFileSync, readdirSync, renameSync, rmSync, statSync, writeFileSync,
 } from 'node:fs';
@@ -344,6 +345,7 @@ function main(args) {
     }
     for (const [file, contents] of changed) writeAtomically(file, contents);
   }
+  execFileSync('python3', [path.join(root, 'convika/search_catalog.py'), ...args], {stdio:'inherit'});
   console.log(lessonCount + ' lessons and ' + (pages.size - lessonCount) + ' library reference pages verified.'
     + (changed.length ? ' Updated ' + changed.length + ' generated files.' : ' Generated files are up to date.'));
   if (oldPages.length) {

@@ -2,7 +2,7 @@
 
 [Library index](../README.md) · [Topic map](../topic-map.md)
 
-**Search terms:** standard precautions, contact, droplet, airborne, sterile field, clean technique, N95, donning, doffing, C. difficile, strike-through
+**Search terms:** standard precautions, contact, droplet, airborne, sterile field, clean technique, N95, donning, doffing, C. difficile, strike-through, C. diff, Clostridioides difficile
 
 ## The gloves look clean. Where have they been?
 

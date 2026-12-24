@@ -22,9 +22,18 @@ HIV affects CD4 helper cells, which coordinate other immune responses. When thes
 
 In an autoimmune condition such as lupus, immune activity can injure the person’s own tissues. In an allergy, a normally tolerated substance triggers an exaggerated response. Ask what happened after earlier latex exposure, including balloons, gloves or procedures. A history of repeated procedures can matter. Communicate suspected allergy before care and arrange suitable alternatives.
 
+| Pattern | What to distinguish |
+| --- | --- |
+| Weakened defense | Chemotherapy can reduce neutrophils, and HIV can weaken CD4-mediated immune coordination. Infection may present with fewer local signs. |
+| Transplant rejection or infection | Immunosuppression helps protect the graft and increases infection risk. Fever and reduced urine output need assessment by the transplant team. |
+| Autoimmunity | Immune activity can damage the patient’s own tissues, as in lupus. |
+| Hypersensitivity | Symptoms can follow an exposure. Rapid airway or circulation changes suggest anaphylaxis and require immediate action. |
+
 ## Why is a changing voice after an injection urgent?
 
 A patient develops generalized hives, hoarseness, and dizziness. Swelling can narrow the airway while dilation and fluid leakage reduce circulating pressure. Trouble breathing or circulatory collapse can occur without obvious hives. Activate the emergency response immediately. **Intramuscular epinephrine** is first-line treatment for anaphylaxis under emergency protocols. Support airway and circulation and continue reassessment. Antihistamines may reduce itching, but waiting to see whether hives improve delays epinephrine. Reassess the voice, airflow and pressure even if the rash fades. [AAAAI anaphylaxis practice parameter](https://www.aaaai.org/Aaaai/media/MediaLibrary/PDF%20Documents/Practice%20and%20Parameters/Anaphylaxis-2020-grade-document.pdf)
+
+After the initial response, continue observation and reassess breathing, voice, blood pressure and alertness. Anaphylaxis can recur after symptoms resolve. A severe initial reaction or the need for repeated epinephrine increases concern for recurrence. Follow the local observation and escalation protocol. [AAAAI/ACAAI anaphylaxis practice parameter](https://www.aaaai.org/Aaaai/media/Media-Library-PDFs/Allergist%20Resources/Statements%20and%20Practice%20Parameters/Anaphylaxis-Practice-Paramaters-2023.pdf)
 
 ## Back to Isaac
 

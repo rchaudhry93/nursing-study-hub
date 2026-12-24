@@ -2,7 +2,7 @@
 
 [Library index](../README.md) · [Topic map](../topic-map.md)
 
-**Search terms:** UA, urine culture, dysuria, cystitis, pyelonephritis, PVR, bladder scan, oliguria, CAUTI, COCA, detrusor, micturition, urinary incontinence, urodynamics, anuria, urine specific gravity
+**Search terms:** UA, urine culture, dysuria, cystitis, pyelonephritis, PVR, bladder scan, oliguria, CAUTI, COCA, detrusor, micturition, urinary incontinence, urodynamics, anuria, urine specific gravity, postvoid residual
 
 ## Both patients passed 40 mL. What happens next?
 

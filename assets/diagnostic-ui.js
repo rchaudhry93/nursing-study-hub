@@ -68,12 +68,18 @@
     }
   }
 
+  function isValidChoiceForQuestion(qid, choiceId) {
+    if (typeof choiceId !== "string" || choiceId.length === 0) return false;
+    const item = itemsById.get(qid);
+    if (!item || !Array.isArray(item.choices)) return false;
+    return item.choices.some((c) => c.id === choiceId);
+  }
+
   function getAnsweredCount(draft) {
     if (!draft || !draft.responses) return 0;
     let count = 0;
     for (const qid of draft.questionOrder) {
-      const val = draft.responses[qid];
-      if (typeof val === "string" && val.length > 0) count++;
+      if (isValidChoiceForQuestion(qid, draft.responses[qid])) count++;
     }
     return count;
   }
@@ -332,7 +338,7 @@
     }
 
     const unit = unitsById.get(item.unitId);
-    const selectedId = draft.responses[qid] || "";
+    const selectedId = isValidChoiceForQuestion(qid, draft.responses[qid]) ? draft.responses[qid] : "";
     const answered = getAnsweredCount(draft);
     const flaggedSet = new Set(draft.flaggedIds || []);
     const isFlagged = flaggedSet.has(qid);
@@ -423,7 +429,7 @@
       .map((qid, idx) => {
         const item = itemsById.get(qid);
         const unit = item ? unitsById.get(item.unitId) : null;
-        const isAnswered = Boolean(draft.responses[qid]);
+        const isAnswered = isValidChoiceForQuestion(qid, draft.responses[qid]);
         const isFlagged = flaggedSet.has(qid);
         return { qid, idx, unitLabel: unit ? unit.shortLabel : "", isAnswered, isFlagged };
       })
@@ -954,6 +960,7 @@
     state.draft = null;
     state.confirmPartialSubmit = false;
     state.submitting = false;
+    state.lastSubmittedAt = Date.now();
     openResult(saved.attempt.attemptId, true);
   }
 
@@ -1000,6 +1007,7 @@
     if (revFilter) {
       state.reviewFilter = revFilter.dataset.diagReviewFilter;
       render(false);
+      container.querySelector(`[data-diag-review-filter="${state.reviewFilter}"]`)?.focus({ preventScroll: true });
       return;
     }
 
@@ -1007,6 +1015,7 @@
     if (resFilter) {
       state.resultsFilter = resFilter.dataset.diagResultsFilter;
       render(false);
+      container.querySelector(`[data-diag-results-filter="${state.resultsFilter}"]`)?.focus({ preventScroll: true });
       return;
     }
 
@@ -1030,6 +1039,7 @@
         startNewDraft();
         break;
       case "start-another":
+        if (state.lastSubmittedAt && Date.now() - state.lastSubmittedAt < 350) break;
         if (storage.loadDraft(bank)) {
           state.confirmReplaceDraft = true;
           setView("start", true);
@@ -1049,10 +1059,12 @@
       case "ask-new-draft":
         state.confirmReplaceDraft = true;
         render(false);
+        container.querySelector('[data-diag-action="cancel-new-draft"]')?.focus({ preventScroll: true });
         break;
       case "cancel-new-draft":
         state.confirmReplaceDraft = false;
         render(false);
+        container.querySelector('[data-diag-action="ask-new-draft"]')?.focus({ preventScroll: true });
         break;
       case "confirm-new-draft":
         startNewDraft();
@@ -1060,10 +1072,12 @@
       case "ask-clear-data":
         state.confirmClearData = true;
         render(false);
+        container.querySelector('[data-diag-action="cancel-clear-data"]')?.focus({ preventScroll: true });
         break;
       case "cancel-clear-data":
         state.confirmClearData = false;
         render(false);
+        container.querySelector('[data-diag-action="ask-clear-data"]')?.focus({ preventScroll: true });
         break;
       case "confirm-clear-data":
         storage.clearAllDiagnosticData();
@@ -1126,35 +1140,44 @@
           delete state.draft.responses[qid];
           storage.saveDraft(state.draft);
           render(false);
+          const firstRadio = container.querySelector('input[type="radio"][name="diag-answer"]');
+          if (firstRadio) firstRadio.focus({ preventScroll: true });
         }
         break;
       case "submit-attempt":
         if (state.draft) {
           const answered = getAnsweredCount(state.draft);
           if (answered === 0) {
+            state.routeNotice = "Answer at least one question before submitting your practice check.";
             render(false);
+            container.querySelector('[data-diag-action="back-to-question"]')?.focus({ preventScroll: true });
             return;
           }
           if (answered < state.draft.questionOrder.length) {
             state.confirmPartialSubmit = true;
             render(false);
+            container.querySelector('[data-diag-action="confirm-submit"]')?.focus({ preventScroll: true });
             return;
           }
           performSubmit();
         }
         break;
       case "confirm-submit":
+        btn.disabled = true;
         performSubmit();
         break;
       case "cancel-submit":
         state.confirmPartialSubmit = false;
         render(false);
+        container.querySelector('[data-diag-action="submit-attempt"]')?.focus({ preventScroll: true });
         break;
       case "toggle-more-priorities":
         state.expandAllPriorities = !state.expandAllPriorities;
         render(false);
+        container.querySelector('[data-diag-action="toggle-more-priorities"]')?.focus({ preventScroll: true });
         break;
       case "view-history":
+        if (state.lastSubmittedAt && Date.now() - state.lastSubmittedAt < 350) break;
         state.routeNotice = "";
         setView("start", true);
         break;

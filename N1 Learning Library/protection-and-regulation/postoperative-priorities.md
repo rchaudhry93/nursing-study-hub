@@ -2,7 +2,7 @@
 
 [Library index](../README.md) · [Topic map](../topic-map.md)
 
-**Search terms:** PACU, ABCs, postoperative hemorrhage, atelectasis, aspiration, urinary retention, surgical site infection, PACU report, anticoagulants, pulmonary disease, anemia, splinting, shallow breathing, postoperative lung expansion
+**Search terms:** PACU, ABCs, postoperative hemorrhage, atelectasis, aspiration, urinary retention, surgical site infection, PACU report, anticoagulants, pulmonary disease, anemia, splinting, shallow breathing, postoperative lung expansion, dehiscence, evisceration
 
 ## The patient drifts off before finishing the pain report
 

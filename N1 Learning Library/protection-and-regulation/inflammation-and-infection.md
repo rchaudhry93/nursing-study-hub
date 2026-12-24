@@ -2,7 +2,7 @@
 
 [Library index](../README.md) · [Topic map](../topic-map.md)
 
-**Search terms:** rubor calor tumor dolor, histamine, bradykinin, prostaglandins, CRP, ESR, CBC differential, left shift, cultures, sepsis, lactate, bacteremia, NSAID, COX, corticosteroids
+**Search terms:** rubor calor tumor dolor, histamine, bradykinin, prostaglandins, CRP, ESR, CBC differential, left shift, cultures, sepsis, lactate, bacteremia, NSAID, COX, corticosteroids, immature neutrophils
 
 ## The incision looked better yesterday
 

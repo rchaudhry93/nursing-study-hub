@@ -2,7 +2,7 @@
 
 [Library index](../README.md) · [Topic map](../topic-map.md)
 
-**Search terms:** Braden, Norton, stage 1 2 3 4, unstageable, DTPI, eschar, slough, granulation, wound dressing, moisture barrier, incontinence care, RN versus UAP
+**Search terms:** Braden, Norton, stage 1 2 3 4, unstageable, DTPI, eschar, slough, granulation, wound dressing, moisture barrier, incontinence care, RN versus UAP, deep tissue pressure injury
 
 ## The heel is purple. The skin is still closed.
 

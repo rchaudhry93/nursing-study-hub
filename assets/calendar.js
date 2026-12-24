@@ -6,16 +6,21 @@ const calendarRoute = (() => {
   // Times are editorial text at the start of the summary. Keep ranges verbatim.
   const timeText = item => item.summary?.match(/^(?:Due (?:at )?)?(?:all[- ]day|noon|midnight|\d{1,2}:\d{2}[^·]*)/i)?.[0].trim() || '';
   function startMinutes(item) {
-    const text = timeText(item);
+    const text = String(item.summary || "").split("·", 1)[0].trim();
     if (/all[- ]day/i.test(text)) return -1;
     if (/midnight/i.test(text)) return 0;
-    const match = text.match(/(\d+):(\d+).*?([ap])\.m\./i);
+    const match = text.match(/(\d{1,2})(?::(\d{2}))?\s*([ap])\.m\./i);
     if (!match) return /noon/i.test(text) ? 720 : 1440;
-    // A shared suffix in “9:00–1:00 p.m.” belongs to the end time.
-    const range = text.match(/^(\d+):\d+\s*[–-]\s*(\d+):\d+/);
-    const crossesNoon = range && +range[1] % 12 > +range[2] % 12;
-    const afternoon = /p/i.test(match[3]) && !crossesNoon;
-    return (+match[1] % 12 + (afternoon ? 12 : 0)) * 60 + Number(match[2]);
+    // An explicit start meridiem wins. Infer morning for shared p.m. ranges crossing noon.
+    const shared = text.match(/(\d{1,2})(?::(\d{2}))?\s*[–-]\s*(\d{1,2})(?::\d{2})?\s*([ap])\.m\./i);
+    if (shared) {
+      const start = Number(shared[1]);
+      const end = Number(shared[3]);
+      const afternoon = /p/i.test(shared[4]);
+      const crossesNoon = start >= 7 && start < 12 && (end === 12 || end < start);
+      return (start % 12 + (afternoon && !crossesNoon ? 12 : 0)) * 60 + Number(shared[2] || 0);
+    }
+    return (Number(match[1]) % 12 + (/p/i.test(match[3]) ? 12 : 0)) * 60 + Number(match[2] || 0);
   }
   const records = (demo ? schedule.assignments : schedule.realAssignments)
     .slice().sort((a, b) => a.dueDate.localeCompare(b.dueDate) || startMinutes(a) - startMinutes(b));

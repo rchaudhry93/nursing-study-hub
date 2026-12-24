@@ -364,7 +364,7 @@
       "sourceSectionHeading": "Close the loop",
       "lessonId": "ron-bio/head-to-toe",
       "roundKey": "sequence-apply-adpie",
-      "studyCuePrompt": "Separate giving the bolus from evaluating it. Name two signs of improved perfusion and one change that would make you call for help.",
+      "studyCuePrompt": "Compare heart rate, blood pressure, mental status and urine output before and after the bolus. Identify what improved and what would prompt escalation.",
       "reviewStatus": "N1 study practice · Not faculty validated",
       "reviewNotes": "Course material and rationale reviewed for study use. Close the loop"
     },
@@ -557,7 +557,7 @@
       "sourceSectionHeading": "Worked example — the dose stays the same and the bottle changes",
       "lessonId": "ron-bio/oral-medication-checks",
       "roundKey": "cases-the-allergy-field",
-      "studyCuePrompt": "Calculate the volume from both bottles. Explain why the dose stays the same but the syringe mark changes.",
+      "studyCuePrompt": "Calculate the volume from both concentrations. Use the oral medication lesson’s Dosage Math Studio setup link to practice matching the order in mg to the volume in mL.",
       "reviewStatus": "N1 study practice · Not faculty validated",
       "reviewNotes": "Course material and rationale reviewed for study use. Worked example — the dose stays the same and the bottle changes"
     },
