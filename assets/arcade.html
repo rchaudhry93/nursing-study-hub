@@ -100,6 +100,16 @@ main:focus{outline:0}
 .guide-reference summary{cursor:pointer;font-weight:700;color:#b9eadf}
 .guide-reference .guide-text{margin-top:10px}
 #guide-review{border-bottom:1px solid #40536c}
+.nsh-review-history{margin-top:14px;padding:8px 12px;border:1px solid rgba(154,185,209,.35);border-radius:10px;background:rgba(13,22,36,.35);font-size:.86rem;color:#c7d8ea}
+.nsh-review-history-summary{cursor:pointer;font-weight:600;font-size:.85rem;color:#b9d4ec;padding:2px 0;line-height:1.4;list-style:revert}
+.nsh-review-history-summary:hover{color:#ffffff}
+.nsh-review-history-summary:focus-visible{outline:2px solid #82d6ff;outline-offset:2px;border-radius:4px}
+.nsh-review-history-body{margin-top:8px;padding-top:8px;border-top:1px solid rgba(154,185,209,.25);overflow-wrap:anywhere}
+.nsh-review-empty{margin:0;color:#b4c7dc;font-size:.84rem}
+.nsh-review-history-list{margin:0;padding-left:1.15rem}
+.nsh-review-item{margin:4px 0;color:#eaf2fb;font-size:.84rem;line-height:1.45}
+.nsh-review-role{color:#a8c1da;font-size:.82rem}
+.nsh-review-note{margin:2px 0 0;color:#b4c7dc;font-size:.82rem}
 </style>
 <style>
 .item-review{display:grid;gap:9px;margin:0}
@@ -197,6 +207,7 @@ main:focus{outline:0}
  </div>
 </dialog>
 
+<script src="content-reviews.js"></script>
 <script>
 
 "use strict";
@@ -919,9 +930,16 @@ function pairedChart(round) {
  const pending=session.queue.slice(session.position+1).some(item=>item.key===key);
  return pending?"":'<button type="button" class="button ghost" data-insert-chart="'+key+'">Practice this patient case next</button>';
 }
+function reviewHistoryMarkup(contentId) {
+ if(!contentId)return "";
+ if(window.NSHContentReviews && typeof window.NSHContentReviews.renderHtml==="function"){
+  return window.NSHContentReviews.renderHtml(contentId);
+ }
+ return '<details class="nsh-review-history" data-review-content-id="'+esc(contentId)+'"><summary class="nsh-review-history-summary">Review history</summary><div class="nsh-review-history-body"><p class="nsh-review-empty">No editorial reviews recorded yet.</p></div></details>';
+}
 function inlineReview(round,state) {
  return '<section class="inline-review" aria-labelledby="round-review-heading"><h2 id="round-review-heading" tabindex="-1" data-key="round-review">Concept and rationale</h2>'+
-  roundExplanation(round,state)+'<div class="actions">'+pairedChart(round)+guideButton(round.data.guide)+'</div></section>';
+  roundExplanation(round,state)+'<div class="actions">'+pairedChart(round)+guideButton(round.data.guide)+'</div>'+reviewHistoryMarkup("arcade:"+round.key)+'</section>';
 }
 
 function showGuidePage(page) {
@@ -2210,6 +2228,7 @@ function renderN2Play(move=false, focusSelector=""){
    '<p><strong>Setup &amp; Math:</strong> '+esc(item.equation)+'</p>'+
    '<p><strong>Rounding &amp; Safety Rule:</strong> '+esc(item.rule)+'</p>'+
    '<p><strong>Sanity / Reverse Check:</strong> '+esc(item.check)+'</p>'+
+   reviewHistoryMarkup("n2-math:"+item.id)+
    '</div>';
  }
 

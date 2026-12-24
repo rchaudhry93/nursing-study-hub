@@ -28,6 +28,10 @@ ARCADE_PATH = (
 )
 DRIVE_HOSTS = {"drive.google.com", "docs.google.com"}
 URL_ATTRIBUTE = re.compile(r'\b(href|src)="([^"]*)"')
+LESSON_REVIEW = re.compile(
+    r'<details class="nsh-review-history" data-review-content-id="(lesson:[^"]+)">'
+    r'[\s\S]*?</details>'
+)
 LINK_TAG = re.compile(r"<a\b[^>]*>", re.I)
 FILE_LIST_ROW = re.compile(r'<li><a\b[^>]*\bhref="([^"]+)"[^>]*>[^\n]*?</li>\n?')
 
@@ -127,6 +131,9 @@ class PublishBuild:
         identifier = route[1:]
         title_id = identifier + "-title"
         body = replace_once(body, "<h1>", f'<h1 id="{title_id}" tabindex="-1">')
+        body = LESSON_REVIEW.sub(
+            lambda match: f'<template data-review-slot="{match[1]}"></template>', body
+        )
         body = self.rewrite_links(body, source, route)
         return (
             f'<section class="wrap subpage library-page" id="{identifier}" '
@@ -189,6 +196,11 @@ class PublishBuild:
         account_ui_js = inline_script_safe((ROOT / "assets/account-ui.js").read_text())
         # Embedded iframe uses the parent Hub's Supabase session via postMessage, so
         # strip supabase-config.js and inline only the sync protocol + bridge UI.
+        # The srcdoc frame shares the Hub's review renderer and documented entries.
+        arcade = replace_once(
+            arcade, '<script src="content-reviews.js"></script>',
+            '<script>window.NSHContentReviews = window.parent.NSHContentReviews;</script>'
+        )
         arcade = replace_once(arcade, '<script src="supabase-config.js"></script>\n', "")
         arcade = replace_once(arcade, '<script src="study-sync.js"></script>', f"<script>\n{study_sync_js}\n</script>")
         arcade = replace_once(arcade, '<script src="account-ui.js"></script>', f"<script>\n{account_ui_js}\n</script>")
@@ -382,6 +394,7 @@ window.addEventListener("hashchange", () => showView(true));""",
                           f"<script>\n{search_catalog.javascript()}</script>")
     for asset_rel in (
         "assets/hub-search.js",
+        "assets/content-reviews.js",
         "assets/diagnostic-bank.js",
         "assets/lesson-practice.js",
         "assets/diagnostic-engine.js",

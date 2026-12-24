@@ -51,6 +51,14 @@
     }[ch]));
   }
 
+  function renderReviewHistory(contentId, options) {
+    if (!contentId) return "";
+    if (root.NSHContentReviews && typeof root.NSHContentReviews.renderHtml === "function") {
+      return root.NSHContentReviews.renderHtml(contentId, options);
+    }
+    return `<details class="nsh-review-history" data-review-content-id="${esc(contentId)}"${options?.metadataOnly ? " data-review-metadata-only" : ""}><summary class="nsh-review-history-summary">Review history</summary><div class="nsh-review-history-body"><p class="nsh-review-empty">No editorial reviews recorded yet.</p></div></details>`;
+  }
+
   function formatTimestamp(iso) {
     if (!iso) return "";
     const d = new Date(iso);
@@ -410,6 +418,7 @@
         <div class="diag-foot-note">
           <button type="button" class="diag-link-btn" data-diag-action="exit-to-start">Save &amp; return to overview</button>
         </div>
+        ${renderReviewHistory(`diagnostic:${item.id}`, { metadataOnly: true })}
       </div>
     `;
   }
@@ -859,6 +868,7 @@
                     <a href="${esc(it.roundTarget.href)}">Launch Arcade: ${esc(it.roundTarget.title)}</a>
                   </div>
                 </div>
+                ${renderReviewHistory(`diagnostic:${it.id}`)}
               </article>
             `;
           })
